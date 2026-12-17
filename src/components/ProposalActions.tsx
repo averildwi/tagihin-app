@@ -37,6 +37,7 @@ export function ProposalActions({ proposal }: { proposal: Proposal }) {
     const body: Record<string, unknown> = { version: proposal.version };
     if (
       proposal.type === 'ISSUE_INVOICE' &&
+      proposal.dueOnEditable &&
       dueOn &&
       dueOn !== (proposal.dueOn ?? '')
     ) {
@@ -113,21 +114,31 @@ export function ProposalActions({ proposal }: { proposal: Proposal }) {
           {editable ? (
             <div className="space-y-3">
               {proposal.type === 'ISSUE_INVOICE' ? (
-                <div>
-                  <label className="mb-1 block text-sm font-medium text-slate-700">
-                    Due date invoice
-                  </label>
-                  <input
-                    type="date"
-                    value={dueOn}
-                    onChange={(event) => setDueOn(event.target.value)}
-                    className={inputClass}
-                  />
-                  <p className="mt-1 text-xs text-slate-500">
-                    Wajib diisi sebelum approval jika agreement belum punya due
-                    date.
-                  </p>
-                </div>
+                proposal.dueOnEditable ? (
+                  <div>
+                    <label className="mb-1 block text-sm font-medium text-slate-700">
+                      Due date invoice
+                    </label>
+                    <input
+                      type="date"
+                      value={dueOn}
+                      onChange={(event) => setDueOn(event.target.value)}
+                      className={inputClass}
+                    />
+                    <p className="mt-1 text-xs text-slate-500">
+                      {proposal.dueOnSource === 'OWNER'
+                        ? 'Tanggal ini diisi freelancer dan masih bisa direvisi sebelum approval.'
+                        : 'Wajib diisi sebelum approval jika agreement belum punya due date.'}
+                    </p>
+                  </div>
+                ) : (
+                  <div className="rounded-lg bg-slate-50 p-3 text-sm text-slate-600">
+                    Due date dikunci dari agreement:{' '}
+                    <span className="font-medium text-slate-800">
+                      {proposal.dueOn ?? '-'}
+                    </span>
+                  </div>
+                )
               ) : null}
               <div>
                 <label className="mb-1 block text-sm font-medium text-slate-700">

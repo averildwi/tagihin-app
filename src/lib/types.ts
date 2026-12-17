@@ -141,6 +141,8 @@ export interface Proposal {
   reason: string;
   facts: ProposalFact[];
   dueOn: string | null;
+  dueOnSource: 'AGREED' | 'OWNER' | 'MISSING' | null;
+  dueOnEditable: boolean;
   recipientEmail: string | null;
   emailSubject: string | null;
   emailBody: string | null;

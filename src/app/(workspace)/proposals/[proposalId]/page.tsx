@@ -119,6 +119,12 @@ export default async function ProposalDetailPage({
               <pre className="mt-3 whitespace-pre-wrap rounded-lg bg-slate-50 p-3 font-sans text-sm text-slate-700">
                 {proposal.emailBody}
               </pre>
+              {proposal.type === 'ISSUE_INVOICE' ? (
+                <p className="mt-2 text-xs text-slate-500">
+                  Penanda <code>{'{{shareUrl}}'}</code> dipertahankan apa adanya
+                  dan baru diganti link invoice setelah approval.
+                </p>
+              ) : null}
             </Card>
           ) : null}
 
