@@ -1,38 +1,33 @@
-import { errorMessage } from './format';
+import { isPageRequest, request, requestPage } from './api/client';
+import { ApiError, safeApiMessage } from './api/errors';
 
-export class ApiError extends Error {
-  constructor(
-    message: string,
-    public readonly status: number,
-  ) {
-    super(message);
-  }
-}
+export { ApiError } from './api/errors';
 
 export async function apiFetch<T>(
   path: string,
   options: { method?: string; body?: unknown } = {},
 ): Promise<T> {
   const normalized = path.startsWith('/') ? path : `/${path}`;
-  const response = await fetch(`/api/proxy${normalized}`, {
-    method: options.method ?? 'GET',
+  const method = options.method?.toUpperCase() ?? 'GET';
+  const send = () => fetch(`/api/proxy${normalized}`, {
+    method,
     headers: {
       Accept: 'application/json',
-      ...(options.body !== undefined
-        ? { 'Content-Type': 'application/json' }
-        : {}),
+      ...(options.body !== undefined ? { 'Content-Type': 'application/json' } : {}),
     },
-    ...(options.body !== undefined
-      ? { body: JSON.stringify(options.body) }
-      : {}),
+    ...(options.body !== undefined ? { body: JSON.stringify(options.body) } : {}),
     credentials: 'same-origin',
+    cache: 'no-store',
+    redirect: 'manual',
   });
-  const body = (await response.json().catch(() => null)) as {
-    message?: unknown;
-    data?: T;
-  } | null;
-  if (!response.ok) {
-    throw new ApiError(errorMessage(body?.message), response.status);
+  try {
+    if (isPageRequest(method, normalized)) {
+      const { items, meta } = await requestPage(send, { method, source: 'bff' });
+      return { data: items, meta } as T;
+    }
+    return await request<T>(send, { method, source: 'bff' });
+  } catch (error) {
+    if (!(error instanceof ApiError)) throw error;
+    throw new ApiError(error.status, safeApiMessage(error, method, normalized), error.issues, error.code, error.source);
   }
-  return (body?.data ?? null) as T;
 }

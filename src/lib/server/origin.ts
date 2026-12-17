@@ -1,25 +1,25 @@
 import { NextResponse, type NextRequest } from 'next/server';
+import type { BffFailure } from '../api/types';
 import { appOrigin } from './nest';
 
+export function bffFailure(
+  status: number,
+  message: string,
+  { kind = 'http', issues = [], code }: Partial<Pick<BffFailure, 'kind' | 'issues' | 'code'>> = {},
+): NextResponse {
+  const body: BffFailure = { source: 'bff', kind, statusCode: status, message, data: null, issues, code };
+  return NextResponse.json(body, { status, headers: { 'Cache-Control': 'private, no-store' } });
+}
+
 export function isSameOrigin(request: NextRequest): boolean {
-  const origin = request.headers.get('origin');
-  const allowed = new Set<string>([request.nextUrl.origin]);
-  const configured = appOrigin();
-  if (configured) allowed.add(configured);
-  if (origin && allowed.has(origin.replace(/\/+$/, ''))) return true;
-  const fetchSite = request.headers.get('sec-fetch-site');
-  return fetchSite === 'same-origin';
+  return request.headers.get('origin') === appOrigin();
 }
 
 export function rejectCrossOrigin(request: NextRequest): NextResponse | null {
   if (isSameOrigin(request)) return null;
-  return NextResponse.json(
-    {
-      statusCode: 403,
-      message: 'Cross-origin request rejected',
-      data: null,
-      timestamp: new Date().toISOString(),
-    },
-    { status: 403 },
+  return bffFailure(
+    403,
+    'Permintaan tidak dapat diproses dari halaman ini. Buka ulang Tagihin.',
+    { code: 'ORIGIN_REJECTED' },
   );
 }
