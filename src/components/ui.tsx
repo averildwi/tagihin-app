@@ -76,7 +76,7 @@ export function Badge({
     : 'text-ink-muted border-border';
   return (
     <span
-      className={`inline-block max-w-full wrap-anywhere rounded-pill border bg-surface-muted px-compact py-0.5 text-caption ${tone}`}
+      className={`inline-flex max-w-full wrap-anywhere rounded-pill border bg-surface-muted px-compact py-0.5 text-caption ${tone}`}
     >
       {label ?? statusLabel(value, proposalType)}
     </span>
@@ -84,19 +84,19 @@ export function Badge({
 }
 
 export const inputClass =
-  'min-h-target w-full min-w-0 rounded-control border border-border bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted aria-invalid:border-danger disabled:bg-surface-muted disabled:text-ink-muted';
+  'min-h-target w-full min-w-0 rounded-control border border-(--control-border,var(--color-border)) bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted enabled:hover:bg-surface-muted aria-invalid:border-danger disabled:bg-surface-muted disabled:text-ink-muted';
 
 const controlClass =
-  'inline-flex min-h-target min-w-target max-w-full items-center justify-center wrap-anywhere rounded-control border px-gutter py-compact text-center text-small font-control enabled:hover:underline enabled:active:decoration-2 disabled:border-border disabled:bg-surface-muted disabled:text-ink-muted';
+  'control-press inline-flex min-h-target min-w-target max-w-full items-center justify-center wrap-anywhere rounded-control border px-gutter py-compact text-center text-small font-control underline-offset-4 not-disabled:active:underline not-disabled:active:decoration-2 disabled:border-border disabled:bg-surface-muted disabled:text-ink-muted';
 
 export const buttonClass =
-  `${controlClass} border-primary bg-primary text-primary-fg`;
+  `${controlClass} border-primary bg-primary text-primary-fg not-disabled:hover:bg-[color-mix(in_srgb,var(--color-primary)_88%,var(--color-surface))]`;
 
 export const secondaryButtonClass =
-  `${controlClass} border-border bg-surface text-ink hover:bg-surface-muted hover:underline active:decoration-2`;
+  `${controlClass} border-(--control-border,var(--color-border)) bg-surface text-ink not-disabled:hover:bg-surface-muted not-disabled:active:border-primary`;
 
 export const dangerButtonClass =
-  `${controlClass} border-danger bg-danger text-danger-fg`;
+  `${controlClass} border-danger bg-danger text-danger-fg not-disabled:hover:underline`;
 
 export const textLinkClass = 'text-primary underline underline-offset-4 hover:decoration-2 focus-visible:decoration-2 active:decoration-2';
 

@@ -42,7 +42,7 @@ export function ListPagination({
   const numberClass = 'inline-flex min-h-target min-w-target items-center justify-center rounded-control border px-compact text-small font-control tabular-nums';
 
   return (
-    <nav aria-label={label} className="flex flex-wrap items-center justify-between gap-row border-t border-border pt-gutter">
+    <nav aria-label={label} className="flex flex-wrap items-center justify-between gap-row border-t border-(--list-divider,var(--color-border)) pt-gutter">
       <p className="w-full text-small text-ink-muted tabular-nums tablet:w-auto">Halaman {page} dari {totalPages}</p>
       <div className="flex max-w-full flex-wrap items-center gap-compact">
         {page > 1 ? <Link href={href(page - 1)} prefetch={false} className={secondaryButtonClass}>Sebelumnya</Link> : null}
@@ -52,7 +52,7 @@ export function ListPagination({
               {number === page ? (
                 <span aria-current="page" aria-label={`Halaman ${page}, saat ini`} className={`${numberClass} border-primary bg-primary text-primary-fg`}>{page}</span>
               ) : (
-                <Link href={href(number)} prefetch={false} aria-label={`Halaman ${number}`} className={`${numberClass} border-border bg-surface hover:bg-surface-muted hover:underline active:decoration-2`}>{number}</Link>
+                <Link href={href(number)} prefetch={false} aria-label={`Halaman ${number}`} className={`${numberClass} control-press border-(--control-border,var(--color-border)) bg-surface underline-offset-4 hover:bg-surface-muted hover:underline active:border-primary active:underline active:decoration-2`}>{number}</Link>
               )}
             </li>
           ))}
