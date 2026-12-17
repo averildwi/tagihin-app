@@ -1,67 +1,90 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useTransition } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ErrorText, buttonClass } from '@/components/ui';
-import { apiFetch } from '@/lib/client';
-import { errorMessage } from '@/lib/format';
+import { Badge, buttonClass, textLinkClass } from '@/components/ui';
+import { checkFailure, runAgentCheck, uncertainCheck } from '@/lib/api/agent-checks';
+import { loginHref } from '@/lib/api/auth';
+import { ApiError } from '@/lib/client';
 import type { AgentCheckResult } from '@/lib/types';
 
 export function AgentCheckButton({
-  label = 'Jalankan agent check',
+  label = 'Jalankan cek agent',
+  readsReady = true,
 }: {
   label?: string;
+  readsReady?: boolean;
 }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
+  const [refreshing, startRefresh] = useTransition();
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<AgentCheckResult | null>(null);
+  const uncertain = error === uncertainCheck;
+  const disabled = busy || refreshing || (uncertain && !readsReady);
 
   async function run() {
+    if (disabled) return;
     setBusy(true);
     setError(null);
     setResult(null);
     try {
-      const data = await apiFetch<AgentCheckResult>('/agent-checks', {
-        method: 'POST',
-        body: {},
-      });
-      setResult(data);
-      router.refresh();
+      setResult(await runAgentCheck());
     } catch (err) {
-      setError(errorMessage(err));
+      if (err instanceof ApiError && err.status === 401) {
+        window.location.replace(loginHref(window.location.pathname + window.location.search, true));
+        return;
+      }
+      const message = checkFailure(err);
+      setError(message);
+      if (message !== uncertainCheck) return;
     } finally {
       setBusy(false);
     }
+    startRefresh(() => router.refresh());
   }
 
   return (
-    <div className="space-y-2">
+    <div className="min-w-0 wrap-anywhere text-small">
       <button
         type="button"
         onClick={run}
-        disabled={busy}
-        className={buttonClass}
+        disabled={disabled}
+        aria-busy={busy || refreshing}
+        className={`${buttonClass} w-full tablet:ms-auto tablet:flex tablet:w-auto`}
       >
-        {busy ? 'Mengevaluasi...' : label}
+        <span className="grid">
+          <span className={`col-start-1 row-start-1 ${busy ? 'invisible' : ''}`}>{label}</span>
+          <span className={`col-start-1 row-start-1 ${busy ? '' : 'invisible'}`}>Sedang mengevaluasi…</span>
+        </span>
       </button>
-      <ErrorText message={error} />
-      {result ? (
-        <div className="rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-600">
-          <p className="font-medium text-slate-800">
-            Proposal baru: {result.proposalCount} · kandidat stale dibuang:{' '}
-            {result.discardedStaleCount}
+      <div role="status" aria-atomic="true">
+        {busy && <span className="sr-only">Sedang mengevaluasi…</span>}
+        {refreshing && <span className="sr-only">Memuat data terbaru.</span>}
+        {error && <p className={`mt-row max-w-reading ${uncertain ? 'text-warning' : 'text-danger'}`}>{error}</p>}
+        {result && (
+          <p className="mt-row max-w-reading">
+            Proposal baru: <strong>{result.proposalCount}</strong>. Usulan yang diabaikan karena data berubah: <strong>{result.discardedStaleCount}</strong>.
           </p>
-          <ul className="mt-2 space-y-1">
+        )}
+      </div>
+      {result && (
+        <>
+          <Link href="/proposals?status=ADVISORY" className={`${textLinkClass} inline-flex min-h-target items-center font-control`}>
+            Lihat saran agent
+          </Link>
+          <ul className="divide-y divide-border" aria-label="Jejak alat agent">
             {result.trace.map((entry, index) => (
-              <li key={`${entry.tool}-${index}`} className="font-mono">
-                {entry.tool} · {entry.outcome} · {entry.recordCount} record ·{' '}
-                {entry.durationMs}ms
+              <li key={`${entry.tool}-${index}`} className="flex flex-wrap items-center gap-x-row gap-y-unit py-compact [&>.rounded-pill]:[inline-size:auto]">
+                <span className="font-mono">{entry.tool}</span>
+                <Badge value={entry.outcome} />
+                <span className="font-mono text-caption text-ink-muted">{entry.recordCount} data · {entry.durationMs} ms</span>
               </li>
             ))}
           </ul>
-        </div>
-      ) : null}
+        </>
+      )}
     </div>
   );
 }
