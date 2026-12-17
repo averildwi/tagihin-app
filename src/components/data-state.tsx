@@ -42,11 +42,11 @@ export function DataSkeleton({
       <p role="status" className="sr-only">{label}</p>
       <div aria-hidden="true" className="rounded-panel border border-border bg-surface p-gutter tablet:p-section">
         {shape === 'summary' ? (
-          <div className="grid gap-gutter tablet:grid-cols-3 wide:grid-cols-5">
+          <div className="divide-y divide-surface-muted">
             {Array.from({ length: 5 }, (_, index) => (
-              <div key={index} className="space-y-compact">
-                <div className={`${bar} h-4 w-24 max-w-full`} />
-                <div className={`${bar} h-8 w-36 max-w-full`} />
+              <div key={index} className="flex items-center justify-between gap-row py-compact">
+                <div className={`${bar} h-4 w-28`} />
+                <div className={`${bar} h-4 w-20`} />
               </div>
             ))}
           </div>
