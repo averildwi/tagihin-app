@@ -3,17 +3,30 @@ import type { Envelope } from '../types';
 
 export const SESSION_COOKIE = 'tagihin_session';
 
-export function nestApiBase(): string {
-  const base = (process.env.NEST_API_URL ?? 'http://localhost:3000').replace(
-    /\/+$/,
-    '',
-  );
-  return base.endsWith('/api') ? base : `${base}/api`;
+function configuredOrigin(name: 'NEST_API_URL' | 'APP_ORIGIN'): string {
+  const value = process.env[name]?.trim() ?? '';
+  const allowedPath = name === 'NEST_API_URL' ? '(?:/api)?/?' : '/?';
+  const shape = new RegExp(`^https?://[^/\\\\?#@\\s]+${allowedPath}$`, 'i');
+  let url: URL | undefined;
+  if (shape.test(value)) {
+    try {
+      url = new URL(value);
+    } catch {
+      // Report the setting name without echoing its value.
+    }
+  }
+  if (!url || url.username || url.password) {
+    throw new Error(`${name} must be an explicit HTTP(S) ${name === 'APP_ORIGIN' ? 'origin' : 'backend URL (optionally ending in /api)'}`);
+  }
+  return url.origin;
 }
 
-export function appOrigin(): string | null {
-  const value = process.env.APP_ORIGIN?.trim();
-  return value ? value.replace(/\/+$/, '') : null;
+export function nestApiBase(): string {
+  return `${configuredOrigin('NEST_API_URL')}/api`;
+}
+
+export function appOrigin(): string {
+  return configuredOrigin('APP_ORIGIN');
 }
 
 export async function getSessionToken(): Promise<string | null> {

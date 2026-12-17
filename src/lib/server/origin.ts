@@ -2,13 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { appOrigin } from './nest';
 
 export function isSameOrigin(request: NextRequest): boolean {
-  const origin = request.headers.get('origin');
-  const allowed = new Set<string>([request.nextUrl.origin]);
-  const configured = appOrigin();
-  if (configured) allowed.add(configured);
-  if (origin && allowed.has(origin.replace(/\/+$/, ''))) return true;
-  const fetchSite = request.headers.get('sec-fetch-site');
-  return fetchSite === 'same-origin';
+  return request.headers.get('origin') === appOrigin();
 }
 
 export function rejectCrossOrigin(request: NextRequest): NextResponse | null {
