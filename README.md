@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tagihin App
 
-## Getting Started
+Frontend Next.js (App Router) + BFF untuk Tagihin. Browser hanya berbicara ke
+Next.js; token backend disimpan di cookie `httpOnly` `tagihin_session` dan
+diteruskan server-side ke NestJS.
 
-First, run the development server:
+## Setup
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Environment:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `NEST_API_URL` — base URL backend tanpa `/api`, misalnya `https://tagihin-api.averil.tech`
+- `APP_ORIGIN` — origin publik frontend untuk validasi same-origin, misalnya `https://tagihin.averil.tech`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Routes
 
-## Learn More
+- `/login` — login freelancer
+- `/` — dashboard (income summary, action queue, pending proposals, agent check)
+- `/clients`, `/projects`, `/projects/[projectId]` — billing data dan aksi milestone
+- `/invoices`, `/invoices/manage/[invoiceId]` — invoice privat, share link, transfer manual, payment promise
+- `/invoices/[token]` — invoice publik credential-scoped dan QRIS test mode
+- `/proposals`, `/proposals/[proposalId]` — review, revisi, approve/skip, audit
+- `/payments`, `/audit`
 
-To learn more about Next.js, take a look at the following resources:
+## BFF endpoints
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `POST /api/auth/login` — login ke NestJS lalu set cookie `tagihin_session`
+- `POST /api/auth/logout` — logout-all NestJS lalu hapus cookie
+- `/api/proxy/[...path]` — proxy same-origin untuk route aplikasi; mutasi
+  mewajibkan Origin/same-origin metadata valid dan tidak pernah mengekspos Bearer token ke browser
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Checks
 
-## Deploy on Vercel
+```bash
+npm run lint
+npm run test
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Build standar Next.js (`npm run build && npm run start`). Pastikan
+`NEST_API_URL` dan `APP_ORIGIN` diisi untuk environment produksi. Reverse proxy
+publik harus mengarahkan `/invoices/[token]` ke frontend ini dan memastikan
+`PUBLIC_APP_URL` backend memakai origin frontend yang sama. Callback Xendit
+tetap langsung ke backend, bukan ke BFF.
