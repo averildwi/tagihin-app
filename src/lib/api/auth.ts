@@ -10,6 +10,18 @@ export const AUTH_COPY = {
   tooManyAttempts: 'Terlalu banyak percobaan. Coba lagi nanti.',
   actionUncertain: 'Hasil tindakan belum bisa dipastikan. Periksa status terbaru.',
   dataUnavailable: 'Data belum bisa dimuat. Coba lagi.',
+  forbidden: 'Anda tidak memiliki akses ke data ini.',
+  currentPasswordIncorrect: 'Kata sandi saat ini tidak sesuai.',
+  passwordConsequence: 'Mengganti kata sandi mengakhiri sesi lama di perangkat lain.',
+  passwordUpdated: 'Kata sandi diperbarui. Sesi lama tidak berlaku lagi.',
+  logoutAllConsequence: 'Semua sesi, termasuk perangkat ini, akan berakhir.',
+  logoutAllDialogTitle: 'Keluar dari semua perangkat?',
+  logoutAllDialogConsequence:
+    'Semua sesi, termasuk perangkat ini, akan berakhir. Kamu perlu masuk lagi.',
+  allSessionsEnded: 'Semua sesi telah berakhir',
+  logoutAllUncertain: 'Belum bisa memastikan semua sesi berakhir.',
+  localLogoutConsequence: 'Hanya mengakhiri sesi di perangkat ini.',
+  localLogoutFailed: 'Gagal keluar dari perangkat ini. Coba lagi.',
 } as const;
 
 export const AUTH_LIMITS = {
@@ -67,21 +79,62 @@ export function validateLoginInput(payload: unknown): ValidationResult<LoginInpu
   return { ok: true, value: { email, password } };
 }
 
+export function validateChangePasswordInput(payload: unknown): ValidationResult<ChangePasswordInput> {
+  const record = isRecord(payload) ? payload : {};
+  const errors: AuthFieldErrors = {};
+  const currentPassword =
+    typeof record.currentPassword === 'string' ? record.currentPassword : '';
+  const newPassword = typeof record.newPassword === 'string' ? record.newPassword : '';
+
+  if (!currentPassword) {
+    errors.currentPassword = 'Kata sandi saat ini wajib diisi.';
+  } else if (currentPassword.length > AUTH_LIMITS.passwordMax) {
+    errors.currentPassword = 'Kata sandi saat ini maksimal 128 karakter.';
+  }
+
+  if (!newPassword) {
+    errors.newPassword = 'Kata sandi baru wajib diisi.';
+  } else if (newPassword.length < AUTH_LIMITS.newPasswordMin) {
+    errors.newPassword = 'Kata sandi baru minimal 8 karakter.';
+  } else if (newPassword.length > AUTH_LIMITS.passwordMax) {
+    errors.newPassword = 'Kata sandi baru maksimal 128 karakter.';
+  }
+
+  if (Object.keys(errors).length > 0) return { ok: false, errors };
+  return { ok: true, value: { currentPassword, newPassword } };
+}
+
 export function localizeAuthIssue(field: string | undefined, message: string): string {
   const name = field?.toLowerCase() ?? '';
   const isEmail = name === 'email' || name.endsWith('.email');
-  const isPassword = name === 'password' || name.endsWith('.password');
+  const isCurrentPassword = name === 'currentpassword' || name.endsWith('.currentpassword');
+  const isNewPassword = name === 'newpassword' || name.endsWith('.newpassword');
+  const isPassword =
+    !isCurrentPassword && !isNewPassword && (name === 'password' || name.endsWith('.password'));
 
-  if (/should not be empty|must be defined/i.test(message)) {
+  if (/should not be empty|must be defined|must be a string/i.test(message)) {
     if (isEmail) return 'Email wajib diisi.';
+    if (isCurrentPassword) return 'Kata sandi saat ini wajib diisi.';
+    if (isNewPassword) return 'Kata sandi baru wajib diisi.';
     if (isPassword) return 'Kata sandi wajib diisi.';
     return 'Isian ini wajib diisi.';
   }
   if (isEmail || /must be an email/i.test(message)) {
     return 'Gunakan alamat email yang valid.';
   }
+  if (isNewPassword) {
+    if (/longer than or equal/i.test(message)) return 'Kata sandi baru minimal 8 karakter.';
+    if (/shorter than or equal|characters/i.test(message)) return 'Kata sandi baru maksimal 128 karakter.';
+    return 'Periksa kata sandi baru.';
+  }
+  if (isCurrentPassword) {
+    if (/longer than or equal|shorter than or equal|characters/i.test(message)) {
+      return 'Kata sandi saat ini maksimal 128 karakter.';
+    }
+    return 'Periksa kata sandi saat ini.';
+  }
   if (isPassword || /longer than or equal|shorter than or equal|characters/i.test(message)) {
-    return 'Periksa panjang isian ini.';
+    return isPassword ? 'Kata sandi maksimal 128 karakter.' : 'Periksa panjang isian ini.';
   }
   return 'Periksa format atau nilai isian ini.';
 }
