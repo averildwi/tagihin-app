@@ -1,27 +1,147 @@
 @import "tailwindcss";
 
-:root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: #F4F6FA;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #E8EDF5;
+  --color-border: #64748B;
+  --color-ink: #172033;
+  --color-ink-muted: #46546A;
+  --color-primary: #2458BD;
+  --color-primary-fg: #FFFFFF;
+  --color-danger: #9C2637;
+  --color-danger-fg: #FFFFFF;
+  --color-warning: #80500C;
+  --color-success: #11634E;
+  --color-info: #2458BD;
+  --color-focus: #2458BD;
+  --color-accent: #007B70;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme {
+  --text-display: 2.25rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--font-weight: 700;
+  --text-h1: 1.75rem;
+  --text-h1--line-height: 2.25rem;
+  --text-h1--font-weight: 700;
+  --text-h2: 1.25rem;
+  --text-h2--line-height: 1.75rem;
+  --text-h2--font-weight: 600;
+  --text-h3: 1rem;
+  --text-h3--line-height: 1.5rem;
+  --text-h3--font-weight: 600;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-body--font-weight: 400;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.25rem;
+  --text-small--font-weight: 400;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-caption--font-weight: 500;
+  --text-numerals: 1.5rem;
+  --text-numerals--line-height: 2rem;
+  --text-numerals--font-weight: 600;
+  --font-weight-control: 600;
+
+  --spacing-unit: 0.25rem;
+  --spacing-compact: 0.5rem;
+  --spacing-row: 0.75rem;
+  --spacing-gutter: 1rem;
+  --spacing-section: 1.5rem;
+  --spacing-block: 2rem;
+  --spacing-region: 3rem;
+  --spacing-page: 4rem;
+  --spacing-target: 2.75rem;
+  --spacing-icon: 1rem;
+  --radius-indicator: 0.25rem;
+  --radius-control: 0.5rem;
+  --radius-panel: 0.75rem;
+  --radius-pill: 9999px;
+  --shadow-overlay: 0 8px 24px rgb(23 32 51 / 16%);
+  --ease-ui: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: var(--ease-ui);
+
+  --breakpoint-phone: 22.5rem;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-laptop: 64rem;
+  --breakpoint-wide: 80rem;
+  --container-paper: 44rem;
+  --container-sign-in: 28rem;
+  --container-workspace: 80rem;
+  --container-reading: 65ch;
 }
 
-button,
-a,
-input,
-select,
-textarea {
-  transition-duration: 120ms;
+:root {
+  --outline-width: 2px;
+  --outline-offset: 2px;
+  --duration-overlay: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --default-transition-duration: 0ms;
+    --duration-overlay: 0ms;
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  a[href]:not([aria-disabled="true"]),
+  button:not(:disabled):not([aria-disabled="true"]),
+  summary,
+  select:not(:disabled):not([aria-disabled="true"]),
+  input[type="checkbox"]:not(:disabled):not([aria-disabled="true"]),
+  input[type="radio"]:not(:disabled):not([aria-disabled="true"]),
+  label[for],
+  label:has(> input[type="checkbox"]:not(:disabled)),
+  label:has(> input[type="radio"]:not(:disabled)),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  :disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea,
+  summary {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke;
+    transition-duration: var(--default-transition-duration);
+    transition-timing-function: var(--default-transition-timing-function);
+  }
+}
+
+:focus-visible {
+  outline: var(--outline-width) solid var(--color-focus);
+  outline-offset: var(--outline-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0ms !important;
+  }
 }
