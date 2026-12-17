@@ -1,21 +1,8 @@
-export interface Envelope<T> {
-  statusCode: number;
-  message: string | string[];
-  data: T;
-  timestamp: string;
-  meta?: PaginationMeta;
-}
-
-export interface PaginationMeta {
-  total: number;
-  page: number;
-  limit: number;
-  totalPages: number;
-}
+import type { PageMeta } from './api/types';
 
 export interface Paginated<T> {
   data: T[];
-  meta: PaginationMeta;
+  meta: PageMeta;
 }
 
 export interface Profile {
