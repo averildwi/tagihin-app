@@ -2,8 +2,6 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { buttonClass, ErrorText } from '@/components/ui';
-import { errorMessage } from '@/lib/format';
 
 export function LogoutButton() {
   const router = useRouter();
@@ -11,18 +9,28 @@ export function LogoutButton() {
   const [error, setError] = useState<string | null>(null);
 
   async function logout() {
+    if (busy) return;
     setBusy(true);
     setError(null);
     try {
       const response = await fetch('/api/auth/logout', {
         method: 'POST',
         credentials: 'same-origin',
+        headers: { Accept: 'application/json' },
       });
-      if (!response.ok) throw new Error('Gagal logout');
+      const body = (await response.json().catch(() => null)) as { message?: unknown } | null;
+      if (!response.ok) {
+        setError(
+          typeof body?.message === 'string' && body.message.length > 0
+            ? body.message
+            : 'Gagal keluar dari perangkat ini. Coba lagi.',
+        );
+        return;
+      }
       router.push('/login');
       router.refresh();
-    } catch (err) {
-      setError(errorMessage(err));
+    } catch {
+      setError('Gagal keluar dari perangkat ini. Coba lagi.');
     } finally {
       setBusy(false);
     }
@@ -34,11 +42,22 @@ export function LogoutButton() {
         type="button"
         onClick={logout}
         disabled={busy}
-        className={`${buttonClass} w-full`}
+        aria-busy={busy}
+        className="inline-flex min-h-11 w-full items-center justify-center rounded-control border border-border bg-surface px-4 py-2 text-sm font-semibold leading-5 text-ink hover:bg-surface-muted active:bg-surface-muted disabled:cursor-not-allowed disabled:bg-surface-muted disabled:text-ink-muted"
       >
-        {busy ? 'Keluar...' : 'Logout'}
+        {busy ? 'Keluar...' : 'Keluar dari perangkat ini'}
       </button>
-      <ErrorText message={error} />
+      <p role="status" aria-live="polite" className="sr-only">
+        {busy ? 'Sedang keluar dari perangkat ini.' : ''}
+      </p>
+      {error ? (
+        <p
+          role="alert"
+          className="rounded-control border border-danger bg-surface px-3 py-2 text-sm leading-5 text-danger"
+        >
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }

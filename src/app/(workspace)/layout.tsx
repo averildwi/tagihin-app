@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { LogoutButton } from '@/components/LogoutButton';
-import { nestData } from '@/lib/server/nest';
+import { AUTH_COPY } from '@/lib/api/auth';
+import { nestData, nestRequest } from '@/lib/server/nest';
 import type { Profile, Workspace } from '@/lib/types';
 
 const NAV_ITEMS = [
@@ -14,15 +15,42 @@ const NAV_ITEMS = [
   { href: '/audit', label: 'Audit' },
 ];
 
+function MissingWorkspace({ profile }: { profile: Profile }) {
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-canvas p-4">
+      <section className="w-full max-w-md rounded-panel border border-border bg-surface p-6">
+        <p className="text-caption font-semibold uppercase tracking-wide text-ink-muted">Tagihin</p>
+        <h1 className="mt-2 text-h2 text-ink">{AUTH_COPY.workspaceMissing}</h1>
+        <p className="mt-2 max-w-reading text-small text-ink-muted">
+          Akun {profile.email} belum terhubung ke workspace.
+        </p>
+        <div className="mt-6">
+          <LogoutButton />
+        </div>
+      </section>
+    </main>
+  );
+}
+
 export default async function WorkspaceLayout({
   children,
 }: {
   children: ReactNode;
 }) {
-  const [profile, workspace] = await Promise.all([
+  const [profile, workspaceResult] = await Promise.all([
     nestData<Profile>('/auth/me'),
-    nestData<Workspace>('/workspaces/current'),
+    nestRequest<Workspace>('/workspaces/current'),
   ]);
+
+  if (!workspaceResult.ok || !workspaceResult.body) {
+    if (workspaceResult.status === 404) return <MissingWorkspace profile={profile} />;
+    throw new Error(
+      workspaceResult.status === 403
+        ? 'Anda tidak memiliki akses ke data ini.'
+        : 'Workspace belum bisa dimuat. Coba lagi.',
+    );
+  }
+  const workspace = workspaceResult.body.data;
 
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 lg:flex-row">
