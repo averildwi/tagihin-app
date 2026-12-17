@@ -1,23 +1,28 @@
 'use client';
 
-import { ErrorText, buttonClass } from '@/components/ui';
+import { useTransition } from 'react';
+import { RetryState } from '@/components/data-state';
+import { secondaryButtonClass } from '@/components/ui';
 
 export default function WorkspaceError({
-  error,
-  reset,
+  retry,
 }: {
-  error: Error & { digest?: string };
-  reset: () => void;
+  retry: () => void;
 }) {
+  const [pending, startTransition] = useTransition();
   return (
-    <div className="mx-auto max-w-lg space-y-4 py-12">
-      <h2 className="text-xl font-semibold text-slate-900">
-        Gagal memuat halaman
-      </h2>
-      <ErrorText message={error.message || 'Terjadi kesalahan'} />
-      <button type="button" onClick={reset} className={buttonClass}>
-        Coba lagi
-      </button>
-    </div>
+    <section className="max-w-reading space-y-gutter py-section" aria-labelledby="workspace-error-title">
+      <h1 id="workspace-error-title" className="text-h1">Halaman belum bisa dimuat</h1>
+      <RetryState title="" action={
+        <>
+          <button type="button" onClick={() => startTransition(retry)} disabled={pending} aria-busy={pending} className={secondaryButtonClass}>
+            Coba lagi
+          </button>
+          <span role="status" className="sr-only">{pending ? 'Sedang memuat halaman.' : ''}</span>
+        </>
+      }>
+        Muat ulang data untuk membuka halaman ini.
+      </RetryState>
+    </section>
   );
 }

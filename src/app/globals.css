@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-canvas: #F4F6FA;
+  --color-canvas: #F3F4F6;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #E8EDF5;
-  --color-border: #64748B;
-  --color-ink: #172033;
-  --color-ink-muted: #46546A;
-  --color-primary: #2458BD;
+  --color-surface-muted: #EDEEF0;
+  --color-border: #71717A;
+  --color-divider: #E5E7EB;
+  --color-control-soft: #85858D;
+  --color-ink: #18181B;
+  --color-ink-muted: #52525B;
+  --color-primary: #18181B;
   --color-primary-fg: #FFFFFF;
   --color-danger: #9C2637;
   --color-danger-fg: #FFFFFF;
@@ -62,7 +64,7 @@
   --radius-control: 0.5rem;
   --radius-panel: 0.75rem;
   --radius-pill: 9999px;
-  --shadow-overlay: 0 8px 24px rgb(23 32 51 / 16%);
+  --shadow-overlay: 0 8px 24px rgb(24 24 27 / 16%);
   --ease-ui: cubic-bezier(0.2, 0, 0, 1);
   --default-transition-duration: 120ms;
   --default-transition-timing-function: var(--ease-ui);
@@ -133,6 +135,55 @@
 :focus-visible {
   outline: var(--outline-width) solid var(--color-focus);
   outline-offset: var(--outline-offset);
+}
+
+@utility control-press {
+  @media (prefers-reduced-motion: no-preference) {
+    transition-property: color, background-color, border-color, text-decoration-color, scale;
+
+    &:active:not(:disabled, [aria-disabled="true"]) {
+      scale: 0.98;
+    }
+  }
+}
+
+@keyframes agent-result-in {
+  from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .agent-feedback[data-result] {
+    animation: agent-result-in var(--default-transition-duration) var(--ease-ui);
+  }
+}
+
+@media (width < 64rem) {
+  .workspace-menu[data-open="false"] {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (transition-behavior: allow-discrete) {
+      .workspace-menu {
+        transform-origin: top right;
+        transition: opacity var(--duration-overlay) var(--ease-ui),
+          scale var(--duration-overlay) var(--ease-ui),
+          display var(--duration-overlay) allow-discrete;
+      }
+
+      .workspace-menu[data-open="false"] {
+        opacity: 0;
+        scale: 0.98;
+      }
+
+      @starting-style {
+        .workspace-menu[data-open="true"] {
+          opacity: 0;
+          scale: 0.98;
+        }
+      }
+    }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

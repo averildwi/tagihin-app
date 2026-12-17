@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import { statusLabel } from '@/lib/format';
 
+export { EmptyState } from './data-state';
+
 export function PageHeader({
   title,
   description,
@@ -11,17 +13,17 @@ export function PageHeader({
   action?: ReactNode;
 }) {
   return (
-    <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-slate-900">
+    <header className="mb-section flex flex-col gap-row tablet:flex-row tablet:items-end tablet:justify-between">
+      <div className="min-w-0 wrap-anywhere">
+        <h1 className="text-h1 text-ink">
           {title}
         </h1>
         {description ? (
-          <p className="mt-1 text-sm text-slate-500">{description}</p>
+          <p className="mt-unit max-w-reading text-small text-ink-muted">{description}</p>
         ) : null}
       </div>
       {action}
-    </div>
+    </header>
   );
 }
 
@@ -34,74 +36,74 @@ export function Card({
 }) {
   return (
     <div
-      className={`rounded-xl border border-slate-200 bg-white p-5 shadow-sm ${className}`}
+      className={`min-w-0 rounded-panel border border-border bg-surface p-gutter tablet:p-section ${className}`}
     >
       {children}
     </div>
   );
 }
 
-const TONES: Record<string, string> = {
-  OPEN: 'bg-amber-50 text-amber-800 border-amber-200',
-  PAYMENT_REVIEW: 'bg-blue-50 text-blue-800 border-blue-200',
-  PAID: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-  BLOCKED: 'bg-slate-100 text-slate-600 border-slate-200',
-  READY: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-  INVOICED: 'bg-indigo-50 text-indigo-800 border-indigo-200',
-  PENDING: 'bg-blue-50 text-blue-800 border-blue-200',
-  ADVISORY: 'bg-slate-100 text-slate-700 border-slate-200',
-  APPROVED: 'bg-indigo-50 text-indigo-700 border-indigo-200',
-  SKIPPED: 'bg-slate-100 text-slate-600 border-slate-200',
-  CANCELLED: 'bg-slate-100 text-slate-600 border-slate-200',
-  EXECUTED: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-  FAILED: 'bg-rose-50 text-rose-800 border-rose-200',
-  UNCONFIRMED: 'bg-orange-50 text-orange-800 border-orange-200',
-  DETECTED: 'bg-blue-50 text-blue-800 border-blue-200',
-  RECORDED: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+const statusTones: Record<string, string> = {
+  PAYMENT_REVIEW: 'text-info border-info',
+  PAID: 'text-success border-success',
+  BLOCKED: 'text-warning border-warning',
+  READY: 'text-success border-success',
+  INVOICED: 'text-info border-info',
+  PENDING: 'text-warning border-warning',
+  APPROVED: 'text-info border-info',
+  EXECUTED: 'text-success border-success',
+  FAILED: 'text-danger border-danger',
+  UNCONFIRMED: 'text-warning border-warning',
+  DETECTED: 'text-info border-info',
+  RECORDED: 'text-success border-success',
+  OVERDUE: 'text-warning border-warning',
+  NEEDS_REVIEW: 'text-warning border-warning',
+  OK: 'text-success border-success',
+  ERROR: 'text-danger border-danger',
 };
 
 export function Badge({
   value,
   label,
+  proposalType,
 }: {
   value: string;
   label?: string;
+  proposalType?: string;
 }) {
+  const tone = Object.hasOwn(statusTones, value)
+    ? statusTones[value]
+    : 'text-ink-muted border-border';
   return (
     <span
-      className={`inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-medium ${
-        TONES[value] ?? 'bg-slate-100 text-slate-700 border-slate-200'
-      }`}
+      className={`inline-flex max-w-full wrap-anywhere rounded-pill border bg-surface-muted px-compact py-0.5 text-caption ${tone}`}
     >
-      {label ?? statusLabel(value)}
+      {label ?? statusLabel(value, proposalType)}
     </span>
   );
 }
 
-export function EmptyState({ children }: { children: ReactNode }) {
-  return (
-    <div className="rounded-lg border border-dashed border-slate-300 p-8 text-center text-sm text-slate-500">
-      {children}
-    </div>
-  );
-}
-
 export const inputClass =
-  'w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-500 focus:outline-none disabled:bg-slate-100';
+  'min-h-target w-full min-w-0 rounded-control border border-(--control-border,var(--color-border)) bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted enabled:hover:bg-surface-muted aria-invalid:border-danger disabled:bg-surface-muted disabled:text-ink-muted';
+
+const controlClass =
+  'control-press inline-flex min-h-target min-w-target max-w-full items-center justify-center wrap-anywhere rounded-control border px-gutter py-compact text-center text-small font-control underline-offset-4 not-disabled:active:underline not-disabled:active:decoration-2 disabled:border-border disabled:bg-surface-muted disabled:text-ink-muted';
 
 export const buttonClass =
-  'inline-flex items-center justify-center rounded-lg bg-slate-900 px-3.5 py-2 text-sm font-medium text-white hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-50';
+  `${controlClass} border-primary bg-primary text-primary-fg not-disabled:hover:bg-[color-mix(in_srgb,var(--color-primary)_88%,var(--color-surface))]`;
 
 export const secondaryButtonClass =
-  'inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50';
+  `${controlClass} border-(--control-border,var(--color-border)) bg-surface text-ink not-disabled:hover:bg-surface-muted not-disabled:active:border-primary`;
 
 export const dangerButtonClass =
-  'inline-flex items-center justify-center rounded-lg border border-rose-300 bg-white px-3.5 py-2 text-sm font-medium text-rose-700 hover:bg-rose-50 disabled:cursor-not-allowed disabled:opacity-50';
+  `${controlClass} border-danger bg-danger text-danger-fg not-disabled:hover:underline`;
+
+export const textLinkClass = 'text-primary underline underline-offset-4 hover:decoration-2 focus-visible:decoration-2 active:decoration-2';
 
 export function ErrorText({ message }: { message: string | null }) {
   if (!message) return null;
   return (
-    <p className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+    <p role="alert" className="wrap-anywhere rounded-control border border-danger bg-surface px-row py-compact text-small text-danger">
       {message}
     </p>
   );
@@ -110,7 +112,7 @@ export function ErrorText({ message }: { message: string | null }) {
 export function SuccessText({ message }: { message: string | null }) {
   if (!message) return null;
   return (
-    <p className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
+    <p role="status" className="wrap-anywhere rounded-control border border-success bg-surface px-row py-compact text-small text-success">
       {message}
     </p>
   );
