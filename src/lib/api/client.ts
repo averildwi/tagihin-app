@@ -60,7 +60,7 @@ export async function requestEnvelope<T>(
       !body.issues.every((issue) => isRecord(issue) && typeof issue.message === 'string' &&
         (issue.field === undefined || typeof issue.field === 'string')) ||
       (body.code !== undefined && typeof body.code !== 'string')) throw protocol();
-    throw new ApiError(status, body.message, body.issues, body.code);
+    throw new ApiError(status, body.message, body.issues, body.code, 'bff');
   }
 
   if (typeof body.timestamp !== 'string' || !Number.isFinite(Date.parse(body.timestamp))) throw protocol();

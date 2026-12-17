@@ -28,6 +28,6 @@ export async function apiFetch<T>(
     return await request<T>(send, { method, source: 'bff' });
   } catch (error) {
     if (!(error instanceof ApiError)) throw error;
-    throw new ApiError(error.status, safeApiMessage(error, method, normalized), error.issues, error.code);
+    throw new ApiError(error.status, safeApiMessage(error, method, normalized), error.issues, error.code, error.source);
   }
 }

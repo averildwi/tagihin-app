@@ -25,7 +25,7 @@ describe('BFF same-origin validation', () => {
     const rejected = rejectCrossOrigin(req);
     expect(rejected?.status).toBe(403);
     expect(await rejected?.json()).toMatchObject({
-      message: 'Cross-origin request rejected',
+      code: 'ORIGIN_REJECTED',
     });
   });
 

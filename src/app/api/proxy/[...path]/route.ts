@@ -1,130 +1,114 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { nestApiBase, getSessionToken } from '@/lib/server/nest';
-import { rejectCrossOrigin } from '@/lib/server/origin';
+import { ApiError, NetworkError, ProtocolError, safeApiMessage, unavailableMessage } from '@/lib/api/errors';
+import { DOCUMENT_TOKEN, getSessionToken, nestEnvelope, SESSION_COOKIE } from '@/lib/server/nest';
+import { bffFailure, rejectCrossOrigin } from '@/lib/server/origin';
 
-const ALLOWED_PREFIXES = new Set([
-  'workspaces',
-  'clients',
-  'projects',
-  'milestones',
-  'invoices',
-  'payments',
-  'public-invoices',
-  'agent-checks',
-  'proposals',
-  'audit-events',
-  'income-summaries',
-  'action-queues',
-]);
+const UUID = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
+const P0_ROUTES: Record<'GET' | 'POST', (string | RegExp)[][]> = {
+  GET: [
+    ['workspaces', 'current'], ['clients'], ['projects'], ['projects', UUID],
+    ['invoices'], ['invoices', UUID], ['payments'], ['proposals'], ['proposals', UUID],
+    ['audit-events'], ['income-summaries', 'current'], ['action-queues', 'current', 'items'],
+    ['public-invoices', DOCUMENT_TOKEN],
+  ],
+  POST: [
+    ['clients'], ['clients', UUID, 'projects'],
+    ['milestones', UUID, 'confirm-progress'], ['milestones', UUID, 'issue-invoice'],
+    ['invoices'], ['invoices', UUID, 'payment-promises'], ['invoices', UUID, 'record-transfer'],
+    ['public-invoices', DOCUMENT_TOKEN, 'prepare-qr'], ['agent-checks'],
+    ['proposals', UUID, 'revise'], ['proposals', UUID, 'approve'], ['proposals', UUID, 'skip'],
+  ],
+};
 
-const PUBLIC_PREFIXES = new Set(['public-invoices']);
-const MUTATION_METHODS = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
+function matches(path: string[], patterns: (string | RegExp)[][]): boolean {
+  return patterns.some((pattern) => pattern.length === path.length && pattern.every((segment, index) =>
+    typeof segment === 'string' ? segment === path[index] : segment.test(path[index]),
+  ));
+}
 
-async function forward(request: NextRequest, path: string[]) {
-  const method = request.method.toUpperCase();
-  const first = path[0];
-  if (!first || !ALLOWED_PREFIXES.has(first)) {
-    return NextResponse.json(
-      { statusCode: 404, message: 'Not found', data: null },
-      { status: 404 },
-    );
-  }
-  if (path.some((segment) => segment.length === 0 || segment === '.' || segment === '..')) {
-    return NextResponse.json(
-      { statusCode: 400, message: 'Invalid path', data: null },
-      { status: 400 },
-    );
-  }
-  if (MUTATION_METHODS.has(method)) {
-    const rejected = rejectCrossOrigin(request);
-    if (rejected) return rejected;
-  }
-
-  const isPublic = PUBLIC_PREFIXES.has(first);
-  const token = isPublic ? null : await getSessionToken();
-  if (!isPublic && !token) {
-    return NextResponse.json(
-      { statusCode: 401, message: 'Unauthorized', data: null },
-      { status: 401 },
-    );
-  }
-
-  const headers: Record<string, string> = { Accept: 'application/json' };
-  if (token) headers.Authorization = `Bearer ${token}`;
-  // Never forward the browser's arbitrary X-Forwarded-For. Resolve one client
-  // IP from the trusted ingress path and pass that single value to NestJS.
-  const trustedRealIp = request.headers.get('x-real-ip')?.trim();
-  const trustedForwarded = request.headers
-    .get('x-forwarded-for')
-    ?.split(',')[0]
-    ?.trim();
-  const clientIp = trustedRealIp || trustedForwarded;
-  if (clientIp) headers['X-Forwarded-For'] = clientIp;
-  let body: string | undefined;
-  if (!['GET', 'HEAD'].includes(method)) {
-    body = await request.text();
-    if (body.length > 0) headers['Content-Type'] = 'application/json';
-    else body = undefined;
-  }
-
-  const encodedPath = path.map((segment) => encodeURIComponent(segment)).join('/');
-  const targetUrl = `${nestApiBase()}/${encodedPath}${request.nextUrl.search}`;
-  const response = await fetch(targetUrl, {
-    method,
-    headers,
-    ...(body !== undefined ? { body } : {}),
-    cache: 'no-store',
-  }).catch(() => null);
-
-  if (!response) {
-    return NextResponse.json(
-      { statusCode: 503, message: 'Backend unavailable', data: null },
-      { status: 503 },
-    );
-  }
-  const text = await response.text();
-  const result = new NextResponse(text.length > 0 ? text : null, {
-    status: response.status,
-    headers: {
-      'Content-Type':
-        response.headers.get('content-type') ?? 'application/json',
-    },
+function expireSession(response: NextResponse) {
+  response.cookies.set(SESSION_COOKIE, '', {
+    httpOnly: true,
+    sameSite: 'lax',
+    secure: process.env.NODE_ENV === 'production',
+    path: '/',
+    maxAge: 0,
   });
-  if (response.status === 401) {
-    result.cookies.set('tagihin_session', '', {
-      httpOnly: true,
-      sameSite: 'lax',
-      secure: process.env.NODE_ENV === 'production',
-      path: '/',
-      maxAge: 0,
-    });
+}
+
+function safeValidationMessage(message: string): string {
+  if (/should not be empty|must be defined/i.test(message)) return 'Isian ini wajib diisi.';
+  if (/must be an email/i.test(message)) return 'Gunakan alamat email yang valid.';
+  if (/longer than or equal|shorter than or equal|characters/i.test(message)) return 'Periksa panjang isian ini.';
+  if (/must not be less than|must not be greater than/i.test(message)) return 'Periksa batas nilai isian ini.';
+  return 'Periksa format atau nilai isian ini.';
+}
+
+async function forward(request: NextRequest, path: string[], method: 'GET' | 'POST') {
+  const isPublic = path[0] === 'public-invoices';
+  if (!matches(path, P0_ROUTES[method])) {
+    return bffFailure(404, isPublic ? 'Tautan invoice tidak ditemukan.' : 'Data tidak ditemukan.');
   }
-  return result;
+
+  const target = `/${path.map(encodeURIComponent).join('/')}${request.nextUrl.search}`;
+  try {
+    if (method === 'POST') {
+      const rejected = rejectCrossOrigin(request);
+      if (rejected) return rejected;
+    }
+
+    const token = isPublic ? null : await getSessionToken();
+    if (!isPublic && !token) return bffFailure(401, 'Sesi berakhir. Silakan masuk lagi.');
+
+    let body: unknown;
+    if (method === 'POST') {
+      try {
+        const text = await request.text();
+        if (text && isPublic) return bffFailure(400, 'Permintaan pembayaran tidak valid.');
+        if (text) body = JSON.parse(text);
+      } catch {
+        return bffFailure(400, 'Isi permintaan tidak valid.');
+      }
+    }
+
+    const envelope = await nestEnvelope(target, { method, body, token });
+    return NextResponse.json(envelope, {
+      status: envelope.statusCode,
+      headers: { 'Cache-Control': 'private, no-store' },
+    });
+  } catch (error) {
+    if (error instanceof ApiError) {
+      const response = bffFailure(error.status, safeApiMessage(error, method, target), {
+        code: error.code && /^P\d{4}$/.test(error.code) ? error.code : undefined,
+        issues: error.issues.map(({ field, message }) => ({
+          field: /should not exist/i.test(message) ? undefined : field,
+          message: safeValidationMessage(message),
+        })),
+      });
+      if (!isPublic && error.status === 401) expireSession(response);
+      return response;
+    }
+    if (error instanceof NetworkError || error instanceof ProtocolError) {
+      return bffFailure(502, error.message, { kind: error instanceof NetworkError ? 'network' : 'protocol' });
+    }
+    return bffFailure(500, unavailableMessage(method));
+  }
 }
 
 type RouteContext = { params: Promise<{ path: string[] }> };
 
-export async function GET(request: NextRequest, context: RouteContext) {
-  const { path } = await context.params;
-  return forward(request, path);
+export async function GET(request: NextRequest, { params }: RouteContext) {
+  return forward(request, (await params).path, 'GET');
 }
 
-export async function POST(request: NextRequest, context: RouteContext) {
-  const { path } = await context.params;
-  return forward(request, path);
+export async function POST(request: NextRequest, { params }: RouteContext) {
+  return forward(request, (await params).path, 'POST');
 }
 
-export async function PUT(request: NextRequest, context: RouteContext) {
-  const { path } = await context.params;
-  return forward(request, path);
+function unsupported() {
+  const response = bffFailure(405, 'Metode permintaan tidak didukung.');
+  response.headers.set('Allow', 'GET, POST');
+  return response;
 }
 
-export async function PATCH(request: NextRequest, context: RouteContext) {
-  const { path } = await context.params;
-  return forward(request, path);
-}
-
-export async function DELETE(request: NextRequest, context: RouteContext) {
-  const { path } = await context.params;
-  return forward(request, path);
-}
+export { unsupported as HEAD, unsupported as OPTIONS, unsupported as PUT, unsupported as PATCH, unsupported as DELETE };

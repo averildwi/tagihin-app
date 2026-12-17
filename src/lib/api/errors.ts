@@ -8,6 +8,7 @@ export class ApiError {
     readonly message: string | string[],
     readonly issues: ErrorIssue[],
     readonly code?: string,
+    readonly source: 'nest' | 'bff' = 'nest',
   ) {}
 }
 
@@ -45,6 +46,7 @@ export function validationIssues(status: number, message: string | string[]): Er
 }
 
 export function safeApiMessage(error: ApiError, method: string, path: string): string {
+  if (error.source === 'bff' && typeof error.message === 'string') return error.message;
   const pathname = path.split('?')[0];
   const isPublic = pathname.startsWith('/public-invoices/');
 
@@ -58,6 +60,9 @@ export function safeApiMessage(error: ApiError, method: string, path: string): s
       if (error.message === 'Invalid state') {
         if (isPublic) return 'Status invoice berubah. Perbarui status.';
         if (pathname.startsWith('/proposals/')) return 'Tindakan ini tidak tersedia untuk proposal saat ini.';
+        if (pathname.endsWith('/confirm-progress')) return 'Progres tidak bisa dikonfirmasi untuk termin ini.';
+        if (pathname.endsWith('/issue-invoice')) return 'Termin belum bisa ditagih. Periksa kesiapan dan jatuh tempo.';
+        if (pathname.endsWith('/record-transfer')) return 'Transfer belum bisa dicatat. Periksa status invoice dan nominal penuh.';
       }
       return method === 'GET'
         ? 'Filter tidak valid. Hapus filter untuk melanjutkan.'
@@ -67,8 +72,11 @@ export function safeApiMessage(error: ApiError, method: string, path: string): s
     case 403:
       return 'Anda tidak memiliki akses ke data ini.';
     case 404:
+      if (pathname === '/workspaces/current') return 'Workspace belum tersedia.';
+      if (error.message === 'Client not found' && method === 'POST') return 'Klien tidak ditemukan. Pilih ulang klien.';
       return isPublic ? 'Tautan invoice tidak ditemukan.' : 'Data tidak ditemukan.';
     case 409:
+      if (pathname.endsWith('/issue-invoice')) return 'Termin sudah ditagih. Buka invoice yang ada.';
       return 'Data sudah ada atau baru saja berubah. Perbarui sebelum melanjutkan.';
     case 429:
       return 'Terlalu banyak percobaan. Coba lagi nanti.';

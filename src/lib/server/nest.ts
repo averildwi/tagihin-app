@@ -4,6 +4,7 @@ import { ApiError, safeApiMessage } from '../api/errors';
 import type { Success } from '../api/types';
 
 export const SESSION_COOKIE = 'tagihin_session';
+export const DOCUMENT_TOKEN = /^[A-Za-z0-9_-]{43}$/;
 
 function configuredOrigin(name: 'NEST_API_URL' | 'APP_ORIGIN'): string {
   const value = process.env[name]?.trim() ?? '';
@@ -50,9 +51,14 @@ export async function nestEnvelope<T>(
     token?: string | null;
   } = {},
 ): Promise<Success<T>> {
-  const token =
-    options.token === undefined ? await getSessionToken() : options.token;
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+  const pathname = normalizedPath.split('?')[0];
+  const isPublic = pathname.startsWith('/public-invoices/');
+  if (isPublic && !DOCUMENT_TOKEN.test(pathname.split('/')[2])) {
+    throw new ApiError(404, 'Link not found', [], 'Not Found');
+  }
+  const token =
+    isPublic ? null : options.token === undefined ? await getSessionToken() : options.token;
   const headers: Record<string, string> = { Accept: 'application/json' };
   if (token) headers.Authorization = `Bearer ${token}`;
   if (options.body !== undefined) headers['Content-Type'] = 'application/json';
