@@ -130,14 +130,14 @@ export function PublicInvoiceDocument({ token, initial }: { token: string; initi
           <p className="text-small text-ink-muted">Jatuh tempo <time dateTime={invoice.dueOn}>{formatDate(invoice.dueOn)}</time></p>
         </div>
       </header>
-      <dl className="grid gap-gutter border-t border-border pt-gutter tablet:grid-cols-2">
+      <dl className="grid gap-gutter border-t border-divider pt-gutter tablet:grid-cols-2">
         <div><dt className="text-small text-ink-muted">Penerbit</dt><dd className="text-body">{invoice.issuerName}</dd></div>
         <div><dt className="text-small text-ink-muted">Klien</dt><dd className="text-body">{invoice.clientName}</dd></div>
       </dl>
-      {invoice.status === 'PAYMENT_REVIEW' && <p className="max-w-reading border-t border-border pt-gutter text-small text-ink-muted">Penerbit invoice sedang memeriksa pembayaran. Anda tidak perlu melakukan pembayaran baru.</p>}
-      {invoice.status === 'PAID' && <p className="max-w-reading border-t border-border pt-gutter text-small text-ink-muted">Penerbit invoice telah mencatat pembayaran.</p>}
+      {invoice.status === 'PAYMENT_REVIEW' && <p className="max-w-reading border-t border-divider pt-gutter text-small text-ink-muted">Penerbit invoice sedang memeriksa pembayaran. Anda tidak perlu melakukan pembayaran baru.</p>}
+      {invoice.status === 'PAID' && <p className="max-w-reading border-t border-divider pt-gutter text-small text-ink-muted">Penerbit invoice telah mencatat pembayaran.</p>}
       {open && (
-        <section className="space-y-row border-t border-border pt-gutter">
+        <section className="space-y-row border-t border-divider pt-gutter">
           <h2 className="text-h2">Cara pembayaran</h2>
           {available && (
             <p id={sandboxId} className="w-fit max-w-reading rounded-indicator bg-surface-muted px-row py-compact text-small text-info">{sandbox}</p>

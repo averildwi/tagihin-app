@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { InvoiceActions } from '@/components/InvoiceActions';
-import { Badge, Card, PageHeader } from '@/components/ui';
+import { Badge, EmptyState, PageHeader, textLinkClass } from '@/components/ui';
 import { formatDate, formatDateTime, formatIdr } from '@/lib/format';
 import { nestPage, nestRequest } from '@/lib/server/nest';
 import type { Invoice, Payment } from '@/lib/types';
@@ -25,98 +25,94 @@ export default async function InvoiceDetailPage({
   );
 
   return (
-    <div className="space-y-6">
+    <div>
       <PageHeader
         title={`Invoice ${invoice.reference}`}
         description={`Dibuat ${formatDateTime(invoice.createdAt)}`}
         action={
-          <Link href="/invoices" className="text-sm text-slate-600 underline">
+          <Link href="/invoices" className={`${textLinkClass} inline-flex min-h-target items-center text-small font-control`}>
             Kembali ke invoices
           </Link>
         }
       />
 
-      <Card>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div>
-            <p className="text-xs text-slate-500">Nominal</p>
-            <p className="mt-1 text-xl font-semibold">
-              {formatIdr(invoice.amountIdr)}
-            </p>
-          </div>
-          <div>
-            <p className="text-xs text-slate-500">Status</p>
-            <div className="mt-1">
-              <Badge value={invoice.status} />
+      <div className="space-y-section">
+        <section className="rounded-panel border border-divider bg-surface">
+          <dl className="grid gap-gutter p-gutter tablet:grid-cols-2 tablet:p-section laptop:grid-cols-4">
+            <div>
+              <dt className="text-caption text-ink-muted">Nominal</dt>
+              <dd className="mt-unit wrap-anywhere text-h2 font-control tabular-nums text-ink">
+                {formatIdr(invoice.amountIdr)}
+              </dd>
             </div>
-          </div>
-          <div>
-            <p className="text-xs text-slate-500">Jatuh tempo</p>
-            <p className="mt-1 font-medium">{formatDate(invoice.dueOn)}</p>
-          </div>
-          <div>
-            <p className="text-xs text-slate-500">Sumber</p>
-            <p className="mt-1 text-sm text-slate-700">
-              {invoice.milestoneId ? 'Milestone project' : 'One-off invoice'}
-            </p>
-          </div>
-        </div>
-        {invoice.reconciliation ? (
-          <div className="mt-4 rounded-lg border border-rose-200 bg-rose-50 p-3 text-sm text-rose-800">
-            <p className="font-medium">Rekonsiliasi pembayaran perlu dicek</p>
-            <p className="mt-1 text-xs">{invoice.reconciliation.reason}</p>
-            <p className="mt-1 font-mono text-xs">
-              Event {invoice.reconciliation.eventId}
-            </p>
-          </div>
-        ) : null}
-      </Card>
+            <div>
+              <dt className="text-caption text-ink-muted">Status</dt>
+              <dd className="mt-unit">
+                <Badge value={invoice.status} />
+              </dd>
+            </div>
+            <div>
+              <dt className="text-caption text-ink-muted">Jatuh tempo</dt>
+              <dd className="mt-unit text-small font-control text-ink tabular-nums">
+                {formatDate(invoice.dueOn)}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-caption text-ink-muted">Sumber</dt>
+              <dd className="mt-unit text-small text-ink">
+                {invoice.milestoneId ? 'Milestone project' : 'One-off invoice'}
+              </dd>
+            </div>
+          </dl>
+          {invoice.reconciliation ? (
+            <div className="mx-gutter mb-gutter space-y-unit rounded-control border border-warning bg-surface p-row text-small text-warning tablet:mx-section tablet:mb-section">
+              <p className="font-control">Rekonsiliasi pembayaran perlu dicek</p>
+              <p className="wrap-anywhere text-caption">{invoice.reconciliation.reason}</p>
+              <p className="wrap-anywhere font-mono text-caption">
+                Event {invoice.reconciliation.eventId}
+              </p>
+            </div>
+          ) : null}
+        </section>
 
-      <InvoiceActions invoice={invoice} />
+        <InvoiceActions invoice={invoice} />
 
-      <section>
-        <h2 className="mb-3 text-base font-semibold text-slate-900">
-          Pembayaran tercatat/terdeteksi
-        </h2>
-        {paymentsResult.data.length === 0 ? (
-          <Card>
-            <p className="text-sm text-slate-500">Belum ada pembayaran.</p>
-          </Card>
-        ) : (
-          <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-            <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr>
-                  <th className="px-4 py-3">Sumber</th>
-                  <th className="px-4 py-3">Status</th>
-                  <th className="px-4 py-3">Nominal</th>
-                  <th className="px-4 py-3">Waktu bayar</th>
-                  <th className="px-4 py-3">Referensi</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {paymentsResult.data.map((payment) => (
-                  <tr key={payment.id}>
-                    <td className="px-4 py-3">{payment.source}</td>
-                    <td className="px-4 py-3">
+        <section className="space-y-row">
+          <h2 className="text-h2">Pembayaran tercatat/terdeteksi</h2>
+          {paymentsResult.data.length === 0 ? (
+            <EmptyState appearance="quiet" title="Belum ada pembayaran">
+              Pembayaran yang terdeteksi atau tercatat untuk invoice ini akan tampil di sini.
+            </EmptyState>
+          ) : (
+            <ul role="list" className="divide-y divide-divider rounded-panel border border-divider bg-surface">
+              {paymentsResult.data.map((payment) => (
+                <li
+                  key={payment.id}
+                  className="grid gap-row p-gutter tablet:grid-cols-[minmax(0,1fr)_auto] tablet:items-start tablet:gap-gutter"
+                >
+                  <div className="min-w-0 space-y-compact">
+                    <div className="flex flex-wrap items-center gap-compact">
                       <Badge value={payment.status} />
-                    </td>
-                    <td className="px-4 py-3">
-                      {formatIdr(payment.amountIdr)}
-                    </td>
-                    <td className="px-4 py-3">
-                      {formatDateTime(payment.paidAt)}
-                    </td>
-                    <td className="px-4 py-3 text-slate-500">
-                      {payment.bankReference ?? '-'}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        )}
-      </section>
+                      <span className="text-small text-ink">Sumber: {payment.source}</span>
+                    </div>
+                    <p className="flex flex-wrap items-center gap-x-row gap-y-unit text-caption text-ink-muted">
+                      <span className="tabular-nums">Waktu bayar: {formatDateTime(payment.paidAt)}</span>
+                      {payment.bankReference ? (
+                        <span className="wrap-anywhere">
+                          Referensi: <span className="font-mono">{payment.bankReference}</span>
+                        </span>
+                      ) : null}
+                    </p>
+                  </div>
+                  <p className="wrap-anywhere text-small font-control tabular-nums text-ink tablet:text-end">
+                    {formatIdr(payment.amountIdr)}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
     </div>
   );
 }

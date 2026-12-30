@@ -4,7 +4,6 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import {
   buttonClass,
-  Card,
   ErrorText,
   inputClass,
   secondaryButtonClass,
@@ -18,6 +17,11 @@ import {
   todayWib,
 } from '@/lib/format';
 import type { Invoice, Payment } from '@/lib/types';
+
+const panel = 'rounded-panel border border-divider bg-surface';
+const panelHeader = 'border-b border-divider px-gutter py-row text-h3';
+const panelBody = 'space-y-row p-gutter tablet:p-section';
+const labelClass = 'mb-unit block text-small font-control text-ink';
 
 export function InvoiceActions({ invoice }: { invoice: Invoice }) {
   const router = useRouter();
@@ -84,139 +88,151 @@ export function InvoiceActions({ invoice }: { invoice: Invoice }) {
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
-      <Card>
-        <h2 className="mb-3 text-base font-semibold text-slate-900">
-          Link publik
-        </h2>
-        {invoice.shareUrl ? (
-          <div className="space-y-2">
-            <p className="break-all rounded-lg bg-slate-100 p-2 font-mono text-xs text-slate-700">
-              {invoice.shareUrl}
-            </p>
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={copyShareUrl}
-                className={secondaryButtonClass}
-              >
-                Copy link
-              </button>
-              <a
-                href={invoice.shareUrl}
-                target="_blank"
-                rel="noreferrer"
-                className={secondaryButtonClass}
-              >
-                Buka halaman publik
-              </a>
+    <div className="grid gap-section laptop:grid-cols-2">
+      {message || error ? (
+        <div className="space-y-compact laptop:col-span-2">
+          <SuccessText message={message} />
+          <ErrorText message={error} />
+        </div>
+      ) : null}
+
+      <section className={`${panel} laptop:col-span-2`}>
+        <h2 className={panelHeader}>Link publik</h2>
+        <div className={panelBody}>
+          {invoice.shareUrl ? (
+            <div className="space-y-row">
+              <p className="wrap-anywhere rounded-control bg-surface-muted px-row py-compact font-mono text-caption text-ink">
+                {invoice.shareUrl}
+              </p>
+              <div className="flex flex-wrap gap-row">
+                <button
+                  type="button"
+                  onClick={copyShareUrl}
+                  className={secondaryButtonClass}
+                >
+                  Salin link
+                </button>
+                <a
+                  href={invoice.shareUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={secondaryButtonClass}
+                >
+                  Buka halaman publik
+                </a>
+              </div>
             </div>
-          </div>
-        ) : (
-          <p className="text-sm text-slate-500">Link belum tersedia.</p>
-        )}
-        <SuccessText message={message} />
-        <ErrorText message={error} />
-      </Card>
+          ) : (
+            <p className="text-small text-ink-muted">Link belum tersedia.</p>
+          )}
+        </div>
+      </section>
 
       {invoice.status === 'OPEN' ? (
         <>
-          <Card>
-            <h2 className="mb-3 text-base font-semibold text-slate-900">
-              Catat transfer manual
-            </h2>
-            <p className="mb-3 text-xs text-slate-500">
-              Gunakan setelah transfer dicek langsung di rekening. Jumlah harus
-              sama persis dengan tagihan ({formatIdr(invoice.amountIdr)}).
-            </p>
-            <form onSubmit={recordTransfer} className="space-y-3">
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-600">
-                  Nominal (IDR)
-                </label>
-                <input
-                  required
-                  value={amountIdr}
-                  onChange={(event) => setAmountIdr(event.target.value)}
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-600">
-                  Waktu bayar (ISO dengan offset)
-                </label>
-                <input
-                  required
-                  value={paidAt}
-                  onChange={(event) => setPaidAt(event.target.value)}
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-600">
-                  Referensi bank (opsional)
-                </label>
-                <input
-                  maxLength={120}
-                  value={bankReference}
-                  onChange={(event) => setBankReference(event.target.value)}
-                  className={inputClass}
-                  placeholder="BANK-DEMO-01"
-                />
-              </div>
-              <button
-                type="submit"
-                disabled={busy !== null}
-                className={buttonClass}
-              >
-                {busy === 'transfer' ? 'Menyimpan...' : 'Catat transfer'}
-              </button>
-            </form>
-          </Card>
+          <section className={panel}>
+            <h2 className={panelHeader}>Catat transfer manual</h2>
+            <div className={panelBody}>
+              <p className="text-small text-ink-muted">
+                Gunakan setelah transfer dicek langsung di rekening. Jumlah harus
+                sama persis dengan tagihan ({formatIdr(invoice.amountIdr)}).
+              </p>
+              <form onSubmit={recordTransfer} className="space-y-gutter">
+                <div>
+                  <label htmlFor="invoice-transfer-amount" className={labelClass}>
+                    Nominal (IDR)
+                  </label>
+                  <input
+                    id="invoice-transfer-amount"
+                    required
+                    value={amountIdr}
+                    onChange={(event) => setAmountIdr(event.target.value)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="invoice-transfer-paid-at" className={labelClass}>
+                    Waktu bayar (ISO dengan offset)
+                  </label>
+                  <input
+                    id="invoice-transfer-paid-at"
+                    required
+                    value={paidAt}
+                    onChange={(event) => setPaidAt(event.target.value)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="invoice-transfer-reference" className={labelClass}>
+                    Referensi bank (opsional)
+                  </label>
+                  <input
+                    id="invoice-transfer-reference"
+                    maxLength={120}
+                    value={bankReference}
+                    onChange={(event) => setBankReference(event.target.value)}
+                    className={inputClass}
+                    placeholder="BANK-DEMO-01"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  disabled={busy !== null}
+                  aria-busy={busy === 'transfer'}
+                  className={`${buttonClass} w-full`}
+                >
+                  {busy === 'transfer' ? 'Menyimpan…' : 'Catat transfer'}
+                </button>
+              </form>
+            </div>
+          </section>
 
-          <Card>
-            <h2 className="mb-3 text-base font-semibold text-slate-900">
-              Janji pembayaran client
-            </h2>
-            <p className="mb-3 text-xs text-slate-500">
-              Menunda pengingat sampai tanggal yang dijanjikan (inklusif, WIB).
-              Tidak mengubah due date invoice.
-            </p>
-            <form onSubmit={recordPromise} className="space-y-3">
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-600">
-                  Tanggal janji bayar
-                </label>
-                <input
-                  required
-                  type="date"
-                  value={promisedOn}
-                  onChange={(event) => setPromisedOn(event.target.value)}
-                  className={inputClass}
-                />
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-medium text-slate-600">
-                  Catatan (opsional)
-                </label>
-                <textarea
-                  maxLength={1000}
-                  value={note}
-                  onChange={(event) => setNote(event.target.value)}
-                  className={inputClass}
-                  rows={2}
-                  placeholder="Client bilang bayar hari Jumat"
-                />
-              </div>
-              <button
-                type="submit"
-                disabled={busy !== null}
-                className={buttonClass}
-              >
-                {busy === 'promise' ? 'Menyimpan...' : 'Catat janji bayar'}
-              </button>
-            </form>
-          </Card>
+          <section className={panel}>
+            <h2 className={panelHeader}>Janji pembayaran client</h2>
+            <div className={panelBody}>
+              <p className="text-small text-ink-muted">
+                Menunda pengingat sampai tanggal yang dijanjikan (inklusif, WIB).
+                Tidak mengubah due date invoice.
+              </p>
+              <form onSubmit={recordPromise} className="space-y-gutter">
+                <div>
+                  <label htmlFor="invoice-promise-date" className={labelClass}>
+                    Tanggal janji bayar
+                  </label>
+                  <input
+                    id="invoice-promise-date"
+                    required
+                    type="date"
+                    value={promisedOn}
+                    onChange={(event) => setPromisedOn(event.target.value)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="invoice-promise-note" className={labelClass}>
+                    Catatan (opsional)
+                  </label>
+                  <textarea
+                    id="invoice-promise-note"
+                    maxLength={1000}
+                    value={note}
+                    onChange={(event) => setNote(event.target.value)}
+                    className={inputClass}
+                    rows={2}
+                    placeholder="Client bilang bayar hari Jumat"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  disabled={busy !== null}
+                  aria-busy={busy === 'promise'}
+                  className={`${buttonClass} w-full`}
+                >
+                  {busy === 'promise' ? 'Menyimpan…' : 'Catat janji bayar'}
+                </button>
+              </form>
+            </div>
+          </section>
         </>
       ) : null}
     </div>

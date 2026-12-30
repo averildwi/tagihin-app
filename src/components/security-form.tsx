@@ -31,15 +31,15 @@ interface ApiBody {
   issues?: unknown;
 }
 
-const primaryButtonClasses = `${buttonClass} w-full sm:w-auto`;
-const neutralButtonClasses = `${secondaryButtonClass} w-full sm:w-auto`;
-const dangerButtonClasses = `${dangerButtonClass} w-full sm:w-auto`;
+const primaryButtonClasses = `${buttonClass} w-full tablet:w-auto`;
+const neutralButtonClasses = `${secondaryButtonClass} w-full tablet:w-auto`;
+const dangerButtonClasses = `${dangerButtonClass} w-full tablet:w-auto`;
 const errorClasses =
-  'rounded-control border border-danger bg-surface px-3 py-2 text-small leading-5 text-danger';
+  'rounded-control border border-danger bg-surface px-row py-compact text-small leading-5 text-danger';
 const successClasses =
-  'rounded-control border border-success bg-surface px-3 py-2 text-small leading-5 text-success';
+  'rounded-control border border-success bg-surface px-row py-compact text-small leading-5 text-success';
 const warningClasses =
-  'rounded-control border border-warning bg-surface px-3 py-2 text-small leading-5 text-warning';
+  'rounded-control border border-warning bg-surface px-row py-compact text-small leading-5 text-warning';
 
 async function readBody(response: Response): Promise<ApiBody | null> {
   try {
@@ -320,11 +320,11 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
   if (forbidden) {
     return (
-      <section className="rounded-panel border border-border bg-surface p-5 sm:p-6" role="alert">
+      <section className="rounded-panel border border-divider bg-surface p-gutter tablet:p-section" role="alert">
         <h2 className="text-h2 text-ink">{AUTH_COPY.forbidden}</h2>
         <Link
           href="/"
-          className="mt-4 inline-flex min-h-11 items-center text-small font-semibold text-primary underline hover:text-ink"
+          className="mt-gutter inline-flex min-h-target items-center text-small font-control text-primary underline underline-offset-4 hover:decoration-2"
         >
           Kembali ke dashboard
         </Link>
@@ -336,36 +336,36 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
   return (
     <>
-      <div className="rounded-panel border border-border bg-surface">
-        <section aria-labelledby="account-heading" className="p-5 sm:p-6">
-          <h2 id="account-heading" className="text-h2 text-ink">Akun</h2>
-          <dl className="mt-4 space-y-3">
+      <div className="rounded-panel border border-divider bg-surface">
+        <section aria-labelledby="account-heading" className="p-gutter tablet:p-section">
+          <h2 id="account-heading" className="text-h3 text-ink">Akun</h2>
+          <dl className="mt-row grid gap-row border-t border-divider pt-row tablet:grid-cols-2">
             <div>
-              <dt className="text-caption font-semibold text-ink-muted">Email</dt>
-              <dd className="mt-1 break-words text-body text-ink">{profile.email}</dd>
+              <dt className="text-caption text-ink-muted">Email</dt>
+              <dd className="mt-unit wrap-anywhere text-small text-ink">{profile.email}</dd>
             </div>
             <div>
-              <dt className="text-caption font-semibold text-ink-muted">Peran</dt>
-              <dd className="mt-1 text-body text-ink">Freelancer</dd>
+              <dt className="text-caption text-ink-muted">Peran</dt>
+              <dd className="mt-unit text-small text-ink">Freelancer</dd>
             </div>
           </dl>
         </section>
 
         <section
           aria-labelledby="password-heading"
-          className="border-t border-border p-5 sm:p-6"
+          className="border-t border-divider p-gutter tablet:p-section"
         >
-          <h2 id="password-heading" className="text-h2 text-ink">Ganti kata sandi</h2>
+          <h2 id="password-heading" className="text-h3 text-ink">Ganti kata sandi</h2>
           <form
             onSubmit={submitPassword}
             noValidate
             aria-busy={busyAction === 'password'}
-            className="mt-4 space-y-5"
+            className="mt-gutter space-y-section"
           >
             <div>
               <label
                 htmlFor="security-current-password"
-                className="mb-1 block text-small font-semibold leading-5 text-ink"
+                className="mb-unit block text-small font-control text-ink"
               >
                 Kata sandi saat ini
               </label>
@@ -389,7 +389,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
               {fieldErrors.currentPassword ? (
                 <p
                   id="security-current-password-error"
-                  className="mt-1 text-small leading-5 text-danger"
+                  className="mt-unit text-small text-danger"
                 >
                   {fieldErrors.currentPassword}
                 </p>
@@ -399,7 +399,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
             <div>
               <label
                 htmlFor="security-new-password"
-                className="mb-1 block text-small font-semibold leading-5 text-ink"
+                className="mb-unit block text-small font-control text-ink"
               >
                 Kata sandi baru
               </label>
@@ -422,7 +422,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
               {fieldErrors.newPassword ? (
                 <p
                   id="security-new-password-error"
-                  className="mt-1 text-small leading-5 text-danger"
+                  className="mt-unit text-small text-danger"
                 >
                   {fieldErrors.newPassword}
                 </p>
@@ -431,12 +431,12 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
             <p
               id="password-consequence"
-              className="max-w-reading text-small leading-5 text-ink-muted"
+              className="max-w-reading text-small text-ink-muted"
             >
               {AUTH_COPY.passwordConsequence}
             </p>
 
-            <div className="space-y-2">
+            <div className="space-y-compact">
               <button
                 type="submit"
                 disabled={passwordLocked}
@@ -450,7 +450,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
                 {busyAction === 'password' ? 'Sedang menyimpan kata sandi.' : ''}
               </p>
               {passwordOutcome ? (
-                <div className="space-y-2">
+                <div className="space-y-compact">
                   <p
                     role={passwordOutcome.kind === 'success' ? 'status' : 'alert'}
                     className={
@@ -467,7 +467,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
                     <button
                       type="button"
                       onClick={() => window.location.reload()}
-                      className="inline-flex min-h-11 items-center text-small font-semibold text-primary underline hover:text-ink active:text-ink"
+                      className="inline-flex min-h-target items-center text-small font-control text-primary underline underline-offset-4 hover:decoration-2"
                     >
                       Muat ulang status
                     </button>
@@ -480,18 +480,18 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
         <section
           aria-labelledby="logout-all-heading"
-          className="border-t border-border p-5 sm:p-6"
+          className="border-t border-divider p-gutter tablet:p-section"
         >
-          <h2 id="logout-all-heading" className="text-h2 text-ink">
+          <h2 id="logout-all-heading" className="text-h3 text-ink">
             Keluar dari semua perangkat
           </h2>
           <p
             id="logout-all-consequence"
-            className="mt-2 max-w-reading text-small leading-5 text-ink-muted"
+            className="mt-compact max-w-reading text-small text-ink-muted"
           >
             {AUTH_COPY.logoutAllConsequence}
           </p>
-          <div className="mt-4 space-y-2">
+          <div className="mt-gutter space-y-compact">
             <button
               ref={logoutAllButtonRef}
               type="button"
@@ -519,18 +519,18 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
         <section
           aria-labelledby="local-logout-heading"
-          className="border-t border-border p-5 sm:p-6"
+          className="border-t border-divider p-gutter tablet:p-section"
         >
-          <h2 id="local-logout-heading" className="text-h2 text-ink">
+          <h2 id="local-logout-heading" className="text-h3 text-ink">
             Keluar dari perangkat ini
           </h2>
           <p
             id="local-logout-consequence"
-            className="mt-2 max-w-reading text-small leading-5 text-ink-muted"
+            className="mt-compact max-w-reading text-small text-ink-muted"
           >
             {AUTH_COPY.localLogoutConsequence}
           </p>
-          <div className="mt-4 space-y-2">
+          <div className="mt-gutter space-y-compact">
             <button
               type="button"
               onClick={localLogout}
@@ -554,25 +554,25 @@ export function SecurityForm({ profile }: { profile: Profile }) {
       </div>
 
       {dialogOpen ? (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-4">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-gutter">
           <div
             ref={dialogPanelRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="logout-all-dialog-title"
             aria-describedby="logout-all-dialog-description"
-            className="max-h-[calc(100dvh-2rem)] w-full max-w-md overflow-y-auto rounded-panel border border-border bg-surface p-5 shadow-overlay sm:p-6"
+            className="max-h-[calc(100dvh-2rem)] w-full max-w-md overflow-y-auto rounded-panel border border-divider bg-surface p-gutter shadow-overlay tablet:p-section"
           >
             <h2 id="logout-all-dialog-title" className="text-h2 text-ink">
               {AUTH_COPY.logoutAllDialogTitle}
             </h2>
             <p
               id="logout-all-dialog-description"
-              className="mt-2 max-w-reading text-small leading-5 text-ink-muted"
+              className="mt-compact max-w-reading text-small text-ink-muted"
             >
               {AUTH_COPY.logoutAllDialogConsequence}
             </p>
-            <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <div className="mt-gutter flex flex-col-reverse gap-compact tablet:flex-row tablet:justify-end">
               <button
                 ref={cancelButtonRef}
                 type="button"

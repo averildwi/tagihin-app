@@ -1,6 +1,6 @@
 # Tagihin - Redesign plan (Lumbung reference)
 
-**Status: Phases 0 to 4 and Phase 5 batch 1 landed in code.** Reference is copied, plan drafted, font adopted, neutral tokens aligned, primitives and sidebar shell restyled, Dashboard pilot applied, and the list pages (Clients, Proposals, Invoices, Payments, Audit) moved to the new tokens, panels, and mobile-safe stacked rows. Remaining Phase 5 batches cover detail and form pages plus auth and public pages. The reference file is `docs/reference/lumbung-panel-toko.html` and is not shipped to the browser.
+**Status: Phases 0 to 5 landed in code.** Reference is copied, plan drafted, font adopted, neutral tokens aligned, primitives and sidebar shell restyled, Dashboard pilot applied, list pages moved to the new tokens and mobile-safe rows, and detail, form, security, auth, public invoice, and not-found surfaces updated. Phase 6 (browser smoke, release checklist, and manual visual verification) remains. The reference file is `docs/reference/lumbung-panel-toko.html` and is not shipped to the browser.
 
 ## 0. Reference file
 
