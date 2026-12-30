@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { buttonClass, dangerButtonClass, inputClass, secondaryButtonClass } from './ui';
 import {
   AUTH_COPY,
   AUTH_LIMITS,
@@ -30,14 +31,9 @@ interface ApiBody {
   issues?: unknown;
 }
 
-const inputClasses =
-  'min-h-11 w-full rounded-control border border-border bg-surface px-3 py-2 text-body text-ink disabled:bg-surface-muted disabled:text-ink-muted aria-[invalid=true]:border-danger';
-const primaryButtonClasses =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-control bg-primary px-4 py-2 text-small font-semibold leading-5 text-primary-fg hover:bg-ink active:bg-ink disabled:cursor-not-allowed disabled:bg-surface-muted disabled:text-ink-muted sm:w-auto';
-const neutralButtonClasses =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-control border border-border bg-surface px-4 py-2 text-small font-semibold leading-5 text-ink hover:bg-surface-muted active:bg-surface-muted disabled:cursor-not-allowed disabled:bg-surface-muted disabled:text-ink-muted sm:w-auto';
-const dangerButtonClasses =
-  'inline-flex min-h-11 w-full items-center justify-center rounded-control bg-danger px-4 py-2 text-small font-semibold leading-5 text-danger-fg hover:bg-ink active:bg-ink disabled:cursor-not-allowed disabled:bg-surface-muted disabled:text-ink-muted sm:w-auto';
+const primaryButtonClasses = `${buttonClass} w-full sm:w-auto`;
+const neutralButtonClasses = `${secondaryButtonClass} w-full sm:w-auto`;
+const dangerButtonClasses = `${dangerButtonClass} w-full sm:w-auto`;
 const errorClasses =
   'rounded-control border border-danger bg-surface px-3 py-2 text-small leading-5 text-danger';
 const successClasses =
@@ -388,7 +384,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
                 onChange={(event) => updatePasswordField('currentPassword', event.target.value)}
                 disabled={passwordLocked}
                 maxLength={AUTH_LIMITS.passwordMax}
-                className={inputClasses}
+                className={inputClass}
               />
               {fieldErrors.currentPassword ? (
                 <p
@@ -421,7 +417,7 @@ export function SecurityForm({ profile }: { profile: Profile }) {
                 disabled={passwordLocked}
                 minLength={AUTH_LIMITS.newPasswordMin}
                 maxLength={AUTH_LIMITS.passwordMax}
-                className={inputClasses}
+                className={inputClass}
               />
               {fieldErrors.newPassword ? (
                 <p

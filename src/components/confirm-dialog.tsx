@@ -11,6 +11,8 @@ export function ConfirmDialog({
   onConfirm,
   destructive = false,
   disabled = false,
+  triggerClassName,
+  triggerDescribedBy,
   returnFocusRef,
 }: {
   title: string;
@@ -20,6 +22,8 @@ export function ConfirmDialog({
   onConfirm: () => void;
   destructive?: boolean;
   disabled?: boolean;
+  triggerClassName?: string;
+  triggerDescribedBy?: string;
   returnFocusRef?: RefObject<HTMLElement | null>;
 }) {
   const id = useId();
@@ -36,7 +40,7 @@ export function ConfirmDialog({
 
   return (
     <>
-      <button ref={trigger} type="button" className={actionClass} disabled={disabled} onClick={() => {
+      <button ref={trigger} type="button" className={triggerClassName ?? actionClass} disabled={disabled} aria-describedby={triggerDescribedBy} onClick={() => {
         dialog.current?.showModal();
         cancel.current?.focus();
       }}>
@@ -47,10 +51,10 @@ export function ConfirmDialog({
         aria-labelledby={`${id}-title`}
         aria-describedby={`${id}-description`}
         onClose={restoreFocus}
-        className="m-auto w-[calc(100%-2rem)] max-w-sign-in space-y-gutter overflow-y-auto rounded-panel border border-border bg-surface p-section text-ink shadow-overlay backdrop:bg-ink/40"
+        className="m-auto max-h-[calc(100svh-2rem)] w-[calc(100%-2rem)] max-w-sign-in space-y-gutter overflow-y-auto overscroll-contain rounded-panel border border-divider bg-surface p-section text-ink shadow-overlay backdrop:bg-ink/40"
       >
         <h2 id={`${id}-title`} className="wrap-anywhere text-h2">{title}</h2>
-        <div id={`${id}-description`} className="wrap-anywhere text-body text-ink-muted">{description}</div>
+        <div id={`${id}-description`} className="wrap-anywhere space-y-compact text-small text-ink-muted">{description}</div>
         <div className="flex flex-wrap justify-end gap-row">
           <button ref={cancel} type="button" className={secondaryButtonClass} onClick={() => dialog.current?.close()}>Batal</button>
           <button type="button" className={actionClass} disabled={disabled} onClick={() => {

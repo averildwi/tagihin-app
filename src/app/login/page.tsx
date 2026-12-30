@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { LoginForm } from '@/components/LoginForm';
 import { safeReturnTo, SESSION_EXPIRED_PARAM } from '@/lib/api/auth';
 
@@ -23,18 +22,23 @@ export default async function LoginPage({
   const sessionExpired = rawExpired === '1';
 
   return (
-    <main className="flex min-h-screen justify-center bg-canvas px-4 py-10 sm:py-16">
-      <div className="w-full max-w-md">
-        <Link href="/login" className="inline-block text-2xl font-bold leading-8 text-ink">
-          Tagihin
-        </Link>
-        <h1 className="mt-8 text-h1 text-ink">Masuk</h1>
-        <p className="mt-2 max-w-reading text-small text-ink-muted">
-          Gunakan email dan kata sandi workspace kamu untuk melanjutkan.
-        </p>
-        <section className="mt-6 rounded-panel border border-border bg-surface p-5 sm:p-6">
-          <LoginForm returnTo={returnTo} sessionExpired={sessionExpired} />
-        </section>
+    <main className="grid min-h-svh place-items-center bg-canvas px-gutter py-section text-ink">
+      <div className="grid w-full max-w-sign-in gap-section rounded-panel border border-surface-muted bg-surface p-gutter tablet:p-section">
+        <header className="grid gap-row tablet:gap-gutter">
+          <div className="flex items-center gap-compact tablet:gap-row">
+            <span aria-hidden="true" className="grid size-7 place-items-center rounded-control bg-primary text-caption font-bold text-primary-fg tablet:size-8">
+              T
+            </span>
+            <span className="text-small font-control">Tagihin</span>
+          </div>
+          <div className="grid gap-unit border-t border-surface-muted pt-row">
+            <h1 id="login-title" className="text-h2 tablet:text-h1">Masuk ke Tagihin</h1>
+            <p className="text-small text-ink-muted">
+              Gunakan akun yang sudah disiapkan untuk mengakses workspace.
+            </p>
+          </div>
+        </header>
+        <LoginForm returnTo={returnTo} sessionExpired={sessionExpired} />
       </div>
     </main>
   );

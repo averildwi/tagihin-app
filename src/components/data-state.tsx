@@ -17,7 +17,7 @@ function DataState({ title, children, action, tone, titleTone = 'text-ink' }: St
 }
 
 export function EmptyState({ appearance = 'dashed', ...props }: StateProps & { appearance?: 'dashed' | 'quiet' }) {
-  return <DataState {...props} tone={appearance === 'quiet' ? 'border-divider' : 'border-dashed border-border'} />;
+  return <DataState {...props} tone={appearance === 'quiet' ? 'border-divider' : 'border-dashed border-control-soft'} />;
 }
 
 export function ForbiddenState({ title = 'Akses ditolak', children = 'Anda tidak memiliki akses ke data ini.', action }: StateProps) {
@@ -28,7 +28,7 @@ export function RetryState({ title = 'Bagian ini belum bisa dimuat', children, a
   return <DataState title={title} action={action} tone={appearance === 'quiet' ? 'border-divider' : 'border-danger'} titleTone={appearance === 'quiet' ? 'text-danger' : undefined}>{children}</DataState>;
 }
 
-const bar = 'rounded-indicator bg-surface-muted';
+const bar = 'rounded-indicator bg-divider';
 
 export function DataSkeleton({
   shape,
@@ -52,11 +52,11 @@ export function DataSkeleton({
           </div>
         ) : shape === 'invoice' ? (
           <div className="space-y-section">
-            <div className={`${bar} h-5 w-32`} />
+            <div className={`${bar} h-5 w-32 max-w-full`} />
             <div className={`${bar} h-11 w-52 max-w-full`} />
-            <div className={`${bar} h-4 w-36`} />
+            <div className={`${bar} h-4 w-36 max-w-full`} />
             <div className="space-y-row border-t border-border pt-section">
-              <div className={`${bar} h-5 w-40`} />
+              <div className={`${bar} h-5 w-40 max-w-full`} />
               <div className={`${bar} h-5 w-48 max-w-full`} />
             </div>
           </div>

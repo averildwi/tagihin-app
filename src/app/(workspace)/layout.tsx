@@ -62,7 +62,7 @@ export default async function WorkspaceLayout({ children }: { children: ReactNod
   if (!profile || !workspace) return <WorkspaceUnavailable />;
 
   return (
-    <div className="min-h-svh bg-canvas laptop:grid laptop:grid-cols-[15rem_minmax(0,1fr)]">
+    <div className="min-h-svh bg-canvas laptop:grid laptop:grid-cols-[16rem_minmax(0,1fr)]">
       <a href="#workspace-content" className="sr-only z-10 rounded-control bg-surface px-gutter py-row text-small font-control text-primary focus:not-sr-only focus:fixed focus:inset-bs-compact focus:inset-s-compact">
         Lewati ke konten
       </a>

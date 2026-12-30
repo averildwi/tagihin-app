@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-canvas: #F3F4F6;
+  --color-canvas: #FAFAFA;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #EDEEF0;
+  --color-surface-muted: #F5F5F5;
   --color-border: #71717A;
-  --color-divider: #E5E7EB;
+  --color-divider: #E5E5E5;
   --color-control-soft: #85858D;
-  --color-ink: #18181B;
+  --color-ink: #0A0A0A;
   --color-ink-muted: #52525B;
-  --color-primary: #18181B;
-  --color-primary-fg: #FFFFFF;
+  --color-primary: #171717;
+  --color-primary-fg: #FAFAFA;
   --color-danger: #9C2637;
   --color-danger-fg: #FFFFFF;
   --color-warning: #80500C;
@@ -19,8 +19,8 @@
   --color-focus: #2458BD;
   --color-accent: #007B70;
 
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
 @theme {
@@ -135,6 +135,15 @@
 :focus-visible {
   outline: var(--outline-width) solid var(--color-focus);
   outline-offset: var(--outline-offset);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
 }
 
 @utility control-press {

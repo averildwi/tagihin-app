@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tinjau Proposal — Tagihin (360px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'canvas': '#F4F5F7',
+            'sidebar': '#ECEEF1',
+            'surface': '#FFFFFF',
+            'surface-muted': '#ECEEF1',
+            'border': '#E5E8ED',
+            'border-strong': '#D0D5DD',
+            'ink': '#171B24',
+            'ink-secondary': '#5B6370',
+            'ink-muted': '#656D7A',
+            'ink-subtle': '#9AA1AB',
+            'primary': '#171B24',
+            'primary-fg': '#FFFFFF',
+            'accent': '#52749A',
+            'accent-text': '#456487',
+            'accent-soft': 'rgba(82, 116, 154, 0.10)',
+            'success': '#36836F',
+            'warning': '#C18B46',
+            'warning-text': '#8C6226',
+            'danger': '#C15D5D',
+            'danger-text': '#A64141',
+            'focus': '#52749A',
+          },
+          borderRadius: {
+            'control': '8px',
+            'panel': '10px',
+            'pill': '9999px',
+          },
+          boxShadow: {
+            'subtle': '0 1px 2px 0 rgba(23, 27, 36, 0.04)',
+          },
+          spacing: {
+            'unit': '4px',
+            'compact': '8px',
+            'row': '12px',
+            'gutter': '16px',
+            'section': '24px',
+            'target': '44px',
+          },
+          fontFamily: {
+            'sans': ['"Inter"', 'sans-serif'],
+            'mono': ['"IBM Plex Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-canvas text-ink font-sans antialiased">
+  <div class="min-h-screen w-full max-w-[360px] mx-auto bg-canvas flex flex-col">
+    <!-- Compact Mobile Header (Matches Dashboard Soft Minimalism) -->
+    <header class="bg-sidebar border-b border-border px-gutter py-row flex items-center justify-between gap-row">
+      <div class="flex items-center gap-compact min-w-0">
+        <div class="w-7 h-7 rounded-control bg-primary text-primary-fg flex items-center justify-center shrink-0 shadow-subtle">
+          <span class="text-xs font-bold">T</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <span class="text-sm font-semibold text-ink">Tagihin</span>
+          <span class="text-xs text-ink-secondary">Studio Aksara</span>
+        </div>
+      </div>
+      <button type="button" aria-label="Buka menu workspace" class="inline-flex items-center justify-center gap-unit min-h-target px-row rounded-control bg-surface border border-border shadow-subtle text-ink text-xs font-medium transition-colors duration-150 hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer">
+        <i data-lucide="menu" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+        <span>Menu</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-gutter py-gutter flex flex-col gap-section">
+      <!-- 1. Versi dan Status -->
+      <section class="flex flex-col gap-row pb-row border-b border-border">
+        <a href="#semua-proposal" class="inline-flex items-center gap-compact min-h-target text-sm font-medium text-accent-text underline hover:opacity-80 self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+          <i data-lucide="arrow-left" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+          <span>Semua proposal</span>
+        </a>
+
+        <div class="flex flex-wrap items-center justify-between gap-compact">
+          <span class="font-mono text-xs font-medium text-ink-secondary">PROP-020 · v2</span>
+          <span class="inline-flex items-center gap-compact px-2.5 py-1 rounded-pill bg-surface border border-border text-xs font-semibold text-warning-text">
+            <span class="w-1.5 h-1.5 rounded-pill bg-warning shrink-0" aria-hidden="true"></span>
+            <span>Menunggu tinjauan</span>
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-unit">
+          <h1 class="text-xl font-semibold tracking-tight text-ink">Tinjau proposal</h1>
+          <div class="flex items-baseline justify-between gap-row">
+            <span class="text-xs font-medium text-ink-secondary">Penerbitan invoice termin</span>
+            <span class="text-lg font-semibold text-ink tabular-nums">Rp 3.500.000</span>
+          </div>
+          <p class="text-xs text-ink-secondary">Anda meninjau versi tersimpan <span class="font-mono font-medium text-ink">v2</span>.</p>
+        </div>
+      </section>
+
+      <!-- 2. Bukti (Alasan, Bukti, Jatuh Tempo) -->
+      <section aria-labelledby="bukti-mob-heading" class="bg-surface rounded-panel border border-border shadow-subtle p-gutter flex flex-col gap-row">
+        <h2 id="bukti-mob-heading" class="text-sm font-semibold text-ink">Alasan dan bukti</h2>
+
+        <div class="flex flex-col gap-unit">
+          <span class="text-xs font-medium text-ink-secondary">Alasan pengajuan</span>
+          <p class="text-sm text-ink leading-relaxed">
+            Termin 2 proyek Identitas Visual PT Sinar Pagi telah selesai dan progresnya sudah Anda konfirmasi, sehingga siap diterbitkan sebagai invoice.
+          </p>
+        </div>
+
+        <div class="pt-row border-t border-border flex flex-col gap-compact">
+          <span class="text-xs font-medium text-ink-secondary">Bukti pendukung</span>
+          <ul class="divide-y divide-border">
+            <li class="py-compact flex flex-col gap-0.5">
+              <span class="text-xs text-ink-secondary">Milestone</span>
+              <span class="text-sm font-medium text-ink">Termin 2 — Desain &amp; Panduan Merek (Siap ditagih)</span>
+            </li>
+            <li class="py-compact flex flex-col gap-0.5">
+              <span class="text-xs text-ink-secondary">Nominal tagihan</span>
+              <span class="text-sm font-semibold text-ink tabular-nums">Rp 3.500.000</span>
+            </li>
+            <li class="pt-compact flex flex-col gap-0.5">
+              <span class="text-xs text-ink-secondary">Proyek</span>
+              <span class="text-sm font-medium text-ink">Identitas Visual — PT Sinar Pagi</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-row border-t border-border flex flex-col gap-unit">
+          <div class="flex items-center justify-between gap-compact">
+            <span class="text-xs font-medium text-ink-secondary">Jatuh tempo</span>
+            <span class="text-xs text-ink-secondary">Disepakati di proyek</span>
+          </div>
+          <span class="text-sm font-semibold text-ink">21 Des 2026</span>
+        </div>
+      </section>
+
+      <!-- 3. Pratinjau -->
+      <section aria-labelledby="pratinjau-mob-heading" class="bg-surface rounded-panel border border-border shadow-subtle p-gutter flex flex-col gap-row">
+        <div class="flex items-center justify-between gap-compact pb-compact border-b border-border">
+          <h2 id="pratinjau-mob-heading" class="text-sm font-semibold text-ink">Pratinjau email</h2>
+          <span class="font-mono text-xs text-ink-secondary bg-surface-muted px-2 py-0.5 rounded">v2 · Tersimpan</span>
+        </div>
+
+        <div class="flex flex-col gap-unit">
+          <span class="text-xs font-medium text-ink-secondary">Penerima (hanya baca)</span>
+          <div class="px-row py-compact rounded-control bg-canvas border border-border text-sm font-medium text-ink break-all">
+            finance@sinarpagi.co.id
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-unit">
+          <span class="text-xs font-medium text-ink-secondary">Subjek email</span>
+          <div class="w-full px-row py-compact rounded-control bg-surface border border-border-strong text-sm font-medium text-ink break-words">
+            Invoice Termin 2 — Identitas Visual PT Sinar Pagi (Rp 3.500.000)
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-unit">
+          <span class="text-xs font-medium text-ink-secondary">Isi email</span>
+          <div class="w-full p-row rounded-control bg-surface border border-border-strong text-sm text-ink leading-relaxed break-words whitespace-pre-line">Halo Tim Finance PT Sinar Pagi,
+
+Berikut kami kirimkan invoice untuk Termin 2 proyek Identitas Visual senilai Rp 3.500.000 dengan jatuh tempo 21 Des 2026.
+
+Tautan invoice dan instruksi pembayaran dapat dibuka di:
+<span class="font-mono text-accent-text font-medium">{{shareUrl}}</span>
+
+Terima kasih,
+Nadia — Studio Aksara</div>
+          <div class="flex items-start gap-compact px-row py-compact rounded-control bg-accent-soft border border-accent/20">
+            <i data-lucide="link-2" class="w-4 h-4 stroke-[2] text-accent shrink-0 mt-0.5" aria-hidden="true"></i>
+            <p class="text-xs text-ink leading-relaxed break-words">
+              Penanda <span class="font-mono font-medium text-accent-text">{{shareUrl}}</span> pada pratinjau tersimpan diganti tautan invoice publik saat email dikirim setelah persetujuan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Keputusan -->
+      <section aria-labelledby="keputusan-mob-heading" class="bg-surface rounded-panel border border-border shadow-subtle p-gutter flex flex-col gap-row">
+        <h2 id="keputusan-mob-heading" class="text-sm font-semibold text-ink">Keputusan</h2>
+        <button
+          type="button"
+          class="w-full inline-flex items-center justify-center gap-compact min-h-target px-gutter py-row rounded-control bg-primary text-primary-fg shadow-subtle text-sm font-semibold transition-colors duration-150 hover:bg-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer"
+        >
+          <i data-lucide="check" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+          <span>Setujui penerbitan dan email</span>
+        </button>
+        <p class="text-xs text-ink-secondary break-words">
+          Menyetujui <span class="font-mono font-medium text-ink">v2</span> akan menerbitkan invoice dan mengirim email ke <span class="font-medium text-ink">finance@sinarpagi.co.id</span>.
+        </p>
+
+        <div class="pt-compact border-t border-border flex flex-col gap-compact">
+          <button
+            type="button"
+            class="w-full inline-flex items-center justify-center min-h-target px-gutter rounded-control bg-surface border border-border-strong text-ink text-sm font-medium transition-colors duration-150 hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer"
+          >
+            <span>Simpan revisi</span>
+          </button>
+          <button
+            type="button"
+            class="w-full inline-flex items-center justify-center min-h-target px-gutter rounded-control text-ink-secondary text-sm font-medium transition-colors duration-150 hover:text-danger-text hover:bg-canvas focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer"
+          >
+            <span>Lewati proposal</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. Riwayat -->
+      <section aria-labelledby="riwayat-mob-heading" class="bg-surface rounded-panel border border-border shadow-subtle p-gutter flex flex-col gap-compact">
+        <div class="flex items-baseline justify-between gap-compact pb-compact border-b border-border">
+          <h2 id="riwayat-mob-heading" class="text-sm font-semibold text-ink">Riwayat proposal</h2>
+          <span class="text-xs text-ink-secondary">1 / 1</span>
+        </div>
+        <ul class="divide-y divide-border">
+          <li class="py-compact flex flex-col gap-unit">
+            <div class="flex items-center justify-between gap-compact">
+              <span class="text-sm font-semibold text-ink">Revisi disimpan · Anda</span>
+              <span class="font-mono text-xs text-ink-secondary bg-surface-muted px-1.5 py-0.5 rounded">v2</span>
+            </div>
+            <p class="text-xs text-ink-secondary">Menyesuaikan kalimat pengantar email dan mempertahankan jatuh tempo 21 Des 2026.</p>
+            <span class="font-mono text-xs text-ink-secondary">17 Des 2026, 10.40 WIB</span>
+          </li>
+          <li class="pt-compact flex flex-col gap-unit">
+            <div class="flex items-center justify-between gap-compact">
+              <span class="text-sm font-semibold text-ink">Proposal dibuat · Agent</span>
+              <span class="font-mono text-xs text-ink-secondary bg-surface-muted px-1.5 py-0.5 rounded">v1</span>
+            </div>
+            <p class="text-xs text-ink-secondary">Draf penerbitan invoice Termin 2 PT Sinar Pagi disiapkan.</p>
+            <span class="font-mono text-xs text-ink-secondary">17 Des 2026, 09.15 WIB</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
