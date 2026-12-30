@@ -1,7 +1,9 @@
 import { Suspense } from 'react';
 import Link from 'next/link';
 import { unstable_rethrow } from 'next/navigation';
+import { ForbiddenState, RetryState } from '@/components/data-state';
 import { RetryReadButton, SecurityForm } from '@/components/security-form';
+import { secondaryButtonClass } from '@/components/ui';
 import { AUTH_COPY, isProfile, type Profile } from '@/lib/api/auth';
 import { nestRequest, type NestResult } from '@/lib/server/nest';
 
@@ -9,9 +11,7 @@ export const metadata = {
   title: 'Keamanan akun - Tagihin',
 };
 
-const panelClasses = 'rounded-panel border border-border bg-surface p-5 sm:p-6';
-const secondaryLinkClasses =
-  'inline-flex min-h-11 items-center justify-center rounded-control border border-border bg-surface px-4 py-2 text-small font-semibold leading-5 text-ink hover:bg-surface-muted active:bg-surface-muted';
+const stateActionClass = `${secondaryButtonClass} w-full sm:w-auto`;
 
 function SecuritySkeleton() {
   return (
@@ -53,21 +53,15 @@ function SecuritySkeleton() {
 
 function AccountUnavailable() {
   return (
-    <section className={`${panelClasses} space-y-4`} role="alert">
-      <p className="max-w-reading text-body text-ink">{AUTH_COPY.dataUnavailable}</p>
-      <RetryReadButton className={`${secondaryLinkClasses} w-full sm:w-auto`} />
-    </section>
+    <RetryState title={AUTH_COPY.dataUnavailable} action={<RetryReadButton className={stateActionClass} />} />
   );
 }
 
 function AccountForbidden() {
   return (
-    <section className={`${panelClasses} space-y-4`} role="alert">
-      <h2 className="text-h2 text-ink">{AUTH_COPY.forbidden}</h2>
-      <Link href="/" className={`${secondaryLinkClasses} w-full sm:w-auto`}>
-        Kembali ke dashboard
-      </Link>
-    </section>
+    <ForbiddenState title="" action={<Link href="/" className={stateActionClass}>Kembali ke dashboard</Link>}>
+      {AUTH_COPY.forbidden}
+    </ForbiddenState>
   );
 }
 

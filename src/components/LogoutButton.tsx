@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { ErrorText, secondaryButtonClass } from './ui';
 
 export function LogoutButton() {
   const router = useRouter();
@@ -37,27 +38,20 @@ export function LogoutButton() {
   }
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-compact">
       <button
         type="button"
         onClick={logout}
         disabled={busy}
         aria-busy={busy}
-        className="inline-flex min-h-11 w-full items-center justify-center rounded-control border border-border bg-surface px-4 py-2 text-sm font-semibold leading-5 text-ink hover:bg-surface-muted active:bg-surface-muted disabled:cursor-not-allowed disabled:bg-surface-muted disabled:text-ink-muted"
+        className={`${secondaryButtonClass} w-full`}
       >
-        {busy ? 'Keluar...' : 'Keluar dari perangkat ini'}
+        {busy ? 'Sedang keluar…' : 'Keluar dari perangkat ini'}
       </button>
       <p role="status" aria-live="polite" className="sr-only">
         {busy ? 'Sedang keluar dari perangkat ini.' : ''}
       </p>
-      {error ? (
-        <p
-          role="alert"
-          className="rounded-control border border-danger bg-surface px-3 py-2 text-sm leading-5 text-danger"
-        >
-          {error}
-        </p>
-      ) : null}
+      <ErrorText message={error} />
     </div>
   );
 }
