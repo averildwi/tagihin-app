@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept: Soft Minimalism — Tagihin (1280px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'canvas': '#F4F5F7',
+            'sidebar': '#ECEEF1',
+            'surface': '#FFFFFF',
+            'surface-muted': '#ECEEF1',
+            'surface-glass': 'rgba(255, 255, 255, 0.84)',
+            'border': '#E5E8ED',
+            'border-strong': '#D0D5DD',
+            'ink': '#171B24',
+            'ink-secondary': '#5B6370',
+            'ink-muted': '#656D7A',
+            'ink-subtle': '#9AA1AB',
+            'primary': '#171B24',
+            'primary-fg': '#FFFFFF',
+            'accent': '#52749A',
+            'accent-soft': 'rgba(82, 116, 154, 0.10)',
+            'success': '#36836F',
+            'warning': '#C18B46',
+            'warning-text': '#8C6226',
+            'danger': '#C15D5D',
+            'danger-text': '#A64141',
+            'focus': '#52749A',
+          },
+          borderRadius: {
+            'control': '8px',
+            'panel': '10px',
+            'pill': '9999px',
+          },
+          boxShadow: {
+            'subtle': '0 1px 2px 0 rgba(23, 27, 36, 0.04)',
+            'glass': '0 6px 20px -4px rgba(23, 27, 36, 0.07), 0 1px 3px 0 rgba(23, 27, 36, 0.04)',
+          },
+          spacing: {
+            'unit': '4px',
+            'compact': '8px',
+            'row': '12px',
+            'gutter': '16px',
+            'section': '24px',
+            'block': '32px',
+            'target': '44px',
+          },
+          fontFamily: {
+            'sans': ['"Inter"', 'sans-serif'],
+            'mono': ['"IBM Plex Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-canvas text-ink font-sans antialiased">
+  <div class="min-h-screen flex bg-canvas">
+    <!-- Midnight Slate Sidebar -->
+    <aside class="w-60 shrink-0 bg-sidebar border-r border-border min-h-screen flex flex-col justify-between p-gutter">
+      <div class="flex flex-col gap-section">
+        <!-- Brand & Workspace Identity -->
+        <div class="flex items-center gap-row px-compact pt-unit pb-gutter border-b border-border">
+          <div class="w-8 h-8 rounded-control bg-primary text-primary-fg flex items-center justify-center shrink-0 shadow-subtle">
+            <span class="text-[13px] leading-[18px] font-bold">T</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="text-[15px] leading-[20px] font-semibold tracking-tight text-ink">Tagihin</span>
+            <span class="text-[12px] leading-[16px] text-ink-secondary">Studio Aksara</span>
+          </div>
+        </div>
+
+        <!-- Grouped Navigation -->
+        <nav aria-label="Navigasi workspace" class="flex flex-col gap-gutter">
+          <ul class="flex flex-col gap-unit">
+            <li>
+              <a
+                href="#dashboard"
+                aria-current="page"
+                class="flex items-center gap-row min-h-10 px-row rounded-control bg-surface border border-border shadow-subtle text-ink text-[14px] leading-[20px] font-semibold transition-all duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+              >
+                <span class="w-1 h-4 rounded-pill bg-accent shrink-0" aria-hidden="true"></span>
+                <i data-lucide="layout-dashboard" class="w-4 h-4 stroke-[2] text-accent shrink-0" aria-hidden="true"></i>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <a href="#clients" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                <i data-lucide="users" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                <span>Klien</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                <i data-lucide="folder-kanban" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                <span>Proyek</span>
+              </a>
+            </li>
+            <li>
+              <a href="#invoices" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                <i data-lucide="file-text" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                <span>Invoice</span>
+              </a>
+            </li>
+            <li>
+              <a href="#proposals" class="flex items-center justify-between gap-compact min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                <span class="flex items-center gap-row">
+                  <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                  <i data-lucide="file-check-2" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                  <span>Proposal</span>
+                </span>
+                <span class="px-1.5 py-0.5 rounded-pill bg-surface border border-border text-ink text-[11px] leading-[14px] font-semibold tabular-nums">3</span>
+              </a>
+            </li>
+            <li>
+              <a href="#payments" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                <i data-lucide="credit-card" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                <span>Pembayaran</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="pt-gutter border-t border-border-strong/50">
+            <ul class="flex flex-col gap-unit">
+              <li>
+                <a href="#audit" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                  <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                  <i data-lucide="history" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                  <span>Riwayat Audit</span>
+                </a>
+              </li>
+              <li>
+                <a href="#security" class="flex items-center gap-row min-h-10 px-row rounded-control text-ink-secondary text-[14px] leading-[20px] font-medium transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                  <span class="w-1 h-4 shrink-0" aria-hidden="true"></span>
+                  <i data-lucide="shield-check" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+                  <span>Keamanan Akun</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Account Footer -->
+      <div class="pt-gutter border-t border-border-strong/50 flex flex-col gap-unit">
+        <div class="flex items-center gap-row px-compact py-unit">
+          <div class="w-7 h-7 rounded-pill bg-surface border border-border text-ink flex items-center justify-center shrink-0">
+            <span class="text-[12px] leading-[16px] font-semibold">N</span>
+          </div>
+          <span class="text-[12px] leading-[16px] text-ink-secondary break-all min-w-0">nadia@aksarastudio.id</span>
+        </div>
+        <button type="button" class="inline-flex items-center gap-row min-h-10 px-row rounded-control text-left text-[13px] leading-[18px] font-medium text-ink-secondary transition-colors duration-150 hover:bg-surface/70 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer">
+          <i data-lucide="log-out" class="w-4 h-4 stroke-[2] shrink-0" aria-hidden="true"></i>
+          <span>Keluar dari perangkat ini</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 px-block py-section">
+      <div class="max-w-5xl mx-auto flex flex-col gap-section">
+        <!-- Polished Header with Contextual Eyebrow & Intentional Hierarchy -->
+        <header class="flex flex-col gap-gutter">
+          <div class="flex flex-wrap items-end justify-between gap-gutter">
+            <div class="flex flex-col gap-unit">
+              <span class="text-[12px] leading-[16px] font-medium text-ink-secondary">Studio Aksara · Ringkasan Penagihan</span>
+              <h1 class="text-[26px] leading-[32px] font-semibold tracking-tight text-ink">Dashboard</h1>
+              <p class="text-[14px] leading-[20px] text-ink-secondary">Pantau status tagihan dan tindak lanjuti prioritas penagihan.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-row">
+              <a
+                href="#saran-agent"
+                class="inline-flex items-center justify-center min-h-target px-gutter py-row rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[14px] leading-[20px] font-medium transition-all duration-150 hover:bg-surface-muted active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+              >
+                <span>Lihat saran agent</span>
+              </a>
+              <button
+                type="button"
+                class="inline-flex items-center justify-center gap-compact min-h-target px-gutter py-row rounded-control bg-primary text-primary-fg shadow-subtle text-[14px] leading-[20px] font-semibold transition-all duration-150 hover:bg-accent active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer"
+              >
+                <i data-lucide="sparkles" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+                <span>Jalankan cek agent</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Selective Glassmorphism: Integrated AI Agent Activity Panel -->
+          <div class="flex flex-wrap items-center justify-between gap-row px-gutter py-row rounded-panel bg-surface-glass backdrop-blur-md border border-border shadow-glass">
+            <div class="flex items-center gap-row">
+              <div class="w-7 h-7 rounded-control bg-accent-soft border border-accent/20 text-accent flex items-center justify-center shrink-0">
+                <i data-lucide="sparkles" class="w-4 h-4 stroke-[2]" aria-hidden="true"></i>
+              </div>
+              <div class="flex flex-wrap items-center gap-compact">
+                <span class="text-[13px] leading-[18px] font-semibold text-accent">Cek agent selesai</span>
+                <span class="text-[13px] leading-[18px] text-ink-secondary">·</span>
+                <span class="text-[13px] leading-[18px] text-ink">2 proposal baru disiapkan, 1 usang dibersihkan</span>
+              </div>
+            </div>
+            <span class="text-[12px] leading-[16px] text-ink-secondary">Diperbarui 17 Des, 11.25 WIB</span>
+          </div>
+        </header>
+
+        <!-- Primary 2-Column Layout -->
+        <div class="grid grid-cols-12 gap-block items-start">
+          <!-- Left / Primary Focus: Antrean Tindakan -->
+          <section aria-labelledby="antrean-soft-heading" class="col-span-8 flex flex-col gap-gutter">
+            <div class="flex flex-wrap items-center justify-between gap-gutter pb-row border-b border-border">
+              <div class="flex items-baseline gap-compact">
+                <h2 id="antrean-soft-heading" class="text-[18px] leading-[24px] font-semibold text-ink">Antrean tindakan</h2>
+                <span class="text-[13px] leading-[18px] font-medium text-ink-secondary tabular-nums">(5)</span>
+              </div>
+              <div class="flex items-center gap-compact">
+                <label for="filter-soft-b" class="text-[13px] leading-[18px] text-ink-secondary">Jenis</label>
+                <select id="filter-soft-b" class="min-h-10 rounded-control border border-border bg-surface-glass backdrop-blur-sm shadow-subtle text-ink text-[13px] leading-[18px] font-medium px-row transition-colors duration-150 hover:border-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus cursor-pointer">
+                  <option value="ALL">Semua jenis</option>
+                  <option value="RECONCILE_PAYMENT">Rekonsiliasi pembayaran</option>
+                  <option value="REVIEW_PAYMENT">Tinjau pembayaran</option>
+                  <option value="REVIEW_PROPOSAL">Tinjau proposal</option>
+                  <option value="BILL_MILESTONE">Tagih milestone</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Refined Action Queue List (Solid Surface, No Glassmorphism) -->
+            <ul class="divide-y divide-border border border-border rounded-panel bg-surface shadow-subtle overflow-hidden">
+              <!-- Row 1: Reconciliation Issue (Warning) -->
+              <li class="group px-gutter py-3.5 flex items-center justify-between gap-gutter transition-colors duration-150 hover:bg-canvas/70">
+                <div class="flex flex-col gap-unit min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-row">
+                    <span class="inline-flex items-center gap-compact text-[12px] leading-[16px] font-semibold text-warning-text">
+                      <span class="w-1.5 h-1.5 rounded-pill bg-warning shrink-0" aria-hidden="true"></span>
+                      <span>Perlu rekonsiliasi</span>
+                    </span>
+                    <span class="font-mono text-[12px] leading-[16px] text-ink-secondary">INV-2026-038</span>
+                  </div>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink">Selisih transfer bank — PT Mandala Karya</span>
+                  <span class="text-[13px] leading-[18px] text-ink-secondary">Jatuh tempo 10 Des 2026</span>
+                </div>
+                <div class="flex items-center gap-gutter shrink-0">
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums">Rp 3.250.000</span>
+                  <a href="#buka-1" class="inline-flex items-center justify-center min-h-9 px-3.5 rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[13px] leading-[18px] font-semibold transition-all duration-150 group-hover:border-ink-secondary hover:border-accent hover:text-accent hover:bg-accent-soft/60 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    <span>Buka</span>
+                  </a>
+                </div>
+              </li>
+
+              <!-- Row 2: Payment Review (Warning/Pending) -->
+              <li class="group px-gutter py-3.5 flex items-center justify-between gap-gutter transition-colors duration-150 hover:bg-canvas/70">
+                <div class="flex flex-col gap-unit min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-row">
+                    <span class="inline-flex items-center gap-compact text-[12px] leading-[16px] font-medium text-warning-text">
+                      <span class="w-1.5 h-1.5 rounded-pill bg-warning shrink-0" aria-hidden="true"></span>
+                      <span>Pembayaran terdeteksi, sedang ditinjau</span>
+                    </span>
+                    <span class="font-mono text-[12px] leading-[16px] text-ink-secondary">INV-2026-041</span>
+                  </div>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink">Konfirmasi pembayaran QRIS — CV Cipta Rasa</span>
+                  <span class="text-[13px] leading-[18px] text-ink-secondary">Jatuh tempo 14 Des 2026</span>
+                </div>
+                <div class="flex items-center gap-gutter shrink-0">
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums">Rp 4.500.000</span>
+                  <a href="#buka-2" class="inline-flex items-center justify-center min-h-9 px-3.5 rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[13px] leading-[18px] font-semibold transition-all duration-150 group-hover:border-ink-secondary hover:border-accent hover:text-accent hover:bg-accent-soft/60 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    <span>Buka</span>
+                  </a>
+                </div>
+              </li>
+
+              <!-- Row 3: Overdue Proposal Review (Danger Emphasis) -->
+              <li class="group px-gutter py-3.5 border-l-2 border-l-danger flex items-center justify-between gap-gutter transition-colors duration-150 hover:bg-canvas/70">
+                <div class="flex flex-col gap-unit min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-row">
+                    <span class="inline-flex items-center gap-compact text-[12px] leading-[16px] font-semibold text-danger-text">
+                      <span class="w-1.5 h-1.5 rounded-pill bg-danger shrink-0" aria-hidden="true"></span>
+                      <span>Lewat jatuh tempo</span>
+                    </span>
+                    <span class="text-[12px] leading-[16px] font-medium text-warning-text">Menunggu tinjauan</span>
+                    <span class="font-mono text-[12px] leading-[16px] text-ink-secondary">PROP-019 · v2</span>
+                  </div>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink">Kirim pengingat tagihan — Studio Karsa</span>
+                  <span class="text-[13px] leading-[18px] font-medium text-danger-text">Jatuh tempo 12 Des 2026</span>
+                </div>
+                <div class="flex items-center gap-gutter shrink-0">
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums">Rp 5.500.000</span>
+                  <a href="#buka-3" class="inline-flex items-center justify-center min-h-9 px-3.5 rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[13px] leading-[18px] font-semibold transition-all duration-150 group-hover:border-ink-secondary hover:border-accent hover:text-accent hover:bg-accent-soft/60 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    <span>Buka</span>
+                  </a>
+                </div>
+              </li>
+
+              <!-- Row 4: Pending Proposal Review (Warning) -->
+              <li class="group px-gutter py-3.5 flex items-center justify-between gap-gutter transition-colors duration-150 hover:bg-canvas/70">
+                <div class="flex flex-col gap-unit min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-row">
+                    <span class="inline-flex items-center gap-compact text-[12px] leading-[16px] font-medium text-warning-text">
+                      <span class="w-1.5 h-1.5 rounded-pill bg-warning shrink-0" aria-hidden="true"></span>
+                      <span>Menunggu tinjauan</span>
+                    </span>
+                    <span class="font-mono text-[12px] leading-[16px] text-ink-secondary">PROP-020 · v1</span>
+                  </div>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink">Terbitkan invoice termin 2 — PT Sinar Pagi</span>
+                  <span class="text-[13px] leading-[18px] text-ink-secondary">Jatuh tempo 21 Des 2026</span>
+                </div>
+                <div class="flex items-center gap-gutter shrink-0">
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums">Rp 3.500.000</span>
+                  <a href="#buka-4" class="inline-flex items-center justify-center min-h-9 px-3.5 rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[13px] leading-[18px] font-semibold transition-all duration-150 group-hover:border-ink-secondary hover:border-accent hover:text-accent hover:bg-accent-soft/60 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    <span>Buka</span>
+                  </a>
+                </div>
+              </li>
+
+              <!-- Row 5: Ready Milestone (Success) -->
+              <li class="group px-gutter py-3.5 flex items-center justify-between gap-gutter transition-colors duration-150 hover:bg-canvas/70">
+                <div class="flex flex-col gap-unit min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center gap-row">
+                    <span class="inline-flex items-center gap-compact text-[12px] leading-[16px] font-medium text-success">
+                      <span class="w-1.5 h-1.5 rounded-pill bg-success shrink-0" aria-hidden="true"></span>
+                      <span>Siap ditagih</span>
+                    </span>
+                    <span class="font-mono text-[12px] leading-[16px] text-ink-secondary">MS-2026-11</span>
+                  </div>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink">Tagih milestone Desain Sistem — Kopi Ruang</span>
+                  <span class="text-[13px] leading-[18px] text-ink-secondary">Jatuh tempo 24 Des 2026</span>
+                </div>
+                <div class="flex items-center gap-gutter shrink-0">
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums">Rp 6.000.000</span>
+                  <a href="#buka-5" class="inline-flex items-center justify-center min-h-9 px-3.5 rounded-control bg-surface border border-border-strong shadow-subtle text-ink text-[13px] leading-[18px] font-semibold transition-all duration-150 group-hover:border-ink-secondary hover:border-accent hover:text-accent hover:bg-accent-soft/60 active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                    <span>Buka</span>
+                  </a>
+                </div>
+              </li>
+            </ul>
+
+            <!-- Clean Pagination -->
+            <footer class="flex items-center justify-between gap-gutter pt-unit">
+              <span class="text-[13px] leading-[18px] text-ink-secondary">Halaman 1 dari 2</span>
+              <nav aria-label="Paginasi antrean" class="flex items-center gap-compact">
+                <button type="button" disabled class="inline-flex items-center justify-center min-h-10 px-row rounded-control bg-surface-muted text-ink-secondary border border-border text-[13px] leading-[18px] font-medium cursor-not-allowed">
+                  <span>Sebelumnya</span>
+                </button>
+                <a href="#page-1" aria-current="page" class="inline-flex items-center justify-center min-h-10 min-w-10 px-row rounded-control bg-primary text-primary-fg text-[13px] leading-[18px] font-semibold tabular-nums focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                  <span>1</span>
+                </a>
+                <a href="#page-2" class="inline-flex items-center justify-center min-h-10 min-w-10 px-row rounded-control bg-surface border border-border text-ink text-[13px] leading-[18px] font-medium tabular-nums transition-colors duration-150 hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                  <span>2</span>
+                </a>
+                <a href="#page-2" class="inline-flex items-center justify-center min-h-10 px-row rounded-control bg-surface border border-border text-ink text-[13px] leading-[18px] font-medium transition-colors duration-150 hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
+                  <span>Berikutnya</span>
+                </a>
+              </nav>
+            </footer>
+          </section>
+
+          <!-- Right / Companion Column -->
+          <aside class="col-span-4 flex flex-col gap-section">
+            <!-- Ringkasan Nominal with 100% Non-Overlapping 5-Category Bar -->
+            <section aria-labelledby="ringkasan-soft-heading" class="bg-surface rounded-panel border border-border shadow-subtle p-gutter flex flex-col gap-row">
+              <div class="flex items-baseline justify-between gap-compact">
+                <h2 id="ringkasan-soft-heading" class="text-[14px] leading-[20px] font-semibold text-ink">Ringkasan nominal</h2>
+                <span class="text-[12px] leading-[16px] text-ink-secondary">IDR · 100%</span>
+              </div>
+
+              <!-- 5 Non-Overlapping Categories Summing to 100% -->
+              <div class="h-2 w-full rounded-pill overflow-hidden flex gap-0.5 bg-surface-muted" role="img" aria-label="Distribusi 100%: 36% tercatat, 9% menunggu tinjauan, 24% belum dibayar, 12% siap ditagih, 19% belum siap ditagih">
+                <div class="h-full bg-success" style="width: 36%"></div>
+                <div class="h-full bg-warning" style="width: 9%"></div>
+                <div class="h-full bg-ink" style="width: 24%"></div>
+                <div class="h-full bg-accent" style="width: 12%"></div>
+                <div class="h-full bg-border-strong" style="width: 19%"></div>
+              </div>
+
+              <ul class="divide-y divide-border">
+                <li class="py-row flex items-center justify-between gap-row">
+                  <span class="inline-flex items-center gap-compact text-[13px] leading-[18px] text-ink-secondary min-w-0">
+                    <span class="w-2 h-2 rounded-pill bg-success shrink-0" aria-hidden="true"></span>
+                    <span>Tercatat</span>
+                    <span class="text-[11px] leading-[14px] text-ink-secondary tabular-nums">36%</span>
+                  </span>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums shrink-0">Rp 18.500.000</span>
+                </li>
+                <li class="py-row flex items-center justify-between gap-row">
+                  <span class="inline-flex items-center gap-compact text-[13px] leading-[18px] text-ink-secondary min-w-0">
+                    <span class="w-2 h-2 rounded-pill bg-warning shrink-0" aria-hidden="true"></span>
+                    <span>Menunggu tinjauan</span>
+                    <span class="text-[11px] leading-[14px] text-ink-secondary tabular-nums">9%</span>
+                  </span>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums shrink-0">Rp 4.500.000</span>
+                </li>
+                <li class="py-row flex items-center justify-between gap-row">
+                  <span class="inline-flex items-center gap-compact text-[13px] leading-[18px] text-ink-secondary min-w-0">
+                    <span class="w-2 h-2 rounded-pill bg-ink shrink-0" aria-hidden="true"></span>
+                    <span>Belum dibayar</span>
+                    <span class="text-[11px] leading-[14px] text-ink-secondary tabular-nums">24%</span>
+                  </span>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums shrink-0">Rp 12.250.000</span>
+                </li>
+                <li class="py-row flex items-center justify-between gap-row">
+                  <span class="inline-flex items-center gap-compact text-[13px] leading-[18px] text-ink-secondary min-w-0">
+                    <span class="w-2 h-2 rounded-pill bg-accent shrink-0" aria-hidden="true"></span>
+                    <span>Siap ditagih</span>
+                    <span class="text-[11px] leading-[14px] text-ink-secondary tabular-nums">12%</span>
+                  </span>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink tabular-nums shrink-0">Rp 6.000.000</span>
+                </li>
+                <li class="pt-row flex items-center justify-between gap-row">
+                  <span class="inline-flex items-center gap-compact text-[13px] leading-[18px] text-ink-secondary min-w-0">
+                    <span class="w-2 h-2 rounded-pill bg-border-strong shrink-0" aria-hidden="true"></span>
+                    <span>Belum siap ditagih</span>
+                    <span class="text-[11px] leading-[14px] text-ink-secondary tabular-nums">19%</span>
+                  </span>
+                  <span class="text-[15px] leading-[22px] font-semibold text-ink-secondary tabular-nums shrink-0">Rp 9.500.000</span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Simplified Proposal Menunggu -->
+            <section aria-labelledby="proposal-soft-heading" class="rounded-panel border border-border bg-surface shadow-subtle p-gutter flex flex-col gap-row">
+              <div class="flex items-baseline justify-between gap-compact">
+                <h2 id="proposal-soft-heading" class="text-[14px] leading-[20px] font-semibold text-ink">Proposal menunggu</h2>
+                <a href="#semua-proposal" class="text-[12px] leading-[16px] font-medium text-accent hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">Lihat semua</a>
+              </div>
+              <ul class="divide-y divide-border">
+                <li class="py-row flex flex-col gap-unit">
+                  <div class="flex items-center justify-between gap-compact">
+                    <span class="text-[14px] leading-[20px] font-semibold text-ink">Kirim pengingat tagihan</span>
+                    <span class="font-mono text-[11px] leading-[14px] font-medium text-ink-secondary bg-surface-muted px-1.5 py-0.5 rounded">v2</span>
+                  </div>
+                  <p class="text-[13px] leading-[18px] text-ink-secondary">INV-2026-041 lewat jatuh tempo 5 hari · 12 Des 2026</p>
+                </li>
+                <li class="py-row flex flex-col gap-unit">
+                  <div class="flex items-center justify-between gap-compact">
+                    <span class="text-[14px] leading-[20px] font-semibold text-ink">Terbitkan invoice termin</span>
+                    <span class="font-mono text-[11px] leading-[14px] font-medium text-ink-secondary bg-surface-muted px-1.5 py-0.5 rounded">v1</span>
+                  </div>
+                  <p class="text-[13px] leading-[18px] text-ink-secondary text-balance">Termin 2 PT Sinar Pagi siap ditagih · 21 Des 2026</p>
+                </li>
+                <li class="pt-row flex flex-col gap-unit">
+                  <div class="flex items-center justify-between gap-compact">
+                    <span class="text-[14px] leading-[20px] font-semibold text-ink">Catat penyelesaian pembayaran</span>
+                    <span class="font-mono text-[11px] leading-[14px] font-medium text-ink-secondary bg-surface-muted px-1.5 py-0.5 rounded">v1</span>
+                  </div>
+                  <p class="text-[13px] leading-[18px] text-ink-secondary">QRIS Rp 4.500.000 terdeteksi (CV Cipta Rasa) · 14 Des 2026</p>
+                </li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk ke Tagihin — Validasi Isian (1280px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'canvas': '#F4F5F7',
+            'surface': '#FFFFFF',
+            'surface-muted': '#ECEEF1',
+            'border': '#E5E8ED',
+            'border-strong': '#D0D5DD',
+            'ink': '#171B24',
+            'ink-secondary': '#5B6370',
+            'primary': '#171B24',
+            'primary-fg': '#FFFFFF',
+            'accent': '#52749A',
+            'danger': '#B42318',
+            'danger-border': '#D92D20',
+            'focus': '#52749A',
+          },
+          borderRadius: {
+            'control': '8px',
+            'panel': '10px',
+          },
+          boxShadow: {
+            'subtle': '0 1px 2px 0 rgba(23, 27, 36, 0.04)',
+          },
+          spacing: {
+            'unit': '4px',
+            'compact': '8px',
+            'row': '12px',
+            'gutter': '16px',
+            'section': '24px',
+            'target': '44px',
+          },
+          fontFamily: {
+            'sans': ['"Inter"', 'sans-serif'],
+            'mono': ['"IBM Plex Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-canvas text-ink font-sans antialiased">
+  <main class="min-h-screen flex items-center justify-center p-section bg-canvas">
+    <div class="w-full max-w-md bg-surface border border-border rounded-panel shadow-subtle p-section flex flex-col gap-section text-left">
+      <header class="flex flex-col gap-gutter">
+        <div class="flex items-center gap-row">
+          <div class="w-8 h-8 rounded-control bg-primary text-primary-fg flex items-center justify-center shrink-0 shadow-subtle">
+            <span class="text-xs font-bold">T</span>
+          </div>
+          <span class="text-sm font-semibold tracking-tight text-ink">Tagihin</span>
+        </div>
+
+        <div class="flex flex-col gap-unit pt-row border-t border-border">
+          <h1 class="text-2xl font-semibold tracking-tight text-ink">Masuk ke Tagihin</h1>
+          <p class="text-sm text-ink-secondary">Gunakan akun yang sudah disiapkan untuk mengakses workspace.</p>
+        </div>
+      </header>
+
+      <form class="flex flex-col gap-gutter" novalidate>
+        <div class="flex flex-col gap-unit">
+          <label for="login-email-val" class="text-xs font-medium text-ink">Email</label>
+          <input id="login-email-val" type="email" value="nadia@aksarastudio" aria-invalid="true" aria-describedby="login-email-val-err" autocomplete="email" class="w-full min-h-target rounded-control border-2 border-danger-border bg-surface text-sm text-ink px-row focus:border-danger-border focus:ring-1 focus:ring-danger-border" />
+          <span id="login-email-val-err" role="alert" class="text-xs font-medium text-danger">Masukkan alamat email yang valid.</span>
+        </div>
+
+        <div class="flex flex-col gap-unit">
+          <label for="login-password-val" class="text-xs font-medium text-ink">Kata sandi</label>
+          <input id="login-password-val" type="password" value="" placeholder="Masukkan kata sandi" aria-invalid="true" aria-describedby="login-password-val-err" autocomplete="current-password" class="w-full min-h-target rounded-control border-2 border-danger-border bg-surface text-sm text-ink px-row focus:border-danger-border focus:ring-1 focus:ring-danger-border" />
+          <span id="login-password-val-err" role="alert" class="text-xs font-medium text-danger">Kata sandi wajib diisi.</span>
+        </div>
+
+        <div class="pt-compact">
+          <button type="submit" class="inline-flex items-center justify-center w-full min-h-target px-gutter rounded-control bg-primary text-primary-fg text-sm font-semibold shadow-subtle hover:bg-primary/90 cursor-pointer">
+            <span>Masuk</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
