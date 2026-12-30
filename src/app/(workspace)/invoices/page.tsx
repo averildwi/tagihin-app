@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { InvoiceCreateForm } from '@/components/InvoiceCreateForm';
 import {
   Badge,
-  Card,
   EmptyState,
   PageHeader,
+  secondaryButtonClass,
 } from '@/components/ui';
 import { formatDate, formatIdr } from '@/lib/format';
 import { nestData } from '@/lib/server/nest';
@@ -17,66 +17,60 @@ export default async function InvoicesPage() {
   ]);
 
   return (
-    <div className="space-y-6">
+    <div>
       <PageHeader
         title="Invoices"
         description="One-off invoice dan invoice hasil milestone."
       />
-      <Card>
-        <h2 className="mb-4 text-base font-semibold text-slate-900">
-          Buat one-off invoice
-        </h2>
-        <InvoiceCreateForm clients={clients} />
-      </Card>
-
-      <section>
-        <h2 className="mb-3 text-base font-semibold text-slate-900">
-          Semua invoice
-        </h2>
-        {invoices.length === 0 ? (
-          <EmptyState>Belum ada invoice.</EmptyState>
-        ) : (
-          <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-            <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr>
-                  <th className="px-4 py-3">Reference</th>
-                  <th className="px-4 py-3">Nominal</th>
-                  <th className="px-4 py-3">Jatuh tempo</th>
-                  <th className="px-4 py-3">Status</th>
-                  <th className="px-4 py-3">Aksi</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {invoices.map((invoice) => (
-                  <tr key={invoice.id}>
-                    <td className="px-4 py-3 font-medium text-slate-800">
-                      {invoice.reference}
-                    </td>
-                    <td className="px-4 py-3">
-                      {formatIdr(invoice.amountIdr)}
-                    </td>
-                    <td className="px-4 py-3">
-                      {formatDate(invoice.dueOn)}
-                    </td>
-                    <td className="px-4 py-3">
-                      <Badge value={invoice.status} />
-                    </td>
-                    <td className="px-4 py-3">
-                      <Link
-                        href={`/invoices/manage/${invoice.id}`}
-                        className="text-slate-700 underline"
-                      >
-                        Detail
-                      </Link>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      <div className="space-y-section">
+        <section className="rounded-panel border border-divider bg-surface">
+          <h2 className="border-b border-divider px-gutter py-row text-h3">
+            Buat one-off invoice
+          </h2>
+          <div className="p-gutter tablet:p-section">
+            <InvoiceCreateForm clients={clients} />
           </div>
-        )}
-      </section>
+        </section>
+
+        <section className="space-y-row">
+          <h2 className="text-h2">Semua invoice</h2>
+          {invoices.length === 0 ? (
+            <EmptyState appearance="quiet" title="Belum ada invoice">
+              Invoice yang dibuat akan tampil di sini.
+            </EmptyState>
+          ) : (
+            <ul role="list" className="divide-y divide-divider rounded-panel border border-divider bg-surface">
+              {invoices.map((invoice) => (
+                <li
+                  key={invoice.id}
+                  className="grid gap-row p-gutter tablet:grid-cols-[minmax(0,1fr)_auto_auto] tablet:items-center tablet:gap-gutter"
+                >
+                  <div className="min-w-0 space-y-compact">
+                    <div className="flex flex-wrap items-center gap-compact">
+                      <p className="wrap-anywhere font-mono text-small text-ink">
+                        {invoice.reference}
+                      </p>
+                      <Badge value={invoice.status} />
+                    </div>
+                    <p className="text-caption text-ink-muted">
+                      Jatuh tempo {formatDate(invoice.dueOn)}
+                    </p>
+                  </div>
+                  <p className="wrap-anywhere text-small font-control tabular-nums text-ink">
+                    {formatIdr(invoice.amountIdr)}
+                  </p>
+                  <Link
+                    href={`/invoices/manage/${invoice.id}`}
+                    className={`${secondaryButtonClass} w-full tablet:w-auto`}
+                  >
+                    Detail<span className="sr-only"> invoice {invoice.reference}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
     </div>
   );
 }

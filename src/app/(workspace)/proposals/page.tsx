@@ -1,6 +1,11 @@
 import Link from 'next/link';
 import { AgentCheckButton } from '@/components/AgentCheckButton';
-import { Badge, EmptyState, PageHeader } from '@/components/ui';
+import {
+  Badge,
+  EmptyState,
+  PageHeader,
+  secondaryButtonClass,
+} from '@/components/ui';
 import { formatDateTime } from '@/lib/format';
 import { nestData } from '@/lib/server/nest';
 import type { Proposal } from '@/lib/types';
@@ -12,6 +17,8 @@ const STATUS_FILTERS = [
   { value: 'EXECUTED', label: 'Executed' },
   { value: 'SKIPPED', label: 'Skipped' },
 ];
+
+const filterClass = 'control-press inline-flex min-h-target items-center rounded-control border px-gutter text-small font-control underline-offset-4 focus-visible:underline';
 
 export default async function ProposalsPage({
   searchParams,
@@ -26,75 +33,70 @@ export default async function ProposalsPage({
   const proposals = await nestData<Proposal[]>(`/proposals${query}`);
 
   return (
-    <div className="space-y-6">
+    <div>
       <PageHeader
         title="Proposals"
         description="Review rekomendasi agent sebelum ada invoice atau email yang dikirim."
         action={<AgentCheckButton />}
       />
-      <div className="flex flex-wrap gap-2">
-        {STATUS_FILTERS.map((filter) => (
-          <Link
-            key={filter.value}
-            href={
-              filter.value ? `/proposals?status=${filter.value}` : '/proposals'
-            }
-            className={`rounded-full border px-3 py-1 text-xs font-medium ${
-              status === filter.value
-                ? 'border-slate-900 bg-slate-900 text-white'
-                : 'border-slate-300 bg-white text-slate-700'
-            }`}
-          >
-            {filter.label}
-          </Link>
-        ))}
-      </div>
+      <div className="space-y-section">
+        <nav aria-label="Filter status proposal" className="flex flex-wrap gap-compact">
+          {STATUS_FILTERS.map((filter) => {
+            const active = status === filter.value;
+            return (
+              <Link
+                key={filter.value}
+                href={
+                  filter.value ? `/proposals?status=${filter.value}` : '/proposals'
+                }
+                aria-current={active ? 'page' : undefined}
+                className={`${filterClass} ${
+                  active
+                    ? 'border-primary bg-primary text-primary-fg'
+                    : 'border-control-soft bg-surface text-ink-muted hover:bg-surface-muted hover:text-ink hover:underline'
+                }`}
+              >
+                {filter.label}
+              </Link>
+            );
+          })}
+        </nav>
 
-      {proposals.length === 0 ? (
-        <EmptyState>Belum ada proposal untuk filter ini.</EmptyState>
-      ) : (
-        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-          <table className="w-full text-left text-sm">
-            <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-              <tr>
-                <th className="px-4 py-3">Tipe</th>
-                <th className="px-4 py-3">Status</th>
-                <th className="px-4 py-3">Alasan</th>
-                <th className="px-4 py-3">Versi</th>
-                <th className="px-4 py-3">Dibuat</th>
-                <th className="px-4 py-3">Aksi</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {proposals.map((proposal) => (
-                <tr key={proposal.id}>
-                  <td className="px-4 py-3">
+        {proposals.length === 0 ? (
+          <EmptyState title="Belum ada proposal">
+            Belum ada proposal untuk filter ini.
+          </EmptyState>
+        ) : (
+          <ul role="list" className="divide-y divide-divider rounded-panel border border-divider bg-surface">
+            {proposals.map((proposal) => (
+              <li
+                key={proposal.id}
+                className="grid gap-row p-gutter tablet:grid-cols-[minmax(0,1fr)_auto] tablet:items-start tablet:gap-gutter"
+              >
+                <div className="min-w-0 space-y-compact">
+                  <div className="flex flex-wrap items-center gap-compact">
                     <Badge value={proposal.type} />
-                  </td>
-                  <td className="px-4 py-3">
                     <Badge value={proposal.status} />
-                  </td>
-                  <td className="max-w-sm px-4 py-3 text-slate-700">
-                    <p className="line-clamp-2">{proposal.reason}</p>
-                  </td>
-                  <td className="px-4 py-3">v{proposal.version}</td>
-                  <td className="px-4 py-3 text-slate-500">
-                    {formatDateTime(proposal.createdAt)}
-                  </td>
-                  <td className="px-4 py-3">
-                    <Link
-                      href={`/proposals/${proposal.id}`}
-                      className="text-slate-700 underline"
-                    >
-                      Detail
-                    </Link>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
+                  </div>
+                  <p className="line-clamp-2 wrap-anywhere text-small text-ink">
+                    {proposal.reason}
+                  </p>
+                  <p className="flex flex-wrap items-center gap-x-row gap-y-unit text-caption text-ink-muted">
+                    <span className="rounded-indicator bg-surface-muted px-unit font-mono">v{proposal.version}</span>
+                    <span className="tabular-nums">{formatDateTime(proposal.createdAt)}</span>
+                  </p>
+                </div>
+                <Link
+                  href={`/proposals/${proposal.id}`}
+                  className={`${secondaryButtonClass} w-full tablet:w-auto`}
+                >
+                  Detail<span className="sr-only"> proposal {proposal.type} versi {proposal.version}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
     </div>
   );
 }
