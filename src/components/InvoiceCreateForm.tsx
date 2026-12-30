@@ -36,19 +36,20 @@ export function InvoiceCreateForm({ clients }: { clients: Client[] }) {
 
   if (clients.length === 0) {
     return (
-      <p className="text-sm text-slate-600">
+      <p className="text-small text-ink-muted">
         Buat client terlebih dahulu sebelum membuat invoice.
       </p>
     );
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-3 sm:grid-cols-4 sm:items-end">
+    <form onSubmit={submit} className="grid gap-row tablet:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)_auto] tablet:items-end">
       <div>
-        <label className="mb-1 block text-xs font-medium text-slate-600">
+        <label htmlFor="invoice-client" className="mb-unit block text-small font-control text-ink">
           Client
         </label>
         <select
+          id="invoice-client"
           value={clientId}
           onChange={(event) => setClientId(event.target.value)}
           className={inputClass}
@@ -61,10 +62,11 @@ export function InvoiceCreateForm({ clients }: { clients: Client[] }) {
         </select>
       </div>
       <div>
-        <label className="mb-1 block text-xs font-medium text-slate-600">
+        <label htmlFor="invoice-amount" className="mb-unit block text-small font-control text-ink">
           Nominal (IDR)
         </label>
         <input
+          id="invoice-amount"
           required
           inputMode="numeric"
           pattern="[1-9][0-9]*"
@@ -75,10 +77,11 @@ export function InvoiceCreateForm({ clients }: { clients: Client[] }) {
         />
       </div>
       <div>
-        <label className="mb-1 block text-xs font-medium text-slate-600">
+        <label htmlFor="invoice-due-on" className="mb-unit block text-small font-control text-ink">
           Jatuh tempo
         </label>
         <input
+          id="invoice-due-on"
           required
           type="date"
           value={dueOn}
@@ -86,10 +89,10 @@ export function InvoiceCreateForm({ clients }: { clients: Client[] }) {
           className={inputClass}
         />
       </div>
-      <button type="submit" disabled={busy} className={buttonClass}>
-        {busy ? 'Menerbitkan...' : 'Buat invoice'}
+      <button type="submit" disabled={busy} aria-busy={busy} className={`${buttonClass} w-full tablet:w-auto`}>
+        {busy ? 'Menerbitkan…' : 'Buat invoice'}
       </button>
-      <div className="sm:col-span-4">
+      <div className="tablet:col-span-4">
         <ErrorText message={error} />
       </div>
     </form>

@@ -4,12 +4,16 @@ import { useState } from 'react';
 import {
   buttonClass,
   Card,
+  EmptyState,
   ErrorText,
   inputClass,
+  SuccessText,
 } from '@/components/ui';
 import { apiFetch } from '@/lib/client';
 import { errorMessage, formatDateTime } from '@/lib/format';
 import type { Client, Paginated } from '@/lib/types';
+
+const rowGrid = 'grid gap-unit p-gutter tablet:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_auto] tablet:items-center tablet:gap-gutter';
 
 export function ClientsManager({
   initialClients,
@@ -64,17 +68,18 @@ export function ClientsManager({
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-3">
+    <div className="grid items-start gap-section laptop:grid-cols-[minmax(18rem,22rem)_minmax(0,1fr)]">
       <Card>
-        <h2 className="mb-4 text-base font-semibold text-slate-900">
+        <h2 className="mb-gutter border-b border-divider pb-row text-h3">
           Tambah client
         </h2>
-        <form onSubmit={create} className="space-y-3">
+        <form onSubmit={create} className="space-y-gutter">
           <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700">
+            <label htmlFor="client-name" className="mb-unit block text-small font-control text-ink">
               Nama / studio
             </label>
             <input
+              id="client-name"
               required
               maxLength={120}
               value={displayName}
@@ -84,10 +89,11 @@ export function ClientsManager({
             />
           </div>
           <div>
-            <label className="mb-1 block text-sm font-medium text-slate-700">
+            <label htmlFor="client-email" className="mb-unit block text-small font-control text-ink">
               Email
             </label>
             <input
+              id="client-email"
               required
               type="email"
               value={email}
@@ -97,61 +103,59 @@ export function ClientsManager({
             />
           </div>
           <ErrorText message={error} />
-          {message ? (
-            <p className="text-sm text-emerald-700">{message}</p>
-          ) : null}
-          <button type="submit" disabled={busy} className={`${buttonClass} w-full`}>
-            {busy ? 'Menyimpan...' : 'Tambah client'}
+          <SuccessText message={message} />
+          <button type="submit" disabled={busy} aria-busy={busy} className={`${buttonClass} w-full`}>
+            {busy ? 'Menyimpan…' : 'Tambah client'}
           </button>
         </form>
       </Card>
 
-      <div className="lg:col-span-2">
-        <div className="mb-3 flex gap-2">
+      <section className="min-w-0 space-y-gutter" aria-label="Daftar client">
+        <div className="space-y-unit">
+          <label htmlFor="client-search" className="block text-small font-control text-ink">
+            Cari client
+          </label>
           <input
+            id="client-search"
+            type="search"
             value={search}
             onChange={(event) => void runSearch(event.target.value)}
             className={inputClass}
-            placeholder="Cari nama atau email..."
+            placeholder="Cari nama atau email…"
           />
-          {searching ? (
-            <span className="self-center text-xs text-slate-500">
-              Mencari...
-            </span>
-          ) : null}
+          <p role="status" aria-live="polite" className="min-h-5 text-caption text-ink-muted">
+            {searching ? 'Mencari…' : ''}
+          </p>
         </div>
-        <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-          {clients.length === 0 ? (
-            <p className="p-6 text-center text-sm text-slate-500">
-              Belum ada client.
-            </p>
-          ) : (
-            <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr>
-                  <th className="px-4 py-3">Nama</th>
-                  <th className="px-4 py-3">Email</th>
-                  <th className="px-4 py-3">Dibuat</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {clients.map((client) => (
-                  <tr key={client.id}>
-                    <td className="px-4 py-3 font-medium text-slate-800">
-                      {client.displayName}
-                    </td>
-                    <td className="px-4 py-3 text-slate-600">{client.email}</td>
-                    <td className="px-4 py-3 text-slate-500">
-                      {formatDateTime(client.createdAt)}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-        </div>
+
+        {clients.length === 0 ? (
+          <EmptyState appearance="quiet" title="Belum ada client">
+            Tambahkan client pertama lewat formulir.
+          </EmptyState>
+        ) : (
+          <div className="overflow-hidden rounded-panel border border-divider bg-surface">
+            <div aria-hidden="true" className="hidden gap-unit border-b border-divider bg-surface-muted p-gutter text-caption font-control text-ink-muted tablet:grid tablet:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_auto] tablet:items-center tablet:gap-gutter">
+              <span>Nama</span>
+              <span>Email</span>
+              <span className="text-end">Dibuat</span>
+            </div>
+            <ul role="list" className="divide-y divide-divider">
+              {clients.map((client) => (
+                <li key={client.id} className={rowGrid}>
+                  <p className="wrap-anywhere text-small font-control text-ink">
+                    {client.displayName}
+                  </p>
+                  <p className="wrap-anywhere text-small text-ink-muted">{client.email}</p>
+                  <p className="text-caption text-ink-muted tabular-nums tablet:text-end">
+                    {formatDateTime(client.createdAt)}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <ErrorText message={error} />
-      </div>
+      </section>
     </div>
   );
 }
