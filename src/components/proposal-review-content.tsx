@@ -34,7 +34,7 @@ export function SavedEmail({ email, issuance, editor }: { email: Email; issuance
       <dl className="space-y-row">
         <div className="space-y-unit">
           <dt className="text-caption text-ink-muted">Penerima email (hanya baca)</dt>
-          <dd className="rounded-control bg-canvas px-row py-compact font-control">{email.recipientEmail || 'Belum tersedia'}</dd>
+          <dd className="rounded-control bg-surface-muted px-row py-compact font-control">{email.recipientEmail || 'Belum tersedia'}</dd>
         </div>
         {!editor && <div className="space-y-unit">
           <dt className="text-caption text-ink-muted">Subjek email</dt>
@@ -47,7 +47,7 @@ export function SavedEmail({ email, issuance, editor }: { email: Email; issuance
       </dl>
       {editor}
       {issuance && (
-        <p className="rounded-control bg-canvas px-row py-compact text-caption text-ink-muted">
+        <p className="rounded-control bg-surface-muted px-row py-compact text-caption text-ink-muted">
           Penanda <code className="text-ink">{'{{shareUrl}}'}</code> diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.
         </p>
       )}

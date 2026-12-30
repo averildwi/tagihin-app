@@ -6,9 +6,11 @@ import { useRouter } from 'next/navigation';
 import {
   buttonClass,
   Card,
+  EmptyState,
   ErrorText,
   inputClass,
   secondaryButtonClass,
+  textLinkClass,
 } from '@/components/ui';
 import { apiFetch } from '@/lib/client';
 import { errorMessage, formatDate } from '@/lib/format';
@@ -33,6 +35,9 @@ function emptyMilestone(): MilestoneDraft {
     agreedDueOn: '',
   };
 }
+
+const fieldLabel = 'mb-unit block text-small font-control text-ink';
+const projectRow = 'grid gap-unit p-gutter tablet:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] tablet:items-center tablet:gap-gutter';
 
 export function ProjectsManager({
   clients,
@@ -95,9 +100,9 @@ export function ProjectsManager({
   if (clients.length === 0) {
     return (
       <Card>
-        <p className="text-sm text-slate-600">
+        <p className="text-small text-ink-muted">
           Buat client terlebih dahulu sebelum membuat project.{' '}
-          <Link href="/clients" className="underline">
+          <Link href="/clients" className={`${textLinkClass} inline-flex min-h-target items-center font-control`}>
             Buka clients
           </Link>
         </p>
@@ -106,18 +111,19 @@ export function ProjectsManager({
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-section">
       <Card>
-        <h2 className="mb-4 text-base font-semibold text-slate-900">
+        <h2 className="mb-gutter border-b border-divider pb-row text-h3">
           Project baru
         </h2>
-        <form onSubmit={create} className="space-y-4">
-          <div className="grid gap-4 sm:grid-cols-2">
+        <form onSubmit={create} className="space-y-section">
+          <div className="grid gap-gutter tablet:grid-cols-2">
             <div>
-              <label className="mb-1 block text-sm font-medium text-slate-700">
+              <label htmlFor="project-client" className={fieldLabel}>
                 Client
               </label>
               <select
+                id="project-client"
                 value={clientId}
                 onChange={(event) => setClientId(event.target.value)}
                 className={inputClass}
@@ -130,10 +136,11 @@ export function ProjectsManager({
               </select>
             </div>
             <div>
-              <label className="mb-1 block text-sm font-medium text-slate-700">
+              <label htmlFor="project-title" className={fieldLabel}>
                 Judul project
               </label>
               <input
+                id="project-title"
                 required
                 maxLength={120}
                 value={title}
@@ -144,11 +151,9 @@ export function ProjectsManager({
             </div>
           </div>
 
-          <div className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h3 className="text-sm font-semibold text-slate-700">
-                Milestones
-              </h3>
+          <div className="space-y-row">
+            <div className="flex flex-wrap items-center justify-between gap-row">
+              <h2 className="text-h2">Milestones</h2>
               <button
                 type="button"
                 className={secondaryButtonClass}
@@ -160,176 +165,184 @@ export function ProjectsManager({
               </button>
             </div>
             {milestones.map((item, index) => (
-              <div
+              <fieldset
                 key={index}
-                className="grid gap-3 rounded-lg border border-slate-200 p-3 sm:grid-cols-2 lg:grid-cols-3"
+                className="space-y-row border-t border-divider pt-row"
               >
-                <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-600">
-                    Label
-                  </label>
-                  <input
-                    required
-                    maxLength={120}
-                    value={item.label}
-                    onChange={(event) =>
-                      updateMilestone(index, { label: event.target.value })
-                    }
-                    className={inputClass}
-                    placeholder="DP 50%"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-600">
-                    Nominal (IDR)
-                  </label>
-                  <input
-                    required
-                    inputMode="numeric"
-                    pattern="[1-9][0-9]*"
-                    value={item.amountIdr}
-                    onChange={(event) =>
-                      updateMilestone(index, { amountIdr: event.target.value })
-                    }
-                    className={inputClass}
-                    placeholder="2400000"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-600">
-                    Trigger
-                  </label>
-                  <select
-                    value={item.trigger}
-                    onChange={(event) =>
-                      updateMilestone(index, {
-                        trigger: event.target.value as 'DATE' | 'PROGRESS',
-                      })
-                    }
-                    className={inputClass}
-                  >
-                    <option value="DATE">Tanggal</option>
-                    <option value="PROGRESS">Progres</option>
-                  </select>
-                </div>
-                {item.trigger === 'DATE' ? (
+                <legend className="text-caption font-control text-ink-muted">
+                  Milestone {index + 1}
+                </legend>
+                <div className="grid gap-gutter tablet:grid-cols-2 laptop:grid-cols-3">
                   <div>
-                    <label className="mb-1 block text-xs font-medium text-slate-600">
-                      Siap pada tanggal
+                    <label htmlFor={`milestone-${index}-label`} className={fieldLabel}>
+                      Label
                     </label>
                     <input
+                      id={`milestone-${index}-label`}
                       required
-                      type="date"
-                      value={item.readyOn}
+                      maxLength={120}
+                      value={item.label}
                       onChange={(event) =>
-                        updateMilestone(index, { readyOn: event.target.value })
+                        updateMilestone(index, { label: event.target.value })
                       }
                       className={inputClass}
+                      placeholder="DP 50%"
                     />
                   </div>
-                ) : (
                   <div>
-                    <label className="mb-1 block text-xs font-medium text-slate-600">
-                      Kondisi progres
+                    <label htmlFor={`milestone-${index}-amount`} className={fieldLabel}>
+                      Nominal (IDR)
                     </label>
                     <input
+                      id={`milestone-${index}-amount`}
                       required
-                      maxLength={500}
-                      value={item.progressCondition}
+                      inputMode="numeric"
+                      pattern="[1-9][0-9]*"
+                      value={item.amountIdr}
+                      onChange={(event) =>
+                        updateMilestone(index, { amountIdr: event.target.value })
+                      }
+                      className={inputClass}
+                      placeholder="2400000"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor={`milestone-${index}-trigger`} className={fieldLabel}>
+                      Trigger
+                    </label>
+                    <select
+                      id={`milestone-${index}-trigger`}
+                      value={item.trigger}
                       onChange={(event) =>
                         updateMilestone(index, {
-                          progressCondition: event.target.value,
+                          trigger: event.target.value as 'DATE' | 'PROGRESS',
                         })
                       }
                       className={inputClass}
-                      placeholder="Revisi disetujui"
+                    >
+                      <option value="DATE">Tanggal</option>
+                      <option value="PROGRESS">Progres</option>
+                    </select>
+                  </div>
+                  {item.trigger === 'DATE' ? (
+                    <div>
+                      <label htmlFor={`milestone-${index}-ready`} className={fieldLabel}>
+                        Siap pada tanggal
+                      </label>
+                      <input
+                        id={`milestone-${index}-ready`}
+                        required
+                        type="date"
+                        value={item.readyOn}
+                        onChange={(event) =>
+                          updateMilestone(index, { readyOn: event.target.value })
+                        }
+                        className={inputClass}
+                      />
+                    </div>
+                  ) : (
+                    <div>
+                      <label htmlFor={`milestone-${index}-condition`} className={fieldLabel}>
+                        Kondisi progres
+                      </label>
+                      <input
+                        id={`milestone-${index}-condition`}
+                        required
+                        maxLength={500}
+                        value={item.progressCondition}
+                        onChange={(event) =>
+                          updateMilestone(index, {
+                            progressCondition: event.target.value,
+                          })
+                        }
+                        className={inputClass}
+                        placeholder="Revisi disetujui"
+                      />
+                    </div>
+                  )}
+                  <div>
+                    <label htmlFor={`milestone-${index}-due`} className={fieldLabel}>
+                      Due date invoice (opsional)
+                    </label>
+                    <input
+                      id={`milestone-${index}-due`}
+                      type="date"
+                      value={item.agreedDueOn}
+                      onChange={(event) =>
+                        updateMilestone(index, {
+                          agreedDueOn: event.target.value,
+                        })
+                      }
+                      className={inputClass}
                     />
                   </div>
-                )}
-                <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-600">
-                    Due date invoice (opsional)
-                  </label>
-                  <input
-                    type="date"
-                    value={item.agreedDueOn}
-                    onChange={(event) =>
-                      updateMilestone(index, {
-                        agreedDueOn: event.target.value,
-                      })
-                    }
-                    className={inputClass}
-                  />
+                  {milestones.length > 1 ? (
+                    <div className="flex items-end">
+                      <button
+                        type="button"
+                        className={secondaryButtonClass}
+                        onClick={() =>
+                          setMilestones((current) =>
+                            current.filter((_, i) => i !== index),
+                          )
+                        }
+                      >
+                        Hapus milestone
+                      </button>
+                    </div>
+                  ) : null}
                 </div>
-                {milestones.length > 1 ? (
-                  <div className="flex items-end">
-                    <button
-                      type="button"
-                      className={secondaryButtonClass}
-                      onClick={() =>
-                        setMilestones((current) =>
-                          current.filter((_, i) => i !== index),
-                        )
-                      }
-                    >
-                      Hapus
-                    </button>
-                  </div>
-                ) : null}
-              </div>
+              </fieldset>
             ))}
           </div>
           <ErrorText message={error} />
-          <button type="submit" disabled={busy} className={buttonClass}>
-            {busy ? 'Membuat project...' : 'Buat project'}
+          <button
+            type="submit"
+            disabled={busy}
+            aria-busy={busy}
+            className={`${buttonClass} w-full tablet:w-auto`}
+          >
+            {busy ? 'Membuat project…' : 'Buat project'}
           </button>
         </form>
       </Card>
 
-      <section>
-        <h2 className="mb-3 text-base font-semibold text-slate-900">
-          Daftar project
-        </h2>
+      <section className="min-w-0 space-y-row">
+        <h2 className="text-h2">Daftar project</h2>
         {projects.length === 0 ? (
-          <Card>
-            <p className="text-sm text-slate-500">Belum ada project.</p>
-          </Card>
+          <EmptyState appearance="quiet" title="Belum ada project">
+            Buat project pertama lewat formulir di atas.
+          </EmptyState>
         ) : (
-          <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-            <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr>
-                  <th className="px-4 py-3">Project</th>
-                  <th className="px-4 py-3">Client</th>
-                  <th className="px-4 py-3">Dibuat</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {projects.map((project) => {
-                  const client = clients.find(
-                    (item) => item.id === project.clientId,
-                  );
-                  return (
-                    <tr key={project.id}>
-                      <td className="px-4 py-3 font-medium">
-                        <Link
-                          href={`/projects/${project.id}`}
-                          className="text-slate-800 underline-offset-2 hover:underline"
-                        >
-                          {project.title}
-                        </Link>
-                      </td>
-                      <td className="px-4 py-3 text-slate-600">
-                        {client?.displayName ?? project.clientId}
-                      </td>
-                      <td className="px-4 py-3 text-slate-500">
-                        {formatDate(project.createdAt.slice(0, 10))}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+          <div className="overflow-hidden rounded-panel border border-divider bg-surface">
+            <div aria-hidden="true" className="hidden gap-unit border-b border-divider bg-surface-muted p-gutter text-caption font-control text-ink-muted tablet:grid tablet:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] tablet:items-center tablet:gap-gutter">
+              <span>Project</span>
+              <span>Client</span>
+              <span className="text-end">Dibuat</span>
+            </div>
+            <ul role="list" className="divide-y divide-divider">
+              {projects.map((project) => {
+                const client = clients.find(
+                  (item) => item.id === project.clientId,
+                );
+                return (
+                  <li key={project.id} className={projectRow}>
+                    <Link
+                      href={`/projects/${project.id}`}
+                      className={`${textLinkClass} inline-flex min-h-target w-fit max-w-full items-center wrap-anywhere text-small font-control`}
+                    >
+                      {project.title}
+                    </Link>
+                    <p className="wrap-anywhere text-small text-ink-muted">
+                      {client?.displayName ?? project.clientId}
+                    </p>
+                    <p className="text-caption text-ink-muted tabular-nums tablet:text-end">
+                      {formatDate(project.createdAt.slice(0, 10))}
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         )}
       </section>

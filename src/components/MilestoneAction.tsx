@@ -1,12 +1,13 @@
 'use client';
 
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import {
   buttonClass,
   ErrorText,
   inputClass,
   secondaryButtonClass,
+  SuccessText,
 } from '@/components/ui';
 import { apiFetch } from '@/lib/client';
 import { errorMessage, todayWib } from '@/lib/format';
@@ -14,6 +15,7 @@ import type { Invoice, Milestone } from '@/lib/types';
 
 export function MilestoneAction({ milestone }: { milestone: Milestone }) {
   const router = useRouter();
+  const dueOnId = useId();
   const [dueOn, setDueOn] = useState(milestone.agreedDueOn ?? '');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -57,12 +59,13 @@ export function MilestoneAction({ milestone }: { milestone: Milestone }) {
   }
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-compact">
       {milestone.status === 'BLOCKED' &&
       milestone.trigger === 'PROGRESS' ? (
         <button
           type="button"
           disabled={busy}
+          aria-busy={busy}
           onClick={confirmProgress}
           className={secondaryButtonClass}
         >
@@ -70,34 +73,34 @@ export function MilestoneAction({ milestone }: { milestone: Milestone }) {
         </button>
       ) : null}
       {milestone.status === 'READY' ? (
-        <div className="flex flex-wrap items-end gap-2">
-          <div>
-            <label className="mb-1 block text-xs text-slate-500">
+        <div className="flex flex-wrap items-end gap-row laptop:justify-end">
+          <div className="min-w-0">
+            <label htmlFor={dueOnId} className="mb-unit block text-small font-control text-ink">
               Due date invoice
             </label>
             <input
+              id={dueOnId}
               type="date"
               value={dueOn}
               min={todayWib(-3650)}
               disabled={Boolean(milestone.agreedDueOn)}
               onChange={(event) => setDueOn(event.target.value)}
-              className={`${inputClass} w-40`}
+              className={`${inputClass} w-44 max-w-full`}
             />
           </div>
           <button
             type="button"
             disabled={busy}
+            aria-busy={busy}
             onClick={issueInvoice}
             className={buttonClass}
           >
-            {busy ? 'Memproses...' : 'Terbitkan invoice'}
+            {busy ? 'Memproses…' : 'Terbitkan invoice'}
           </button>
         </div>
       ) : null}
       <ErrorText message={error} />
-      {message ? (
-        <p className="text-xs text-emerald-700">{message}</p>
-      ) : null}
+      <SuccessText message={message} />
     </div>
   );
 }

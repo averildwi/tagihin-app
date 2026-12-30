@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { unstable_rethrow } from 'next/navigation';
 import { ForbiddenState, RetryState } from '@/components/data-state';
 import { RetryReadButton, SecurityForm } from '@/components/security-form';
-import { secondaryButtonClass } from '@/components/ui';
+import { PageHeader, secondaryButtonClass } from '@/components/ui';
 import { AUTH_COPY, isProfile, type Profile } from '@/lib/api/auth';
 import { nestRequest, type NestResult } from '@/lib/server/nest';
 
@@ -11,40 +11,40 @@ export const metadata = {
   title: 'Keamanan akun - Tagihin',
 };
 
-const stateActionClass = `${secondaryButtonClass} w-full sm:w-auto`;
+const stateActionClass = `${secondaryButtonClass} w-full tablet:w-auto`;
 
 function SecuritySkeleton() {
   return (
-    <div aria-busy="true" className="rounded-panel border border-border bg-surface">
+    <div aria-busy="true" className="rounded-panel border border-divider bg-surface">
       <span role="status" className="sr-only">Memuat data akun.</span>
       <div aria-hidden="true">
-        <div className="space-y-3 p-5 sm:p-6">
-          <div className="h-7 w-24 rounded-control bg-surface-muted" />
-          <div className="h-5 w-48 max-w-full rounded-control bg-surface-muted" />
-          <div className="h-5 w-32 rounded-control bg-surface-muted" />
+        <div className="space-y-row p-gutter tablet:p-section">
+          <div className="h-6 w-24 rounded-control bg-divider" />
+          <div className="h-4 w-48 max-w-full rounded-control bg-divider" />
+          <div className="h-4 w-32 rounded-control bg-divider" />
         </div>
-        <div className="space-y-4 border-t border-border p-5 sm:p-6">
-          <div className="h-7 w-40 rounded-control bg-surface-muted" />
-          <div className="space-y-1">
-            <div className="h-5 w-32 rounded-control bg-surface-muted" />
-            <div className="h-11 w-full rounded-control bg-surface-muted" />
+        <div className="space-y-gutter border-t border-divider p-gutter tablet:p-section">
+          <div className="h-6 w-40 max-w-full rounded-control bg-divider" />
+          <div className="space-y-unit">
+            <div className="h-4 w-32 rounded-control bg-divider" />
+            <div className="h-11 w-full rounded-control bg-divider" />
           </div>
-          <div className="space-y-1">
-            <div className="h-5 w-28 rounded-control bg-surface-muted" />
-            <div className="h-11 w-full rounded-control bg-surface-muted" />
+          <div className="space-y-unit">
+            <div className="h-4 w-28 rounded-control bg-divider" />
+            <div className="h-11 w-full rounded-control bg-divider" />
           </div>
-          <div className="h-5 w-3/4 max-w-reading rounded-control bg-surface-muted" />
-          <div className="h-11 w-full rounded-control bg-surface-muted sm:w-48" />
+          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
+          <div className="h-11 w-full rounded-control bg-divider tablet:w-48" />
         </div>
-        <div className="space-y-3 border-t border-border p-5 sm:p-6">
-          <div className="h-7 w-56 max-w-full rounded-control bg-surface-muted" />
-          <div className="h-5 w-3/4 max-w-reading rounded-control bg-surface-muted" />
-          <div className="h-11 w-full rounded-control bg-surface-muted sm:w-64" />
+        <div className="space-y-row border-t border-divider p-gutter tablet:p-section">
+          <div className="h-6 w-56 max-w-full rounded-control bg-divider" />
+          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
+          <div className="h-11 w-full rounded-control bg-divider tablet:w-64" />
         </div>
-        <div className="space-y-3 border-t border-border p-5 sm:p-6">
-          <div className="h-7 w-48 max-w-full rounded-control bg-surface-muted" />
-          <div className="h-5 w-3/4 max-w-reading rounded-control bg-surface-muted" />
-          <div className="h-11 w-full rounded-control bg-surface-muted sm:w-56" />
+        <div className="space-y-row border-t border-divider p-gutter tablet:p-section">
+          <div className="h-6 w-48 max-w-full rounded-control bg-divider" />
+          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
+          <div className="h-11 w-full rounded-control bg-divider tablet:w-56" />
         </div>
       </div>
     </div>
@@ -88,12 +88,10 @@ async function SecurityContent() {
 export default function SecurityPage() {
   return (
     <div className="mx-auto w-full max-w-3xl">
-      <header className="mb-6">
-        <h1 className="text-h1 text-ink">Keamanan akun</h1>
-        <p className="mt-2 max-w-reading text-small leading-5 text-ink-muted">
-          Kelola kata sandi dan sesi akun kamu.
-        </p>
-      </header>
+      <PageHeader
+        title="Keamanan akun"
+        description="Kelola kata sandi dan sesi akun kamu."
+      />
       <Suspense fallback={<SecuritySkeleton />}>
         <SecurityContent />
       </Suspense>

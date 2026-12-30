@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { MilestoneAction } from '@/components/MilestoneAction';
-import { Badge, Card, PageHeader } from '@/components/ui';
+import { Badge, EmptyState, PageHeader, textLinkClass } from '@/components/ui';
 import { formatDate, formatIdr, formatDateTime } from '@/lib/format';
 import { nestRequest } from '@/lib/server/nest';
 import type { Project } from '@/lib/types';
@@ -20,50 +20,64 @@ export default async function ProjectDetailPage({
     throw new Error('Project tidak dapat dimuat');
   }
   const project = result.body.data as Project;
+  const milestones = project.milestones ?? [];
 
   return (
-    <div className="space-y-6">
+    <div>
       <PageHeader
         title={project.title}
         description={`Project ID ${project.id}`}
         action={
-          <Link href="/projects" className="text-sm text-slate-600 underline">
+          <Link href="/projects" className={`${textLinkClass} inline-flex min-h-target items-center text-small font-control`}>
             Kembali ke projects
           </Link>
         }
       />
-      <Card className="p-4 text-sm text-slate-600">
-        Dibuat {formatDateTime(project.createdAt)} · Client ID{' '}
-        <span className="font-mono text-xs">{project.clientId}</span>
-      </Card>
+      <div className="space-y-section">
+        <section className="rounded-panel border border-divider bg-surface p-gutter tablet:p-section">
+          <dl className="grid gap-gutter tablet:grid-cols-2">
+            <div>
+              <dt className="text-caption text-ink-muted">Dibuat</dt>
+              <dd className="mt-unit text-small text-ink tabular-nums">
+                {formatDateTime(project.createdAt)}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-caption text-ink-muted">Client ID</dt>
+              <dd className="mt-unit wrap-anywhere font-mono text-caption text-ink">
+                {project.clientId}
+              </dd>
+            </div>
+          </dl>
+        </section>
 
-      <section className="space-y-3">
-        <h2 className="text-lg font-semibold text-slate-900">Milestones</h2>
-        {(project.milestones ?? []).length === 0 ? (
-          <Card>
-            <p className="text-sm text-slate-500">Tidak ada milestone.</p>
-          </Card>
-        ) : (
-          <div className="space-y-3">
-            {(project.milestones ?? []).map((milestone) => (
-              <Card key={milestone.id}>
-                <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
-                  <div className="space-y-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="font-semibold text-slate-900">
-                        {milestone.label}
-                      </h3>
+        <section className="space-y-row">
+          <h2 className="text-h2">Milestones</h2>
+          {milestones.length === 0 ? (
+            <EmptyState appearance="quiet" title="Tidak ada milestone">
+              Tambahkan milestone saat membuat project baru.
+            </EmptyState>
+          ) : (
+            <ul role="list" className="divide-y divide-divider rounded-panel border border-divider bg-surface">
+              {milestones.map((milestone) => (
+                <li
+                  key={milestone.id}
+                  className="grid gap-gutter p-gutter tablet:p-section laptop:grid-cols-[minmax(0,1fr)_auto] laptop:items-start"
+                >
+                  <div className="min-w-0 space-y-compact">
+                    <div className="flex flex-wrap items-center gap-compact">
+                      <h3 className="text-h3 text-ink">{milestone.label}</h3>
                       <Badge value={milestone.status} />
                       <Badge value={milestone.trigger} />
                     </div>
-                    <p className="text-lg font-semibold text-slate-800">
+                    <p className="wrap-anywhere text-h2 font-control tabular-nums text-ink">
                       {formatIdr(milestone.amountIdr)}
                     </p>
-                    <div className="text-xs text-slate-500">
+                    <div className="space-y-unit text-caption text-ink-muted">
                       {milestone.trigger === 'DATE' ? (
-                        <p>Ready on: {formatDate(milestone.readyOn)}</p>
+                        <p>Siap pada: {formatDate(milestone.readyOn)}</p>
                       ) : (
-                        <p>
+                        <p className="wrap-anywhere">
                           Kondisi: {milestone.progressCondition}
                           {milestone.progressConfirmedAt
                             ? ` · dikonfirmasi ${formatDateTime(
@@ -72,29 +86,30 @@ export default async function ProjectDetailPage({
                             : ''}
                         </p>
                       )}
-                      <p>Due date agreed: {formatDate(milestone.agreedDueOn)}</p>
+                      {milestone.agreedDueOn ? (
+                        <p>Jatuh tempo disepakati: {formatDate(milestone.agreedDueOn)}</p>
+                      ) : null}
                       {milestone.invoiceId ? (
                         <p>
-                          Invoice:{' '}
                           <Link
                             href={`/invoices/manage/${milestone.invoiceId}`}
-                            className="underline"
+                            className={`${textLinkClass} inline-flex min-h-target items-center font-control`}
                           >
-                            buka invoice
+                            Buka invoice
                           </Link>
                         </p>
                       ) : null}
                     </div>
                   </div>
-                  <div className="lg:text-right">
+                  <div className="min-w-0 laptop:text-right">
                     <MilestoneAction milestone={milestone} />
                   </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        )}
-      </section>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
     </div>
   );
 }

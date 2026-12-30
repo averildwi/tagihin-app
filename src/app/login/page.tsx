@@ -23,7 +23,7 @@ export default async function LoginPage({
 
   return (
     <main className="grid min-h-svh place-items-center bg-canvas px-gutter py-section text-ink">
-      <div className="grid w-full max-w-sign-in gap-section rounded-panel border border-surface-muted bg-surface p-gutter tablet:p-section">
+      <div className="grid w-full max-w-sign-in gap-section rounded-panel border border-divider bg-surface p-gutter tablet:p-section">
         <header className="grid gap-row tablet:gap-gutter">
           <div className="flex items-center gap-compact tablet:gap-row">
             <span aria-hidden="true" className="grid size-7 place-items-center rounded-control bg-primary text-caption font-bold text-primary-fg tablet:size-8">
@@ -31,7 +31,7 @@ export default async function LoginPage({
             </span>
             <span className="text-small font-control">Tagihin</span>
           </div>
-          <div className="grid gap-unit border-t border-surface-muted pt-row">
+          <div className="grid gap-unit border-t border-divider pt-row">
             <h1 id="login-title" className="text-h2 tablet:text-h1">Masuk ke Tagihin</h1>
             <p className="text-small text-ink-muted">
               Gunakan akun yang sudah disiapkan untuk mengakses workspace.
