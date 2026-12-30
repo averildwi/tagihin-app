@@ -36,7 +36,7 @@ export function Card({
 }) {
   return (
     <div
-      className={`min-w-0 rounded-panel border border-border bg-surface p-gutter tablet:p-section ${className}`}
+      className={`min-w-0 rounded-panel border border-divider bg-surface p-gutter tablet:p-section ${className}`}
     >
       {children}
     </div>

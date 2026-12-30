@@ -51,13 +51,13 @@ function Totals({ summary }: { summary: NestResult<IncomeSummary> }) {
   }
   const { data } = summary.body;
   return (
-    <section className={`${summaryPosition} ${panel} px-gutter`} aria-labelledby="summary-title">
-      <h2 id="summary-title" className="pt-row pb-compact text-h3">Ringkasan nominal</h2>
-      <dl className="divide-y divide-divider">
+    <section className={`${summaryPosition} ${panel}`} aria-labelledby="summary-title">
+      <h2 id="summary-title" className="border-b border-divider px-gutter py-row text-h3">Ringkasan nominal</h2>
+      <dl className="divide-y divide-divider px-gutter">
         {incomeFields.map(([field, label]) => (
-          <div key={field} className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-row gap-y-unit py-compact">
+          <div key={field} className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-row gap-y-unit py-row">
             <dt className="basis-26 grow text-small text-ink-muted">{label}</dt>
-            <dd className="ms-auto max-w-full text-end text-small font-control tabular-nums wide:text-h3">{formatIdr(data[field])}</dd>
+            <dd className="ms-auto max-w-full wrap-anywhere text-end text-body font-control tabular-nums wide:text-h2">{formatIdr(data[field])}</dd>
           </div>
         ))}
       </dl>
@@ -150,18 +150,18 @@ function Queue({ query, result }: { query: Query; result: NestResult<ActionQueue
 function Preview({ result }: { result: NestResult<Proposal[]> }) {
   const proposals = result.body?.data;
   return (
-    <section className={`${previewPosition} ${panel} px-gutter`} aria-labelledby="preview-title">
-      <div className="flex flex-wrap items-center justify-between gap-x-compact border-b border-divider pt-unit">
-        <h2 id="preview-title" className="py-compact text-h3">Proposal menunggu</h2>
+    <section className={`${previewPosition} ${panel}`} aria-labelledby="preview-title">
+      <div className="flex flex-wrap items-center justify-between gap-x-compact border-b border-divider px-gutter py-row">
+        <h2 id="preview-title" className="text-h3">Proposal menunggu</h2>
         <Link href="/proposals" className={`${textLinkClass} inline-flex min-h-target items-center text-caption font-control`}>Lihat semua proposal</Link>
       </div>
-      {!proposals ? <ReadFailure status={result.status} name="proposal menunggu" /> : proposals.length === 0 ? (
-        <p className="py-gutter text-small text-ink-muted">Belum ada proposal menunggu</p>
+      {!proposals ? <div className="p-gutter"><ReadFailure status={result.status} name="proposal menunggu" /></div> : proposals.length === 0 ? (
+        <p className="px-gutter py-gutter text-small text-ink-muted">Belum ada proposal menunggu</p>
       ) : (
         <ul role="list" className="divide-y divide-divider">
           {proposals.map((proposal) => (
             <li key={proposal.id}>
-              <Link href={`/proposals/${encodeURIComponent(proposal.id)}`} className="group block space-y-unit py-row text-small hover:bg-surface-muted">
+              <Link href={`/proposals/${encodeURIComponent(proposal.id)}`} className="group block space-y-unit px-gutter py-row text-small hover:bg-surface-muted">
                 <span className="flex flex-wrap items-baseline justify-between gap-x-compact font-control">
                   <span className="underline underline-offset-4 group-hover:decoration-2 group-focus-visible:decoration-2 group-active:decoration-2">{statusLabel(proposal.type)}</span>
                   <span className="rounded-indicator bg-surface-muted px-unit font-mono text-caption text-ink-muted">v{proposal.version}</span>

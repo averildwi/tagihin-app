@@ -51,7 +51,7 @@ export function ConfirmDialog({
         aria-labelledby={`${id}-title`}
         aria-describedby={`${id}-description`}
         onClose={restoreFocus}
-        className="m-auto max-h-[calc(100svh-2rem)] w-[calc(100%-2rem)] max-w-sign-in space-y-gutter overflow-y-auto overscroll-contain rounded-panel border border-border bg-surface p-section text-ink shadow-overlay backdrop:bg-ink/40"
+        className="m-auto max-h-[calc(100svh-2rem)] w-[calc(100%-2rem)] max-w-sign-in space-y-gutter overflow-y-auto overscroll-contain rounded-panel border border-divider bg-surface p-section text-ink shadow-overlay backdrop:bg-ink/40"
       >
         <h2 id={`${id}-title`} className="wrap-anywhere text-h2">{title}</h2>
         <div id={`${id}-description`} className="wrap-anywhere space-y-compact text-small text-ink-muted">{description}</div>
