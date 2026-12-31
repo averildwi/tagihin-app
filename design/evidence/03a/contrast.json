@@ -1,0 +1,278 @@
+{
+  "ok": true,
+  "chipBlend": "#f8fcfb",
+  "pairs": {
+    "common": [
+      {
+        "pair": "ink on canvas",
+        "fg": "#0A0A0A",
+        "bg": "#FAFAFA",
+        "ratio": 18.97,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "ink on surface",
+        "fg": "#0A0A0A",
+        "bg": "#FFFFFF",
+        "ratio": 19.8,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "muted on canvas",
+        "fg": "#52525B",
+        "bg": "#FAFAFA",
+        "ratio": 7.41,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "muted on surface",
+        "fg": "#52525B",
+        "bg": "#FFFFFF",
+        "ratio": 7.73,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "muted on soft",
+        "fg": "#52525B",
+        "bg": "#F5F5F2",
+        "ratio": 7.08,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "ink-2 on soft",
+        "fg": "#27272A",
+        "bg": "#F5F5F2",
+        "ratio": 13.64,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "control border on surface",
+        "fg": "#71717A",
+        "bg": "#FFFFFF",
+        "ratio": 4.83,
+        "min": 3,
+        "pass": true
+      },
+      {
+        "pair": "focus ring on canvas",
+        "fg": "#2458BD",
+        "bg": "#FAFAFA",
+        "ratio": 6.28,
+        "min": 3,
+        "pass": true
+      },
+      {
+        "pair": "focus ring on surface",
+        "fg": "#2458BD",
+        "bg": "#FFFFFF",
+        "ratio": 6.55,
+        "min": 3,
+        "pass": true
+      }
+    ],
+    "A": [
+      {
+        "pair": "button text on primary",
+        "fg": "#FAFAFA",
+        "bg": "#171717",
+        "ratio": 17.18,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "teal kind label on canvas",
+        "fg": "#007B70",
+        "bg": "#FAFAFA",
+        "ratio": 4.95,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "info kind label on canvas",
+        "fg": "#2458BD",
+        "bg": "#FAFAFA",
+        "ratio": 6.28,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "success kind label on canvas",
+        "fg": "#11634E",
+        "bg": "#FAFAFA",
+        "ratio": 6.89,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "warning kind label on canvas",
+        "fg": "#80500C",
+        "bg": "#FAFAFA",
+        "ratio": 6.55,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "teal tick on canvas (indicator)",
+        "fg": "#007B70",
+        "bg": "#FAFAFA",
+        "ratio": 4.95,
+        "min": 3,
+        "pass": true
+      }
+    ],
+    "B": [
+      {
+        "pair": "button text on teal",
+        "fg": "#FFFFFF",
+        "bg": "#00695F",
+        "ratio": 6.59,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "active nav on teal-soft",
+        "fg": "#0B5D54",
+        "bg": "#E6F4F1",
+        "ratio": 6.86,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "teal kind label on soft tile",
+        "fg": "#00695F",
+        "bg": "#F5F5F2",
+        "ratio": 6.03,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "result sum on teal-soft",
+        "fg": "#0B5D54",
+        "bg": "#E6F4F1",
+        "ratio": 6.86,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "trace chip text on chip fill (#f8fcfb)",
+        "fg": "#27272A",
+        "bg": "#f8fcfb",
+        "ratio": 14.4,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "ink on warm canvas",
+        "fg": "#0A0A0A",
+        "bg": "#F6F6F3",
+        "ratio": 18.29,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "control border on surface",
+        "fg": "#71717A",
+        "bg": "#FFFFFF",
+        "ratio": 4.83,
+        "min": 3,
+        "pass": true
+      },
+      {
+        "pair": "focus ring on warm canvas",
+        "fg": "#2458BD",
+        "bg": "#F6F6F3",
+        "ratio": 6.05,
+        "min": 3,
+        "pass": true
+      }
+    ],
+    "C": [
+      {
+        "pair": "dark panel text on dark",
+        "fg": "#FAFAFA",
+        "bg": "#0B0C0E",
+        "ratio": 18.75,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "dark panel label on dark",
+        "fg": "#A1A1AA",
+        "bg": "#0B0C0E",
+        "ratio": 7.64,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "topnav idle on dark",
+        "fg": "#D4D4D8",
+        "bg": "#0B0C0E",
+        "ratio": 13.24,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "topnav active on dark",
+        "fg": "#FFFFFF",
+        "bg": "#0B0C0E",
+        "ratio": 19.57,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "teal bar on dark (indicator)",
+        "fg": "#007B70",
+        "bg": "#0B0C0E",
+        "ratio": 3.79,
+        "min": 3,
+        "pass": true
+      },
+      {
+        "pair": "avatar initials on #1F2126",
+        "fg": "#FAFAFA",
+        "bg": "#1F2126",
+        "ratio": 15.43,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "button text on ink",
+        "fg": "#FAFAFA",
+        "bg": "#0B0C0E",
+        "ratio": 18.75,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "focus ring on dark top bar",
+        "fg": "#93B4FF",
+        "bg": "#0B0C0E",
+        "ratio": 9.52,
+        "min": 3,
+        "pass": true
+      },
+      {
+        "pair": "teal kind label on surface",
+        "fg": "#007B70",
+        "bg": "#FFFFFF",
+        "ratio": 5.16,
+        "min": 4.5,
+        "pass": true
+      },
+      {
+        "pair": "warning tag on surface",
+        "fg": "#80500C",
+        "bg": "#FFFFFF",
+        "ratio": 6.84,
+        "min": 4.5,
+        "pass": true
+      }
+    ]
+  }
+}

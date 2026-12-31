@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="id" data-chrome="1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Tagihin — Lab 03A Dashboard (A/B/C)</title>
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./a.css">
+  <link rel="stylesheet" href="./b.css">
+  <link rel="stylesheet" href="./c.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.9-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M15.6 5.4a3 3 0 0 1 0 5.7"/><path d="M17.5 14.7c1.6.6 2.7 2.1 3 4.3"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.6a2 2 0 0 1 2-2h4l2 2.2h7a2 2 0 0 1 2 2.2v7.2a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3.5h6.8L18.5 8v11a1.8 1.8 0 0 1-1.8 1.8H7A1.8 1.8 0 0 1 5.2 19V5.3A1.8 1.8 0 0 1 7 3.5z"/><path d="M13.6 3.7V8.3h4.6"/><path d="M8.5 12.5h7M8.5 16h5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3.5l1.7 5 5 1.7-5 1.7L11 17l-1.7-5.1-5-1.7 5-1.7z"/><path d="M18.5 15.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3 10h18"/><path d="M7 15h3.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2l7.5 3v5.3c0 4.3-2.9 7.5-7.5 9.3-4.6-1.8-7.5-5-7.5-9.3V6.2z"/><path d="M9 12l2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2H10"/><path d="M15 8l4 4-4 4"/><path d="M19 12H9.5"/></symbol>
+</svg>
+
+<div class="switcher" id="switcher" role="group" aria-label="Pilih arah desain 03A">
+  <span class="sw-label" aria-hidden="true">Lab 03A</span>
+  <button type="button" data-pick="a" aria-pressed="true">A · Buku Besar</button>
+  <button type="button" data-pick="b" aria-pressed="false">B · Meja Kerja</button>
+  <button type="button" data-pick="c" aria-pressed="false">C · Konsol Tagih</button>
+</div>
+
+<!-- =========================================================================
+     A — BUKU BESAR  (editorial ledger)
+     ========================================================================= -->
+<section class="v a" data-v="a" aria-label="Arah A — Buku Besar" hidden>
+  <a class="skip" href="#a-main">Lewati ke konten</a>
+  <div class="shell">
+    <aside class="side" id="a-side" aria-label="Sidebar workspace">
+      <a class="brand" href="#" data-nav data-target="dashboard"><b>Tagihin</b><span>Workspace</span></a>
+      <nav class="nav" aria-label="Navigasi workspace">
+        <a class="nav-i is-active" href="#" data-nav data-target="dashboard" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Dashboard</a>
+        <a class="nav-i" href="#" data-nav data-target="Klien" data-pg="PG-WS-2"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Klien</a>
+        <a class="nav-i" href="#" data-nav data-target="Proyek" data-pg="PG-WS-3"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Proyek</a>
+        <a class="nav-i" href="#" data-nav data-target="Invoice" data-pg="PG-WS-5"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Invoice</a>
+        <a class="nav-i" href="#" data-nav data-target="Proposal" data-pg="PG-WS-7"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Proposal</a>
+        <a class="nav-i" href="#" data-nav data-target="Pembayaran" data-pg="PG-WS-9"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Pembayaran</a>
+        <a class="nav-i" href="#" data-nav data-target="Riwayat tindakan" data-pg="PG-WS-10"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Riwayat tindakan</a>
+        <a class="nav-i" href="#" data-nav data-target="Keamanan akun" data-pg="PG-WS-11"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Keamanan akun</a>
+      </nav>
+      <div class="side-foot">
+        <div class="who">
+          <span class="av" aria-hidden="true">SA</span>
+          <div class="who-t"><b>Studio Averil</b><span>demo@tagihin.test</span></div>
+        </div>
+        <button type="button" class="logout" data-open data-title="Masuk ke Tagihin" data-pg="PG-AUTH-1"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg>Keluar dari perangkat ini</button>
+      </div>
+    </aside>
+
+    <div class="col">
+      <header class="top">
+        <div class="top-left">
+          <button type="button" class="menubtn" data-menu-toggle aria-expanded="false" aria-controls="a-side"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+          <span class="top-brand">Tagihin</span>
+          <p class="crumb">Workspace / <b>Dashboard</b></p>
+        </div>
+        <div class="top-right"><span>Studio Averil</span><span class="av" aria-hidden="true">SA</span></div>
+      </header>
+
+      <main class="main" id="a-main" tabindex="-1">
+        <div class="page" data-view="dashboard">
+          <header class="head">
+            <div>
+              <p class="eyebrow">Studio Averil · Workspace</p>
+              <h1>Dashboard</h1>
+              <p class="desc">Ringkasan tagihan dan antrean tindakan workspace kamu.</p>
+            </div>
+            <button type="button" class="btn btn-primary check" data-check>
+              <span class="spin" aria-hidden="true"></span>
+              <span data-check-label>Jalankan cek agent</span>
+            </button>
+          </header>
+
+          <div class="result" data-result hidden>
+            <p class="result-sum"><strong>Cek selesai.</strong> 2 proposal dibuat, 1 saran basi dibuang.</p>
+            <ul class="trace" aria-label="Jejak cek agent">
+              <li><span class="t-tool">read_invoice_context</span><span class="t-ms">412 ms</span><span class="t-ok">OK</span><span class="t-rec">6 record</span></li>
+              <li><span class="t-tool">read_project_milestones</span><span class="t-ms">388 ms</span><span class="t-ok">OK</span><span class="t-rec">4 record</span></li>
+            </ul>
+          </div>
+
+          <section class="summary" aria-labelledby="a-sum-h">
+            <div class="sec-head">
+              <h2 id="a-sum-h">Ringkasan nominal</h2>
+              <span class="sec-note">IDR · WIB</span>
+            </div>
+            <div class="ledger">
+              <div class="led is-key">
+                <div class="k"><span class="tick" aria-hidden="true"></span>Tercatat</div>
+                <span class="val" data-fit>Rp 18.400.000</span>
+              </div>
+              <div class="led">
+                <div class="k">Menunggu tinjauan pembayaran</div>
+                <span class="val" data-fit>Rp 1.800.000</span>
+              </div>
+              <div class="led">
+                <div class="k">Belum dibayar</div>
+                <span class="val" data-fit>Rp 5.200.000</span>
+              </div>
+              <div class="led">
+                <div class="k">Siap ditagih</div>
+                <span class="val" data-fit>Rp 2.400.000</span>
+              </div>
+              <div class="led">
+                <div class="k">Belum siap ditagih</div>
+                <span class="val" data-fit>Rp 4.800.000</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid">
+            <section aria-labelledby="a-q-h" data-queue>
+              <div class="qhead">
+                <div class="qhead-row">
+                  <h2 id="a-q-h">Antrean tindakan<span class="count" data-queue-count>5</span></h2>
+                  <a class="linkbtn" href="#" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat saran agent<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+                </div>
+                <form class="filter" data-filter>
+                  <div class="field">
+                    <label for="a-kind">Jenis</label>
+                    <div class="sel">
+                      <select id="a-kind" data-kind>
+                        <option value="">Semua jenis</option>
+                        <option value="REVIEW_PROPOSAL">Tinjau proposal</option>
+                        <option value="REVIEW_PAYMENT">Tinjau pembayaran</option>
+                        <option value="RECONCILE_PAYMENT">Rekonsiliasi pembayaran</option>
+                        <option value="BILL_MILESTONE">Tagih termin</option>
+                      </select>
+                      <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-soft">Terapkan</button>
+                  <button type="button" class="qreset" data-reset hidden>Hapus filter</button>
+                </form>
+              </div>
+              <ul class="qlist" data-qlist>
+                <li class="qi" data-kind="REVIEW_PAYMENT" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tinjau pembayaran</span>
+                    <p class="qi-title">Invoice Website Company Profile</p>
+                    <p class="qi-meta"><b>Rp 1.800.000</b> · Jatuh tempo 5 Jan 2027</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="BILL_MILESTONE" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tagih termin</span>
+                    <p class="qi-title">DP 50% · Website Company Profile</p>
+                    <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 12 Jan 2027</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="REVIEW_PROPOSAL" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tinjau proposal</span>
+                    <p class="qi-title">Pengingat invoice · INV-2026-012</p>
+                    <p class="qi-meta"><b>Rp 5.200.000</b> · Jatuh tempo 28 Des 2026</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="RECONCILE_PAYMENT" data-page="2">
+                  <div class="qi-main">
+                    <span class="kind">Rekonsiliasi pembayaran</span>
+                    <p class="qi-title">INV-2026-007 · pembayaran ganda terdeteksi</p>
+                    <p class="qi-meta"><b>Rp 900.000</b> · Jatuh tempo 29 Des 2026<span class="tag">· Perlu rekonsiliasi</span></p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Invoice privat dan pembayaran" data-pg="PG-WS-6">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="BILL_MILESTONE" data-page="2">
+                  <div class="qi-main">
+                    <span class="kind">Tagih termin</span>
+                    <p class="qi-title">Revisi · Aplikasi Kasir</p>
+                    <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 30 Des 2026</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+              </ul>
+              <div class="pager">
+                <span class="pager-info" data-page-info>Halaman 1 dari 2</span>
+                <div class="pages" data-pages role="group" aria-label="Halaman antrean"></div>
+              </div>
+            </section>
+
+            <section aria-labelledby="a-p-h">
+              <div class="sec-head">
+                <h2 id="a-p-h">Proposal menunggu<span class="count">3</span></h2>
+              </div>
+              <ul class="plist">
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Terbitkan invoice</span><span class="p-ver">v1</span></div>
+                  <p class="pi-reason">Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan.</p>
+                  <div class="pi-foot">
+                    <span class="pi-due">Jatuh tempo 12 Jan 2027</span>
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Kirim pengingat</span><span class="p-ver">v2</span></div>
+                  <p class="pi-reason">Invoice INV-2026-012 lewat jatuh tempo 3 hari dan belum ada janji pembayaran.</p>
+                  <div class="pi-foot">
+                    <span class="pi-due">Jatuh tempo 28 Des 2026</span>
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Pencatatan pembayaran</span><span class="p-ver">v1</span></div>
+                  <p class="pi-reason">Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018.</p>
+                  <div class="pi-foot">
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+              </ul>
+              <div class="pfoot">
+                <button type="button" class="linkbtn" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat semua proposal<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="page placeholder" data-view="placeholder" hidden>
+          <button type="button" class="btn btn-ghost back" data-back><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali ke Dashboard</button>
+          <p class="eyebrow">Layar tujuan</p>
+          <h1 data-ph-title>Tinjau proposal</h1>
+          <p class="desc">Layar ini berada di luar cakupan lab 03A. Tombol kembali menguji jalur pulang ke Dashboard.</p>
+          <span class="pg-chip" data-ph-pg>PG-WS-8</span>
+        </div>
+
+        <div class="sr" role="status" aria-live="polite" data-live></div>
+      </main>
+    </div>
+  </div>
+  <div class="scrim" data-scrim hidden></div>
+</section>
+
+<!-- =========================================================================
+     B — MEJA KERJA  (soft bento workbench)
+     ========================================================================= -->
+<section class="v b" data-v="b" aria-label="Arah B — Meja Kerja" hidden>
+  <a class="skip" href="#b-main">Lewati ke konten</a>
+  <div class="shell">
+    <aside class="side" id="b-side" aria-label="Sidebar workspace">
+      <a class="brand" href="#" data-nav data-target="dashboard"><span class="mark" aria-hidden="true">T</span>Tagihin</a>
+      <nav class="nav" aria-label="Navigasi workspace">
+        <a class="nav-i is-active" href="#" data-nav data-target="dashboard" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Dashboard</a>
+        <a class="nav-i" href="#" data-nav data-target="Klien" data-pg="PG-WS-2"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Klien</a>
+        <a class="nav-i" href="#" data-nav data-target="Proyek" data-pg="PG-WS-3"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg>Proyek</a>
+        <a class="nav-i" href="#" data-nav data-target="Invoice" data-pg="PG-WS-5"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Invoice</a>
+        <a class="nav-i" href="#" data-nav data-target="Proposal" data-pg="PG-WS-7"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Proposal</a>
+        <a class="nav-i" href="#" data-nav data-target="Pembayaran" data-pg="PG-WS-9"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>Pembayaran</a>
+        <a class="nav-i" href="#" data-nav data-target="Riwayat tindakan" data-pg="PG-WS-10"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Riwayat tindakan</a>
+        <a class="nav-i" href="#" data-nav data-target="Keamanan akun" data-pg="PG-WS-11"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Keamanan akun</a>
+      </nav>
+      <div class="side-foot">
+        <div class="who">
+          <span class="av" aria-hidden="true">SA</span>
+          <div class="who-t"><b>Studio Averil</b><span>demo@tagihin.test</span></div>
+        </div>
+        <button type="button" class="logout" data-open data-title="Masuk ke Tagihin" data-pg="PG-AUTH-1"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg>Keluar dari perangkat ini</button>
+      </div>
+    </aside>
+
+    <div class="col">
+      <header class="top">
+        <div class="top-left">
+          <button type="button" class="menubtn" data-menu-toggle aria-expanded="false" aria-controls="b-side"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+          <span class="top-brand"><span class="mark" aria-hidden="true">T</span>Tagihin</span>
+          <p class="crumb"><span>Studio Averil</span><span aria-hidden="true">/</span><b>Dashboard</b></p>
+        </div>
+        <div class="top-right">
+          <span class="chip-ws">Studio Averil</span>
+          <span class="av" aria-hidden="true">SA</span>
+        </div>
+      </header>
+
+      <main class="main" id="b-main" tabindex="-1">
+        <div class="page" data-view="dashboard">
+          <header class="head">
+            <div>
+              <h1>Dashboard</h1>
+              <p class="desc">Ringkasan tagihan dan antrean tindakan workspace kamu.</p>
+            </div>
+            <button type="button" class="btn btn-primary check" data-check>
+              <span class="spin" aria-hidden="true"></span>
+              <span data-check-label>Jalankan cek agent</span>
+            </button>
+          </header>
+
+          <div class="result" data-result hidden>
+            <span class="result-ic" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+            <p class="result-sum">Cek selesai. <span>2 proposal dibuat, 1 saran basi dibuang.</span></p>
+            <ul class="trace" aria-label="Jejak cek agent">
+              <li><span class="t-tool">read_invoice_context</span><span class="t-ms">412 ms</span><span class="t-ok">OK</span><span class="t-rec">6 record</span></li>
+              <li><span class="t-tool">read_project_milestones</span><span class="t-ms">388 ms</span><span class="t-ok">OK</span><span class="t-rec">4 record</span></li>
+            </ul>
+          </div>
+
+          <div class="money-head">
+            <h2 id="b-money-h">Ringkasan nominal</h2>
+            <span>IDR · WIB</span>
+          </div>
+          <section class="money" aria-labelledby="b-money-h">
+            <div class="money-key">
+              <p class="k">Tercatat</p>
+              <p class="val" data-fit>Rp 18.400.000</p>
+              <p class="hint">Pendapatan yang sudah tercatat di workspace ini.</p>
+            </div>
+            <div class="tiles">
+              <div class="tile">
+                <p class="k">Menunggu tinjauan pembayaran</p>
+                <p class="val" data-fit>Rp 1.800.000</p>
+              </div>
+              <div class="tile">
+                <p class="k">Belum dibayar</p>
+                <p class="val" data-fit>Rp 5.200.000</p>
+              </div>
+              <div class="tile">
+                <p class="k">Siap ditagih</p>
+                <p class="val" data-fit>Rp 2.400.000</p>
+              </div>
+              <div class="tile">
+                <p class="k">Belum siap ditagih</p>
+                <p class="val" data-fit>Rp 4.800.000</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="grid">
+            <section class="qsec" aria-labelledby="b-q-h" data-queue>
+              <div class="card-head">
+                <h2 id="b-q-h">Antrean tindakan<span class="count" data-queue-count>5</span></h2>
+                <form class="filter" data-filter>
+                  <div class="field">
+                    <label for="b-kind">Jenis</label>
+                    <div class="sel">
+                      <select id="b-kind" data-kind>
+                        <option value="">Semua jenis</option>
+                        <option value="REVIEW_PROPOSAL">Tinjau proposal</option>
+                        <option value="REVIEW_PAYMENT">Tinjau pembayaran</option>
+                        <option value="RECONCILE_PAYMENT">Rekonsiliasi pembayaran</option>
+                        <option value="BILL_MILESTONE">Tagih termin</option>
+                      </select>
+                      <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-soft">Terapkan</button>
+                  <button type="button" class="qreset" data-reset hidden>Hapus filter</button>
+                </form>
+              </div>
+              <ul class="qlist" data-qlist>
+                <li class="qi" data-kind="REVIEW_PAYMENT" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tinjau pembayaran</span>
+                    <p class="qi-title">Invoice Website Company Profile</p>
+                    <p class="qi-meta"><b>Rp 1.800.000</b> · Jatuh tempo 5 Jan 2027</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="BILL_MILESTONE" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tagih termin</span>
+                    <p class="qi-title">DP 50% · Website Company Profile</p>
+                    <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 12 Jan 2027</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="REVIEW_PROPOSAL" data-page="1">
+                  <div class="qi-main">
+                    <span class="kind">Tinjau proposal</span>
+                    <p class="qi-title">Pengingat invoice · INV-2026-012</p>
+                    <p class="qi-meta"><b>Rp 5.200.000</b> · Jatuh tempo 28 Des 2026</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="RECONCILE_PAYMENT" data-page="2">
+                  <div class="qi-main">
+                    <span class="kind">Rekonsiliasi pembayaran</span>
+                    <p class="qi-title">INV-2026-007 · pembayaran ganda terdeteksi</p>
+                    <p class="qi-meta"><b>Rp 900.000</b> · Jatuh tempo 29 Des 2026<span class="tag">· Perlu rekonsiliasi</span></p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Invoice privat dan pembayaran" data-pg="PG-WS-6">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+                <li class="qi" data-kind="BILL_MILESTONE" data-page="2">
+                  <div class="qi-main">
+                    <span class="kind">Tagih termin</span>
+                    <p class="qi-title">Revisi · Aplikasi Kasir</p>
+                    <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 30 Des 2026</p>
+                  </div>
+                  <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                </li>
+              </ul>
+              <div class="pager">
+                <span class="pager-info" data-page-info>Halaman 1 dari 2</span>
+                <div class="pages" data-pages role="group" aria-label="Halaman antrean"></div>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="b-p-h">
+              <div class="card-head">
+                <h2 id="b-p-h">Proposal menunggu<span class="count">3</span></h2>
+                <button type="button" class="linkbtn" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat saran agent<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+              <ul class="plist">
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Terbitkan invoice</span><span class="p-ver">v1</span></div>
+                  <p class="pi-reason">Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan.</p>
+                  <div class="pi-foot">
+                    <span class="pi-due">Jatuh tempo 12 Jan 2027</span>
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Kirim pengingat</span><span class="p-ver">v2</span></div>
+                  <p class="pi-reason">Invoice INV-2026-012 lewat jatuh tempo 3 hari dan belum ada janji pembayaran.</p>
+                  <div class="pi-foot">
+                    <span class="pi-due">Jatuh tempo 28 Des 2026</span>
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+                <li class="pi">
+                  <div class="pi-top"><span class="p-type">Pencatatan pembayaran</span><span class="p-ver">v1</span></div>
+                  <p class="pi-reason">Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018.</p>
+                  <div class="pi-foot">
+                    <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+                  </div>
+                </li>
+              </ul>
+              <div class="pfoot">
+                <button type="button" class="linkbtn" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat semua proposal<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="page placeholder" data-view="placeholder" hidden>
+          <button type="button" class="btn btn-ghost back" data-back><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali ke Dashboard</button>
+          <p class="eyebrow">Layar tujuan</p>
+          <h1 data-ph-title>Tinjau proposal</h1>
+          <p class="desc">Layar ini berada di luar cakupan lab 03A. Tombol kembali menguji jalur pulang ke Dashboard.</p>
+          <span class="pg-chip" data-ph-pg>PG-WS-8</span>
+        </div>
+
+        <div class="sr" role="status" aria-live="polite" data-live></div>
+      </main>
+    </div>
+  </div>
+  <div class="scrim" data-scrim hidden></div>
+</section>
+
+<!-- =========================================================================
+     C — KONSOL TAGIH  (operations console)
+     ========================================================================= -->
+<section class="v c" data-v="c" aria-label="Arah C — Konsol Tagih" hidden>
+  <a class="skip" href="#c-main">Lewati ke konten</a>
+
+  <header class="top">
+    <div class="topbar">
+      <a class="brand" href="#" data-nav data-target="dashboard">Tagihin</a>
+      <nav class="topnav" aria-label="Navigasi workspace">
+        <a class="is-active" href="#" data-nav data-target="dashboard" aria-current="page">Dashboard</a>
+        <a href="#" data-nav data-target="Klien" data-pg="PG-WS-2">Klien</a>
+        <a href="#" data-nav data-target="Proyek" data-pg="PG-WS-3">Proyek</a>
+        <a href="#" data-nav data-target="Invoice" data-pg="PG-WS-5">Invoice</a>
+        <a href="#" data-nav data-target="Proposal" data-pg="PG-WS-7">Proposal</a>
+        <a href="#" data-nav data-target="Pembayaran" data-pg="PG-WS-9">Pembayaran</a>
+        <a href="#" data-nav data-target="Riwayat tindakan" data-pg="PG-WS-10">Riwayat tindakan</a>
+        <a href="#" data-nav data-target="Keamanan akun" data-pg="PG-WS-11">Keamanan akun</a>
+      </nav>
+      <div class="topright">
+        <span>Studio Averil</span>
+        <span class="av" aria-hidden="true">SA</span>
+      </div>
+      <button type="button" class="c-menubtn" data-menu-toggle aria-expanded="false" aria-controls="c-mnav"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+    </div>
+    <nav class="mnav" id="c-mnav" aria-label="Navigasi workspace (mobile)">
+      <a class="is-active" href="#" data-nav data-target="dashboard" aria-current="page">Dashboard</a>
+      <a href="#" data-nav data-target="Klien" data-pg="PG-WS-2">Klien</a>
+      <a href="#" data-nav data-target="Proyek" data-pg="PG-WS-3">Proyek</a>
+      <a href="#" data-nav data-target="Invoice" data-pg="PG-WS-5">Invoice</a>
+      <a href="#" data-nav data-target="Proposal" data-pg="PG-WS-7">Proposal</a>
+      <a href="#" data-nav data-target="Pembayaran" data-pg="PG-WS-9">Pembayaran</a>
+      <a href="#" data-nav data-target="Riwayat tindakan" data-pg="PG-WS-10">Riwayat tindakan</a>
+      <a href="#" data-nav data-target="Keamanan akun" data-pg="PG-WS-11">Keamanan akun</a>
+      <div class="mnav-foot">
+        <span>Studio Averil · demo@tagihin.test</span>
+        <button type="button" class="logout" data-open data-title="Masuk ke Tagihin" data-pg="PG-AUTH-1"><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg>Keluar</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main" id="c-main" tabindex="-1">
+    <div class="page" data-view="dashboard">
+      <header class="head">
+        <div class="head-main">
+          <p class="crumb">Workspace / Dashboard</p>
+          <h1>Dashboard</h1>
+          <p class="desc">Ringkasan tagihan dan antrean tindakan workspace kamu.</p>
+        </div>
+        <button type="button" class="btn btn-primary check" data-check>
+          <span class="spin" aria-hidden="true"></span>
+          <span data-check-label>Jalankan cek agent</span>
+        </button>
+      </header>
+
+      <div class="result" data-result hidden>
+        <p class="result-sum"><b>Cek selesai.</b> 2 proposal dibuat, 1 saran basi dibuang.</p>
+        <ul class="trace" aria-label="Jejak cek agent">
+          <li><span class="t-tool">read_invoice_context</span><span class="t-ms">412 ms</span><span class="t-ok">OK</span><span class="t-rec">6 record</span></li>
+          <li><span class="t-tool">read_project_milestones</span><span class="t-ms">388 ms</span><span class="t-ok">OK</span><span class="t-rec">4 record</span></li>
+        </ul>
+      </div>
+
+      <section class="summary" aria-labelledby="c-sum-h">
+        <div class="panel">
+          <div class="panel-head">
+            <h2 id="c-sum-h">Ringkasan nominal</h2>
+            <span>IDR · WIB</span>
+          </div>
+          <div class="strip">
+            <div class="cell is-key">
+              <div class="k">Tercatat</div>
+              <div class="val" data-fit>Rp 18.400.000</div>
+            </div>
+            <div class="cell">
+              <div class="k">Menunggu tinjauan pembayaran</div>
+              <div class="val" data-fit>Rp 1.800.000</div>
+            </div>
+            <div class="cell">
+              <div class="k">Belum dibayar</div>
+              <div class="val" data-fit>Rp 5.200.000</div>
+            </div>
+            <div class="cell">
+              <div class="k">Siap ditagih</div>
+              <div class="val" data-fit>Rp 2.400.000</div>
+            </div>
+            <div class="cell">
+              <div class="k">Belum siap ditagih</div>
+              <div class="val" data-fit>Rp 4.800.000</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card" aria-labelledby="c-q-h" data-queue>
+          <div class="qhead">
+            <div class="qhead-row">
+              <h2 id="c-q-h">Antrean tindakan<span class="count" data-queue-count>5</span></h2>
+            </div>
+            <form class="filter" data-filter>
+              <div class="field">
+                <label for="c-kind">Jenis</label>
+                <div class="sel">
+                  <select id="c-kind" data-kind>
+                    <option value="">Semua jenis</option>
+                    <option value="REVIEW_PROPOSAL">Tinjau proposal</option>
+                    <option value="REVIEW_PAYMENT">Tinjau pembayaran</option>
+                    <option value="RECONCILE_PAYMENT">Rekonsiliasi pembayaran</option>
+                    <option value="BILL_MILESTONE">Tagih termin</option>
+                  </select>
+                  <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-soft">Terapkan</button>
+              <button type="button" class="qreset" data-reset hidden>Hapus filter</button>
+            </form>
+          </div>
+          <ul class="qlist" data-qlist>
+            <li class="qi" data-kind="REVIEW_PAYMENT" data-page="1">
+              <div class="qi-main">
+                <span class="kind">Tinjau pembayaran</span>
+                <p class="qi-title">Invoice Website Company Profile</p>
+                <p class="qi-meta"><b>Rp 1.800.000</b> · Jatuh tempo 5 Jan 2027</p>
+              </div>
+              <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </li>
+            <li class="qi" data-kind="BILL_MILESTONE" data-page="1">
+              <div class="qi-main">
+                <span class="kind">Tagih termin</span>
+                <p class="qi-title">DP 50% · Website Company Profile</p>
+                <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 12 Jan 2027</p>
+              </div>
+              <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </li>
+            <li class="qi" data-kind="REVIEW_PROPOSAL" data-page="1">
+              <div class="qi-main">
+                <span class="kind">Tinjau proposal</span>
+                <p class="qi-title">Pengingat invoice · INV-2026-012</p>
+                <p class="qi-meta"><b>Rp 5.200.000</b> · Jatuh tempo 28 Des 2026</p>
+              </div>
+              <button type="button" class="btn-buka" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </li>
+            <li class="qi" data-kind="RECONCILE_PAYMENT" data-page="2">
+              <div class="qi-main">
+                <span class="kind">Rekonsiliasi pembayaran</span>
+                <p class="qi-title">INV-2026-007 · pembayaran ganda terdeteksi</p>
+                <p class="qi-meta"><b>Rp 900.000</b> · Jatuh tempo 29 Des 2026<span class="tag">· Perlu rekonsiliasi</span></p>
+              </div>
+              <button type="button" class="btn-buka" data-open data-title="Invoice privat dan pembayaran" data-pg="PG-WS-6">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </li>
+            <li class="qi" data-kind="BILL_MILESTONE" data-page="2">
+              <div class="qi-main">
+                <span class="kind">Tagih termin</span>
+                <p class="qi-title">Revisi · Aplikasi Kasir</p>
+                <p class="qi-meta"><b>Rp 2.400.000</b> · Jatuh tempo 30 Des 2026</p>
+              </div>
+              <button type="button" class="btn-buka" data-open data-title="Project dan milestone" data-pg="PG-WS-4">Buka<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </li>
+          </ul>
+          <div class="pager">
+            <span class="pager-info" data-page-info>Halaman 1 dari 2</span>
+            <div class="pages" data-pages role="group" aria-label="Halaman antrean"></div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="c-p-h">
+          <div class="phead">
+            <h2 id="c-p-h">Proposal menunggu<span class="count">3</span></h2>
+            <button type="button" class="linkbtn" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat saran agent<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+          <ul class="plist">
+            <li class="pi">
+              <div class="pi-top"><span class="p-type">Terbitkan invoice</span><span class="p-ver">v1</span></div>
+              <p class="pi-reason">Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan.</p>
+              <div class="pi-foot">
+                <span class="pi-due">Jatuh tempo 12 Jan 2027</span>
+                <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </li>
+            <li class="pi">
+              <div class="pi-top"><span class="p-type">Kirim pengingat</span><span class="p-ver">v2</span></div>
+              <p class="pi-reason">Invoice INV-2026-012 lewat jatuh tempo 3 hari dan belum ada janji pembayaran.</p>
+              <div class="pi-foot">
+                <span class="pi-due">Jatuh tempo 28 Des 2026</span>
+                <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </li>
+            <li class="pi">
+              <div class="pi-top"><span class="p-type">Pencatatan pembayaran</span><span class="p-ver">v1</span></div>
+              <p class="pi-reason">Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018.</p>
+              <div class="pi-foot">
+                <button type="button" class="linkbtn" data-open data-title="Tinjau proposal" data-pg="PG-WS-8">Tinjau<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </li>
+          </ul>
+          <div class="pfoot">
+            <button type="button" class="linkbtn" data-open data-title="Proposals" data-pg="PG-WS-7">Lihat semua proposal<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="page placeholder" data-view="placeholder" hidden>
+      <button type="button" class="btn btn-ghost back" data-back><svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>Kembali ke Dashboard</button>
+      <p class="eyebrow">Layar tujuan</p>
+      <h1 data-ph-title>Tinjau proposal</h1>
+      <p class="desc">Layar ini berada di luar cakupan lab 03A. Tombol kembali menguji jalur pulang ke Dashboard.</p>
+      <span class="pg-chip" data-ph-pg>PG-WS-8</span>
+    </div>
+
+    <div class="sr" role="status" aria-live="polite" data-live></div>
+  </main>
+</section>
+
+<script src="./lab.js"></script>
+</body>
+</html>
