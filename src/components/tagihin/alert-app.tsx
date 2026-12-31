@@ -2,14 +2,14 @@ import * as React from 'react';
 import { CircleAlert, CircleCheck, Info, TriangleAlert } from 'lucide-react';
 import { cn } from './cn';
 
-export type AlertAppTone = 'info' | 'success' | 'warning' | 'danger' | 'teal';
+export type AlertAppTone = 'info' | 'success' | 'warning' | 'danger' | 'brand';
 
 const toneStyles: Record<AlertAppTone, { className: string; Icon: typeof Info }> = {
   info: { className: 'bg-info-soft text-info', Icon: Info },
   success: { className: 'bg-success-soft text-success', Icon: CircleCheck },
   warning: { className: 'bg-warning-soft text-warning', Icon: TriangleAlert },
   danger: { className: 'bg-danger-soft text-danger', Icon: CircleAlert },
-  teal: { className: 'bg-accent-soft text-accent-ink', Icon: Info },
+  brand: { className: 'bg-accent-soft text-accent-ink', Icon: Info },
 };
 
 export interface AlertAppProps extends Omit<React.ComponentProps<'div'>, 'title'> {

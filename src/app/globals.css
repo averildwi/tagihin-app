@@ -3,22 +3,22 @@
 @custom-variant dark (&:where(.dark, .dark *)); /* inert: light-only brief */
 
 @theme {
-  /* Direction B — Meja Kerja: semantic colour roles (DESIGN 6) */
-  --color-canvas: #F6F6F3;
+  /* Brand r2 — Tagihin: semantic colour roles (DESIGN 6) */
+  --color-canvas: #F8FAFC;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #F5F5F2;
-  --color-surface-muted-2: #EDEDE8;
-  --color-divider: #ECECE8;
-  --color-border-strong: #E0E0DA;
-  --color-control: #71717A;
-  --color-ink: #0A0A0A;
-  --color-ink-secondary: #27272A;
-  --color-ink-muted: #52525B;
-  --color-primary: #00695F;
-  --color-primary-hover: #005950;
+  --color-surface-muted: #F1F5F9;
+  --color-surface-muted-2: #E2E8F0;
+  --color-divider: #E5EAF2;
+  --color-border-strong: #CBD5E1;
+  --color-control: #64748B;
+  --color-ink: #0F172A;
+  --color-ink-secondary: #1E293B;
+  --color-ink-muted: #475569;
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
   --color-primary-fg: #FFFFFF;
-  --color-accent-soft: #E6F4F1;
-  --color-accent-ink: #0B5D54;
+  --color-accent-soft: #EEF0FF;
+  --color-accent-ink: #3730A3;
   --color-danger: #9C2637;
   --color-danger-fg: #FFFFFF;
   --color-danger-soft: #F8E9EC;
@@ -28,9 +28,9 @@
   --color-success-soft: #E6F2EE;
   --color-info: #2458BD;
   --color-info-soft: #E9EFFA;
-  --color-focus: #2458BD;
-  --color-ink-disabled: #A1A1AA;
-  --color-scrim: rgba(10, 10, 10, 0.42);
+  --color-focus: #4338CA;
+  --color-ink-disabled: #94A3B8;
+  --color-scrim: rgba(15, 23, 42, 0.45);
   --color-invalid-ring: rgba(156, 38, 55, 0.16);
 
   /* DS v1.0.0 / shadcn alias layer (vendored components read these names) */
@@ -60,7 +60,7 @@
   --color-sidebar-ring: var(--color-focus);
 
   /* Fonts */
-  --font-sans: var(--font-geist-sans), "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-plus-jakarta-sans), "Segoe UI", system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
   /* Type scale: size / line-height / weight / tracking */
@@ -123,13 +123,13 @@
   --radius-panel: 1.25rem;
 
   /* Elevation */
-  --shadow-row: 0 0 0 1px #ECECE8, 0 10px 24px -22px rgba(10, 10, 10, 0.22);
-  --shadow-card: 0 0 0 1px #ECECE8, 0 12px 30px -26px rgba(10, 10, 10, 0.22);
-  --shadow-panel: 0 0 0 1px #ECECE8, 0 1px 2px rgba(10, 10, 10, 0.04),
-    0 18px 40px -28px rgba(10, 10, 10, 0.25);
-  --shadow-primary: 0 8px 18px -10px rgba(0, 105, 95, 0.65);
-  --shadow-primary-hover: 0 12px 22px -10px rgba(0, 105, 95, 0.6);
-  --shadow-overlay: 0 24px 60px -24px rgba(10, 10, 10, 0.45);
+  --shadow-row: 0 0 0 1px #E5EAF2, 0 10px 24px -22px rgba(15, 23, 42, 0.22);
+  --shadow-card: 0 0 0 1px #E5EAF2, 0 12px 30px -26px rgba(15, 23, 42, 0.22);
+  --shadow-panel: 0 0 0 1px #E5EAF2, 0 1px 2px rgba(15, 23, 42, 0.04),
+    0 18px 40px -28px rgba(15, 23, 42, 0.25);
+  --shadow-primary: 0 8px 18px -10px rgba(79, 70, 229, 0.55);
+  --shadow-primary-hover: 0 12px 22px -10px rgba(79, 70, 229, 0.5);
+  --shadow-overlay: 0 24px 60px -24px rgba(15, 23, 42, 0.45);
 
   /* Breakpoints */
   --breakpoint-phone: 22.5rem;

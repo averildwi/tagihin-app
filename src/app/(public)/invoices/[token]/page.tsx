@@ -1,4 +1,5 @@
 import { Suspense } from 'react';
+import { Brand } from '@/components/tagihin/brand';
 import { notFound } from 'next/navigation';
 import { DataSkeleton, RetryState } from '@/components/data-state';
 import { PublicInvoiceDocument, RetryInvoiceRead } from '@/components/PrepareQrButton';
@@ -39,10 +40,7 @@ export default async function PublicInvoicePage({ params }: PageProps<'/invoices
   return (
     <div className="px-gutter py-block tablet:px-section tablet:py-region">
       <header className="mx-auto mb-section flex max-w-paper items-center gap-compact">
-        <span aria-hidden="true" className="grid size-8 place-items-center rounded-control bg-primary text-small font-bold text-primary-fg">
-          T
-        </span>
-        <span className="text-h3">Tagihin</span>
+        <Brand size="md" />
       </header>
       <main className="mx-auto max-w-paper">
         <Suspense fallback={<div aria-busy="true"><DataSkeleton shape="invoice" label="Sedang memuat invoice." /></div>}>

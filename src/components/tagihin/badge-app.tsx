@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { cn } from './cn';
 
-export type BadgeAppTone = 'neutral' | 'info' | 'success' | 'warning' | 'danger' | 'teal';
+export type BadgeAppTone = 'neutral' | 'info' | 'success' | 'warning' | 'danger' | 'brand';
 
 const toneClass: Record<BadgeAppTone, string> = {
   neutral: 'bg-surface-muted text-ink-muted',
@@ -9,7 +9,7 @@ const toneClass: Record<BadgeAppTone, string> = {
   success: 'bg-success-soft text-success',
   warning: 'bg-warning-soft text-warning',
   danger: 'bg-danger-soft text-danger',
-  teal: 'bg-accent-soft text-accent-ink',
+  brand: 'bg-accent-soft text-accent-ink',
 };
 
 export interface BadgeAppProps extends React.ComponentProps<'span'> {

@@ -4,6 +4,7 @@ export { FitAmount, type FitAmountProps } from './fit-amount';
 export { AlertApp, type AlertAppProps, type AlertAppTone } from './alert-app';
 export { AvatarApp, type AvatarAppProps, type AvatarAppSize } from './avatar-app';
 export { BadgeApp, type BadgeAppProps, type BadgeAppTone } from './badge-app';
+export { Brand, BrandMark, type BrandSize } from './brand';
 export { ButtonApp, type ButtonAppProps, type ButtonAppVariant } from './button-app';
 export { CardApp, type CardAppProps } from './card-app';
 export { DialogApp, type DialogAppProps, type DialogAppTone } from './dialog-app';

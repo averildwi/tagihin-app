@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { LogoutButton } from './LogoutButton';
 import { AvatarApp } from './tagihin/avatar-app';
+import { Brand } from './tagihin/brand';
 import { ButtonApp } from './tagihin/button-app';
 import { cn } from './tagihin/cn';
 
@@ -48,26 +49,6 @@ function sectionLabel(pathname: string): string {
   if (pathname.startsWith('/audit')) return 'Riwayat tindakan';
   if (pathname.startsWith('/settings/security')) return 'Keamanan akun';
   return 'Workspace';
-}
-
-function Brand({ compact = false }: { compact?: boolean }) {
-  return (
-    <span className="flex min-w-0 items-center gap-2.5">
-      <span
-        aria-hidden="true"
-        className={cn(
-          'grid shrink-0 place-items-center rounded-mark bg-primary font-[650] tracking-[-0.02em]',
-          compact ? 'size-[26px] rounded-[8px] text-caption' : 'size-[30px] text-[15px]',
-          'text-primary-fg',
-        )}
-      >
-        T
-      </span>
-      <span className={cn('font-[640] tracking-[-0.02em] text-ink', compact ? 'text-base' : 'text-lg')}>
-        Tagihin
-      </span>
-    </span>
-  );
 }
 
 export function WorkspaceChrome({
@@ -174,7 +155,7 @@ export function WorkspaceChrome({
           onNavigate={() => setOpenAt(null)}
           className="flex min-h-target items-center gap-2.5 rounded-[10px] px-2 pb-4 focus-visible:bg-surface-muted"
         >
-          <Brand />
+          <Brand size="md" />
         </Link>
 
         <nav aria-label="Navigasi workspace" className="flex flex-col gap-[3px]">
@@ -256,7 +237,7 @@ export function WorkspaceChrome({
               Menu
             </button>
             <span className="inline-flex min-w-0 min-[1024px]:hidden">
-              <Brand compact />
+              <Brand size="sm" />
             </span>
             <p className="hidden min-w-0 items-center gap-2 text-[0.84375rem] leading-none text-ink-muted min-[1024px]:flex">
               <span className="max-w-[36ch] truncate">{displayName}</span>
