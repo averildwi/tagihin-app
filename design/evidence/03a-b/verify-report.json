@@ -1,0 +1,1913 @@
+{
+  "lab": "file:///C:/Workspace/Competition/tagihin-app/design/lab/03a/b-pages.html",
+  "generatedAt": "2026-12-31T06:20:58.290Z",
+  "captures": {
+    "auth": {
+      "default": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 2,
+            "15.0": 1,
+            "19.0": 1,
+            "26.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "default",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 2,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "default",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 2,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "default",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "error": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 3,
+            "15.0": 1,
+            "19.0": 1,
+            "26.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "error",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 3,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "error",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 3,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "error",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "submitting": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 2,
+            "15.0": 1,
+            "19.0": 1,
+            "26.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "submitting",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 2,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "submitting",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "expired": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 3,
+            "15.0": 1,
+            "19.0": 1,
+            "26.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "expired",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12.5,
+          "minText": "Tagihin · Workspace penagiha",
+          "sizes": {
+            "14.0": 3,
+            "15.0": 1,
+            "19.0": 1,
+            "28.0": 1,
+            "14.5": 1,
+            "13.0": 2,
+            "12.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "auth",
+          "state": "expired",
+          "h1": "Masuk ke Tagihin",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      }
+    },
+    "invoice": {
+      "open": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 12,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 8,
+            "13.0": 9,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 1,
+            "36.0": 1,
+            "13.5": 7,
+            "12.5": 5,
+            "16.5": 4,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "open",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 21,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 15,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 12,
+            "13.0": 9,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 5,
+            "16.5": 4
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "open",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 12,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 8,
+            "13.0": 9,
+            "16.0": 1,
+            "12.0": 2,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "13.5": 7,
+            "12.5": 5,
+            "16.5": 4,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "open",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1024x768": {
+          "vw": 1024,
+          "scrollW": 1024,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 21,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 15,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 12,
+            "13.0": 9,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 5,
+            "16.5": 4
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "open",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "review": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 5,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 6,
+            "13.0": 3,
+            "16.0": 1,
+            "12.0": 3,
+            "26.0": 1,
+            "14.5": 1,
+            "36.0": 1,
+            "13.5": 6,
+            "12.5": 2,
+            "16.5": 2,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "review",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 14,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 13,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 6,
+            "13.5": 11,
+            "13.0": 3,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 2,
+            "16.5": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "review",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1024x768": {
+          "vw": 1024,
+          "scrollW": 1024,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 14,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 13,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 6,
+            "13.5": 11,
+            "13.0": 3,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 2,
+            "16.5": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "review",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "review-none": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 5,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 6,
+            "13.0": 3,
+            "16.0": 1,
+            "12.0": 3,
+            "26.0": 1,
+            "14.5": 1,
+            "36.0": 1,
+            "13.5": 6,
+            "12.5": 2,
+            "16.5": 2,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "review-none",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 14,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 13,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 6,
+            "13.5": 11,
+            "13.0": 3,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 2,
+            "16.5": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "review-none",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "paid": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 7,
+            "13.0": 3,
+            "16.0": 1,
+            "12.0": 3,
+            "26.0": 1,
+            "14.5": 1,
+            "36.0": 1,
+            "13.5": 6,
+            "12.5": 2,
+            "16.5": 2,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "paid",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 13,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 14,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 6,
+            "13.5": 11,
+            "13.0": 3,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "12.5": 2,
+            "16.5": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "paid",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 4,
+          "minFont": 12,
+          "minText": "Invoice privat",
+          "sizes": {
+            "14.0": 7,
+            "13.0": 3,
+            "16.0": 1,
+            "12.0": 3,
+            "30.0": 1,
+            "14.5": 1,
+            "44.0": 1,
+            "13.5": 6,
+            "12.5": 2,
+            "16.5": 2,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "invoice",
+          "state": "paid",
+          "h1": "INV-2026-018",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      }
+    },
+    "proposal": {
+      "pending": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 10,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 10,
+            "13.0": 8,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 7
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "pending",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 19,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 17,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 8,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 7
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "pending",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 10,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 10,
+            "13.0": 8,
+            "16.0": 1,
+            "12.0": 2,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 7
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "pending",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1024x768": {
+          "vw": 1024,
+          "scrollW": 1024,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 19,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 17,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 8,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 7
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "pending",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "filled": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 10,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 11,
+            "13.0": 9,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "filled",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 19,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 18,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 9,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "filled",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 10,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 11,
+            "13.0": 9,
+            "16.0": 1,
+            "12.0": 2,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "filled",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1024x768": {
+          "vw": 1024,
+          "scrollW": 1024,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 19,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 18,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 9,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "filled",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "settlement": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 5,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 9,
+            "13.0": 4,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 1,
+            "16.5": 4,
+            "15.0": 2,
+            "13.5": 1,
+            "12.5": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "settlement",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 14,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 16,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 6,
+            "13.0": 4,
+            "30.0": 1,
+            "14.5": 1,
+            "16.5": 4,
+            "12.5": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "settlement",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "advisory": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 3,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 7,
+            "13.0": 4,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 1,
+            "16.5": 3,
+            "15.0": 2,
+            "12.5": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "advisory",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 12,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 14,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 4,
+            "30.0": 1,
+            "14.5": 1,
+            "16.5": 3,
+            "12.5": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "advisory",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "outcome": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 8,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 13,
+            "13.0": 12,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 13
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "outcome",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 17,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 20,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 12,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 13
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "outcome",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "stale": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 8,
+          "minFont": 12,
+          "minText": "Tinjau proposal",
+          "sizes": {
+            "14.0": 11,
+            "13.0": 11,
+            "16.0": 1,
+            "12.0": 2,
+            "26.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "15.0": 2,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "stale",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 17,
+          "minFont": 12,
+          "minText": "SA",
+          "sizes": {
+            "14.0": 18,
+            "15.0": 3,
+            "18.0": 1,
+            "12.0": 5,
+            "13.5": 5,
+            "13.0": 11,
+            "30.0": 1,
+            "14.5": 2,
+            "16.5": 4,
+            "12.5": 9
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "proposal",
+          "state": "stale",
+          "h1": "Tinjau proposal",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      }
+    },
+    "public": {
+      "open": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 3,
+            "12.5": 4,
+            "26.0": 1,
+            "12.0": 1,
+            "34.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "open",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 3,
+            "12.5": 4,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "open",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 3,
+            "12.5": 4,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "open",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "qr": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 6,
+            "12.5": 4,
+            "26.0": 1,
+            "12.0": 1,
+            "34.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "qr",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 6,
+            "12.5": 4,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "qr",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "768x1024": {
+          "vw": 768,
+          "scrollW": 768,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 6,
+            "12.5": 4,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 2
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "qr",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "unavailable": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 3,
+            "12.5": 4,
+            "26.0": 1,
+            "12.0": 1,
+            "34.0": 1,
+            "15.0": 3,
+            "13.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "unavailable",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Belum dibayar",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 3,
+            "12.5": 4,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 3,
+            "13.5": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "unavailable",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "review": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Pembayaran terdeteksi, sedan",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 2,
+            "12.5": 5,
+            "26.0": 1,
+            "12.0": 1,
+            "34.0": 1,
+            "15.0": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "review",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 2,
+          "minFont": 12,
+          "minText": "Pembayaran terdeteksi, sedan",
+          "sizes": {
+            "14.0": 4,
+            "13.0": 2,
+            "12.5": 5,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "review",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "paid": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 1,
+          "minFont": 12,
+          "minText": "Lunas",
+          "sizes": {
+            "14.0": 3,
+            "13.0": 2,
+            "12.5": 5,
+            "26.0": 1,
+            "12.0": 1,
+            "34.0": 1,
+            "15.0": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "paid",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 1,
+          "minFont": 12,
+          "minText": "Lunas",
+          "sizes": {
+            "14.0": 3,
+            "13.0": 2,
+            "12.5": 5,
+            "30.0": 1,
+            "12.0": 1,
+            "40.0": 1,
+            "15.0": 3
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "paid",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      },
+      "notfound": {
+        "360x640": {
+          "vw": 360,
+          "scrollW": 360,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 1,
+          "minFont": 12.5,
+          "minText": "Tagihin",
+          "sizes": {
+            "14.0": 2,
+            "13.0": 1,
+            "12.5": 2,
+            "24.0": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "notfound",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        },
+        "1280x800": {
+          "vw": 1280,
+          "scrollW": 1280,
+          "overflowX": 0,
+          "dupIds": [],
+          "overRight": [],
+          "fitFail": [],
+          "targetFail": [],
+          "targetCount": 1,
+          "minFont": 12.5,
+          "minText": "Tagihin",
+          "sizes": {
+            "14.0": 2,
+            "13.0": 1,
+            "12.5": 2,
+            "24.0": 1
+          },
+          "fonts": {
+            "geist": true,
+            "mono": true,
+            "status": "loaded"
+          },
+          "page": "public",
+          "state": "notfound",
+          "h1": "Invoice",
+          "bg": "rgb(246, 246, 243)",
+          "errors": []
+        }
+      }
+    }
+  },
+  "interactions": {
+    "authPending": {
+      "label": "Memeriksa…",
+      "busy": "true",
+      "disabled": "true",
+      "alertVisible": false
+    },
+    "authError": {
+      "state": "error",
+      "alertVisible": true,
+      "label": "Masuk",
+      "busy": null
+    },
+    "invoiceCopy": {
+      "noteVisible": true,
+      "note": "Link publik disalin."
+    },
+    "invoicePromise": {
+      "noteVisible": true
+    },
+    "invoiceTransferBad": {
+      "state": "open",
+      "errVisible": true,
+      "invalid": "true",
+      "focused": true
+    },
+    "invoiceTransferOk": {
+      "state": "paid",
+      "live": "Transfer tercatat. Invoice lunas.",
+      "paidVisible": true
+    },
+    "recheckPending": {
+      "busy": "true",
+      "label": "Sedang mengevaluasi…"
+    },
+    "recheckDone": "review",
+    "reviewToSettlement": {
+      "page": "proposal",
+      "state": "settlement"
+    },
+    "pendingApproveDisabled": {
+      "exists": true,
+      "disabled": false,
+      "dueValue": ""
+    },
+    "saveEmpty": {
+      "state": "pending",
+      "errVisible": true,
+      "invalid": "true",
+      "focused": true
+    },
+    "saved": {
+      "state": "filled",
+      "dueValue": "2027-01-15",
+      "savedNoteVisible": true,
+      "approveDisabled": false
+    },
+    "approvePending": {
+      "busy": "true",
+      "label": "Memproses…"
+    },
+    "approved": {
+      "page": "proposal",
+      "state": "outcome",
+      "live": "Disetujui. Email diterima penyedia untuk dikirim.",
+      "outcomeAlertVisible": true
+    },
+    "outcomeToInvoice": {
+      "page": "invoice",
+      "state": "open"
+    },
+    "skip": {
+      "visible": true,
+      "text": "Proposal dilewati. Tidak ada invoice atau email yang dikirim."
+    },
+    "advisory": {
+      "visibleApprove": false,
+      "visibleSkip": false
+    },
+    "staleReload": "filled",
+    "settlementApprove": {
+      "page": "invoice",
+      "state": "paid",
+      "live": ""
+    },
+    "qrPending": {
+      "busy": "true",
+      "label": "Menyiapkan QRIS…"
+    },
+    "qrDone": {
+      "state": "qr",
+      "rects": 135,
+      "qrBoxVisible": true
+    },
+    "refresh": {
+      "visible": true,
+      "text": "Status diperbarui. Pembayaran belum diterima."
+    },
+    "notfound": {
+      "docHidden": true,
+      "viewVisible": true,
+      "h1": "Tautan invoice tidak ditemukan"
+    },
+    "overlay": {
+      "visible": true,
+      "title": "Klien",
+      "pg": "PG-WS-2",
+      "focused": true
+    },
+    "overlayClosed": {
+      "hidden": true,
+      "focusReturned": true
+    },
+    "errors": []
+  },
+  "mobileMenu": {
+    "open": {
+      "menuOpen": true,
+      "expanded": "true",
+      "visible": true,
+      "box": {
+        "x": 0,
+        "w": 308,
+        "h": 640
+      },
+      "overflow": 0
+    },
+    "closed": {
+      "menuOpen": false,
+      "expanded": "false"
+    },
+    "errors": []
+  },
+  "overlay": {},
+  "keyboard": {
+    "auth": {
+      "tag": "A",
+      "text": "Lewati ke konten",
+      "cls": "skip",
+      "outline": "solid 2px rgb(36, 88, 189)",
+      "rect": {
+        "x": 10,
+        "y": 10,
+        "w": 144,
+        "h": 44
+      }
+    },
+    "invoice": {
+      "tag": "A",
+      "text": "Lewati ke konten",
+      "cls": "skip",
+      "outline": "solid 2px rgb(36, 88, 189)",
+      "rect": {
+        "x": 10,
+        "y": 10,
+        "w": 144,
+        "h": 44
+      }
+    }
+  },
+  "failures": [],
+  "ok": true
+}

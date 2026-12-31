@@ -13,8 +13,8 @@ Rebuild of the frontend documentation and UI for `tagihin-app` with the upgraded
 |---|---|---|---|
 | 01 Brief | `docs/FE_BRIEF.md` (commit `f97f9f5`) | **Approved** 2026-12-31 | Owner: "oke lanjut" — confirms brief, mode/tier, first PG, core set, flow priorities, mood and dislikes. |
 | 02 UX | `docs/UX.md` (commit `f37d65c`) | **Approved** 2026-12-31 | Owner: "udah oke". |
-| 03A Exploration | `design/lab/03a/`, `design/evidence/03a/`, `design/03A_EXPLORATION.md` | Waiting owner selection | Not yet chosen. |
-| 03 DESIGN | `docs/DESIGN.md` (code-first: written after 03A selection; no 03B–03E) | Not started | — |
+| 03A Exploration | `design/lab/03a/`, `design/evidence/03a/`, `design/03A_EXPLORATION.md`, `design/lab/03a/b-pages.html`, `design/evidence/03a-b/`, `design/03A_B_LABS.md` | **Selected B — Meja Kerja**; matching labs ready, waiting owner approval (2026-12-31) | Owner selected B ("aku pilih B"). Dashboard A/B/C comparison kept as decision record. Matching `lab` previews for `PG-AUTH-1`, `PG-WS-6`, `PG-WS-8`, `PG-PUB-1` are built, captured and verified (VERIFY-B PASS); owner approval pending before DESIGN. |
+| 03 DESIGN | `docs/DESIGN.md` (code-first: written after 03A selection and lab approval; no 03B–03E) | Not started | — |
 | 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` | Not started (may run after UX approval) | — |
 | 05 Audit | `docs/FE_AUDIT.md` (fresh session) | Not started | — |
 | 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | Not started | — |

@@ -1,6 +1,6 @@
 # 03A — Dashboard exploration (code-first)
 
-**Status: waiting for owner selection (2026-12-31).** No direction is approved yet; this is the 03A gate.
+**Status: direction B — Meja Kerja selected by the owner (2026-12-31: "aku pilih B").** Matching `lab` previews for the other 4 core PGs are in `design/lab/03a/b-pages.html` (`design/03A_B_LABS.md`); DESIGN is written after those previews are approved. The A/B/C comparison below stays as the 03A decision record; A and C are rejected experiments.
 
 - Mode `code-first` · tier `standard` · first PG `PG-WS-1` Dashboard (UX [A]).
 - Inputs: `docs/FE_BRIEF.md` (commit `f97f9f5`), approved `docs/UX.md` (`f37d65c`), proposed tokens below.
