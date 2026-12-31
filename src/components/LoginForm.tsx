@@ -2,6 +2,10 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { AlertApp } from './tagihin/alert-app';
+import { ButtonApp } from './tagihin/button-app';
+import { Field, fieldDescribedBy } from './tagihin/field';
+import { InputApp } from './tagihin/input-app';
 import {
   AUTH_COPY,
   safeReturnTo,
@@ -18,6 +22,7 @@ interface LoginErrorBody {
   message?: unknown;
   issues?: unknown;
   code?: unknown;
+  kind?: unknown;
 }
 
 function serverFieldErrors(body: LoginErrorBody | null): AuthFieldErrors {
@@ -36,9 +41,6 @@ function serverFieldErrors(body: LoginErrorBody | null): AuthFieldErrors {
   }
   return errors;
 }
-
-const inputClasses =
-  'min-h-region w-full min-w-0 rounded-control border border-control bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted enabled:hover:border-ink disabled:bg-surface-muted disabled:text-ink-muted aria-invalid:border-danger aria-invalid:hover:border-danger';
 
 export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormProps) {
   const router = useRouter();
@@ -108,10 +110,20 @@ export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormP
           focusAfterSubmit.current = 'password';
           return;
         }
-        const nextFieldErrors = response.status === 400 ? serverFieldErrors(body) : {};
-        if (nextFieldErrors.email || nextFieldErrors.password) {
-          focusAfterSubmit.current = nextFieldErrors.email ? 'email' : 'password';
-          setFieldErrors(nextFieldErrors);
+        if (response.status === 400) {
+          const nextFieldErrors = serverFieldErrors(body);
+          if (nextFieldErrors.email || nextFieldErrors.password) {
+            focusAfterSubmit.current = nextFieldErrors.email ? 'email' : 'password';
+            setFieldErrors(nextFieldErrors);
+            return;
+          }
+        }
+        if (response.status === 429) {
+          setFormError(AUTH_COPY.tooManyAttempts);
+          return;
+        }
+        if (response.status >= 500 || body?.kind === 'network' || body?.kind === 'protocol') {
+          setFormError(AUTH_COPY.loginUnavailable);
           return;
         }
         const message = typeof body?.message === 'string' && body.message.length > 0
@@ -124,7 +136,7 @@ export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormP
       router.push(safeReturnTo(returnTo));
       router.refresh();
     } catch {
-      setFormError(AUTH_COPY.actionUncertain);
+      setFormError(AUTH_COPY.loginUnavailable);
     } finally {
       submittingRef.current = false;
       setBusy(false);
@@ -132,31 +144,23 @@ export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormP
   }
 
   return (
-    <form action="/api/auth/login" method="post" onSubmit={submit} noValidate aria-labelledby="login-title" className="grid gap-gutter">
-      {sessionExpired ? (
-        <p
-          role="status"
-          className="rounded-control border border-warning bg-surface-muted px-row py-compact text-small text-warning"
-        >
-          {AUTH_COPY.sessionExpired}
-        </p>
+    <form
+      action="/api/auth/login"
+      method="post"
+      onSubmit={submit}
+      noValidate
+      aria-labelledby="login-title"
+      className="flex flex-col gap-4"
+    >
+      {sessionExpired || formError ? (
+        <div className="flex flex-col gap-3">
+          {sessionExpired ? <AlertApp tone="info" title={AUTH_COPY.sessionExpired} /> : null}
+          {formError ? <AlertApp tone="danger" title={formError} /> : null}
+        </div>
       ) : null}
 
-      {formError ? (
-        <p
-          role="alert"
-          className="flex items-baseline gap-compact rounded-control border border-danger bg-surface-muted p-row text-small font-control text-danger"
-        >
-          <span aria-hidden="true" className="size-1.5 shrink-0 rounded-indicator bg-danger" />
-          <span>{formError}</span>
-        </p>
-      ) : null}
-
-      <div>
-        <label htmlFor="login-email" className="mb-unit block text-small font-control">
-          Email
-        </label>
-        <input
+      <Field id="login-email" label="Email" error={fieldErrors.email}>
+        <InputApp
           id="login-email"
           name="email"
           ref={emailRef}
@@ -169,23 +173,14 @@ export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormP
           placeholder="nama@studio.id"
           required
           aria-invalid={Boolean(fieldErrors.email)}
-          aria-describedby={fieldErrors.email ? 'login-email-error' : undefined}
+          aria-describedby={fieldDescribedBy('login-email', { error: fieldErrors.email })}
           onChange={() => clearFieldError('email')}
           disabled={busy}
-          className={inputClasses}
         />
-        {fieldErrors.email ? (
-          <p id="login-email-error" className="mt-unit text-small text-danger">
-            {fieldErrors.email}
-          </p>
-        ) : null}
-      </div>
+      </Field>
 
-      <div>
-        <label htmlFor="login-password" className="mb-unit block text-small font-control">
-          Kata sandi
-        </label>
-        <input
+      <Field id="login-password" label="Kata sandi" error={fieldErrors.password}>
+        <InputApp
           id="login-password"
           name="password"
           ref={passwordRef}
@@ -195,34 +190,24 @@ export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormP
           placeholder="Masukkan kata sandi"
           required
           aria-invalid={Boolean(fieldErrors.password)}
-          aria-describedby={fieldErrors.password ? 'login-password-error' : undefined}
+          aria-describedby={fieldDescribedBy('login-password', { error: fieldErrors.password })}
           onChange={() => clearFieldError('password')}
           disabled={busy}
-          className={inputClasses}
         />
-        {fieldErrors.password ? (
-          <p id="login-password-error" className="mt-unit text-small text-danger">
-            {fieldErrors.password}
-          </p>
-        ) : null}
-      </div>
+      </Field>
 
-      <div className="relative pt-unit tablet:pt-compact">
-        <button
+      <div className="pt-1">
+        <ButtonApp
           type="submit"
+          fullWidth
           disabled={busy}
-          className="inline-flex min-h-region w-full items-center justify-center gap-compact rounded-control bg-primary px-gutter py-compact text-small font-control text-primary-fg enabled:hover:underline enabled:active:underline enabled:active:decoration-2 disabled:bg-surface-muted disabled:text-ink-muted"
+          isLoading={busy}
+          aria-busy={busy || undefined}
         >
-          {busy && (
-            <span
-              aria-hidden="true"
-              className="size-icon shrink-0 rounded-full border-2 border-current border-e-transparent motion-safe:animate-spin [animation-iteration-count:4]"
-            />
-          )}
-          {busy ? 'Sedang masuk…' : 'Masuk'}
-        </button>
-        <p role="status" className="mt-compact text-small text-ink-muted empty:sr-only">
-          {busy ? 'Memeriksa email dan kata sandi…' : ''}
+          {busy ? 'Memeriksa.' : 'Masuk'}
+        </ButtonApp>
+        <p role="status" className="sr-only">
+          {busy ? 'Memeriksa email dan kata sandi.' : ''}
         </p>
       </div>
     </form>

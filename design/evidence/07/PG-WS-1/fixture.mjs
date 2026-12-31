@@ -8,6 +8,7 @@ let scenario = 'default';
 let delayMs = 0;
 let readsDelayMs = 0;
 let agentDelayMs = 0;
+let authDelayMs = 0;
 
 function envelope(data, meta) {
   return { statusCode: 200, message: 'OK', data, timestamp: now(), ...(meta ? { meta } : {}) };
@@ -193,7 +194,8 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.delayMs === 'number') delayMs = body.delayMs;
     if (typeof body.readsDelayMs === 'number') readsDelayMs = body.readsDelayMs;
     if (typeof body.agentDelayMs === 'number') agentDelayMs = body.agentDelayMs;
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs });
+    if (typeof body.authDelayMs === 'number') authDelayMs = body.authDelayMs;
+    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -201,9 +203,30 @@ const server = http.createServer(async (req, res) => {
 
   if (delayMs > 0) await sleep(delayMs);
 
+  if (req.method === 'POST' && p === '/api/auth/session-expired') {
+    return send(200, envelope({ cleared: false }));
+  }
   if (req.method === 'POST' && p === '/api/auth/login') {
     let raw = '';
     for await (const chunk of req) raw += chunk;
+    if (authDelayMs > 0) await sleep(authDelayMs);
+    if (scenario === 'auth_network') {
+      req.socket.destroy();
+      return;
+    }
+    if (scenario === 'auth_invalid') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'auth_disabled') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'auth_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'auth_500') return send(500, failure(500, 'Internal error', 'Internal Error'));
+    if (scenario === 'auth_400') {
+      return send(400, {
+        statusCode: 400,
+        message: ['email: must be an email', 'password: should not be empty'],
+        data: null,
+        error: 'Bad Request',
+        timestamp: now(),
+      });
+    }
     let body = {};
     try {
       body = JSON.parse(raw);

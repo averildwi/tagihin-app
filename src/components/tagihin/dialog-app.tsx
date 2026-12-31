@@ -54,8 +54,10 @@ export function DialogApp({
                 {title}
               </DialogPrimitive.Title>
               {description != null ? (
-                <DialogPrimitive.Description className="mt-2 text-[0.90625rem] leading-[1.45] text-ink-muted wrap-anywhere">
-                  {description}
+                <DialogPrimitive.Description asChild>
+                  <div className="mt-2 text-[0.90625rem] leading-[1.45] text-ink-muted wrap-anywhere">
+                    {description}
+                  </div>
                 </DialogPrimitive.Description>
               ) : null}
             </div>

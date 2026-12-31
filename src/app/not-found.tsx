@@ -1,23 +1,27 @@
 import Link from 'next/link';
-import { textLinkClass } from '@/components/ui';
 import { Brand } from '@/components/tagihin/brand';
+import { ButtonApp } from '@/components/tagihin/button-app';
+import { NotFoundState } from '@/components/tagihin/states';
 
 export default function NotFound() {
   return (
-    <main className="grid min-h-svh place-items-center bg-canvas px-gutter py-section text-ink">
-      <div className="grid w-full max-w-sign-in gap-section rounded-panel border border-divider bg-surface p-gutter tablet:p-section">
-        <header className="grid gap-row tablet:gap-gutter">
+    <main className="grid min-h-svh place-items-center bg-canvas px-4 py-8 text-ink">
+      <div className="flex w-full max-w-[480px] flex-col items-center gap-5">
+        <Link href="/" prefetch={false} className="inline-flex min-h-target items-center rounded-control px-2 focus-visible:bg-surface-muted">
           <Brand size="md" />
-          <div className="grid gap-unit border-t border-divider pt-row">
-            <h1 className="text-h2 tablet:text-h1">Halaman tidak ditemukan</h1>
-            <p className="text-small text-ink-muted">
-              Periksa kembali alamat halaman atau buka dashboard workspace.
-            </p>
-          </div>
-        </header>
-        <Link href="/" className={`${textLinkClass} inline-flex min-h-target w-fit items-center text-small font-control`}>
-          Kembali ke Tagihin
         </Link>
+        <NotFoundState
+          title="Halaman tidak ditemukan"
+          action={
+            <ButtonApp variant="soft" asChild>
+              <Link href="/" prefetch={false}>
+                Kembali ke Tagihin
+              </Link>
+            </ButtonApp>
+          }
+        >
+          Periksa kembali alamat halaman atau buka dashboard workspace.
+        </NotFoundState>
       </div>
     </main>
   );

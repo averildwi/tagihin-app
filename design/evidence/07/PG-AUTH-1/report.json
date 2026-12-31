@@ -1,0 +1,772 @@
+{
+  "pg": "PG-AUTH-1",
+  "generatedAt": "2026-12-31T21:09:38.188Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.brandFont",
+      "pass": true,
+      "detail": {
+        "font": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "mark": 1,
+        "canvas": "rgb(248, 250, 252)"
+      }
+    },
+    {
+      "id": "auth.card",
+      "pass": true,
+      "detail": {
+        "top": 196.5,
+        "bottom": 582.7,
+        "height": 386.2,
+        "width": 424,
+        "left": 428,
+        "radius": "20px",
+        "padding": "32px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.brandFont",
+      "pass": true,
+      "detail": {
+        "font": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "mark": 1,
+        "canvas": "rgb(248, 250, 252)"
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.brandFont",
+      "pass": true,
+      "detail": {
+        "font": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "mark": 1,
+        "canvas": "rgb(248, 250, 252)"
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.brandFont",
+      "pass": true,
+      "detail": {
+        "font": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "mark": 1,
+        "canvas": "rgb(248, 250, 252)"
+      }
+    },
+    {
+      "id": "auth.card.mobile",
+      "pass": true,
+      "detail": {
+        "top": 115.1,
+        "bottom": 485.4,
+        "height": 370.2,
+        "width": 328,
+        "left": 16,
+        "radius": "20px",
+        "padding": "24px 20px"
+      }
+    },
+    {
+      "id": "copy.default",
+      "pass": true,
+      "detail": {
+        "h1": "Masuk ke Tagihin",
+        "desc": "Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu.",
+        "footer": "Tagihin · Workspace penagihan untuk freelancer Indonesia.",
+        "notice": "Sesi berakhir. Masuk lagi untuk melanjutkan."
+      }
+    },
+    {
+      "id": "state.expired",
+      "pass": true,
+      "detail": {
+        "notice": "Sesi berakhir. Masuk lagi untuk melanjutkan.",
+        "requests": 1
+      }
+    },
+    {
+      "id": "state.localRequired",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Email wajib diisi.",
+          "Kata sandi wajib diisi."
+        ],
+        "emailInvalid": "true",
+        "emailDescribed": "login-email-error",
+        "focus": "login-email",
+        "passwordCleared": ""
+      }
+    },
+    {
+      "id": "state.localEmail",
+      "pass": true,
+      "detail": [
+        "Gunakan alamat email yang valid.",
+        ""
+      ]
+    },
+    {
+      "id": "state.localPassword",
+      "pass": true,
+      "detail": [
+        "Kata sandi maksimal 128 karakter.",
+        ""
+      ]
+    },
+    {
+      "id": "state.submitting",
+      "pass": true,
+      "detail": {
+        "text": "Memeriksa.",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "inputsDisabled": true
+      }
+    },
+    {
+      "id": "interaction.loginSuccess",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/"
+    },
+    {
+      "id": "interaction.alreadyAuthenticated",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/"
+    },
+    {
+      "id": "interaction.alreadyAuthenticatedReturnTo",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/?limit=2"
+    },
+    {
+      "id": "interaction.returnTo.safe",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/?limit=2"
+    },
+    {
+      "id": "interaction.returnTo.external",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/"
+    },
+    {
+      "id": "state.invalid",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Tidak bisa masuk. Periksa email dan kata sandi."
+        ],
+        "email": "demo@tagihin.test",
+        "password": "",
+        "focus": "login-password",
+        "buttonDisabled": false
+      }
+    },
+    {
+      "id": "state.disabled",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Tidak bisa masuk. Periksa email dan kata sandi."
+        ],
+        "email": "demo@tagihin.test",
+        "password": "",
+        "focus": "login-password",
+        "buttonDisabled": false
+      }
+    },
+    {
+      "id": "state.rateLimit",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Terlalu banyak percobaan. Coba lagi nanti."
+        ],
+        "email": "demo@tagihin.test",
+        "password": "salah-sekali",
+        "focus": "",
+        "buttonDisabled": false
+      }
+    },
+    {
+      "id": "state.serverError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Belum bisa masuk. Periksa koneksi lalu coba lagi."
+        ],
+        "email": "demo@tagihin.test",
+        "password": "salah-sekali",
+        "focus": "",
+        "buttonDisabled": false
+      }
+    },
+    {
+      "id": "state.network",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Belum bisa masuk. Periksa koneksi lalu coba lagi."
+        ],
+        "email": "demo@tagihin.test",
+        "password": "salah-sekali",
+        "focus": "",
+        "buttonDisabled": false
+      }
+    },
+    {
+      "id": "state.serverFields",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Gunakan alamat email yang valid.",
+          "Kata sandi wajib diisi."
+        ],
+        "emailDescribed": "login-email-error",
+        "focus": "login-email"
+      }
+    },
+    {
+      "id": "state.notFound",
+      "pass": true,
+      "detail": {
+        "h1": "Halaman tidak ditemukan",
+        "aside": 0,
+        "brandMark": 1,
+        "backHref": "/",
+        "soft": true
+      }
+    },
+    {
+      "id": "geometry.notFound.overflow",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "small": [],
+        "contrast": 7.58,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.notFound.360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "small": []
+      }
+    },
+    {
+      "id": "keyboard.order",
+      "pass": true,
+      "detail": {
+        "first": {
+          "id": "login-email",
+          "tag": "INPUT"
+        },
+        "second": {
+          "id": "login-password"
+        },
+        "third": {
+          "tag": "BUTTON",
+          "text": "Masuk",
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        }
+      }
+    },
+    {
+      "id": "keyboard.focusVisible",
+      "pass": true,
+      "detail": {
+        "tag": "BUTTON",
+        "text": "Masuk",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.inputGeometry",
+      "pass": true,
+      "detail": {
+        "height": 44,
+        "borderColor": "rgb(100, 116, 139)",
+        "radius": "12px"
+      }
+    },
+    {
+      "id": "keyboard.enterSubmits",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/"
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "spinner": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite",
+        "inputTransition": "0s"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "login_default_1280x800.png",
+    "login_default_1024x768.png",
+    "login_default_768x1024.png",
+    "login_default_360x640.png",
+    "state_expired_1280x800.png",
+    "state_validation_1280x800.png",
+    "state_submitting_1280x800.png",
+    "after_login_returnTo_1280x800.png",
+    "state_invalid_1280x800.png",
+    "state_disabled_1280x800.png",
+    "state_rateLimit_1280x800.png",
+    "state_serverError_1280x800.png",
+    "state_network_1280x800.png",
+    "state_server_fields_1280x800.png",
+    "state_notfound_1280x800.png",
+    "state_notfound_360x640.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Masuk ke Tagihin",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "card": {
+        "top": 196.5,
+        "bottom": 582.7,
+        "height": 386.2,
+        "width": 424,
+        "left": 428,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "brandMark": 1,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Masuk ke Tagihin",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "card": {
+        "top": 180.5,
+        "bottom": 566.7,
+        "height": 386.2,
+        "width": 424,
+        "left": 300,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "brandMark": 1,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Masuk ke Tagihin",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "card": {
+        "top": 308.5,
+        "bottom": 694.7,
+        "height": 386.2,
+        "width": 424,
+        "left": 172,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "brandMark": 1,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Masuk ke Tagihin",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "card": {
+        "top": 115.1,
+        "bottom": 485.4,
+        "height": 370.2,
+        "width": 328,
+        "left": 16,
+        "radius": "20px",
+        "padding": "24px 20px"
+      },
+      "brandMark": 1,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    },
+    "notFound1280": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Halaman tidak ditemukan",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 13.5,
+      "tinyTexts": [],
+      "contrastMin": 7.58,
+      "contrastFailures": [],
+      "card": {
+        "top": 291.7,
+        "bottom": 572.3,
+        "height": 280.6,
+        "width": 480,
+        "left": 400,
+        "radius": "18px",
+        "padding": "36px"
+      },
+      "brandMark": 0,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    },
+    "notFound360": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Halaman tidak ditemukan",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 13.5,
+      "tinyTexts": [],
+      "contrastMin": 7.58,
+      "contrastFailures": [],
+      "card": {
+        "top": 207.7,
+        "bottom": 496.3,
+        "height": 288.6,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "24px"
+      },
+      "brandMark": 0,
+      "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      "canvas": "rgb(248, 250, 252)"
+    }
+  },
+  "states": {
+    "copy": {
+      "h1": "Masuk ke Tagihin",
+      "desc": "Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu.",
+      "footer": "Tagihin · Workspace penagihan untuk freelancer Indonesia.",
+      "notice": "Sesi berakhir. Masuk lagi untuk melanjutkan."
+    },
+    "localValidation": {
+      "alerts": [
+        "Email wajib diisi.",
+        "Kata sandi wajib diisi."
+      ],
+      "emailInvalid": "true",
+      "emailDescribed": "login-email-error",
+      "focus": "login-email",
+      "passwordCleared": ""
+    },
+    "localEmail": [
+      "Gunakan alamat email yang valid.",
+      ""
+    ],
+    "localPassword": [
+      "Kata sandi maksimal 128 karakter.",
+      ""
+    ],
+    "submitting": {
+      "text": "Memeriksa.",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "inputsDisabled": true
+    },
+    "invalid": {
+      "alerts": [
+        "Tidak bisa masuk. Periksa email dan kata sandi."
+      ],
+      "email": "demo@tagihin.test",
+      "password": "",
+      "focus": "login-password",
+      "buttonDisabled": false
+    },
+    "disabled": {
+      "alerts": [
+        "Tidak bisa masuk. Periksa email dan kata sandi."
+      ],
+      "email": "demo@tagihin.test",
+      "password": "",
+      "focus": "login-password",
+      "buttonDisabled": false
+    },
+    "rateLimit": {
+      "alerts": [
+        "Terlalu banyak percobaan. Coba lagi nanti."
+      ],
+      "email": "demo@tagihin.test",
+      "password": "salah-sekali",
+      "focus": "",
+      "buttonDisabled": false
+    },
+    "serverError": {
+      "alerts": [
+        "Belum bisa masuk. Periksa koneksi lalu coba lagi."
+      ],
+      "email": "demo@tagihin.test",
+      "password": "salah-sekali",
+      "focus": "",
+      "buttonDisabled": false
+    },
+    "network": {
+      "alerts": [
+        "Belum bisa masuk. Periksa koneksi lalu coba lagi."
+      ],
+      "email": "demo@tagihin.test",
+      "password": "salah-sekali",
+      "focus": "",
+      "buttonDisabled": false
+    },
+    "serverFields": {
+      "alerts": [
+        "Gunakan alamat email yang valid.",
+        "Kata sandi wajib diisi."
+      ],
+      "emailDescribed": "login-email-error",
+      "focus": "login-email"
+    },
+    "notFound": {
+      "h1": "Halaman tidak ditemukan",
+      "aside": 0,
+      "brandMark": 1,
+      "backHref": "/",
+      "soft": true
+    }
+  },
+  "interactions": {},
+  "keyboard": {
+    "order": {
+      "first": {
+        "id": "login-email",
+        "tag": "INPUT"
+      },
+      "second": {
+        "id": "login-password"
+      },
+      "third": {
+        "tag": "BUTTON",
+        "text": "Masuk",
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    }
+  },
+  "reducedMotion": {
+    "spinner": "spin",
+    "duration": "0.7s",
+    "iteration": "infinite",
+    "inputTransition": "0s"
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 55,
+  "total": 55
+}

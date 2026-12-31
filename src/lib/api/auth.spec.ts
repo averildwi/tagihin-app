@@ -3,6 +3,10 @@ import { AUTH_COPY, AUTH_LIMITS, loginHref, validateLoginInput } from './auth';
 import { ApiError, safeApiMessage } from './errors';
 
 describe('auth copy alignment with UX and FE_CONTRACT', () => {
+  it('uses the approved sign-in network copy', () => {
+    expect(AUTH_COPY.loginUnavailable).toBe('Belum bisa masuk. Periksa koneksi lalu coba lagi.');
+  });
+
   it('uses the approved expired-session notice', () => {
     expect(AUTH_COPY.sessionExpired).toBe('Sesi berakhir. Masuk lagi untuk melanjutkan.');
   });
