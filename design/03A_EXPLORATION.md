@@ -106,7 +106,7 @@ Common measurements (`verify-report.json`, `typography.json`, `contrast.json`):
 | H1 | PASS — first noticed is the ledger strip (`Tercatat` 34 px, top rule) | PASS — white money panel with 44 px `Tercatat` on warm canvas | PASS — dark panel is the only dark mass below the header; 36 px mono key |
 | H2 | PASS — two secondary blocks (queue, proposals); check result is transient action feedback in a hairline strip | PASS — two secondary cards; result is a transient teal banner tied to the button | PASS — two secondary cards; result is a transient white console strip |
 | H3 | PASS — one filled primary action (“Jalankan cek agent”); “Terapkan” is soft; active page is an underline, not a filled button | PASS — one filled primary (teal “Jalankan cek agent”); “Terapkan” and “Buka” are soft/white; active page is teal-soft | PASS — one filled primary (ink “Jalankan cek agent”); “Terapkan” is soft; active page is soft with ink underline |
-| H4 | PASS — 360×640 fold: summary bottom 564 ≤ 640 | PASS — bottom 560 ≤ 640 | PASS — bottom 621 ≤ 640 |
+| H4 | PASS — 360×640 fold: summary bottom 564 ≤ 640 | PASS — bottom 562 ≤ 640 | PASS — bottom 622 ≤ 640 |
 | H5 | PASS — no illustration/mascot on the screen; H4 verified | PASS — same | PASS — same |
 
 ### N — Navigation and shortcuts

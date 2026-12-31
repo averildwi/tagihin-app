@@ -1,6 +1,6 @@
 {
   "lab": "file:///C:/Workspace/Competition/tagihin-app/design/lab/03a/b-pages.html",
-  "generatedAt": "2026-12-31T11:57:13.198Z",
+  "generatedAt": "2026-12-31T12:49:58.465Z",
   "captures": {
     "auth": {
       "default": {
@@ -1713,12 +1713,12 @@
             },
             ".doc": {
               "top": 64,
-              "bottom": 655,
+              "bottom": 659,
               "inFold": false
             },
             ".pay-actions .btn": {
-              "top": 589,
-              "bottom": 633,
+              "top": 593,
+              "bottom": 637,
               "inFold": true
             }
           }

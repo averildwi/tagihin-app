@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:57:41.365Z",
+  "generatedAt": "2026-12-31T12:50:28.441Z",
   "purpose": "03F K2 geometry QA for direction B shared controls (containment, overflow, target height, optical centre, equal gaps, 3x zoom crops)",
   "ok": true,
   "targets": [
@@ -612,7 +612,7 @@
       "text": "Catat transfer manual",
       "rect": {
         "x": 481.5,
-        "y": 636.7,
+        "y": 642.7,
         "w": 187.6,
         "h": 44
       },

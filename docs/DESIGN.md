@@ -60,6 +60,7 @@ Semantic tokens only. Light theme only (brief).
 | `focus` | `#2458BD` | Focus outline (`2px solid`, offset `2px`) on all interactive elements |
 | `ink-disabled` | `#A1A1AA` | Disabled-control text/icons only (disabled-control exemption; never for enabled text) |
 | `scrim` | `rgba(10,10,10,0.42)` | Drawer and dialog overlay |
+| `invalid-ring` | `rgba(156,38,55,0.16)` | 3 px halo behind an invalid control (the `danger` border carries the required contrast) |
 
 Rules: colours exist only in the token block (§6); every tone has a matching soft tint for badges and alerts; never put `ink-muted` on `surface-muted-2`; teal is never a decorative fill (only action, active or positive accent).
 
@@ -82,7 +83,8 @@ Rules: colours exist only in the token block (§6); every tone has a matching so
 | `focus` on surface / canvas / surface-muted | 6.55 / 6.05 / 6.00 | 3.0 | PASS |
 | `border` `#ECECE8` on surface (decorative hairline) | 1.2 | exempt | N/A |
 | `ink-disabled` on surface (disabled controls only) | 2.56 | exempt (WCAG inactive controls) | N/A — never used for enabled text |
-| `border-strong` on surface (hover ring) / `scrim` over canvas (overlay) | 1.26 / overlay | exempt (decorative / overlay) | N/A |
+| `border-strong` on surface (hover ring) / `scrim` over canvas (overlay) | 1.33 / overlay | exempt (decorative / overlay) | N/A |
+| `invalid-ring` halo over surface (invalid control) | rgba halo | exempt (decorative halo; the `danger` border 7.65:1 is the required indicator) | N/A |
 
 Ratios computed from the r1 tokens (2026-12-31) and consistent with the measured lab evidence (`design/evidence/03a/contrast.json`, `design/03A_B_LABS.md`).
 
@@ -256,6 +258,7 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
   --color-focus: #2458BD;
   --color-ink-disabled: #A1A1AA;
   --color-scrim: rgba(10, 10, 10, 0.42);
+  --color-invalid-ring: rgba(156, 38, 55, 0.16);
 
   /* DS v1.0.0 / shadcn alias layer (vendored components read these names) */
   --color-background: var(--color-canvas);
@@ -444,7 +447,7 @@ Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #
 
 **Icon set:** Lucide (`lucide-react`), 24 viewBox, stroke 1.8, round caps/joins; sizes 16 px (inline, buttons, chips), 18 px (nav, alerts, fields), 20 px (empty-state tile); the brand mark is a text “T” tile (26–30 px). No emoji, no mixed icon libraries; icon-only controls require `aria-label` and 44×44 hit area.
 
-**Interaction states (every interactive component):** `default`, `hover`, `focus-visible` (2 px solid `focus`, offset 2 px — never removed), `active/pressed`, `disabled` (opacity .5, `cursor: not-allowed`, no hover/transform), `loading` (`aria-busy="true"`, `aria-disabled="true"`, in-place label + spinner, duplicate submits ignored), `invalid` (border `danger` + `box-shadow 0 0 0 3px rgba(156,38,55,.16)` + `aria-invalid` + `aria-describedby`). Every interactive element is ≥44 px high (icon buttons ≥44 px wide).
+**Interaction states (every interactive component):** `default`, `hover`, `focus-visible` (2 px solid `focus`, offset 2 px — never removed), `active/pressed`, `disabled` (opacity .5, `cursor: not-allowed`, no hover/transform), `loading` (`aria-busy="true"`, `aria-disabled="true"`, in-place label + spinner, duplicate submits ignored), `invalid` (border `danger` + `box-shadow 0 0 0 3px invalid-ring` + `aria-invalid` + `aria-describedby`). Every interactive element is ≥44 px high (icon buttons ≥44 px wide).
 
 ### 8.1 Primitives (DS v1.0.0 mapping in brackets)
 
@@ -565,7 +568,7 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 | PG coverage | PASS | All 13 PGs mapped: 5 core `lab` references (Dashboard + 4 matching labs in `design/03A_B_LABS.md`), 8 `pattern` PGs mapped in §8.3 to shell, components, responsive and states; matches the UX [A] core/non-core table. |
 | Status mappings | PASS | Every PRD state and displayed resource role is mapped in §3 (Milestone, Invoice, Payment, Payment source, Proposal, Proposal type, queue kinds, overdue, reconciliation, trace, public sandbox/status, app role); unknown values fall back to neutral “Status tidak dikenal”. |
 | AA contrast | PASS | §2 table: all rendered text pairs ≥ 4.5:1 (lowest 5.67:1 info on info-soft; body 18.29:1; muted 7.08–7.73:1); boundaries ≥ 3:1 (control 4.46–4.83:1); focus ≥ 3:1 (6.00–6.55:1). `ink-disabled` (2.56:1 on surface) is restricted to disabled controls (WCAG inactive-control exemption) and never used for enabled text; `border-strong` / `scrim` are decorative/overlay only. Lab: `design/evidence/03a/contrast.json`; tint ratios in `design/03A_B_LABS.md`. |
-| Token agreement | PASS (spec) | §6 values equal §2, §4, §5 and §7 after the 05-audit corrections: 27 colour roles (+ DS alias layer), 10 type steps, 12 spacing tokens (10 scale steps + `target` + `icon`), 5 radii, 6 shadows, 4 breakpoints, 4 containers; every value in §5/§7/§8 resolves to a §2/§6 token. Runtime `src/app/globals.css` is not updated yet; 06 applies the block and 05/06 compare the runtime file. |
+| Token agreement | PASS (spec) | §6 values equal §2, §4, §5 and §7 after the 05-audit corrections: 28 colour roles (+ DS alias layer), 10 type steps, 12 spacing tokens (10 scale steps + `target` + `icon`), 5 radii, 6 shadows, 4 breakpoints, 4 containers; every value in §5/§7/§8 resolves to a §2/§6 token. Runtime `src/app/globals.css` is not updated yet; 06 applies the block and 05/06 compare the runtime file. |
 | Observable negative rules | PASS | §9 lists 27 rules labelled code/render/interaction; lab checks: 0 overflow, no nested cards, one filled primary, min font 12 px, 44 px targets, no raw hex outside lab CSS files (`design/lab/03a/*.css`), no emoji/chart/placeholder controls. |
 | 03F gate | PASS | V1–V5 PASS (every pair 5/5) and H/N/C/T PASS for the A/B/C Dashboard set at 03A (K/P n/a for that exploration set; `03A_EXPLORATION.md`). Matching labs (03A after selection, code-first): H/N/C/T/K accounted per lab and ID in `design/03A_B_LABS.md` §03F evidence, with geometry QA in `design/evidence/03a-b/geometry-qa.json` + 3× zoom crops and the K3 state map; P N/A (no 03D prototype in code-first). Scoped SHOULD exceptions: none. Authoring-time corrections (H3/T4/T1/H4) are recorded in the `03A_EXPLORATION.md` correction log with after-fix evidence (no pre-fix captures retained). |
 | No raw component colours | PASS (spec) | After the 05-audit corrections §8 component specs reference semantic roles only (`primary`, `surface-muted`, `accent-soft`, `border-strong`, `ink-disabled`, `scrim`, `canvas`, …), never raw hex; raw values live only in §2/§5 value tables and the §6 token block. |
