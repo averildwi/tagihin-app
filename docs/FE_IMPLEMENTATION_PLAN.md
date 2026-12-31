@@ -257,7 +257,7 @@
 ```text
 F1 tokens + legacy bridge ......... done
 F2 DS primitives + adapters ....... done
-F3 contract alignment ............. todo
+F3 contract alignment ............. done
 S1 PG-WS-1 Dashboard (+07) ........ todo
 S2 PG-AUTH-1 Login (+07) .......... todo
 S3 PG-WS-6 Invoice privat (+07) ... todo

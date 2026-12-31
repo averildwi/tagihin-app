@@ -86,6 +86,11 @@ export async function request<T>(send: () => Promise<Response>, options?: Reques
   return (await requestEnvelope<T>(send, options)).data;
 }
 
+/** Returns the full Success<T> envelope; reserved for RawResponse endpoints (none in P0). */
+export async function requestRaw<T>(send: () => Promise<Response>, options?: RequestOptions): Promise<Success<T>> {
+  return requestEnvelope<T>(send, options);
+}
+
 export async function requestPage<T>(send: () => Promise<Response>, options?: RequestOptions) {
   const { data, meta, statusCode } = await requestEnvelope<T[]>(send, { ...options, paginated: true });
   if (!meta) throw new ProtocolError(statusCode, options?.method ?? 'GET');

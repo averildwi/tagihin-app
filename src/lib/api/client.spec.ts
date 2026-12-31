@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { request, requestPage } from './client';
+import { request, requestPage, requestRaw } from './client';
 import { ApiError, NetworkError, ProtocolError, safeApiMessage } from './errors';
 
 const timestamp = '2026-12-17T00:00:00.000Z';
@@ -9,6 +9,22 @@ const json = (body: unknown, status = 200) => async () => Response.json(body, { 
 describe('API envelope', () => {
   it('accepts explicit null, including on a write', async () => {
     expect(await request(json({ ...success, data: null }), { method: 'POST' })).toBeNull();
+  });
+
+  it('requestRaw returns the full Success envelope without unwrapping', async () => {
+    const data = { reference: 'INV-001' };
+    const send = json({ ...success, data });
+    await expect(requestRaw<{ reference: string }>(send)).resolves.toEqual({
+      statusCode: 200,
+      message: 'Success',
+      data,
+      timestamp,
+    });
+    await expect(requestRaw(send)).resolves.not.toBe(data);
+  });
+
+  it('requestRaw validates the envelope like the other read modes', async () => {
+    await expect(requestRaw(json({ ...success, data: null, error: 'Bad Request' }))).rejects.toBeInstanceOf(ProtocolError);
   });
 
   it('accepts empty and out-of-range pages with valid meta', async () => {

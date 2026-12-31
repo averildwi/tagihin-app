@@ -58,7 +58,7 @@ async function forward(request: NextRequest, path: string[], method: 'GET' | 'PO
     }
 
     const token = isPublic ? null : await getSessionToken();
-    if (!isPublic && !token) return bffFailure(401, 'Sesi berakhir. Silakan masuk lagi.');
+    if (!isPublic && !token) return bffFailure(401, 'Sesi berakhir. Masuk lagi untuk melanjutkan.');
 
     let body: unknown;
     if (method === 'POST') {

@@ -4,7 +4,7 @@ export type { Profile };
 
 export const AUTH_COPY = {
   invalidLogin: 'Tidak bisa masuk. Periksa email dan kata sandi.',
-  sessionExpired: 'Sesi berakhir. Silakan masuk lagi.',
+  sessionExpired: 'Sesi berakhir. Masuk lagi untuk melanjutkan.',
   workspaceMissing: 'Workspace belum tersedia.',
   checkFields: 'Periksa isian yang ditandai.',
   tooManyAttempts: 'Terlalu banyak percobaan. Coba lagi nanti.',

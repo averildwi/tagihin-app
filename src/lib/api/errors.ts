@@ -68,7 +68,7 @@ export function safeApiMessage(error: ApiError, method: string, path: string): s
         ? 'Filter tidak valid. Hapus filter untuk melanjutkan.'
         : 'Periksa isian sebelum melanjutkan.';
     case 401:
-      return 'Sesi berakhir. Silakan masuk lagi.';
+      return 'Sesi berakhir. Masuk lagi untuk melanjutkan.';
     case 403:
       return 'Anda tidak memiliki akses ke data ini.';
     case 404:
