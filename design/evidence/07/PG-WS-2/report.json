@@ -1,0 +1,1971 @@
+{
+  "pg": "PG-WS-2",
+  "generatedAt": "2026-12-31T23:36:31.715Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Clients"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Klien:page"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 157.6,
+          "bottom": 1791.3,
+          "height": 1633.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "search": {
+          "top": 245.6,
+          "bottom": 289.6,
+          "height": 44,
+          "width": 448,
+          "left": 316,
+          "radius": "12px",
+          "padding": "10px 14px 10px 40px"
+        },
+        "row": {
+          "top": 306.6,
+          "bottom": 376,
+          "height": 69.4,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 1710.3,
+          "bottom": 1771.3,
+          "height": 61,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 157.6,
+        "bottom": 1791.3,
+        "height": 1633.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Clients"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Klien:page"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 157.6,
+          "bottom": 1791.3,
+          "height": 1633.8,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "search": {
+          "top": 245.6,
+          "bottom": 289.6,
+          "height": 44,
+          "width": 448,
+          "left": 316,
+          "radius": "12px",
+          "padding": "10px 14px 10px 40px"
+        },
+        "row": {
+          "top": 306.6,
+          "bottom": 376,
+          "height": 69.4,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 1710.3,
+          "bottom": 1771.3,
+          "height": 61,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Clients"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Klien:page"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 72,
+          "bottom": 133.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 153.6,
+          "bottom": 2251.1,
+          "height": 2097.5,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "search": {
+          "top": 241.6,
+          "bottom": 285.6,
+          "height": 44,
+          "width": 448,
+          "left": 60,
+          "radius": "12px",
+          "padding": "10px 14px 10px 40px"
+        },
+        "row": {
+          "top": 302.6,
+          "bottom": 395.2,
+          "height": 92.6,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2170.1,
+          "bottom": 2231.1,
+          "height": 61,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Clients"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Klien:page"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 68,
+          "bottom": 185.1,
+          "height": 117.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 205.1,
+          "bottom": 2318.6,
+          "height": 2113.5,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "search": {
+          "top": 287.1,
+          "bottom": 331.1,
+          "height": 44,
+          "width": 296,
+          "left": 32,
+          "radius": "12px",
+          "padding": "10px 14px 10px 40px"
+        },
+        "row": {
+          "top": 348.1,
+          "bottom": 440.7,
+          "height": 92.6,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2215.6,
+          "bottom": 2304.6,
+          "height": 89,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 205.1,
+        "bottom": 2318.6,
+        "height": 2113.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "state.filled.content",
+      "pass": true,
+      "detail": {
+        "title": "Clients Daftar client dalam workspace kamu. Tambah client",
+        "headerButton": "Tambah client",
+        "expanded": "false",
+        "cardTitle": "Daftar client 23",
+        "count": "23",
+        "searchLabel": "Cari nama atau email",
+        "searchValue": "",
+        "first": "Studio Averil halo@studioaveril.test Dibuat 30 Des 2026",
+        "last": "Pagi Cerah tagihan@pagicerah.test Dibuat 24 Nov 2026",
+        "pagination": "Halaman 1 dari 212",
+        "current": "1",
+        "clearButtons": 0
+      }
+    },
+    {
+      "id": "state.formOpen",
+      "pass": true,
+      "detail": {
+        "expanded": "true",
+        "controls": "client-create",
+        "focus": "client-name",
+        "formTitle": "Tambah client",
+        "labels": [
+          "Nama",
+          "Email"
+        ],
+        "formBeforeList": true,
+        "submit": {
+          "text": "Simpan client",
+          "variant": "soft",
+          "bg": "rgb(241, 245, 249)",
+          "h": 44
+        },
+        "cancel": {
+          "variant": "ghost",
+          "h": 44
+        },
+        "primary": 1
+      }
+    },
+    {
+      "id": "geometry.formOpen",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "nested": 0,
+        "form": {
+          "top": 63.6,
+          "bottom": 279.6,
+          "height": 216,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "list": {
+          "top": 299.6,
+          "bottom": 1933.3,
+          "height": 1633.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "geometry.formOpen360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "form": {
+          "top": 111.1,
+          "bottom": 451.1,
+          "height": 340,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        }
+      }
+    },
+    {
+      "id": "state.formClosed",
+      "pass": true,
+      "detail": {
+        "form": false,
+        "expanded": "false",
+        "focus": "Tambah client"
+      }
+    },
+    {
+      "id": "state.formReopenedCleared",
+      "pass": true,
+      "detail": {
+        "name": "",
+        "focus": "client-name"
+      }
+    },
+    {
+      "id": "state.formToggleCloses",
+      "pass": true,
+      "detail": "closed by header toggle"
+    },
+    {
+      "id": "search.debounced",
+      "pass": true,
+      "detail": [
+        "/clients?search=studio&_rsc=1CC8-yRbmiPJS-5U",
+        "/clients?_rsc=1CC8-yRbmiPJS-5U",
+        "/clients?search=tidakada&_rsc=1CC8-yRbmiPJS-5U",
+        "/clients?_rsc=1CC8-yRbmiPJS-5U"
+      ]
+    },
+    {
+      "id": "search.results",
+      "pass": true,
+      "detail": {
+        "url": "/clients?search=studio",
+        "value": "studio",
+        "focus": "client-search",
+        "names": [
+          "Studio Averil",
+          "Kano Studio",
+          "Nadya Studio"
+        ],
+        "count": "3",
+        "pagination": false,
+        "clear": 1,
+        "status": []
+      }
+    },
+    {
+      "id": "geometry.search",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "primary": 1
+      }
+    },
+    {
+      "id": "search.clearBesideField",
+      "pass": true,
+      "detail": {
+        "url": "/clients",
+        "value": "",
+        "rows": 20,
+        "count": "23",
+        "clear": 0
+      }
+    },
+    {
+      "id": "state.searchMiss",
+      "pass": true,
+      "detail": {
+        "url": "/clients?search=tidakada",
+        "value": "tidakada",
+        "text": "Daftar client0Cari nama atau emailClient tidak ditemukanTidak ada client yang cocok dengan pencarian ini.Hapus pencarian",
+        "rows": 0,
+        "count": "0",
+        "clear": [
+          {
+            "tag": "A",
+            "href": "/clients"
+          }
+        ],
+        "status": []
+      }
+    },
+    {
+      "id": "geometry.searchMiss",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "geometry.searchMiss360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29
+      }
+    },
+    {
+      "id": "search.clearFromMiss",
+      "pass": true,
+      "detail": {
+        "value": "",
+        "rows": 20,
+        "empty": false
+      }
+    },
+    {
+      "id": "search.pending",
+      "pass": true,
+      "detail": {
+        "url": "/clients",
+        "value": "kopi",
+        "focus": "client-search",
+        "status": [
+          "Mencari client."
+        ],
+        "rows": 20,
+        "skeleton": 0
+      }
+    },
+    {
+      "id": "search.pendingSettled",
+      "pass": true,
+      "detail": {
+        "value": "kopi",
+        "focus": "client-search",
+        "name": "Kopi Senja",
+        "status": []
+      }
+    },
+    {
+      "id": "pagination.page2",
+      "pass": true,
+      "detail": {
+        "names": [
+          "Ruang Reka",
+          "Tiga Warna",
+          "Nadya Studio"
+        ],
+        "info": "Halaman 2 dari 2",
+        "current": "2"
+      }
+    },
+    {
+      "id": "search.resetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/clients?search=studio",
+        "names": [
+          "Studio Averil",
+          "Kano Studio",
+          "Nadya Studio"
+        ]
+      }
+    },
+    {
+      "id": "search.deepLink",
+      "pass": true,
+      "detail": {
+        "value": "kopi",
+        "rows": 1,
+        "name": "Kopi Senja",
+        "clear": 1
+      }
+    },
+    {
+      "id": "pagination.limit",
+      "pass": true,
+      "detail": {
+        "rows": 10,
+        "info": "Halaman 1 dari 3",
+        "next": "/clients?limit=10&page=2"
+      }
+    },
+    {
+      "id": "pagination.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/clients?limit=10&page=2",
+        "rows": 10,
+        "info": "Halaman 2 dari 3",
+        "current": "2",
+        "prev": "/clients?limit=10&page=1"
+      }
+    },
+    {
+      "id": "pagination.backRestores",
+      "pass": true,
+      "detail": {
+        "url": "/clients?limit=10",
+        "rows": 10,
+        "info": "Halaman 1 dari 3"
+      }
+    },
+    {
+      "id": "search.keepsLimitResetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/clients?search=studio&limit=10",
+        "rows": 3
+      }
+    },
+    {
+      "id": "search.clearKeepsLimit",
+      "pass": true,
+      "detail": {
+        "rows": 10,
+        "value": ""
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "text": "Daftar client0Cari nama atau emailBelum ada clientTambahkan client pertama untuk mulai membuat project dan invoice.Tambah client",
+        "count": "0",
+        "headerToggle": "Tambah client",
+        "cta": [
+          {
+            "text": "Tambah client",
+            "variant": "soft"
+          }
+        ],
+        "primary": 1
+      }
+    },
+    {
+      "id": "geometry.empty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "geometry.empty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29
+      }
+    },
+    {
+      "id": "state.emptyFormOpen",
+      "pass": true,
+      "detail": {
+        "focus": "client-name",
+        "emptyCta": 0,
+        "formBeforeList": true
+      }
+    },
+    {
+      "id": "state.createdFirst",
+      "pass": true,
+      "detail": {
+        "row": "Klien Pertamapertama@contoh.testDibuat 1 Jan 2027",
+        "count": "1",
+        "empty": false,
+        "notice": "Client ditambahkan.",
+        "name": "",
+        "email": "",
+        "toggle": "true"
+      }
+    },
+    {
+      "id": "state.outOfRange",
+      "pass": true,
+      "detail": {
+        "text": "Daftar clientCari nama atau emailHalaman ini di luar jangkauanDaftar client tidak punya halaman ini.Kembali ke halaman 1",
+        "link": "/clients",
+        "rows": 0
+      }
+    },
+    {
+      "id": "state.outOfRangeBack",
+      "pass": true,
+      "detail": "returned to page 1"
+    },
+    {
+      "id": "state.invalidFilter.page0",
+      "pass": true,
+      "detail": {
+        "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+        "link": "/clients",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ]
+      }
+    },
+    {
+      "id": "geometry.invalidFilter",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.invalidFilterReset",
+      "pass": true,
+      "detail": "reset to full list"
+    },
+    {
+      "id": "state.invalidFilter.limit500",
+      "pass": true,
+      "detail": {
+        "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+        "link": "/clients",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ]
+      }
+    },
+    {
+      "id": "state.invalidFilter.searchLong",
+      "pass": true,
+      "detail": {
+        "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+        "link": "/clients",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ]
+      }
+    },
+    {
+      "id": "state.createSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Menyimpan client…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "nameDisabled": true,
+        "emailDisabled": true,
+        "cancelDisabled": true,
+        "live": [
+          "Menyimpan client."
+        ]
+      }
+    },
+    {
+      "id": "state.createSuccess",
+      "pass": true,
+      "detail": {
+        "url": "/clients",
+        "notice": "Client ditambahkan.",
+        "noticeTone": "success",
+        "name": "",
+        "email": "",
+        "first": "Studio Baru baru@contoh.test Dibuat 1 Jan 2027",
+        "count": "24",
+        "rows": 20,
+        "button": "Simpan client",
+        "disabled": false,
+        "nameDisabled": false
+      }
+    },
+    {
+      "id": "state.createSingleFlight",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:3002/api/proxy/clients"
+      ]
+    },
+    {
+      "id": "state.createRefreshRead",
+      "pass": true,
+      "detail": [
+        "/clients?_rsc=rSbs5hRn3GkwcqcR"
+      ]
+    },
+    {
+      "id": "state.create400Required",
+      "pass": true,
+      "detail": {
+        "nameError": "Nama wajib diisi.",
+        "emailError": "Email tidak valid.",
+        "nameInvalid": "true",
+        "emailInvalid": "true",
+        "nameDescribed": "client-name-error",
+        "emailDescribed": "client-email-error",
+        "focus": "client-name",
+        "role": "alert"
+      }
+    },
+    {
+      "id": "geometry.create400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.createErrorClearsOnType",
+      "pass": true,
+      "detail": {
+        "nameError": false,
+        "emailError": false
+      }
+    },
+    {
+      "id": "state.create400LongName",
+      "pass": true,
+      "detail": {
+        "nameError": "Nama maksimal 120 karakter.",
+        "emailError": null,
+        "name": "Studio aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "email": "valid@contoh.test",
+        "focus": "client-name"
+      }
+    },
+    {
+      "id": "state.create400Email",
+      "pass": true,
+      "detail": {
+        "nameError": null,
+        "emailError": "Email tidak valid.",
+        "name": "Klien Valid",
+        "email": "bukan-email",
+        "focus": "client-email"
+      }
+    },
+    {
+      "id": "state.createErrorNoFocusSteal",
+      "pass": true,
+      "detail": {
+        "focus": "client-name",
+        "emailError": "Email tidak valid.",
+        "name": "Klien Valid Baru"
+      }
+    },
+    {
+      "id": "state.create400LongEmail",
+      "pass": true,
+      "detail": {
+        "emailError": "Email maksimal 254 karakter.",
+        "name": "Klien Valid Baru",
+        "emailLength": 262
+      }
+    },
+    {
+      "id": "state.create429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Terlalu banyak percobaan. Coba lagi nanti."
+        ],
+        "name": "Klien Uji",
+        "email": "uji@contoh.test",
+        "disabled": false,
+        "text": "Simpan client"
+      }
+    },
+    {
+      "id": "state.create403",
+      "pass": true,
+      "detail": {
+        "text": "Anda tidak memiliki akses ke data ini.Kembali ke dashboard",
+        "back": "/",
+        "name": "Klien Uji",
+        "listStillVisible": true
+      }
+    },
+    {
+      "id": "state.create500During",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+        ],
+        "button": "Memuat daftar…",
+        "disabled": true,
+        "spinner": "spin",
+        "name": "Klien Ambigu",
+        "email": "ambigu@contoh.test"
+      }
+    },
+    {
+      "id": "state.create500Reread",
+      "pass": true,
+      "detail": {
+        "button": "Simpan client",
+        "disabled": false,
+        "alerts": [
+          "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+        ],
+        "rows": 20,
+        "count": "23",
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.createNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+        ],
+        "name": "Klien Jaringan"
+      }
+    },
+    {
+      "id": "state.createNetworkReread",
+      "pass": true,
+      "detail": {
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.create401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fclients%3Fsearch%3Dstudio&expired=1",
+        "text": "TagihinMasuk ke TagihinGunakan email dan kata sandi akun yang diberikan untuk workspace kamu.Sesi berakhir. Masuk lagi untuk melanjutkan.EmailKata sandiMasukTag",
+        "email": ""
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar client belum bisa dimuatMuat ulang daftar client.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah client",
+        "headerDisabled": false,
+        "retry": true,
+        "search": true,
+        "h1": "Clients"
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": "retry recovered"
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar client belum bisa dimuatMuat ulang daftar client.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah client",
+        "headerDisabled": false,
+        "retry": true,
+        "search": true,
+        "h1": "Clients"
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar client belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah client",
+        "headerDisabled": false,
+        "retry": true,
+        "search": true,
+        "h1": "Clients"
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke data ini",
+        "text": "Anda tidak memiliki akses ke data iniAkunmu tidak punya izin untuk membuka data ini.Kembali ke dashboard",
+        "back": "/",
+        "list": false,
+        "addButtons": 0,
+        "rows": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke data ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fclients%3Flimit%3D10&expired=1",
+        "text": "TagihinMasuk ke TagihinGunakan email dan kata sandi akun yang diberikan untuk workspace kamu.Sesi berakhir. Masuk lagi untuk melanjutkan.EmailKata sandiMasukTagihin · Workspace penagihan untuk freelan"
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fclients",
+        "email": true
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Clients",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat daftar client."
+        ],
+        "skeletons": 18,
+        "toggle": "Tambah client",
+        "toggleDisabled": true,
+        "search": false,
+        "h1": "Clients",
+        "paginationPlaceholder": true
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.openForm",
+      "pass": true,
+      "detail": {
+        "toggleStyle": {
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "expanded": "false"
+        },
+        "opened": {
+          "focus": "client-name",
+          "tag": "INPUT"
+        }
+      }
+    },
+    {
+      "id": "keyboard.tabToEmail",
+      "pass": true,
+      "detail": {
+        "id": "client-email",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.tabOrder",
+      "pass": true,
+      "detail": {
+        "third": "Batal",
+        "fourth": {
+          "text": "Simpan client",
+          "type": "submit"
+        }
+      }
+    },
+    {
+      "id": "keyboard.createByEnter",
+      "pass": true,
+      "detail": "created via keyboard"
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "text": "Menyimpan client…",
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "clients_filled_1280x800.png",
+    "clients_filled_1024x768.png",
+    "clients_filled_768x1024.png",
+    "clients_filled_360x640.png",
+    "state_form_open_1280x800.png",
+    "state_form_open_360x640.png",
+    "state_search_1280x800.png",
+    "state_search_miss_1280x800.png",
+    "state_search_miss_360x640.png",
+    "state_search_pending_1280x800.png",
+    "state_page2_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_empty_form_1280x800.png",
+    "state_empty_created_1280x800.png",
+    "state_out_of_range_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_create_submitting_1280x800.png",
+    "state_create_success_1280x800.png",
+    "state_create_400_required_1280x800.png",
+    "state_create_400_long_name_1280x800.png",
+    "state_create_400_email_1280x800.png",
+    "state_create_429_1280x800.png",
+    "state_create_403_1280x800.png",
+    "state_create_ambiguous_1280x800.png",
+    "state_create_401_login_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_loading_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Clients",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Klien:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 157.6,
+        "bottom": 1791.3,
+        "height": 1633.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "searchRect": {
+        "top": 245.6,
+        "bottom": 289.6,
+        "height": 44,
+        "width": 448,
+        "left": 316,
+        "radius": "12px",
+        "padding": "10px 14px 10px 40px"
+      },
+      "rowRect": {
+        "top": 306.6,
+        "bottom": 376,
+        "height": 69.4,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 1710.3,
+        "bottom": 1771.3,
+        "height": 61,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Clients",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Klien:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 157.6,
+        "bottom": 1791.3,
+        "height": 1633.8,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "searchRect": {
+        "top": 245.6,
+        "bottom": 289.6,
+        "height": 44,
+        "width": 448,
+        "left": 316,
+        "radius": "12px",
+        "padding": "10px 14px 10px 40px"
+      },
+      "rowRect": {
+        "top": 306.6,
+        "bottom": 376,
+        "height": 69.4,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 1710.3,
+        "bottom": 1771.3,
+        "height": 61,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Clients",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Klien:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 1,
+      "headerRect": {
+        "top": 72,
+        "bottom": 133.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 153.6,
+        "bottom": 2251.1,
+        "height": 2097.5,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "searchRect": {
+        "top": 241.6,
+        "bottom": 285.6,
+        "height": 44,
+        "width": 448,
+        "left": 60,
+        "radius": "12px",
+        "padding": "10px 14px 10px 40px"
+      },
+      "rowRect": {
+        "top": 302.6,
+        "bottom": 395.2,
+        "height": 92.6,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2170.1,
+        "bottom": 2231.1,
+        "height": 61,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Clients",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Klien:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 1,
+      "headerRect": {
+        "top": 68,
+        "bottom": 185.1,
+        "height": 117.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 205.1,
+        "bottom": 2318.6,
+        "height": 2113.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "formRect": null,
+      "searchRect": {
+        "top": 287.1,
+        "bottom": 331.1,
+        "height": 44,
+        "width": 296,
+        "left": 32,
+        "radius": "12px",
+        "padding": "10px 14px 10px 40px"
+      },
+      "rowRect": {
+        "top": 348.1,
+        "bottom": 440.7,
+        "height": 92.6,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2215.6,
+        "bottom": 2304.6,
+        "height": 89,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    }
+  },
+  "states": {
+    "filled": {
+      "title": "Clients Daftar client dalam workspace kamu. Tambah client",
+      "headerButton": "Tambah client",
+      "expanded": "false",
+      "cardTitle": "Daftar client 23",
+      "count": "23",
+      "searchLabel": "Cari nama atau email",
+      "searchValue": "",
+      "first": "Studio Averil halo@studioaveril.test Dibuat 30 Des 2026",
+      "last": "Pagi Cerah tagihan@pagicerah.test Dibuat 24 Nov 2026",
+      "pagination": "Halaman 1 dari 212",
+      "current": "1",
+      "clearButtons": 0
+    },
+    "formOpen": {
+      "expanded": "true",
+      "controls": "client-create",
+      "focus": "client-name",
+      "formTitle": "Tambah client",
+      "labels": [
+        "Nama",
+        "Email"
+      ],
+      "formBeforeList": true,
+      "submit": {
+        "text": "Simpan client",
+        "variant": "soft",
+        "bg": "rgb(241, 245, 249)",
+        "h": 44
+      },
+      "cancel": {
+        "variant": "ghost",
+        "h": 44
+      },
+      "primary": 1
+    },
+    "formClosed": {
+      "form": false,
+      "expanded": "false",
+      "focus": "Tambah client"
+    },
+    "searchMiss": {
+      "url": "/clients?search=tidakada",
+      "value": "tidakada",
+      "text": "Daftar client0Cari nama atau emailClient tidak ditemukanTidak ada client yang cocok dengan pencarian ini.Hapus pencarian",
+      "rows": 0,
+      "count": "0",
+      "clear": [
+        {
+          "tag": "A",
+          "href": "/clients"
+        }
+      ],
+      "status": []
+    },
+    "searchPending": {
+      "url": "/clients",
+      "value": "kopi",
+      "focus": "client-search",
+      "status": [
+        "Mencari client."
+      ],
+      "rows": 20,
+      "skeleton": 0
+    },
+    "empty": {
+      "text": "Daftar client0Cari nama atau emailBelum ada clientTambahkan client pertama untuk mulai membuat project dan invoice.Tambah client",
+      "count": "0",
+      "headerToggle": "Tambah client",
+      "cta": [
+        {
+          "text": "Tambah client",
+          "variant": "soft"
+        }
+      ],
+      "primary": 1
+    },
+    "emptyFormOpen": {
+      "focus": "client-name",
+      "emptyCta": 0,
+      "formBeforeList": true
+    },
+    "createdFirst": {
+      "row": "Klien Pertamapertama@contoh.testDibuat 1 Jan 2027",
+      "count": "1",
+      "empty": false,
+      "notice": "Client ditambahkan.",
+      "name": "",
+      "email": "",
+      "toggle": "true"
+    },
+    "outOfRange": {
+      "text": "Daftar clientCari nama atau emailHalaman ini di luar jangkauanDaftar client tidak punya halaman ini.Kembali ke halaman 1",
+      "link": "/clients",
+      "rows": 0
+    },
+    "invalid_page0": {
+      "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+      "link": "/clients",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ]
+    },
+    "invalid_limit500": {
+      "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+      "link": "/clients",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ]
+    },
+    "invalid_searchLong": {
+      "text": "Daftar clientCari nama atau emailFilter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+      "link": "/clients",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ]
+    },
+    "createSubmitting": {
+      "text": "Menyimpan client…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "nameDisabled": true,
+      "emailDisabled": true,
+      "cancelDisabled": true,
+      "live": [
+        "Menyimpan client."
+      ]
+    },
+    "createSuccess": {
+      "url": "/clients",
+      "notice": "Client ditambahkan.",
+      "noticeTone": "success",
+      "name": "",
+      "email": "",
+      "first": "Studio Baru baru@contoh.test Dibuat 1 Jan 2027",
+      "count": "24",
+      "rows": 20,
+      "button": "Simpan client",
+      "disabled": false,
+      "nameDisabled": false,
+      "posts": 1,
+      "rsc": [
+        "/clients?_rsc=rSbs5hRn3GkwcqcR"
+      ]
+    },
+    "create400Required": {
+      "nameError": "Nama wajib diisi.",
+      "emailError": "Email tidak valid.",
+      "nameInvalid": "true",
+      "emailInvalid": "true",
+      "nameDescribed": "client-name-error",
+      "emailDescribed": "client-email-error",
+      "focus": "client-name",
+      "role": "alert"
+    },
+    "create400LongName": {
+      "nameError": "Nama maksimal 120 karakter.",
+      "emailError": null,
+      "name": "Studio aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "email": "valid@contoh.test",
+      "focus": "client-name"
+    },
+    "create400Email": {
+      "nameError": null,
+      "emailError": "Email tidak valid.",
+      "name": "Klien Valid",
+      "email": "bukan-email",
+      "focus": "client-email"
+    },
+    "createErrorNoFocusSteal": {
+      "focus": "client-name",
+      "emailError": "Email tidak valid.",
+      "name": "Klien Valid Baru"
+    },
+    "create400LongEmail": {
+      "emailError": "Email maksimal 254 karakter.",
+      "name": "Klien Valid Baru",
+      "emailLength": 262
+    },
+    "create429": {
+      "alerts": [
+        "Terlalu banyak percobaan. Coba lagi nanti."
+      ],
+      "name": "Klien Uji",
+      "email": "uji@contoh.test",
+      "disabled": false,
+      "text": "Simpan client"
+    },
+    "create403": {
+      "text": "Anda tidak memiliki akses ke data ini.Kembali ke dashboard",
+      "back": "/",
+      "name": "Klien Uji",
+      "listStillVisible": true
+    },
+    "create500During": {
+      "alerts": [
+        "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+      ],
+      "button": "Memuat daftar…",
+      "disabled": true,
+      "spinner": "spin",
+      "name": "Klien Ambigu",
+      "email": "ambigu@contoh.test",
+      "rsc": 1
+    },
+    "create500After": {
+      "button": "Simpan client",
+      "disabled": false,
+      "alerts": [
+        "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+      ],
+      "rows": 20,
+      "count": "23",
+      "rsc": 1
+    },
+    "createNetwork": {
+      "alerts": [
+        "Client belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+      ],
+      "name": "Klien Jaringan"
+    },
+    "create401": {
+      "url": "/login?returnTo=%2Fclients%3Fsearch%3Dstudio&expired=1",
+      "text": "TagihinMasuk ke TagihinGunakan email dan kata sandi akun yang diberikan untuk workspace kamu.Sesi berakhir. Masuk lagi untuk melanjutkan.EmailKata sandiMasukTag",
+      "email": ""
+    },
+    "readError": {
+      "alerts": [
+        "Daftar client belum bisa dimuatMuat ulang daftar client.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah client",
+      "headerDisabled": false,
+      "retry": true,
+      "search": true,
+      "h1": "Clients"
+    },
+    "readNetwork": {
+      "alerts": [
+        "Daftar client belum bisa dimuatMuat ulang daftar client.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah client",
+      "headerDisabled": false,
+      "retry": true,
+      "search": true,
+      "h1": "Clients"
+    },
+    "read429": {
+      "alerts": [
+        "Daftar client belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah client",
+      "headerDisabled": false,
+      "retry": true,
+      "search": true,
+      "h1": "Clients"
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke data ini",
+      "text": "Anda tidak memiliki akses ke data iniAkunmu tidak punya izin untuk membuka data ini.Kembali ke dashboard",
+      "back": "/",
+      "list": false,
+      "addButtons": 0,
+      "rows": 0
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Fclients%3Flimit%3D10&expired=1",
+      "text": "TagihinMasuk ke TagihinGunakan email dan kata sandi akun yang diberikan untuk workspace kamu.Sesi berakhir. Masuk lagi untuk melanjutkan.EmailKata sandiMasukTagihin · Workspace penagihan untuk freelan"
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Fclients",
+      "email": true
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat daftar client."
+      ],
+      "skeletons": 18,
+      "toggle": "Tambah client",
+      "toggleDisabled": true,
+      "search": false,
+      "h1": "Clients",
+      "paginationPlaceholder": true
+    }
+  },
+  "interactions": {
+    "search": {
+      "url": "/clients?search=studio",
+      "value": "studio",
+      "focus": "client-search",
+      "names": [
+        "Studio Averil",
+        "Kano Studio",
+        "Nadya Studio"
+      ],
+      "count": "3",
+      "pagination": false,
+      "clear": 1,
+      "status": [],
+      "rsc": [
+        "/clients?search=studio&_rsc=1CC8-yRbmiPJS-5U"
+      ],
+      "posts": 0
+    },
+    "searchCleared": {
+      "url": "/clients",
+      "value": "",
+      "rows": 20,
+      "count": "23",
+      "clear": 0
+    },
+    "page2": {
+      "names": [
+        "Ruang Reka",
+        "Tiga Warna",
+        "Nadya Studio"
+      ],
+      "info": "Halaman 2 dari 2",
+      "current": "2"
+    },
+    "searchResetsPage": {
+      "url": "/clients?search=studio",
+      "names": [
+        "Studio Averil",
+        "Kano Studio",
+        "Nadya Studio"
+      ]
+    },
+    "searchDeepLink": {
+      "value": "kopi",
+      "rows": 1,
+      "name": "Kopi Senja",
+      "clear": 1
+    },
+    "limit10": {
+      "rows": 10,
+      "info": "Halaman 1 dari 3",
+      "next": "/clients?limit=10&page=2"
+    },
+    "paginationBack": {
+      "url": "/clients?limit=10",
+      "rows": 10,
+      "info": "Halaman 1 dari 3"
+    },
+    "limitSearch": {
+      "url": "/clients?search=studio&limit=10",
+      "rows": 3
+    }
+  },
+  "keyboard": {},
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "spinner": {
+      "text": "Menyimpan client…",
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 115,
+  "total": 115
+}

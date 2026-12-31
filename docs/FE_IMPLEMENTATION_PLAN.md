@@ -264,7 +264,7 @@ S2 PG-AUTH-1 Login (+07) .......... review
 S3 PG-WS-6 Invoice privat (+07) ... review
 S4 PG-WS-8 Tinjau proposal (+07) ... review
 S5 PG-PUB-1 Invoice publik (+07) ... review
-S6 PG-WS-2 Clients (+07) .......... todo
+S6 PG-WS-2 Clients (+07) .......... review
 S7 PG-WS-3 Projects (+07) ......... todo
 S8 PG-WS-4 Project detail (+07) ... todo
 S9 PG-WS-5 Invoices (+07) ......... todo

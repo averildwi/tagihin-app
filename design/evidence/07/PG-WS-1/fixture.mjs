@@ -20,7 +20,35 @@ const SHARE_URL = 'https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3h
 const CLIENTS = [
   { id: 'client-1', displayName: 'Nadya Studio', email: 'nadya@contoh.test', createdAt: '2026-01-05T03:00:00.000Z' },
 ];
+const CLIENTS_FILLED = [
+  { id: 'client-101', displayName: 'Studio Averil', email: 'halo@studioaveril.test', createdAt: '2026-12-30T04:10:00.000Z' },
+  { id: 'client-102', displayName: 'Kopi Senja', email: 'tagihan@kopisenja.test', createdAt: '2026-12-28T02:30:00.000Z' },
+  { id: 'client-103', displayName: 'Bintang Kreasi', email: 'keuangan@bintangkreas.test', createdAt: '2026-12-27T06:15:00.000Z' },
+  { id: 'client-104', displayName: 'Rumah Anyam', email: 'admin@rumahanyam.test', createdAt: '2026-12-26T03:45:00.000Z' },
+  { id: 'client-105', displayName: 'Loka Print', email: 'invoice@lokaprint.test', createdAt: '2026-12-24T07:20:00.000Z' },
+  { id: 'client-106', displayName: 'Sinar Timur', email: 'bayar@sinartimur.test', createdAt: '2026-12-22T01:05:00.000Z' },
+  { id: 'client-107', displayName: 'Taman Kata', email: 'finance@tamankata.test', createdAt: '2026-12-20T08:40:00.000Z' },
+  { id: 'client-108', displayName: 'Arunika Design', email: 'billing@arunika.test', createdAt: '2026-12-18T05:55:00.000Z' },
+  { id: 'client-109', displayName: 'Pijar Labs', email: 'ap@pijarlabs.test', createdAt: '2026-12-16T02:10:00.000Z' },
+  { id: 'client-110', displayName: 'Kano Studio', email: 'hello@kanostudio.test', createdAt: '2026-12-14T09:25:00.000Z' },
+  { id: 'client-111', displayName: 'Melati Digital', email: 'tagihan@melatidigital.test', createdAt: '2026-12-12T04:35:00.000Z' },
+  { id: 'client-112', displayName: 'Aksara Nusantara', email: 'keuangan@aksaranusantara.test', createdAt: '2026-12-10T06:50:00.000Z' },
+  { id: 'client-113', displayName: 'Wahana Rasa', email: 'invoice@wahanarasa.test', createdAt: '2026-12-08T03:15:00.000Z' },
+  { id: 'client-114', displayName: 'Biru Langit', email: 'admin@birulangit.test', createdAt: '2026-12-06T07:05:00.000Z' },
+  { id: 'client-115', displayName: 'Sanggar Tari', email: 'bayar@sanggartari.test', createdAt: '2026-12-04T02:45:00.000Z' },
+  { id: 'client-116', displayName: 'Rimbun Media', email: 'finance@rimbunmedia.test', createdAt: '2026-12-02T08:30:00.000Z' },
+  { id: 'client-117', displayName: 'Cakrawala Tour', email: 'billing@cakrawala.test', createdAt: '2026-11-30T05:20:00.000Z' },
+  { id: 'client-118', displayName: 'Denyut Nadi', email: 'ap@denyutnadi.test', createdAt: '2026-11-28T01:55:00.000Z' },
+  { id: 'client-119', displayName: 'Ombak Kreatif', email: 'hello@ombakkreatif.test', createdAt: '2026-11-26T09:10:00.000Z' },
+  { id: 'client-120', displayName: 'Pagi Cerah', email: 'tagihan@pagicerah.test', createdAt: '2026-11-24T03:40:00.000Z' },
+  { id: 'client-121', displayName: 'Ruang Reka', email: 'keuangan@ruangreka.test', createdAt: '2026-11-22T06:05:00.000Z' },
+  { id: 'client-122', displayName: 'Tiga Warna', email: 'invoice@tigawarna.test', createdAt: '2026-11-20T04:25:00.000Z' },
+  { id: 'client-1', displayName: 'Nadya Studio', email: 'nadya@contoh.test', createdAt: '2026-01-05T03:00:00.000Z' },
+];
 let invoiceState = null;
+let clientsState = null;
+let clientsDelayMs = 0;
+let clientsCreatedSeq = 0;
 
 function resetInvoiceScenario() {
   const base = {
@@ -88,8 +116,20 @@ function resetInvoiceScenario() {
   return invoiceState;
 }
 
-function envelope(data, meta) {
-  return { statusCode: 200, message: 'OK', data, timestamp: now(), ...(meta ? { meta } : {}) };
+function envelope(data, meta, code = 200) {
+  return { statusCode: code, message: code === 201 ? 'Created' : 'OK', data, timestamp: now(), ...(meta ? { meta } : {}) };
+}
+function resetClientsScenario() {
+  clientsState = scenario === 'clients_empty' ? [] : CLIENTS_FILLED.map((client) => ({ ...client }));
+  clientsCreatedSeq = 0;
+  return clientsState;
+}
+function activeClients() {
+  if (scenario.startsWith('clients_')) {
+    if (!clientsState) resetClientsScenario();
+    return clientsState;
+  }
+  return CLIENTS;
 }
 function failure(status, message, code) {
   return { statusCode: status, message, data: null, error: code ?? message, timestamp: now() };
@@ -458,10 +498,12 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.proposalDelayMs === 'number') proposalDelayMs = body.proposalDelayMs;
     if (typeof body.publicDelayMs === 'number') publicDelayMs = body.publicDelayMs;
     if (typeof body.publicQrTtlMs === 'number') publicQrTtlMs = body.publicQrTtlMs;
+    if (typeof body.clientsDelayMs === 'number') clientsDelayMs = body.clientsDelayMs;
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs });
+    if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
+    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -505,6 +547,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
+    if (scenario === 'clients_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -588,11 +631,58 @@ const server = http.createServer(async (req, res) => {
     const total = rows.length;
     return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
   }
-  if (req.method === 'GET' && p === '/api/clients') {
-    if (readsDelayMs > 0) await sleep(readsDelayMs);
-    const page = Number(url.searchParams.get('page') ?? '1');
-    const limit = Number(url.searchParams.get('limit') ?? '20');
-    return send(200, envelope(CLIENTS.slice((page - 1) * limit, page * limit), pageMeta(CLIENTS.length, page, limit)));
+  if (p === '/api/clients') {
+    if (req.method === 'GET') {
+      if (readsDelayMs > 0) await sleep(readsDelayMs);
+      if (scenario === 'clients_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'clients_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'clients_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'clients_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'clients_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+      const page = Number(url.searchParams.get('page') ?? '1');
+      const limit = Number(url.searchParams.get('limit') ?? '20');
+      const term = (url.searchParams.get('search') ?? '').trim().toLowerCase();
+      const all = activeClients();
+      const rows = term
+        ? all.filter((client) => client.displayName.toLowerCase().includes(term) || client.email.toLowerCase().includes(term))
+        : all;
+      return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(rows.length, page, limit)));
+    }
+    if (req.method === 'POST') {
+      let raw = '';
+      for await (const chunk of req) raw += chunk;
+      let body = {};
+      try { body = raw ? JSON.parse(raw) : {}; } catch { return send(400, failure(400, 'Bad Request', 'Bad Request')); }
+      if (clientsDelayMs > 0) await sleep(clientsDelayMs);
+      if (scenario === 'clients_create_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+      if (scenario === 'clients_create_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'clients_create_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'clients_create_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'clients_create_network') { req.socket.destroy(); return; }
+      const displayName = typeof body.displayName === 'string' ? body.displayName : '';
+      const email = typeof body.email === 'string' ? body.email : '';
+      const errors = [];
+      if (!displayName.trim()) errors.push('displayName: should not be empty');
+      else if (displayName.length > 120) errors.push('displayName: must be shorter than or equal to 120 characters');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push('email: must be an email');
+      else if (email.length > 254) errors.push('email: must be shorter than or equal to 254 characters');
+      if (errors.length) return send(400, failure(400, errors, 'Bad Request'));
+      clientsCreatedSeq += 1;
+      const created = {
+        id: `client-new-${clientsCreatedSeq}`,
+        displayName,
+        email: email.toLowerCase(),
+        createdAt: new Date().toISOString(),
+      };
+      if (scenario.startsWith('clients_')) {
+        if (!clientsState) resetClientsScenario();
+        clientsState.unshift(created);
+      } else {
+        CLIENTS.unshift(created);
+      }
+      return send(201, envelope(created, undefined, 201));
+    }
+    return send(405, failure(405, 'Method not allowed', 'Method Not Allowed'));
   }
   if (req.method === 'GET' && p === '/api/payments') {
     if (readsDelayMs > 0) await sleep(readsDelayMs);
