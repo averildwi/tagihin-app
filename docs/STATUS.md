@@ -15,8 +15,8 @@ Rebuild of the frontend documentation and UI for `tagihin-app` with the upgraded
 | 02 UX | `docs/UX.md` (commit `f37d65c`) | **Approved** 2026-12-31 | Owner: "udah oke". |
 | 03A Exploration | `design/lab/03a/`, `design/evidence/03a/`, `design/03A_EXPLORATION.md`, `design/lab/03a/b-pages.html`, `design/evidence/03a-b/`, `design/03A_B_LABS.md` | **Approved** 2026-12-31 | Owner selected **B — Meja Kerja** ("aku pilih B"), then approved the matching labs for the 4 remaining core PGs and asked to proceed ("gas lanjut"). VERIFY-B PASS; entry bug fixed in `14c19eb`. |
 | 03 DESIGN | `docs/DESIGN.md` (code-first: written from B after lab approval; no 03B–03E) | Written — **waiting owner approval** | 11 sections from direction B, token layer, component map and DS gap list. |
-| 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` | Not started (may run after UX approval) | — |
-| 05 Audit | `docs/FE_AUDIT.md` (fresh session) | Not started | — |
+| 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` (prompt 04) | Written — **waiting owner approval** | 11 decisions covering platform §4, target tree, config table; 30-endpoint map, error copy, auth flow, lists, projections, gaps, validation checklist. |
+| 05 Audit | `docs/FE_AUDIT.md` (fresh session, after DESIGN + 04 approval) | Not started | — |
 | 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | Not started | — |
 | 07 Polish | per-screen review reports | Not started | — |
 
