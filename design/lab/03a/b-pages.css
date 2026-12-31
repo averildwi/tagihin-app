@@ -371,7 +371,7 @@ html:not([data-chrome="0"]) .v.b.pgsec .main {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px 16px;
+  gap: 12px 16px;
   padding-top: 4px;
 }
 
@@ -443,7 +443,7 @@ html:not([data-chrome="0"]) .v.b .auth-wrap {
 }
 
 .v.b .auth-card .pdesc {
-  margin: 8px 0 22px;
+  margin: 8px 0 24px;
 }
 
 .v.b .auth-form {
@@ -613,8 +613,8 @@ html:not([data-chrome="0"]) .v.b .auth-wrap {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 5px;
-  padding: 16px 12px 10px;
+  gap: 6px;
+  padding: 16px 12px 12px;
   text-align: center;
 }
 
@@ -632,6 +632,10 @@ html:not([data-chrome="0"]) .v.b .auth-wrap {
 .v.b .empty-ic .ic {
   width: 19px;
   height: 19px;
+}
+
+.v.b .empty-in .linkbtn {
+  margin: 2px 0 0;
 }
 
 .v.b .empty-in b {
@@ -665,7 +669,7 @@ html:not([data-chrome="0"]) .v.b .auth-wrap {
 
 .v.b .status-lead + .help,
 .v.b .status-lead + .consequence {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .v.b .consequence {
@@ -687,7 +691,7 @@ html:not([data-chrome="0"]) .v.b .auth-wrap {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  margin-top: 14px;
+  margin-top: 16px;
 }
 
 .v.b .dec-actions .btn {
@@ -900,7 +904,7 @@ html:not([data-chrome="0"]) .v.b .pub {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
-  margin: 22px 0 0;
+  margin: 20px 0 0;
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
@@ -920,7 +924,7 @@ html:not([data-chrome="0"]) .v.b .pub {
 }
 
 .v.b .pay-area {
-  margin-top: 22px;
+  margin-top: 20px;
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
@@ -929,7 +933,7 @@ html:not([data-chrome="0"]) .v.b .pub {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   padding: 10px 12px;
   border-radius: 12px;
   background: var(--teal-soft);
@@ -948,8 +952,8 @@ html:not([data-chrome="0"]) .v.b .pub {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
-  margin-top: 14px;
+  gap: 12px;
+  margin-top: 16px;
   padding: 18px;
   border-radius: 16px;
   background: var(--soft);
@@ -990,7 +994,7 @@ html:not([data-chrome="0"]) .v.b .pub {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 14px;
+  margin-top: 16px;
 }
 
 .v.b .doc-404 {
@@ -1115,6 +1119,18 @@ html:not([data-chrome="0"]) .v.b .pub {
 
   .v.b .form-grid {
     grid-template-columns: 1fr;
+  }
+
+  .v.b [data-pg="proposal"] .backrow {
+    margin-bottom: 10px;
+  }
+
+  .v.b [data-pg="proposal"] .phead {
+    margin-bottom: 12px;
+  }
+
+  .v.b [data-pg="proposal"] .card {
+    padding: 16px 14px 12px;
   }
 
   .v.b .inv-panel {

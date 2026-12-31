@@ -145,6 +145,24 @@ for (const [pid, set] of Object.entries(SETS)) {
       if (!info.fonts.geist || !info.fonts.mono) fail(`${tag}: fonts not loaded`);
       if (info.minFont < 12) fail(`${tag}: min font ${info.minFont}px (${info.minText})`);
       if (info.page !== pid || info.state !== st) fail(`${tag}: wrong page/state (${info.page}/${info.state})`);
+      if (vp.label === '360x640') {
+        report.captures[pid][st][vp.label].fold = await page.evaluate((pg) => {
+          const sels = { auth: ['.auth-card'], invoice: ['.inv-panel'], proposal: ['.card[aria-labelledby="prop-reason-h"]', '.alert[data-s]'], public: ['.doc-head', '.doc-parties', '.qr-img', '.doc', '.doc-404', '.pay-actions .btn'] }[pg] || [];
+          const sec = document.querySelector('.pgsec:not([hidden])');
+          const res = { vh: innerHeight };
+          sels.forEach((sel) => {
+            const el = [...sec.querySelectorAll(sel)].find((x) => {
+              const c = getComputedStyle(x);
+              const r = x.getBoundingClientRect();
+              return c.display !== 'none' && c.visibility !== 'hidden' && r.width > 0 && r.height > 0;
+            });
+            if (!el) return;
+            const r = el.getBoundingClientRect();
+            res[sel] = { top: Math.round(r.top), bottom: Math.round(r.bottom), inFold: r.bottom <= innerHeight };
+          });
+          return res;
+        }, pid);
+      }
       await page.screenshot({ path: path.join(OUT, `${tag}_full.png`), fullPage: true });
       if (vp.fold) await page.screenshot({ path: path.join(OUT, `${tag}_fold.png`), fullPage: false });
       await ctx.close();
@@ -186,6 +204,7 @@ for (const [pid, set] of Object.entries(SETS)) {
   await page.click(`${S} [data-promise-form] button[type="submit"]`);
   await page.waitForTimeout(80);
   out.invoicePromise = await page.evaluate(() => ({ noteVisible: !document.querySelector('.pgsec:not([hidden]) [data-promise-note]').hidden }));
+  if (out.invoicePromise.noteVisible !== true) fail('invoice: promise note not shown');
   await page.fill(`${S} #inv-tr-amount`, '1.000.000');
   await page.click(`${S} [data-transfer-form] button[type="submit"]`);
   await page.waitForTimeout(100);
@@ -230,9 +249,10 @@ for (const [pid, set] of Object.entries(SETS)) {
   await page.goto(url('proposal', 'pending'), { waitUntil: 'load' });
   out.pendingApproveDisabled = await page.evaluate(() => {
     const s = document.querySelector('.pgsec:not([hidden])');
-    const b = s.querySelector('[data-approve]');
+    const b = [...s.querySelectorAll('[data-approve]')].find((x) => !x.closest('[hidden]'));
     return { exists: !!b, disabled: b ? b.disabled : null, dueValue: s.querySelector('[data-due]').value };
   });
+  if (!out.pendingApproveDisabled.exists || out.pendingApproveDisabled.disabled !== true) fail('proposal: visible pending approve button is not disabled');
   await page.click(`${S} [data-save]`);
   await page.waitForTimeout(100);
   out.saveEmpty = await page.evaluate(() => {
@@ -245,10 +265,13 @@ for (const [pid, set] of Object.entries(SETS)) {
   await page.waitForTimeout(150);
   out.saved = await page.evaluate(() => {
     const s = document.querySelector('.pgsec:not([hidden])');
-    return { state: s.dataset.state, dueValue: s.querySelector('[data-due]').value, savedNoteVisible: !s.querySelector('[data-saved-note]').hidden, approveDisabled: s.querySelector('[data-approve]').disabled };
+    const b = [...s.querySelectorAll('[data-approve]')].find((x) => !x.closest('[hidden]'));
+    return { state: s.dataset.state, dueValue: s.querySelector('[data-due]').value, savedNoteVisible: !s.querySelector('[data-saved-note]').hidden, approveDisabled: b ? b.disabled : null };
   });
   if (out.saveEmpty.errVisible !== true || out.saveEmpty.state !== 'pending') fail('proposal: empty due date not blocked');
+  if (out.pendingApproveDisabled.disabled !== true) fail('proposal: pending approve should stay disabled before saving a due date');
   if (out.saved.state !== 'filled' || out.saved.dueValue !== '2027-01-15' || out.saved.savedNoteVisible !== true) fail('proposal: save revision failed');
+  if (out.saved.approveDisabled !== false) fail('proposal: approve not enabled after saving the due date');
   await page.click(`${S} [data-approve]:visible`);
   await page.waitForTimeout(60);
   out.approvePending = await page.evaluate(() => {
@@ -354,7 +377,8 @@ for (const [pid, set] of Object.entries(SETS)) {
     const trigger = s.querySelector('.nav-i[data-title="Klien"]');
     return { hidden: layer.hidden, focusReturned: document.activeElement === trigger };
   });
-  if (!out.overlay.visible || !out.overlayClosed.hidden || !out.overlayClosed.focusReturned) fail('overlay: placeholder open/close flow failed');
+  if (!out.overlay.visible || out.overlay.title !== 'Klien' || out.overlay.pg !== 'PG-WS-2' || !out.overlay.focused) fail('overlay: placeholder open details failed');
+  if (!out.overlayClosed.hidden || !out.overlayClosed.focusReturned) fail('overlay: placeholder close/focus return failed');
 
   if (errs.length) fail(`interactions: ${errs.join(' | ')}`);
   out.errors = errs;

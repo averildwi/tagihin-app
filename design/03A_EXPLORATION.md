@@ -1,6 +1,6 @@
 # 03A — Dashboard exploration (code-first)
 
-**Status: direction B — Meja Kerja selected by the owner (2026-12-31: "aku pilih B").** Matching `lab` previews for the other 4 core PGs are in `design/lab/03a/b-pages.html` (`design/03A_B_LABS.md`); DESIGN is written after those previews are approved. The A/B/C comparison below stays as the 03A decision record; A and C are rejected experiments.
+**Status: direction B — Meja Kerja selected by the owner (2026-12-31: "aku pilih B") and matching labs approved ("gas lanjut"); 05-audit corrections applied 2026-12-31.** Matching `lab` previews for the other 4 core PGs are in `design/lab/03a/b-pages.html` (`design/03A_B_LABS.md`); DESIGN is written after those previews are approved. The A/B/C comparison below stays as the 03A decision record; A and C are rejected experiments.
 
 - Mode `code-first` · tier `standard` · first PG `PG-WS-1` Dashboard (UX [A]).
 - Inputs: `docs/FE_BRIEF.md` (commit `f97f9f5`), approved `docs/UX.md` (`f37d65c`), proposed tokens below.
@@ -84,14 +84,16 @@ Pairwise results (evidence: `design/evidence/03a/{a,b,c}_1280x800_full.png`, `*_
 
 V1 PASS · V2 PASS (unique visible decision per direction: A hairline ledger strip + tick; B white money panel + 2×2 metric grid; C dark mono console strip) · V3 PASS (A → precise money overview for freelancers who think in ledgers; B → a calmer daily workspace that lowers billing anxiety; C → control-desk clarity for frequent scanning) · V4 PASS (differences are structural, not palette/radius/ornament swaps) · V5 PASS (same `PRIORITAS`, role, data, primary action and return path; tested in all three).
 
-## 03F evidence (03A row: V for the set; H, N, C, T per variant; K/P N/A at 03A)
+## 03F evidence — 03A A/B/C Dashboard exploration set (V for the set; H, N, C, T per variant; K/P n/a for this single-screen set)
+
+For the owner-selected code-first `lab` set (Dashboard B + the four matching labs) 03F also requires K; per-ID H/N/C/T/K evidence for the four matching labs is in `design/03A_B_LABS.md` §03F evidence, with geometry QA in `design/evidence/03a-b/geometry-qa.json` and 16 zoom crops. P is N/A in code-first (no 03D prototype).
 
 Common measurements (`verify-report.json`, `typography.json`, `contrast.json`):
 
 - Viewports 360×640, 768×1024, 1024×768, 1280×800: **0 horizontal overflow, 0 duplicate ids, 0 console/page/request errors**, fonts loaded (`Geist`, `Geist Mono`).
 - All visible interactive controls ≥ 44 px high (17–18 controls at 360, 25–26 at 1280).
 - Amount fit (`data-fit`): all totals inside their containers at every viewport.
-- 360×640 fold shows the complete five-total summary in every direction: bottoms A 564, B 560, C 621 (≤ 640).
+- 360×640 fold shows the complete five-total summary in every direction: `typography.json → summaryRect.bottom` = A 564, B 562, C 622 (≤ 640).
 - Keyboard: first Tab → “Lewati ke konten”, 44 px, outline `solid 2px rgb(36, 88, 189)`, visible at (10, 10).
 - Interactions (all three pass): check pending label/`aria-busy`/`aria-disabled` → result visible + live region + label restored; filter REVIEW_PROPOSAL → 1 row, count 1, “Halaman 1 dari 1”, reset visible; reset → 3 rows, count 5, page 1 of 2; page 2 → 2 rows; row “Buka” → placeholder title/PG, focus on back, back → dashboard + Dashboard active; nav “Klien” → placeholder `PG-WS-2`.
 - Mobile menu (360×640): opens (A 304 px drawer, B 308 px drawer, C 360 px dropdown), `aria-expanded` true, Escape closes, no overflow.
@@ -138,6 +140,17 @@ Common measurements (`verify-report.json`, `typography.json`, `contrast.json`):
 ### K / P
 
 K1–K3 and P1–P2: **N/A for 03A** (one screen per direction; no shared masters, prototypes or cross-screen consistency checks yet — 03F's 03A row excludes K and P). K and P apply in 07.
+
+### Correction log (authoring-time fixes during 03F self-review, before the first capture run)
+
+These corrections were made while authoring the lab, before any capture existed; no pre-fix screenshots were saved. The table records each change and the after-fix evidence (05-audit finding 9).
+
+| Fix | Change made | After-fix evidence |
+|---|---|---|
+| H3 one filled primary | C filter “Terapkan” changed from an ink-filled button to soft; pagination current page changed from filled ink to a soft tint + inset underline in A/C; A primary stays near-black, B teal | screenshots `design/evidence/03a/{a,b,c}_1280x800_full.png`; only “Jalankan cek agent” is filled with a solid background on the Dashboard in each direction (`verify-report.json`) |
+| T4 no nested cards | B money panel inner tiles removed (plain 2×2 grid behind one hairline); B queue rows moved out of the card to standalone white row cards | `design/evidence/03a/b_1280x800_full.png`, `b_360x640_full.png` |
+| T1 min text 12 px | A brand label 11.5→12, top avatar 10→12; B version chip 11.5→12, top avatar 11→12; C avatar 11→12 | `typography.json → minFont` = 12 px for A, B, C at 360 and 1280 |
+| H4 phone fold | C mobile top bar 56 px, main padding 16, panel/head spacing tightened, cell padding 11 px → summary compacted | before 657 → after **622** (`typography.json → summaryRect.bottom` C 360×640); A 564, B 562 |
 
 ## Risks and notes (honest)
 

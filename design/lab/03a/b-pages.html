@@ -153,6 +153,7 @@
                 <span class="empty-ic" aria-hidden="true"><svg class="ic"><use href="#i-card"/></svg></span>
                 <b>Belum ada pembayaran</b>
                 <span>Pembayaran yang terdeteksi atau tercatat akan muncul di sini.</span>
+                <a class="linkbtn" href="#inv-transfer-h">Catat transfer manual<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
               </div>
               <div class="pay-row" data-s="review review-none">
                 <span class="pay-ic" aria-hidden="true"><svg class="ic"><use href="#i-card"/></svg></span>
@@ -358,7 +359,7 @@
               </div>
               <div class="sub-block" data-s="settlement">
                 <p class="sub-k">Alasan</p>
-                <p class="reason">Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018 dan menunggu persetujuan pencatatan.</p>
+                <p class="reason">Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018.</p>
               </div>
               <div class="sub-block" data-s="advisory">
                 <p class="sub-k">Alasan</p>
@@ -372,9 +373,9 @@
                   <li>Jatuh tempo invoice belum ditetapkan</li>
                 </ul>
                 <ul class="facts" data-s="settlement">
-                  <li>Pembayaran QRIS uji coba (XENDIT_TEST) · Rp 1.800.000 · status Terdeteksi</li>
-                  <li>Invoice INV-2026-018 · belum dibayar, menunggu tinjauan pembayaran</li>
-                  <li>Belum ada pembayaran tercatat untuk invoice ini</li>
+                  <li>Pembayaran QRIS uji coba · Rp 1.800.000 · Terdeteksi</li>
+                  <li>Invoice INV-2026-018 · menunggu tinjauan pembayaran</li>
+                  <li>Belum ada pembayaran tercatat</li>
                 </ul>
                 <ul class="facts" data-s="advisory">
                   <li>Invoice INV-2026-012 · Rp 5.200.000 · jatuh tempo 28 Des 2026</li>
@@ -498,7 +499,7 @@ Studio Averil</textarea>
                 <p class="status-lead">Setujui hanya setelah jatuh tempo invoice diisi dan versi tersimpan ditinjau.</p>
                 <p class="help">Isi jatuh tempo invoice di formulir, simpan revisi, lalu tinjau versi baru sebelum menyetujui.</p>
                 <div class="dec-actions">
-                  <button type="button" class="btn btn-primary" disabled>Setujui penerbitan dan email</button>
+                  <button type="button" class="btn btn-primary" data-approve disabled>Setujui penerbitan dan email</button>
                   <button type="button" class="btn btn-ghost" data-skip data-skip-msg="Proposal dilewati. Tidak ada invoice atau email yang dikirim.">Lewati proposal</button>
                 </div>
               </div>

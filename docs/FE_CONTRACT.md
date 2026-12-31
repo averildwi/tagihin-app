@@ -1,6 +1,6 @@
 # Tagihin — Frontend API contract (FE_CONTRACT)
 
-**Status: Draft for owner approval (prompt 04, Part B).** Inputs: `docs/FE_BRIEF.md`, approved `docs/UX.md`, `docs/DESIGN.md`, `docs/FE_DECISIONS.md`, and the backend `API_SPEC.md` at `325c75c` in `../../tagihin-backend/docs/`. P0 only. Paths prefixed `/api` in the endpoint table are **NestJS** routes; Next BFF paths are identified separately. This document does not change code.
+**Status: Approved by the owner (2026-12-31: "oke boleh"; see `docs/STATUS.md`), with 05-audit corrections (2026-12-31).** Inputs: `docs/FE_BRIEF.md`, approved `docs/UX.md`, `docs/DESIGN.md`, `docs/FE_DECISIONS.md`, and the backend `API_SPEC.md` at `325c75c` in `../../tagihin-backend/docs/`. P0 only. Paths prefixed `/api` in the endpoint table are **NestJS** routes; Next BFF paths are identified separately. This document does not change code.
 
 ## 1. Envelope types
 
@@ -146,7 +146,7 @@ Numbered pagination from `meta.totalPages`: `page=1`, `limit=20`, max `limit=100
 | List / page | Query DTO fields (beyond `page`, `limit`) |
 |---|---|
 | Queue, PG-WS-1 | `kind`: `REVIEW_PROPOSAL`, `REVIEW_PAYMENT`, `RECONCILE_PAYMENT`, `BILL_MILESTONE`; fixed preview `GET /proposals?status=PENDING&page=1&limit=5` |
-| Clients, PG-WS-2 (lookups in 3/5/6) | `search` (max 100; name/email, case-insensitive) |
+| Clients, PG-WS-2 (lookups in PG-WS-3/4/5/6) | `search` (max 100; name/email, case-insensitive) |
 | Projects, PG-WS-3 | `clientId` |
 | Invoices, PG-WS-5 | `clientId`, `status`, `dueFrom`, `dueTo` (inclusive WIB; inverted range rejected) |
 | Payments, PG-WS-6 (history) | `invoiceId`, `page`, `limit` |
@@ -166,7 +166,7 @@ Read mode `R` = `request`, `P` = `requestPage`, `W` = mutation via `request` (se
 | POST `/api/auth/change-password` | PG-WS-11 | W → `AccessTokenResult` | A, V, 400 incorrect current password, T | Replace cookie; refresh session; stay on page. |
 | POST `/api/auth/logout-all` | PG-WS-11 | W → `null` | A, T | Confirmed revocation only: clear cookie and go to login. |
 | GET `/api/workspaces/current` | PG-WS-1–11 shell | R → `Workspace` | A, M | Private entry/refresh. |
-| GET `/api/clients` | PG-WS-2, lookups PG-WS-3/5/6 | P → `Client` | A, V | List/search, client selector and name lookup. |
+| GET `/api/clients` | PG-WS-2, lookups PG-WS-3/4/5/6 | P → `Client` | A, V | List/search, client selector and name lookup. |
 | POST `/api/clients` | PG-WS-2 | W → `Client` | A, V, T | Refresh the clients list; clear form on success. |
 | GET `/api/projects` | PG-WS-3 | P → `Project` | A, V | List filters and page. |
 | POST `/api/clients/:clientId/projects` | PG-WS-3 | W → `ProjectDetail` | A, V, M, O, T | Open the new project (PG-WS-4) or refresh the list. |
@@ -237,16 +237,16 @@ Handwritten TypeScript projections under `src/lib/api/` and `src/lib/types.ts`, 
 
 ## 9. Gaps in API and integration
 
-| Item | Impact / handling |
-|---|---|
-| Proposal lacks `projectId` (has `milestoneId`) and a general approval-blocker reason; audit lacks actor display names | PG-WS-8 never invents project links, blocker explanations or user lookups; show facts as text, “Anda” only when the actor ID matches `/auth/me`; otherwise actor kind/time. |
-| Invoice detail exposes `milestoneId` but no `projectId` or project title | PG-WS-6 shows invoice facts only; no project link from a milestone invoice. |
-| Payment rows expose `invoiceId` but no invoice reference, client name or description | PG-WS-9 rows link to PG-WS-6 by `invoiceId` and show payment facts only; no fabricated invoice label. |
-| List and invoice projections carry `clientId` but no client display name (clients/projects/invoices/payments contexts) | Resolve names through `GET /api/clients` (owned pages, `limit=100`); omit the name when the client is not returned; never render a raw UUID as a name. |
-| Payment promise creation returns the saved promise, but no read/list route or invoice projection returns the latest promise on revisit | PG-WS-6 confirms the submission without claiming the note remains visible after reload; do not infer a due-date change. |
-| `paymentOptions` exposes availability, but no public reason for unavailability, authoritative replacement timeline, or push/status stream | PG-PUB-1 shows generic unavailability, uses refresh for persisted status, and lets `prepare-qr` decide whether instructions may be returned. |
-| BFF trusted-forwarding topology and the public origin are not confirmed (`TRUST_PROXY_HOPS=0` provisional) | BFF does not trust/forward caller-supplied `X-Forwarded-For`; forwarded traffic shares the proxy rate-limit bucket until the ingress is verified; `PUBLIC_APP_URL`/`FRONTEND_URL` must be aligned to the real Next origin before deploy. Deployment gate, not a UX blocker. |
-| Contract-layer naming/copy drift from the rebuilt docs | `requestRaw` alias to be added in 06 (currently `requestEnvelope`); `AUTH_COPY.sessionExpired` copy to be aligned to “Sesi berakhir. Masuk lagi untuk melanjutkan.”; old UI primitives to be retired as screens migrate. |
+| Affected PG(s) | Gap or contract limit | Impact / handling |
+|---|---|---|
+| PG-WS-8, PG-WS-10 | Proposal lacks `projectId` (has `milestoneId`) and a general approval-blocker reason; audit lacks actor display names | PG-WS-8 never invents project links or blocker explanations; show facts as text and use a neutral unavailable/reload message when `canApprove` is false without a visible cause. PG-WS-8 and PG-WS-10 show actor kind/time and “Anda” only when the actor ID matches `/auth/me`. |
+| PG-WS-6 | Invoice detail exposes `milestoneId` but no `projectId` or project title | PG-WS-6 shows invoice facts only; no project link from a milestone invoice. |
+| PG-WS-9 | Payment rows expose `invoiceId` but no invoice reference, client name or description | PG-WS-9 rows link to PG-WS-6 by `invoiceId` and show payment facts only; no fabricated invoice label. |
+| PG-WS-3, PG-WS-4, PG-WS-5, PG-WS-6 | List and invoice projections carry `clientId` but no client display name (projects, invoices, invoice detail; the milestone row has no client field) | Resolve names through `GET /api/clients` (owned pages, `limit=100`); omit the name when the client is not returned; never render a raw UUID as a name. |
+| PG-WS-6 | Payment promise creation returns the saved promise, but no read/list route or invoice projection returns the latest promise on revisit | PG-WS-6 confirms the submission without claiming the note remains visible after reload; do not infer a due-date change. |
+| PG-PUB-1 | `paymentOptions` exposes availability, but no public reason for unavailability, authoritative replacement timeline, or push/status stream | PG-PUB-1 shows generic unavailability, uses refresh for persisted status, and lets `prepare-qr` decide whether instructions may be returned. |
+| PG-WS-1–11 (all private screens; deployment) | BFF trusted-forwarding topology and the public origin are not confirmed (`TRUST_PROXY_HOPS=0` provisional) | BFF does not trust/forward caller-supplied `X-Forwarded-For`; forwarded traffic shares the proxy rate-limit bucket until the ingress is verified; `PUBLIC_APP_URL`/`FRONTEND_URL` must be aligned to the real Next origin before deploy. Deployment gate, not a UX blocker. |
+| All PGs (06 refactor/copy alignment) | Contract-layer naming/copy drift from the rebuilt docs | `requestRaw` alias to be added in 06 (currently `requestEnvelope`); `AUTH_COPY.sessionExpired` copy to be aligned to “Sesi berakhir. Masuk lagi untuk melanjutkan.”; old UI primitives to be retired as screens migrate. |
 
 ### Validation (04 checklist)
 

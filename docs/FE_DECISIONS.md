@@ -1,6 +1,6 @@
 # Tagihin — Frontend technical decisions (FE_DECISIONS)
 
-**Status: Draft for owner approval (prompt 04, Part A).** Inputs: `docs/FE_BRIEF.md` (`f97f9f5`), approved `docs/UX.md` (`f37d65c`), `docs/DESIGN.md` (`28c2bc3`), backend `API_SPEC.md` at `325c75c`, and `docs/prompts/frontend/platforms/next.md` sections 4, 5, 7 and 8. Stack verified in the repo: Next.js `16.5.3`, React `19.3.1`, Tailwind CSS `4.3.3`, ESLint 10, TypeScript 5, Vitest 3. Backend skills folder: `../../tagihin-backend/.opencode/skills/` (`nest-auth-and-security`, `nest-response-and-errors`, `nest-validation-and-config`).
+**Status: Approved by the owner (2026-12-31: "oke boleh"; see `docs/STATUS.md`), with 05-audit corrections (2026-12-31).** Inputs: `docs/FE_BRIEF.md` (`f97f9f5`), approved `docs/UX.md` (`f37d65c`), `docs/DESIGN.md` (`28c2bc3`), backend `API_SPEC.md` at `325c75c`, and `docs/prompts/frontend/platforms/next.md` sections 4, 5, 7 and 8. Stack verified in the repo: Next.js `16.5.3`, React `19.3.1`, Tailwind CSS `4.3.3`, ESLint 10, TypeScript 5, Vitest 3. Backend skills folder: `../../tagihin-backend/.opencode/skills/` (`nest-auth-and-security`, `nest-response-and-errors`, `nest-validation-and-config`).
 
 The decisions below keep the working App Router/BFF foundation and replace only what DESIGN and the rebuilt UX require (UI base, component layer, token file, the contract read-mode alias and copy alignment).
 

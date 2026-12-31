@@ -1,6 +1,6 @@
 # Tagihin — P0 UX
 
-**Status: Draft for owner approval (prompt 02).** Rebuilt with the upgraded prompt-kit-frontend (track app 01–07) from `docs/FE_BRIEF.md`, the backend PRD, and `API_SPEC.md` at commit `325c75c`. The pre-rebuild UX is archived and used only as seed. Mode `code-first`; tier `standard`; first-build PG `PG-WS-1`. All 13 in-scope PGs are specced; owner approval is required before 03 and 05.
+**Status: Approved by the owner (2026-12-31: "udah oke"); revision r2 (05-audit fixes, 2026-12-31; see `docs/STATUS.md`).** Rebuilt with the upgraded prompt-kit-frontend (track app 01–07) from `docs/FE_BRIEF.md`, the backend PRD, and `API_SPEC.md` at commit `325c75c`. The pre-rebuild UX is archived and used only as seed. Mode `code-first`; tier `standard`; first-build PG `PG-WS-1`. All 13 in-scope PGs are specced; this document is the approved UX input for 03–07.
 
 ## 1. Map + Role Matrix [A]
 
@@ -259,7 +259,7 @@ STATE   : loading   -> no page-data read on entry; during submit the button show
           error     -> 401 invalid credentials and 403 disabled account share one neutral copy:
                        "Tidak bisa masuk. Periksa email dan kata sandi."; never reveal whether
                        the account exists. Local or 400 validation under the field: "Email wajib
-                       diisi." / "Format email tidak valid." / "Kata sandi wajib diisi."; preserve
+                       diisi." / "Gunakan alamat email yang valid." / "Kata sandi wajib diisi." / "Kata sandi maksimal 128 karakter."; preserve
                        email, never echo or log the password. 429: "Terlalu banyak percobaan.
                        Coba lagi nanti." with no automatic retry. Network/5xx: "Belum bisa masuk.
                        Periksa koneksi lalu coba lagi." and allow resubmit.
@@ -531,7 +531,9 @@ PRIORITAS : fokus=Header invoice (status, nominal, jatuh tempo, client) with its
 STATE   : loading   -> skeletons for header, public-link block, payment history, settlement
                       block and forms; no action while loading.
           empty     -> absent invoice shows the 404 view in the forbidden line; payment history
-                       empty: "Belum ada pembayaran" (not an error; no paid indicator).
+                       empty: "Belum ada pembayaran" + "Pembayaran yang terdeteksi atau tercatat
+                       akan muncul di sini." + CTA "Catat transfer manual" (in-page link to the
+                       transfer form; OPEN only; not an error; no paid indicator).
           error     -> read: "Invoice belum bisa dimuat" + "Coba lagi"; payment-history failure
                        stays in its block with its own retry. Promise 400 under "Tanggal janji"
                        ("Tanggal janji wajib diisi." / "Tanggal janji tidak valid.") or "Catatan"
@@ -582,13 +584,15 @@ AKSI    : "Semua status" / "Semua jenis" ("Terbitkan invoice", "Kirim pengingat"
             pembayaran", "Tunggu", "Butuh konteks") + "Terapkan" -> URL params; "Hapus filter"
             clears them. A context filter (invoiceId or milestoneId) arriving from another page
             is shown as "Untuk invoice ini" / "Untuk milestone ini" with "Hapus filter".
-          Row "Tinjau" or title link -> PG-WS-8. Numbered pagination via meta.totalPages.
+          Row "Tinjau" or title link -> PG-WS-8; empty-state CTA "Buka Dashboard" -> PG-WS-1;
+          numbered pagination via meta.totalPages.
 PRIORITAS : fokus="Daftar proposal" (type, status, reason, due date); sekunder=filter bar,
           context-filter notice; tersier=version/created metadata, pagination.
 STATE   : loading   -> skeleton rows and filter controls; keep filter positions.
-          empty     -> no proposals: "Belum ada proposal" + hint to run an agent check from the
-                       Dashboard; filtered empty: "Tidak ada proposal yang cocok" + "Hapus filter",
-                       keeping filters visible.
+          empty     -> no proposals: "Belum ada proposal" + "Jalankan cek agent dari Dashboard
+                       untuk membuat proposal baru." + CTA "Buka Dashboard" (-> PG-WS-1); filtered
+                       empty: "Tidak ada proposal yang cocok" + "Hapus filter", keeping filters
+                       visible.
           error     -> list read: "Daftar proposal belum bisa dimuat" + "Coba lagi"; invalid
                        filter values (400 V): "Filter tidak valid." + "Hapus filter"; 429 wait copy.
           forbidden -> 401 goes to PG-AUTH-1 with safe returnTo; 403 shows "Anda tidak memiliki
@@ -670,13 +674,16 @@ DATA    : GET /api/payments?invoiceId=&status=&source=&page=&limit= -> paginated
 AKSI    : Filters: "Status" (Semua status / Terdeteksi / Tercatat), "Sumber" (Semua sumber /
             QRIS uji coba / Transfer manual), and a context filter "Untuk invoice ini" when
             invoiceId arrives in the URL; "Terapkan" and "Hapus filter" update the URL.
-          Row "Buka invoice" -> PG-WS-6 for invoiceId. Numbered pagination via meta.totalPages.
+          Row "Buka invoice" -> PG-WS-6 for invoiceId; empty-state CTA "Buka invoice" -> PG-WS-5.
+          Numbered pagination via meta.totalPages.
 PRIORITAS : fokus="Daftar pembayaran" (nominal, status, sumber, tanggal bayar, tautan invoice);
           sekunder=filter bar, context-filter notice; tersier=bank reference/recorded metadata,
           pagination.
 STATE   : loading   -> skeleton rows and filter controls; keep filter positions.
-          empty     -> no payments: "Belum ada pembayaran"; filtered empty: "Tidak ada pembayaran
-                       yang cocok" + "Hapus filter", keeping filters visible.
+          empty     -> no payments: "Belum ada pembayaran" + "Pembayaran yang terdeteksi atau
+                       tercatat akan muncul di sini." + CTA "Buka invoice" (-> PG-WS-5);
+                       filtered empty: "Tidak ada pembayaran yang cocok" + "Hapus filter",
+                       keeping filters visible.
           error     -> list read: "Daftar pembayaran belum bisa dimuat" + "Coba lagi"; invalid
                        filter values (400 V): "Filter tidak valid." + "Hapus filter"; 429 wait copy.
           forbidden -> 401 goes to PG-AUTH-1 with safe returnTo; 403 shows "Anda tidak memiliki
@@ -702,12 +709,14 @@ DATA    : GET /api/audit-events?proposalId=&page=&limit= -> paginated Audit[]: i
 AKSI    : Row "Buka proposal" -> PG-WS-8 when proposalId is present; rows without proposalId
             show no proposal link. A context filter from a proposal (proposalId in URL) is shown
             as "Untuk proposal ini" + "Hapus filter"; without it the full workspace history is
-            shown. Numbered pagination via meta.totalPages. No edits or retries.
+            shown. Empty-state CTA "Buka Dashboard" -> PG-WS-1. Numbered pagination via
+            meta.totalPages. No edits or retries.
 PRIORITAS : fokus="Daftar riwayat tindakan" (aksi, hasil, waktu); sekunder="Buka proposal"
           action, context-filter notice; tersier=actor/version metadata, pagination.
 STATE   : loading   -> skeleton rows; context notice stays in place.
-          empty     -> workspace history empty: "Belum ada riwayat tindakan."; filtered context
-                       empty: "Belum ada riwayat untuk proposal ini." + "Hapus filter".
+          empty     -> workspace history empty: "Belum ada riwayat tindakan." + CTA "Buka Dashboard"
+                       (-> PG-WS-1, untuk menjalankan cek agent); filtered context empty: "Belum
+                       ada riwayat untuk proposal ini." + "Hapus filter".
           error     -> list read: "Riwayat tindakan belum bisa dimuat" + "Coba lagi"; invalid
                        proposalId filter (400 V): "Filter tidak valid." + "Hapus filter"; 429 wait
                        copy.

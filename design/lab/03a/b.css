@@ -544,7 +544,7 @@
 }
 
 .v.b .money-key .hint {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   font-size: 13px;
   color: var(--muted);
 }
@@ -601,7 +601,7 @@
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px 12px;
+  gap: 12px;
   margin-bottom: 16px;
 }
 

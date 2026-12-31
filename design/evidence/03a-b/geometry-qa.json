@@ -1,0 +1,1031 @@
+{
+  "generatedAt": "2026-12-31T11:57:41.365Z",
+  "purpose": "03F K2 geometry QA for direction B shared controls (containment, overflow, target height, optical centre, equal gaps, 3x zoom crops)",
+  "ok": true,
+  "targets": [
+    {
+      "name": "dash-primary",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "btn btn-primary check",
+      "text": "Jalankan cek agent",
+      "rect": {
+        "x": 1040,
+        "y": 95.3,
+        "w": 204,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 36.7,
+        "right": 36.7,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "groupCenterDX": -0.01,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 36.7,
+            "right": 36.7,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 204,
+            "clientW": 204
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": -0.01,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-primary.png"
+    },
+    {
+      "name": "dash-select",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "field",
+      "tag": "select",
+      "cls": "",
+      "text": "Semua jenis Tinjau proposal Tinjau pemba",
+      "rect": {
+        "x": 542.4,
+        "y": 406.8,
+        "w": 213,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "overflow": 0,
+      "checks": [
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 211,
+            "clientW": 211
+          },
+          "pass": true
+        },
+        {
+          "label": "field height 44..60",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "field radius >= 12",
+          "val": "12px",
+          "pass": true
+        },
+        {
+          "label": "field border 1px",
+          "val": "1px",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-select.png"
+    },
+    {
+      "name": "dash-row-action",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "button",
+      "tag": "button",
+      "cls": "btn-buka",
+      "text": "Buka",
+      "rect": {
+        "x": 763.7,
+        "y": 492.5,
+        "w": 78.8,
+        "h": 44
+      },
+      "radius": "11px",
+      "fontSize": "13.5px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 12,
+        "right": 34,
+        "top": 12.9,
+        "bottom": 13.1
+      },
+      "textCenterDY": -0.13,
+      "iconTextDeltaY": 0.13,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 12,
+            "right": 34,
+            "top": 12.9,
+            "bottom": 13.1
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 79,
+            "clientW": 79
+          },
+          "pass": true
+        },
+        {
+          "label": "icon/text centre delta <= 1.6",
+          "val": 0.13,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.13,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-row-action.png"
+    },
+    {
+      "name": "dash-pagination-current",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "pg",
+      "text": "1",
+      "rect": {
+        "x": 718.5,
+        "y": 519.6,
+        "w": 44,
+        "h": 44
+      },
+      "radius": "11px",
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 18.1,
+        "right": 18.1,
+        "top": 13.3,
+        "bottom": 13.8
+      },
+      "textCenterDY": -0.25,
+      "groupCenterDX": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 18.1,
+            "right": 18.1,
+            "top": 13.3,
+            "bottom": 13.8
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 44,
+            "clientW": 44
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.25,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-pagination-current.png"
+    },
+    {
+      "name": "dash-nav-item",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "nav",
+      "tag": "a",
+      "cls": "nav-i is-active",
+      "text": "Dashboard",
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "w": 223,
+        "h": 44
+      },
+      "radius": "11px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 41,
+        "right": 109.1,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "iconTextDeltaY": 0.5,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 41,
+            "right": 109.1,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 223,
+            "clientW": 223
+          },
+          "pass": true
+        },
+        {
+          "label": "icon/text centre delta <= 1.6",
+          "val": 0.5,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-nav-item.png"
+    },
+    {
+      "name": "dash-version-chip",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "chip",
+      "tag": "span",
+      "cls": "p-ver",
+      "text": "v1",
+      "rect": {
+        "x": 1189.6,
+        "y": 517.6,
+        "w": 30.4,
+        "h": 22
+      },
+      "radius": "999px",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "overflow": 0,
+      "textGaps": {
+        "left": 8,
+        "right": 8,
+        "top": 3,
+        "bottom": 3
+      },
+      "textCenterDY": 0,
+      "groupCenterDX": 0,
+      "padSymmetryDiff": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 8,
+            "right": 8,
+            "top": 3,
+            "bottom": 3
+          },
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 30,
+            "clientW": 30
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.2",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "horizontal padding symmetry <= 1.6",
+          "val": 0,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-version-chip.png"
+    },
+    {
+      "name": "dash-row-card",
+      "url": "index.html?v=b&chrome=0",
+      "kind": "rowcard",
+      "tag": "li",
+      "cls": "qi",
+      "text": "Tinjau pembayaran Invoice Website Compan",
+      "rect": {
+        "x": 292,
+        "y": 462.8,
+        "w": 566.5,
+        "h": 103.3
+      },
+      "radius": "16px",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "overflow": 0,
+      "textGaps": {
+        "left": 18,
+        "right": 50,
+        "top": 20.5,
+        "bottom": 17.5
+      },
+      "textCenterDY": 1.5,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 18,
+            "right": 50,
+            "top": 20.5,
+            "bottom": 17.5
+          },
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 567,
+            "clientW": 567
+          },
+          "pass": true
+        },
+        {
+          "label": "all descendants contained",
+          "val": true,
+          "pass": true
+        },
+        {
+          "label": "row card min-height 76",
+          "val": 103.3,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-dash-row-card.png"
+    },
+    {
+      "name": "auth-primary",
+      "url": "b-pages.html?p=auth&state=default&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "Masuk",
+      "rect": {
+        "x": 460,
+        "y": 497.6,
+        "w": 360,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 157.6,
+        "right": 157.6,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "groupCenterDX": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 157.6,
+            "right": 157.6,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 360,
+            "clientW": 360
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-auth-primary.png"
+    },
+    {
+      "name": "auth-input",
+      "url": "b-pages.html?p=auth&state=default&chrome=0",
+      "kind": "field",
+      "tag": "input",
+      "cls": "in",
+      "text": "",
+      "rect": {
+        "x": 460,
+        "y": 352.1,
+        "w": 360,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14.5px",
+      "fontWeight": "400",
+      "overflow": 0,
+      "checks": [
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 330,
+            "clientW": 330
+          },
+          "pass": true
+        },
+        {
+          "label": "field height 44..60",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "field radius >= 12",
+          "val": "12px",
+          "pass": true
+        },
+        {
+          "label": "field border 1px",
+          "val": "1px",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-auth-input.png"
+    },
+    {
+      "name": "invoice-primary",
+      "url": "b-pages.html?p=invoice&state=open&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "Salin link publik",
+      "rect": {
+        "x": 848,
+        "y": 342.3,
+        "w": 169.9,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 44,
+        "right": 20,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "groupCenterDX": 0,
+      "iconTextDeltaY": 0.5,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 44,
+            "right": 20,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 170,
+            "clientW": 170
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "icon/text centre delta <= 1.6",
+          "val": 0.5,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-invoice-primary.png"
+    },
+    {
+      "name": "invoice-row-action",
+      "url": "b-pages.html?p=invoice&state=open&chrome=0",
+      "kind": "button",
+      "tag": "a",
+      "cls": "linkbtn",
+      "text": "Catat transfer manual",
+      "rect": {
+        "x": 481.5,
+        "y": 636.7,
+        "w": 187.6,
+        "h": 44
+      },
+      "radius": "11px",
+      "fontSize": "13.5px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 12,
+        "right": 34,
+        "top": 12.9,
+        "bottom": 13.1
+      },
+      "textCenterDY": -0.13,
+      "iconTextDeltaY": 0.13,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 12,
+            "right": 34,
+            "top": 12.9,
+            "bottom": 13.1
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 188,
+            "clientW": 188
+          },
+          "pass": true
+        },
+        {
+          "label": "icon/text centre delta <= 1.6",
+          "val": 0.13,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.13,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-invoice-row-action.png"
+    },
+    {
+      "name": "invoice-badge",
+      "url": "b-pages.html?p=invoice&state=review&chrome=0",
+      "kind": "badge",
+      "tag": "span",
+      "cls": "badge badge-info",
+      "text": "Pembayaran terdeteksi, sedang ditinjau",
+      "rect": {
+        "x": 320,
+        "y": 268.1,
+        "w": 248.7,
+        "h": 24
+      },
+      "radius": "999px",
+      "fontSize": "12px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 10,
+        "right": 10,
+        "top": 3.2,
+        "bottom": 4.8
+      },
+      "textCenterDY": -0.8,
+      "groupCenterDX": 0,
+      "padSymmetryDiff": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 10,
+            "right": 10,
+            "top": 3.2,
+            "bottom": 4.8
+          },
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 249,
+            "clientW": 249
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.2",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "badge min-height 24",
+          "val": 24,
+          "pass": true
+        },
+        {
+          "label": "horizontal padding symmetry <= 1.6",
+          "val": 0,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-invoice-badge.png"
+    },
+    {
+      "name": "proposal-approve",
+      "url": "b-pages.html?p=proposal&state=filled&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "Setujui penerbitan dan email",
+      "rect": {
+        "x": 902.5,
+        "y": 433.6,
+        "w": 317.5,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 64,
+        "right": 64,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "groupCenterDX": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 64,
+            "right": 64,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 318,
+            "clientW": 318
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-proposal-approve.png"
+    },
+    {
+      "name": "proposal-input",
+      "url": "b-pages.html?p=proposal&state=filled&chrome=0",
+      "kind": "field",
+      "tag": "input",
+      "cls": "in",
+      "text": "",
+      "rect": {
+        "x": 316,
+        "y": 647.8,
+        "w": 251.3,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14.5px",
+      "fontWeight": "400",
+      "overflow": 0,
+      "checks": [
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 249,
+            "clientW": 249
+          },
+          "pass": true
+        },
+        {
+          "label": "field height 44..60",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "field radius >= 12",
+          "val": "12px",
+          "pass": true
+        },
+        {
+          "label": "field border 1px",
+          "val": "1px",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-proposal-input.png"
+    },
+    {
+      "name": "public-primary",
+      "url": "b-pages.html?p=public&state=open&chrome=0",
+      "kind": "button-center",
+      "tag": "button",
+      "cls": "btn btn-primary",
+      "text": "Tampilkan QRIS uji coba",
+      "rect": {
+        "x": 336,
+        "y": 429.6,
+        "w": 199.5,
+        "h": 44
+      },
+      "radius": "12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 20,
+        "right": 20,
+        "top": 12.5,
+        "bottom": 13.5
+      },
+      "textCenterDY": -0.5,
+      "groupCenterDX": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 20,
+            "right": 20,
+            "top": 12.5,
+            "bottom": 13.5
+          },
+          "pass": true
+        },
+        {
+          "label": "height >= 44",
+          "val": 44,
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 199,
+            "clientW": 199
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.6",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "text vertical centre <= 1.6",
+          "val": -0.5,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-public-primary.png"
+    },
+    {
+      "name": "public-badge",
+      "url": "b-pages.html?p=public&state=open&chrome=0",
+      "kind": "badge",
+      "tag": "span",
+      "cls": "badge badge-neutral",
+      "text": "Belum dibayar",
+      "rect": {
+        "x": 841,
+        "y": 96,
+        "w": 103,
+        "h": 24
+      },
+      "radius": "999px",
+      "fontSize": "12px",
+      "fontWeight": "600",
+      "overflow": 0,
+      "textGaps": {
+        "left": 10,
+        "right": 10,
+        "top": 3.2,
+        "bottom": 4.8
+      },
+      "textCenterDY": -0.8,
+      "groupCenterDX": 0,
+      "padSymmetryDiff": 0,
+      "checks": [
+        {
+          "label": "text contained",
+          "val": {
+            "left": 10,
+            "right": 10,
+            "top": 3.2,
+            "bottom": 4.8
+          },
+          "pass": true
+        },
+        {
+          "label": "no horizontal overflow",
+          "val": {
+            "scrollW": 103,
+            "clientW": 103
+          },
+          "pass": true
+        },
+        {
+          "label": "content centred dx <= 1.2",
+          "val": 0,
+          "pass": true
+        },
+        {
+          "label": "badge min-height 24",
+          "val": 24,
+          "pass": true
+        },
+        {
+          "label": "horizontal padding symmetry <= 1.6",
+          "val": 0,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "zoom": "zoom-public-badge.png"
+    }
+  ],
+  "groups": [
+    {
+      "name": "dash-pager-gaps",
+      "axis": "x",
+      "expectedGap": 4,
+      "count": 4,
+      "gaps": [
+        4,
+        4,
+        4
+      ],
+      "spread": 0,
+      "pass": true
+    },
+    {
+      "name": "auth-form-gaps",
+      "axis": "y",
+      "expectedGap": 16,
+      "count": 3,
+      "gaps": [
+        16,
+        16
+      ],
+      "spread": 0,
+      "pass": true
+    },
+    {
+      "name": "proposal-dec-actions-gaps",
+      "axis": "y",
+      "expectedGap": 8,
+      "count": 2,
+      "gaps": [
+        8
+      ],
+      "spread": 0,
+      "pass": true
+    }
+  ],
+  "zooms": [
+    "zoom-dash-primary.png",
+    "zoom-dash-select.png",
+    "zoom-dash-row-action.png",
+    "zoom-dash-pagination-current.png",
+    "zoom-dash-nav-item.png",
+    "zoom-dash-version-chip.png",
+    "zoom-dash-row-card.png",
+    "zoom-auth-primary.png",
+    "zoom-auth-input.png",
+    "zoom-invoice-primary.png",
+    "zoom-invoice-row-action.png",
+    "zoom-invoice-badge.png",
+    "zoom-proposal-approve.png",
+    "zoom-proposal-input.png",
+    "zoom-public-primary.png",
+    "zoom-public-badge.png"
+  ],
+  "failures": []
+}

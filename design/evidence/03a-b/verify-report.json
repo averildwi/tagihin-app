@@ -1,6 +1,6 @@
 {
   "lab": "file:///C:/Workspace/Competition/tagihin-app/design/lab/03a/b-pages.html",
-  "generatedAt": "2026-12-31T08:58:53.960Z",
+  "generatedAt": "2026-12-31T11:57:13.198Z",
   "captures": {
     "auth": {
       "default": {
@@ -33,7 +33,15 @@
           "state": "default",
           "h1": "Masuk ke Tagihin",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".auth-card": {
+              "top": 116,
+              "bottom": 484,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -128,7 +136,15 @@
           "state": "error",
           "h1": "Masuk ke Tagihin",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".auth-card": {
+              "top": 82,
+              "bottom": 531,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -223,7 +239,15 @@
           "state": "submitting",
           "h1": "Masuk ke Tagihin",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".auth-card": {
+              "top": 116,
+              "bottom": 484,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -287,7 +311,15 @@
           "state": "expired",
           "h1": "Masuk ke Tagihin",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".auth-card": {
+              "top": 82,
+              "bottom": 531,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -332,7 +364,7 @@
           "overRight": [],
           "fitFail": [],
           "targetFail": [],
-          "targetCount": 12,
+          "targetCount": 13,
           "minFont": 12,
           "minText": "Invoice privat",
           "sizes": {
@@ -343,7 +375,7 @@
             "26.0": 1,
             "14.5": 1,
             "36.0": 1,
-            "13.5": 7,
+            "13.5": 8,
             "12.5": 5,
             "16.5": 4,
             "15.0": 2
@@ -357,7 +389,15 @@
           "state": "open",
           "h1": "INV-2026-018",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".inv-panel": {
+              "top": 245,
+              "bottom": 594,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -367,7 +407,7 @@
           "overRight": [],
           "fitFail": [],
           "targetFail": [],
-          "targetCount": 21,
+          "targetCount": 22,
           "minFont": 12,
           "minText": "SA",
           "sizes": {
@@ -375,7 +415,7 @@
             "15.0": 3,
             "18.0": 1,
             "12.0": 5,
-            "13.5": 12,
+            "13.5": 13,
             "13.0": 9,
             "30.0": 1,
             "14.5": 1,
@@ -402,7 +442,7 @@
           "overRight": [],
           "fitFail": [],
           "targetFail": [],
-          "targetCount": 12,
+          "targetCount": 13,
           "minFont": 12,
           "minText": "Invoice privat",
           "sizes": {
@@ -413,7 +453,7 @@
             "30.0": 1,
             "14.5": 1,
             "44.0": 1,
-            "13.5": 7,
+            "13.5": 8,
             "12.5": 5,
             "16.5": 4,
             "15.0": 2
@@ -437,7 +477,7 @@
           "overRight": [],
           "fitFail": [],
           "targetFail": [],
-          "targetCount": 21,
+          "targetCount": 22,
           "minFont": 12,
           "minText": "SA",
           "sizes": {
@@ -445,7 +485,7 @@
             "15.0": 3,
             "18.0": 1,
             "12.0": 5,
-            "13.5": 12,
+            "13.5": 13,
             "13.0": 9,
             "30.0": 1,
             "14.5": 1,
@@ -499,7 +539,15 @@
           "state": "review",
           "h1": "INV-2026-018",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".inv-panel": {
+              "top": 289,
+              "bottom": 638,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -606,7 +654,15 @@
           "state": "review-none",
           "h1": "INV-2026-018",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".inv-panel": {
+              "top": 289,
+              "bottom": 638,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -678,7 +734,15 @@
           "state": "paid",
           "h1": "INV-2026-018",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".inv-panel": {
+              "top": 245,
+              "bottom": 594,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -785,7 +849,15 @@
           "state": "pending",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 269,
+              "bottom": 619,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -921,7 +993,15 @@
           "state": "filled",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 269,
+              "bottom": 619,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1058,7 +1138,15 @@
           "state": "settlement",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 291,
+              "bottom": 632,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1127,7 +1215,15 @@
           "state": "advisory",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 269,
+              "bottom": 633,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1196,7 +1292,20 @@
           "state": "outcome",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 446,
+              "bottom": 796,
+              "inFold": false
+            },
+            ".alert[data-s]": {
+              "top": 126,
+              "bottom": 287,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1265,7 +1374,20 @@
           "state": "stale",
           "h1": "Tinjau proposal",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".card[aria-labelledby=\"prop-reason-h\"]": {
+              "top": 446,
+              "bottom": 796,
+              "inFold": false
+            },
+            ".alert[data-s]": {
+              "top": 126,
+              "bottom": 287,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1334,7 +1456,30 @@
           "state": "open",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-head": {
+              "top": 86,
+              "bottom": 140,
+              "inFold": true
+            },
+            ".doc-parties": {
+              "top": 247,
+              "bottom": 313,
+              "inFold": true
+            },
+            ".doc": {
+              "top": 64,
+              "bottom": 494,
+              "inFold": true
+            },
+            ".pay-actions .btn": {
+              "top": 428,
+              "bottom": 472,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1429,7 +1574,35 @@
           "state": "qr",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-head": {
+              "top": 86,
+              "bottom": 140,
+              "inFold": true
+            },
+            ".doc-parties": {
+              "top": 247,
+              "bottom": 313,
+              "inFold": true
+            },
+            ".qr-img": {
+              "top": 446,
+              "bottom": 610,
+              "inFold": true
+            },
+            ".doc": {
+              "top": 64,
+              "bottom": 790,
+              "inFold": false
+            },
+            ".pay-actions .btn": {
+              "top": 724,
+              "bottom": 768,
+              "inFold": false
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1525,7 +1698,30 @@
           "state": "unavailable",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-head": {
+              "top": 86,
+              "bottom": 140,
+              "inFold": true
+            },
+            ".doc-parties": {
+              "top": 247,
+              "bottom": 313,
+              "inFold": true
+            },
+            ".doc": {
+              "top": 64,
+              "bottom": 655,
+              "inFold": false
+            },
+            ".pay-actions .btn": {
+              "top": 589,
+              "bottom": 633,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1590,7 +1786,30 @@
           "state": "review",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-head": {
+              "top": 86,
+              "bottom": 174,
+              "inFold": true
+            },
+            ".doc-parties": {
+              "top": 281,
+              "bottom": 347,
+              "inFold": true
+            },
+            ".doc": {
+              "top": 64,
+              "bottom": 554,
+              "inFold": true
+            },
+            ".pay-actions .btn": {
+              "top": 488,
+              "bottom": 532,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1654,7 +1873,25 @@
           "state": "paid",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-head": {
+              "top": 86,
+              "bottom": 140,
+              "inFold": true
+            },
+            ".doc-parties": {
+              "top": 247,
+              "bottom": 313,
+              "inFold": true
+            },
+            ".doc": {
+              "top": 64,
+              "bottom": 464,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1715,7 +1952,15 @@
           "state": "notfound",
           "h1": "Invoice",
           "bg": "rgb(246, 246, 243)",
-          "errors": []
+          "errors": [],
+          "fold": {
+            "vh": 640,
+            ".doc-404": {
+              "top": 97,
+              "bottom": 319,
+              "inFold": true
+            }
+          }
         },
         "1280x800": {
           "vw": 1280,
@@ -1790,7 +2035,7 @@
     },
     "pendingApproveDisabled": {
       "exists": true,
-      "disabled": false,
+      "disabled": true,
       "dueValue": ""
     },
     "saveEmpty": {
