@@ -1,0 +1,968 @@
+{
+  "pg": "PG-WS-8",
+  "generatedAt": "2026-12-31T22:00:42.981Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360.order",
+      "pass": true,
+      "detail": {
+        "evidence": {
+          "top": 266.9,
+          "bottom": 635,
+          "height": 368.1,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "preview": {
+          "top": 655,
+          "bottom": 1568.6,
+          "height": 913.6,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "decision": {
+          "top": 1588.6,
+          "bottom": 1864.6,
+          "height": 276,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "history": {
+          "top": 1884.6,
+          "bottom": 2035.6,
+          "height": 151,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        }
+      }
+    },
+    {
+      "id": "state.pending.content",
+      "pass": true,
+      "detail": {
+        "eyebrow": "Tinjau proposal",
+        "desc": "Terbitkan invoice · Versi 1 · Menunggu tinjauan",
+        "headerText": "Tinjau proposalTinjau proposalTerbitkan invoice · Versi 1 · Menunggu tinjauanMenunggu tinjauan",
+        "dueInvalid": "true",
+        "dueDescribed": "proposal-due-helper",
+        "facts": 3,
+        "approveDisabled": true,
+        "skip": true,
+        "decisionLead": "Isi dan simpan tanggal jatuh tempo sebelum menyetujui."
+      }
+    },
+    {
+      "id": "state.dueError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Jatuh tempo invoice wajib diisi."
+        ],
+        "focus": "proposal-due",
+        "invalid": "true"
+      }
+    },
+    {
+      "id": "state.reviseSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Menyimpan revisi…",
+        "disabled": true,
+        "ariaBusy": "true"
+      }
+    },
+    {
+      "id": "state.filled.afterRevise",
+      "pass": true,
+      "detail": {
+        "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
+        "dueValue": "2027-01-12",
+        "approveDisabled": false,
+        "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.1 Jan 2027, 05.00 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
+        "statusBadge": "Menunggu tinjauan"
+      }
+    },
+    {
+      "id": "state.approveDialog",
+      "pass": true,
+      "detail": {
+        "title": "Setujui versi 2?",
+        "text": "Setujui versi 2?Invoice akan diterbitkan dan email versi ini diajukan ke penyedia.Penerima: nadya@nadyastudio.idBatalSetujui penerbitan dan email"
+      }
+    },
+    {
+      "id": "dialog.escape",
+      "pass": true,
+      "detail": "Setujui penerbitan dan email"
+    },
+    {
+      "id": "state.approving",
+      "pass": true,
+      "detail": {
+        "text": "Memproses.",
+        "disabled": true,
+        "spinner": "spin"
+      }
+    },
+    {
+      "id": "state.outcome",
+      "pass": true,
+      "detail": {
+        "banner": "Email diterima penyedia untuk dikirimInvoice sudah terbit dan link publiknya bisa dibagikan. Email belum tentu sudah masuk ke kotak masuk penerima.Buka invoice",
+        "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "decisionButtons": [],
+        "statusBadge": "Email diterima penyedia untuk dikirim",
+        "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Email diterima penyedia untuk dikirim",
+        "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 21 Jan 2027, 05.00 WIBProposal disetujuiv2oleh Anda · Versi 21 Jan 2027, 05.00 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.1 Jan 2027, 05.00 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+      }
+    },
+    {
+      "id": "interaction.bukaInvoice",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "badge": "Belum dibayar"
+      }
+    },
+    {
+      "id": "state.settlement",
+      "pass": true,
+      "detail": {
+        "desc": "Tinjau proposal | Pencatatan pembayaran · Versi 1 · Menunggu tinjauan",
+        "inputs": 0,
+        "previewText": "Pratinjau aksiProposal pencatatan pembayaran tidak memiliki kolom yang bisa diubah. Setujui versi 1 atau lewati proposal.",
+        "approveLabel": [
+          "Setujui pencatatan pembayaran",
+          "Lewati proposal"
+        ]
+      }
+    },
+    {
+      "id": "state.settlementOutcome",
+      "pass": true,
+      "detail": {
+        "banner": "Pembayaran tercatatPembayaran tercatat dan invoice ditandai lunas.Buka invoice",
+        "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "statusBadge": "Pembayaran tercatat"
+      }
+    },
+    {
+      "id": "interaction.settlementInvoicePaid",
+      "pass": true,
+      "detail": {
+        "badge": "Lunas",
+        "payment": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01"
+      }
+    },
+    {
+      "id": "state.skipDialog",
+      "pass": true,
+      "detail": {
+        "title": "Lewati proposal versi 2?",
+        "text": "Lewati proposal versi 2?Tindakan pada versi ini tidak akan dijalankan.BatalLewati proposal",
+        "danger": "rgb(156, 38, 55)"
+      }
+    },
+    {
+      "id": "state.skipped",
+      "pass": true,
+      "detail": {
+        "banner": "Proposal dilewati.Tidak ada invoice atau email yang dikirim dari proposal ini.",
+        "badge": "Dilewati",
+        "decision": "KeputusanDilewatiTindakan pada versi ini tidak akan dijalankan.",
+        "buttons": 0
+      }
+    },
+    {
+      "id": "state.advisory",
+      "pass": true,
+      "detail": {
+        "desc": "Tinjau proposal | Kirim pengingat · Versi 1 · Saran",
+        "badge": "Saran",
+        "preview": false,
+        "decision": false,
+        "buttons": 0,
+        "reason": "Invoice INV-2026-012 sudah lewat jatuh tempo 3 hari dan belum ada janji pembayaran.",
+        "facts": 2,
+        "history": true
+      }
+    },
+    {
+      "id": "geometry.advisory",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "primary": 0,
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.outcomeInitial",
+      "pass": true,
+      "detail": {
+        "banner": "Email diterima penyedia untuk dikirimInvoice sudah terbit dan link publiknya bisa dibagikan. Email belum tentu sudah masuk ke kotak masuk penerima.Buka invoice",
+        "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "badge": "Email diterima penyedia untuk dikirim",
+        "historyRows": 4,
+        "historyText": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 231 Des 2026, 09.22 WIBProposal disetujuiv2oleh Anda · Versi 231 Des 2026, 09.22 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 12 Jan 2027.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.31 Des 2026, 09.10 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+      }
+    },
+    {
+      "id": "state.stale",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Proposal berubah. Tinjau versi terbaru.Versi atau fakta proposal ini sudah tidak berlaku. Muat ulang untuk melihat versi terbaru sebelum mengambil keputusan.Muat ulang versi terbaru"
+        ],
+        "reload": true,
+        "approveDisabled": true
+      }
+    },
+    {
+      "id": "state.staleReloaded",
+      "pass": true,
+      "detail": {
+        "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
+        "dueValue": "2027-01-12",
+        "approveDisabled": false
+      }
+    },
+    {
+      "id": "state.staleApprove",
+      "pass": true,
+      "detail": [
+        "Proposal berubah. Tinjau versi terbaru.Versi atau fakta proposal ini sudah tidak berlaku. Muat ulang untuk melihat versi terbaru sebelum mengambil keputusan.Muat ulang versi terbaru"
+      ]
+    },
+    {
+      "id": "state.staleApproveReloaded",
+      "pass": true,
+      "detail": "approve enabled"
+    },
+    {
+      "id": "history.revisionDetails",
+      "pass": true,
+      "detail": "Lihat revisi v2Jatuh tempo invoice diisi 12 Jan 2027.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo inv"
+    },
+    {
+      "id": "history.pagination",
+      "pass": true,
+      "detail": {
+        "rows": 2,
+        "info": "Halaman 1 dari 3",
+        "page2": {
+          "rows": 2,
+          "info": "Halaman 2 dari 3",
+          "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa?limit=2&page=2"
+        }
+      }
+    },
+    {
+      "id": "history.pagination.page2",
+      "pass": true,
+      "detail": {
+        "rows": 2,
+        "info": "Halaman 2 dari 3",
+        "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa?limit=2&page=2"
+      }
+    },
+    {
+      "id": "history.empty",
+      "pass": true,
+      "detail": {
+        "text": "RiwayatBelum ada riwayatSemua proposal",
+        "detail": true,
+        "link": "/proposals"
+      }
+    },
+    {
+      "id": "history.error",
+      "pass": true,
+      "detail": {
+        "history": "RiwayatRiwayat belum bisa dimuatCoba lagi",
+        "detail": true,
+        "retry": true
+      }
+    },
+    {
+      "id": "state.notFound",
+      "pass": true,
+      "detail": {
+        "h1": "Proposal tidak ditemukan",
+        "link": "/proposals"
+      }
+    },
+    {
+      "id": "state.notFound.invalidId",
+      "pass": true,
+      "detail": "Proposal tidak ditemukan"
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke proposal ini",
+        "back": "/",
+        "hasReason": false
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Proposal belum bisa dimuatMuat ulang data proposal.Coba lagi"
+        ],
+        "hasReason": false
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "",
+          "Sedang memuat proposal."
+        ],
+        "skeletons": 7
+      }
+    },
+    {
+      "id": "keyboard.dialogTrap",
+      "pass": true,
+      "detail": {
+        "focusables": 3,
+        "wrapped": true
+      }
+    },
+    {
+      "id": "keyboard.dialogEscape",
+      "pass": true,
+      "detail": "Setujui penerbitan dan email"
+    },
+    {
+      "id": "keyboard.editToggle",
+      "pass": true,
+      "detail": {
+        "subject": true,
+        "body": true,
+        "approveDisabled": true,
+        "saveDisabled": true
+      }
+    },
+    {
+      "id": "state.editDirty",
+      "pass": true,
+      "detail": {
+        "badge": [
+          "Perubahan belum disimpan",
+          "Menunggu tinjauan"
+        ],
+        "approveDisabled": true,
+        "saveDisabled": false
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "proposal_pending_1280x800.png",
+    "proposal_pending_1024x768.png",
+    "proposal_pending_768x1024.png",
+    "proposal_pending_360x640.png",
+    "state_pending_due_error_1280x800.png",
+    "state_filled_1280x800.png",
+    "state_approve_dialog_1280x800.png",
+    "state_approving_1280x800.png",
+    "state_outcome_1280x800.png",
+    "state_outcome_360x640.png",
+    "state_settlement_1280x800.png",
+    "state_settlement_outcome_1280x800.png",
+    "state_skipped_1280x800.png",
+    "state_advisory_1280x800.png",
+    "state_outcome_initial_1280x800.png",
+    "state_stale_1280x800.png",
+    "state_stale_reloaded_1280x800.png",
+    "state_history_revision_1280x800.png",
+    "state_history_pagination_1280x800.png",
+    "state_history_error_1280x800.png",
+    "state_notfound_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_loading_1280x800.png",
+    "state_editing_email_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Tinjau proposal",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "order": {
+        "evidence": {
+          "top": 241.3,
+          "bottom": 532.9,
+          "height": 291.6,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px"
+        },
+        "preview": {
+          "top": 552.9,
+          "bottom": 1227.2,
+          "height": 674.3,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px"
+        },
+        "decision": {
+          "top": 241.3,
+          "bottom": 529.3,
+          "height": 288,
+          "width": 365.5,
+          "left": 878.5,
+          "radius": "18px"
+        },
+        "history": {
+          "top": 1247.2,
+          "bottom": 1388,
+          "height": 140.8,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px"
+        }
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Tinjau proposal",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "order": {
+        "evidence": {
+          "top": 241.4,
+          "bottom": 532.9,
+          "height": 291.6,
+          "width": 696,
+          "left": 292,
+          "radius": "18px"
+        },
+        "preview": {
+          "top": 552.9,
+          "bottom": 1227.2,
+          "height": 674.3,
+          "width": 696,
+          "left": 292,
+          "radius": "18px"
+        },
+        "decision": {
+          "top": 1247.2,
+          "bottom": 1493.2,
+          "height": 246,
+          "width": 696,
+          "left": 292,
+          "radius": "18px"
+        },
+        "history": {
+          "top": 1513.2,
+          "bottom": 1654,
+          "height": 140.8,
+          "width": 696,
+          "left": 292,
+          "radius": "18px"
+        }
+      }
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Tinjau proposal",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "order": {
+        "evidence": {
+          "top": 237.4,
+          "bottom": 528.9,
+          "height": 291.6,
+          "width": 696,
+          "left": 36,
+          "radius": "18px"
+        },
+        "preview": {
+          "top": 548.9,
+          "bottom": 1223.2,
+          "height": 674.3,
+          "width": 696,
+          "left": 36,
+          "radius": "18px"
+        },
+        "decision": {
+          "top": 1243.2,
+          "bottom": 1489.2,
+          "height": 246,
+          "width": 696,
+          "left": 36,
+          "radius": "18px"
+        },
+        "history": {
+          "top": 1509.2,
+          "bottom": 1650,
+          "height": 140.8,
+          "width": 696,
+          "left": 36,
+          "radius": "18px"
+        }
+      }
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Tinjau proposal",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "order": {
+        "evidence": {
+          "top": 266.9,
+          "bottom": 635,
+          "height": 368.1,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "preview": {
+          "top": 655,
+          "bottom": 1568.6,
+          "height": 913.6,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "decision": {
+          "top": 1588.6,
+          "bottom": 1864.6,
+          "height": 276,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        },
+        "history": {
+          "top": 1884.6,
+          "bottom": 2035.6,
+          "height": 151,
+          "width": 328,
+          "left": 16,
+          "radius": "18px"
+        }
+      }
+    }
+  },
+  "states": {
+    "pending": {
+      "eyebrow": "Tinjau proposal",
+      "desc": "Terbitkan invoice · Versi 1 · Menunggu tinjauan",
+      "headerText": "Tinjau proposalTinjau proposalTerbitkan invoice · Versi 1 · Menunggu tinjauanMenunggu tinjauan",
+      "dueInvalid": "true",
+      "dueDescribed": "proposal-due-helper",
+      "facts": 3,
+      "approveDisabled": true,
+      "skip": true,
+      "decisionLead": "Isi dan simpan tanggal jatuh tempo sebelum menyetujui."
+    },
+    "dueError": {
+      "alerts": [
+        "Jatuh tempo invoice wajib diisi."
+      ],
+      "focus": "proposal-due",
+      "invalid": "true"
+    },
+    "reviseSubmitting": {
+      "text": "Menyimpan revisi…",
+      "disabled": true,
+      "ariaBusy": "true"
+    },
+    "filled": {
+      "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
+      "dueValue": "2027-01-12",
+      "approveDisabled": false,
+      "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.1 Jan 2027, 05.00 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
+      "statusBadge": "Menunggu tinjauan"
+    },
+    "approveDialog": {
+      "title": "Setujui versi 2?",
+      "text": "Setujui versi 2?Invoice akan diterbitkan dan email versi ini diajukan ke penyedia.Penerima: nadya@nadyastudio.idBatalSetujui penerbitan dan email"
+    },
+    "approving": {
+      "text": "Memproses.",
+      "disabled": true,
+      "spinner": "spin"
+    },
+    "outcome": {
+      "banner": "Email diterima penyedia untuk dikirimInvoice sudah terbit dan link publiknya bisa dibagikan. Email belum tentu sudah masuk ke kotak masuk penerima.Buka invoice",
+      "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "decisionButtons": [],
+      "statusBadge": "Email diterima penyedia untuk dikirim",
+      "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Email diterima penyedia untuk dikirim",
+      "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 21 Jan 2027, 05.00 WIBProposal disetujuiv2oleh Anda · Versi 21 Jan 2027, 05.00 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.1 Jan 2027, 05.00 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+    },
+    "settlement": {
+      "desc": "Tinjau proposal | Pencatatan pembayaran · Versi 1 · Menunggu tinjauan",
+      "inputs": 0,
+      "previewText": "Pratinjau aksiProposal pencatatan pembayaran tidak memiliki kolom yang bisa diubah. Setujui versi 1 atau lewati proposal.",
+      "approveLabel": [
+        "Setujui pencatatan pembayaran",
+        "Lewati proposal"
+      ]
+    },
+    "settlementOutcome": {
+      "banner": "Pembayaran tercatatPembayaran tercatat dan invoice ditandai lunas.Buka invoice",
+      "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "statusBadge": "Pembayaran tercatat"
+    },
+    "skipDialog": {
+      "title": "Lewati proposal versi 2?",
+      "text": "Lewati proposal versi 2?Tindakan pada versi ini tidak akan dijalankan.BatalLewati proposal",
+      "danger": "rgb(156, 38, 55)"
+    },
+    "skipped": {
+      "banner": "Proposal dilewati.Tidak ada invoice atau email yang dikirim dari proposal ini.",
+      "badge": "Dilewati",
+      "decision": "KeputusanDilewatiTindakan pada versi ini tidak akan dijalankan.",
+      "buttons": 0
+    },
+    "advisory": {
+      "desc": "Tinjau proposal | Kirim pengingat · Versi 1 · Saran",
+      "badge": "Saran",
+      "preview": false,
+      "decision": false,
+      "buttons": 0,
+      "reason": "Invoice INV-2026-012 sudah lewat jatuh tempo 3 hari dan belum ada janji pembayaran.",
+      "facts": 2,
+      "history": true
+    },
+    "outcomeInitial": {
+      "banner": "Email diterima penyedia untuk dikirimInvoice sudah terbit dan link publiknya bisa dibagikan. Email belum tentu sudah masuk ke kotak masuk penerima.Buka invoice",
+      "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "badge": "Email diterima penyedia untuk dikirim",
+      "historyRows": 4,
+      "historyText": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 231 Des 2026, 09.22 WIBProposal disetujuiv2oleh Anda · Versi 231 Des 2026, 09.22 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 12 Jan 2027.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.31 Des 2026, 09.10 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+    },
+    "stale": {
+      "alerts": [
+        "Proposal berubah. Tinjau versi terbaru.Versi atau fakta proposal ini sudah tidak berlaku. Muat ulang untuk melihat versi terbaru sebelum mengambil keputusan.Muat ulang versi terbaru"
+      ],
+      "reload": true,
+      "approveDisabled": true
+    },
+    "staleReloaded": {
+      "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
+      "dueValue": "2027-01-12",
+      "approveDisabled": false
+    },
+    "historyEmpty": {
+      "text": "RiwayatBelum ada riwayatSemua proposal",
+      "detail": true,
+      "link": "/proposals"
+    },
+    "historyError": {
+      "history": "RiwayatRiwayat belum bisa dimuatCoba lagi",
+      "detail": true,
+      "retry": true
+    },
+    "notFound": {
+      "h1": "Proposal tidak ditemukan",
+      "link": "/proposals"
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke proposal ini",
+      "back": "/",
+      "hasReason": false
+    },
+    "readError": {
+      "alerts": [
+        "Proposal belum bisa dimuatMuat ulang data proposal.Coba lagi"
+      ],
+      "hasReason": false
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "",
+        "Sedang memuat proposal."
+      ],
+      "skeletons": 7
+    },
+    "editDirty": {
+      "badge": [
+        "Perubahan belum disimpan",
+        "Menunggu tinjauan"
+      ],
+      "approveDisabled": true,
+      "saveDisabled": false
+    }
+  },
+  "interactions": {
+    "historyPagination": {
+      "rows": 2,
+      "info": "Halaman 1 dari 3",
+      "page2": {
+        "rows": 2,
+        "info": "Halaman 2 dari 3",
+        "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa?limit=2&page=2"
+      }
+    }
+  },
+  "keyboard": {
+    "dialog": {
+      "focusables": 3,
+      "wrapped": true
+    }
+  },
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "spinner": {
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 66,
+  "total": 66
+}

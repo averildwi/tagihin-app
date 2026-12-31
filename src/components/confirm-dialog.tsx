@@ -15,6 +15,7 @@ export function ConfirmDialog({
   disabled = false,
   triggerClassName,
   triggerDescribedBy,
+  triggerVariant,
 }: {
   title: string;
   description: ReactNode;
@@ -26,6 +27,7 @@ export function ConfirmDialog({
   disabled?: boolean;
   triggerClassName?: string;
   triggerDescribedBy?: string;
+  triggerVariant?: 'primary' | 'soft' | 'ghost' | 'danger';
   returnFocusRef?: RefObject<HTMLElement | null>;
 }) {
   const [open, setOpen] = useState(false);
@@ -47,7 +49,7 @@ export function ConfirmDialog({
       trigger={
         <ButtonApp
           type="button"
-          variant={destructive ? 'danger' : 'primary'}
+          variant={triggerVariant ?? (destructive ? 'danger' : 'primary')}
           disabled={disabled}
           aria-describedby={triggerDescribedBy}
           className={triggerClassName}

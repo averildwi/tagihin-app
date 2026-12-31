@@ -1,8 +1,4 @@
-import type { ReactNode } from 'react';
 import type { ProposalFact } from '@/lib/types';
-
-export const proposalPanel = 'min-w-0 rounded-panel border border-divider bg-surface p-gutter';
-export const proposalGrid = 'grid items-start gap-section @min-[52rem]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] @min-[52rem]:gap-x-block';
 
 const factLabels: Record<ProposalFact['kind'], string> = {
   MILESTONE: 'Termin',
@@ -12,45 +8,72 @@ const factLabels: Record<ProposalFact['kind'], string> = {
   PROJECT_COST: 'Biaya proyek',
 };
 
-export function ProposalFacts({ facts }: { facts: ProposalFact[] }) {
-  if (!facts.length) return <p className="text-small text-ink-muted">Belum ada bukti tercatat.</p>;
+export function ProposalFactList({ facts }: { facts: ProposalFact[] }) {
+  if (!facts.length) {
+    return <p className="text-small text-ink-muted">Belum ada bukti tercatat.</p>;
+  }
   return (
-    <ul role="list" className="divide-y divide-divider">
+    <ul role="list" className="flex flex-col gap-2">
       {facts.map((fact, index) => (
-        <li key={`${fact.kind}-${fact.recordId}-${index}`} className="space-y-unit py-compact last:pb-0">
-          <p className="text-caption text-ink-muted">{factLabels[fact.kind] ?? 'Bukti lain'}</p>
-          <p className="text-small font-control tabular-nums">{fact.summary}</p>
+        <li
+          key={`${fact.kind}-${fact.recordId}-${index}`}
+          className="relative min-w-0 pl-[18px] text-[0.875rem] leading-[1.5] text-ink-secondary wrap-anywhere"
+        >
+          <span
+            aria-hidden="true"
+            className="absolute top-2 left-0.5 size-1.5 rounded-pill bg-primary"
+          />
+          <span className="font-medium text-ink-muted">
+            {factLabels[fact.kind] ?? 'Bukti lain'}{' '}
+          </span>
+          {fact.summary}
         </li>
       ))}
     </ul>
   );
 }
 
-type Email = { recipientEmail: string | null; emailSubject: string | null; emailBody: string | null };
+type Email = {
+  recipientEmail: string | null;
+  emailSubject: string | null;
+  emailBody: string | null;
+};
 
-export function SavedEmail({ email, issuance, editor }: { email: Email; issuance: boolean; editor?: ReactNode }) {
+export function SavedEmailPreview({
+  email,
+  issuance,
+  showRecipient = true,
+}: {
+  email: Email;
+  issuance: boolean;
+  showRecipient?: boolean;
+}) {
   return (
-    <div className="space-y-row wrap-anywhere text-small">
-      <dl className="space-y-row">
-        <div className="space-y-unit">
-          <dt className="text-caption text-ink-muted">Penerima email (hanya baca)</dt>
-          <dd className="rounded-control bg-surface-muted px-row py-compact font-control">{email.recipientEmail || 'Belum tersedia'}</dd>
+    <div className="min-w-0 space-y-3 wrap-anywhere text-[0.875rem] leading-[1.5]">
+      {showRecipient ? (
+        <div className="space-y-1">
+          <p className="text-caption leading-4 text-ink-muted">Penerima email (hanya baca)</p>
+          <p className="rounded-control bg-surface-muted px-3.5 py-2.5 text-ink-secondary">
+            {email.recipientEmail || 'Belum tersedia'}
+          </p>
         </div>
-        {!editor && <div className="space-y-unit">
-          <dt className="text-caption text-ink-muted">Subjek email</dt>
-          <dd className="font-control">{email.emailSubject || 'Belum tersedia'}</dd>
-        </div>}
-        {!editor && <div className="space-y-unit border-t border-divider pt-row">
-          <dt className="text-caption text-ink-muted">Isi email</dt>
-          <dd className="whitespace-pre-wrap">{email.emailBody || 'Belum tersedia'}</dd>
-        </div>}
-      </dl>
-      {editor}
-      {issuance && (
-        <p className="rounded-control bg-surface-muted px-row py-compact text-caption text-ink-muted">
-          Penanda <code className="text-ink">{'{{shareUrl}}'}</code> diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.
+      ) : null}
+      <div className="space-y-1">
+        <p className="text-caption leading-4 text-ink-muted">Subjek email</p>
+        <p className="font-medium text-ink">{email.emailSubject || 'Belum tersedia'}</p>
+      </div>
+      <div className="space-y-1 border-t border-divider pt-3">
+        <p className="text-caption leading-4 text-ink-muted">Isi email</p>
+        <p className="whitespace-pre-wrap text-ink-secondary">
+          {email.emailBody || 'Belum tersedia'}
         </p>
-      )}
+      </div>
+      {issuance ? (
+        <p className="rounded-control bg-surface-muted px-3.5 py-2.5 text-[0.78125rem] leading-[1.45] text-ink-muted">
+          Penanda <code className="font-mono text-ink">{'{{shareUrl}}'}</code> diganti dengan tautan
+          invoice saat email diajukan ke penyedia setelah persetujuan.
+        </p>
+      ) : null}
     </div>
   );
 }

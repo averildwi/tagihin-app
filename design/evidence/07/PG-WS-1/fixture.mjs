@@ -9,6 +9,7 @@ let delayMs = 0;
 let readsDelayMs = 0;
 let agentDelayMs = 0;
 let authDelayMs = 0;
+let proposalDelayMs = 0;
 
 const INVOICE_ID = '11111111-1111-4111-8111-111111111111';
 const SHARE_URL = 'https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs';
@@ -251,6 +252,187 @@ const agentResult = {
   ],
 };
 
+const PROPOSAL_ID = 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa';
+let proposalState = null;
+
+function makeProposal(overrides = {}) {
+  return {
+    id: PROPOSAL_ID,
+    type: 'ISSUE_INVOICE',
+    status: 'PENDING',
+    version: 1,
+    milestoneId: 'ms-2',
+    invoiceId: null,
+    reason:
+      'Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan.',
+    facts: [
+      { kind: 'MILESTONE', recordId: 'ms-2', summary: 'Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026' },
+      { kind: 'INVOICE', recordId: 'inv-none', summary: 'Belum ada invoice untuk termin ini' },
+      { kind: 'MILESTONE', recordId: 'ms-2', summary: 'Jatuh tempo invoice belum ditetapkan' },
+    ],
+    dueOn: null,
+    dueOnSource: 'MISSING',
+    dueOnEditable: true,
+    recipientEmail: 'nadya@nadyastudio.id',
+    emailSubject: 'Invoice INV-2026-019 · Website Company Profile',
+    emailBody:
+      'Halo Nadya,\n\nBerikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut:\n\n{{shareUrl}}\n\nTerima kasih,\nStudio Averil',
+    canApprove: false,
+    approvedById: null,
+    approvedAt: null,
+    createdAt: '2026-12-30T09:42:00.000Z',
+    ...overrides,
+  };
+}
+
+function makeProposalEvent(id, action, actorKind, actorUserId, version, createdAt, extra = {}) {
+  return { id, proposalId: PROPOSAL_ID, actorKind, actorUserId, action, version, outcome: null, createdAt, ...extra };
+}
+
+function filledProposal(overrides = {}) {
+  return makeProposal({
+    version: 2,
+    dueOn: '2027-01-12',
+    dueOnSource: 'OWNER',
+    dueOnEditable: true,
+    canApprove: true,
+    ...overrides,
+  });
+}
+
+function baseProposalAudit() {
+  return [
+    makeProposalEvent('evt-p-1', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-30T09:42:00.000Z'),
+  ];
+}
+
+function filledProposalAudit() {
+  const proposal = filledProposal();
+  return [
+    makeProposalEvent('evt-p-2', 'PROPOSAL_REVISED', 'OWNER', 'user-001', 2, '2026-12-31T02:10:00.000Z', {
+      revision: {
+        version: 2,
+        reason: 'Jatuh tempo invoice diisi 12 Jan 2027.',
+        facts: proposal.facts,
+        dueOn: '2027-01-12',
+        recipientEmail: proposal.recipientEmail,
+        emailSubject: proposal.emailSubject,
+        emailBody: proposal.emailBody,
+      },
+    }),
+    makeProposalEvent('evt-p-1', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-30T09:42:00.000Z'),
+  ];
+}
+
+function settlementInvoiceState() {
+  return {
+    invoice: {
+      id: INVOICE_ID,
+      reference: 'INV-2026-018',
+      clientId: 'client-1',
+      milestoneId: 'ms-2',
+      amountIdr: '1800000',
+      dueOn: '2027-01-05',
+      status: 'PAID',
+      createdAt: '2026-12-28T03:00:00.000Z',
+      shareUrl: SHARE_URL,
+      reconciliation: null,
+    },
+    payments: [
+      {
+        id: '44444444-4444-4444-8444-444444444444',
+        invoiceId: INVOICE_ID,
+        source: 'MANUAL_TRANSFER',
+        status: 'RECORDED',
+        amountIdr: '1800000',
+        paidAt: '2026-12-31T03:05:00.000Z',
+        recordedAt: '2026-12-31T03:06:00.000Z',
+        recordedById: 'user-001',
+        bankReference: 'BANK-DEMO-01',
+      },
+    ],
+    settlementProposal: false,
+  };
+}
+
+function resetProposalScenario() {
+  invoiceState = null;
+  if (scenario === 'proposal_history_empty') {
+    proposalState = { proposal: makeProposal(), audit: [] };
+    return proposalState;
+  }
+  if (scenario === 'proposal_filled' || scenario === 'proposal_approve_exec' || scenario === 'proposal_approve_delay' || scenario === 'proposal_skip' || scenario === 'proposal_stale_approve') {
+    proposalState = { proposal: filledProposal(), audit: filledProposalAudit() };
+  } else if (scenario === 'proposal_history_many') {
+    const audit = filledProposalAudit();
+    audit.push(
+      makeProposalEvent('evt-p-3', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-29T08:00:00.000Z'),
+      makeProposalEvent('evt-p-4', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-28T08:00:00.000Z'),
+      makeProposalEvent('evt-p-5', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-27T08:00:00.000Z'),
+    );
+    proposalState = { proposal: filledProposal(), audit };
+  } else if (scenario === 'proposal_settlement') {
+    proposalState = {
+      proposal: makeProposal({
+        type: 'SETTLE_PAYMENT',
+        version: 1,
+        dueOn: null,
+        dueOnSource: null,
+        dueOnEditable: false,
+        recipientEmail: null,
+        emailSubject: null,
+        emailBody: null,
+        canApprove: true,
+        reason: 'Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-018.',
+        facts: [
+          { kind: 'PAYMENT', recordId: 'pay-1', summary: 'Pembayaran QRIS uji coba · Rp 1.800.000 · Terdeteksi' },
+          { kind: 'INVOICE', recordId: INVOICE_ID, summary: 'Invoice INV-2026-018 · menunggu tinjauan pembayaran' },
+          { kind: 'PAYMENT', recordId: 'pay-none', summary: 'Belum ada pembayaran tercatat' },
+        ],
+      }),
+      audit: [makeProposalEvent('evt-p-s1', 'PROPOSAL_CREATED', 'SYSTEM', null, 1, '2026-12-31T02:20:00.000Z')],
+    };
+  } else if (scenario === 'proposal_advisory') {
+    proposalState = {
+      proposal: makeProposal({
+        type: 'SEND_REMINDER',
+        status: 'ADVISORY',
+        version: 1,
+        dueOn: '2026-12-28',
+        dueOnSource: 'AGREED',
+        dueOnEditable: false,
+        canApprove: false,
+        reason: 'Invoice INV-2026-012 sudah lewat jatuh tempo 3 hari dan belum ada janji pembayaran.',
+        facts: [
+          { kind: 'INVOICE', recordId: 'inv-102', summary: 'Invoice INV-2026-012 · Rp 5.200.000 · jatuh tempo 28 Des 2026' },
+          { kind: 'PAYMENT_PROMISE', recordId: 'promise-none', summary: 'Tidak ada janji pembayaran aktif' },
+        ],
+      }),
+      audit: [makeProposalEvent('evt-p-a1', 'PROPOSAL_CREATED', 'AGENT', null, 1, '2026-12-30T09:42:00.000Z')],
+    };
+  } else if (scenario === 'proposal_outcome') {
+    const proposal = filledProposal({
+      status: 'EXECUTED',
+      invoiceId: INVOICE_ID,
+      approvedById: 'user-001',
+      approvedAt: '2026-12-31T02:22:00.000Z',
+    });
+    proposalState = {
+      proposal,
+      audit: [
+        makeProposalEvent('evt-p-o1', 'EMAIL_DISPATCHED', 'SYSTEM', null, 2, '2026-12-31T02:22:30.000Z', { outcome: 'EXECUTED' }),
+        makeProposalEvent('evt-p-o2', 'PROPOSAL_APPROVED', 'OWNER', 'user-001', 2, '2026-12-31T02:22:00.000Z'),
+        ...filledProposalAudit(),
+      ],
+    };
+  } else if (scenario === 'proposal_stale_revise') {
+    proposalState = { proposal: makeProposal(), audit: baseProposalAudit(), staleSwap: filledProposal() };
+  } else {
+    proposalState = { proposal: makeProposal(), audit: baseProposalAudit() };
+  }
+  return proposalState;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const p = url.pathname;
@@ -263,13 +445,16 @@ const server = http.createServer(async (req, res) => {
     let raw = '';
     for await (const chunk of req) raw += chunk;
     const body = raw ? JSON.parse(raw) : {};
-    if (typeof body.name === 'string') scenario = body.name;
+    const scenarioChanged = typeof body.name === 'string';
+    if (scenarioChanged) scenario = body.name;
     if (typeof body.delayMs === 'number') delayMs = body.delayMs;
     if (typeof body.readsDelayMs === 'number') readsDelayMs = body.readsDelayMs;
     if (typeof body.agentDelayMs === 'number') agentDelayMs = body.agentDelayMs;
     if (typeof body.authDelayMs === 'number') authDelayMs = body.authDelayMs;
-    if (scenario.startsWith('invoice_')) resetInvoiceScenario();
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs });
+    if (typeof body.proposalDelayMs === 'number') proposalDelayMs = body.proposalDelayMs;
+    if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
+    if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
+    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -476,6 +661,125 @@ const server = http.createServer(async (req, res) => {
     invoiceState.invoice.reconciliation = null;
     invoiceState.settlementProposal = false;
     return send(200, envelope(payment));
+  }
+  if (req.method === 'GET' && p === `/api/proposals/${PROPOSAL_ID}`) {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario === 'proposal_notfound') return send(404, failure(404, 'Proposal not found', 'Not Found'));
+    if (scenario === 'proposal_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'proposal_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (!proposalState) resetProposalScenario();
+    return send(200, envelope(proposalState.proposal));
+  }
+  if (req.method === 'GET' && p === '/api/audit-events') {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    const proposalId = url.searchParams.get('proposalId');
+    const page = Number(url.searchParams.get('page') ?? '1');
+    const limit = Number(url.searchParams.get('limit') ?? '20');
+    if (proposalId === PROPOSAL_ID) {
+      if (scenario === 'proposal_history_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (!proposalState) resetProposalScenario();
+      const rows = proposalState.audit;
+      return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(rows.length, page, limit)));
+    }
+    return send(200, envelope([], pageMeta(0, page, limit)));
+  }
+  if (req.method === 'POST' && p === `/api/proposals/${PROPOSAL_ID}/revise`) {
+    if (proposalDelayMs > 0) await sleep(proposalDelayMs);
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = JSON.parse(raw); } catch { /* ignore */ }
+    if (!proposalState) resetProposalScenario();
+    if (scenario === 'proposal_stale_revise' || scenario === 'proposal_stale_approve') {
+      if (proposalState.staleSwap) proposalState.proposal = proposalState.staleSwap;
+      proposalState.audit = filledProposalAudit();
+      return send(400, failure(400, 'Proposal is no longer current', 'Bad Request'));
+    }
+    const current = proposalState.proposal;
+    if (body.version !== current.version) return send(400, failure(400, 'Proposal is no longer current', 'Bad Request'));
+    const next = {
+      ...current,
+      version: current.version + 1,
+      dueOn: body.dueOn !== undefined ? body.dueOn : current.dueOn,
+      dueOnSource: body.dueOn !== undefined ? 'OWNER' : current.dueOnSource,
+      emailSubject: body.emailSubject !== undefined ? body.emailSubject : current.emailSubject,
+      emailBody: body.emailBody !== undefined ? body.emailBody : current.emailBody,
+    };
+    next.canApprove = Boolean(next.dueOn) && next.type !== 'SETTLE_PAYMENT' ? true : next.canApprove;
+    proposalState.proposal = next;
+    proposalState.audit.unshift(
+      makeProposalEvent(`evt-p-r-${next.version}`, 'PROPOSAL_REVISED', 'OWNER', 'user-001', next.version, now(), {
+        revision: {
+          version: next.version,
+          reason: body.dueOn ? `Jatuh tempo invoice diisi ${body.dueOn}.` : 'Isi email diperbarui.',
+          facts: next.facts,
+          dueOn: next.dueOn,
+          recipientEmail: next.recipientEmail,
+          emailSubject: next.emailSubject,
+          emailBody: next.emailBody,
+        },
+      }),
+    );
+    return send(200, envelope(next));
+  }
+  if (req.method === 'POST' && (p === `/api/proposals/${PROPOSAL_ID}/approve` || p === `/api/proposals/${PROPOSAL_ID}/skip`)) {
+    if (proposalDelayMs > 0) await sleep(proposalDelayMs);
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = JSON.parse(raw); } catch { /* ignore */ }
+    if (!proposalState) resetProposalScenario();
+    if (scenario === 'proposal_stale_approve' || scenario === 'proposal_stale_revise') {
+      proposalState.proposal = filledProposal();
+      proposalState.audit = filledProposalAudit();
+      return send(400, failure(400, 'Proposal is no longer current', 'Bad Request'));
+    }
+    const current = proposalState.proposal;
+    if (body.version !== current.version) return send(400, failure(400, 'Proposal is no longer current', 'Bad Request'));
+    if (p.endsWith('/skip')) {
+      const skipped = { ...current, status: 'SKIPPED' };
+      proposalState.proposal = skipped;
+      proposalState.audit.unshift(
+        makeProposalEvent(`evt-p-skip-${now()}`, 'PROPOSAL_SKIPPED', 'OWNER', 'user-001', current.version, now()),
+      );
+      return send(200, envelope(skipped));
+    }
+    if (!current.canApprove || (current.type !== 'SETTLE_PAYMENT' && !current.dueOn)) {
+      return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    }
+    const approved = {
+      ...current,
+      status: 'EXECUTED',
+      invoiceId: INVOICE_ID,
+      approvedById: 'user-001',
+      approvedAt: now(),
+    };
+    proposalState.proposal = approved;
+    proposalState.audit.unshift(
+      makeProposalEvent(`evt-p-exec-${now()}`, 'EMAIL_DISPATCHED', 'SYSTEM', null, current.version, now(), { outcome: 'EXECUTED' }),
+      makeProposalEvent(`evt-p-ok-${now()}`, 'PROPOSAL_APPROVED', 'OWNER', 'user-001', current.version, now()),
+    );
+    if (current.type === 'SETTLE_PAYMENT') {
+      invoiceState = settlementInvoiceState();
+      return send(200, envelope({ proposal: approved, invoiceId: INVOICE_ID, outcome: 'EXECUTED' }));
+    }
+    invoiceState = {
+      invoice: {
+        id: INVOICE_ID,
+        reference: 'INV-2026-018',
+        clientId: 'client-1',
+        milestoneId: 'ms-2',
+        amountIdr: '1800000',
+        dueOn: '2027-01-05',
+        status: 'OPEN',
+        createdAt: '2026-12-28T03:00:00.000Z',
+        shareUrl: SHARE_URL,
+        reconciliation: null,
+      },
+      payments: [],
+      settlementProposal: false,
+    };
+    return send(200, envelope({ proposal: approved, invoiceId: INVOICE_ID, outcome: 'EXECUTED' }));
   }
   if (req.method === 'POST' && p === '/api/agent-checks') {
     if (agentDelayMs > 0) await sleep(agentDelayMs);
