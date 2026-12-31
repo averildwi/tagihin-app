@@ -17,7 +17,7 @@ Rebuild of the frontend documentation and UI for `tagihin-app` with the upgraded
 | 03 DESIGN | `docs/DESIGN.md` (commit `28c2bc3`) | **Approved** 2026-12-31 | Owner "oke boleh" — approves DESIGN + 04 and launches 05. 11 sections from direction B, token layer, component map (DS v1.0.0 reuse / app-level / v1.1.0 candidates), 27 negative rules, self-check 8/8 PASS. |
 | 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` (commit `2fb62b1`) | **Approved** 2026-12-31 | Owner "oke boleh". 11 decisions covering platform §4, target tree, config table; 30-endpoint map, error copy, auth flow, lists, projections, gaps, validation 5/5 PASS. |
 | 05 Audit | `docs/FE_AUDIT.md` | **READY** — independent audit r4 at `4ff6b99` (2026-12-31) | 0 blocker / 0 major / 0 minor after r1–r3 fixes (r1: 4 major/5 minor; r2: 1 major/5 minor; r3: 1 minor — all fixed and verified by the same independent auditor in a fresh subagent session). Advisor use: none; 0 owner-only questions. |
-| 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | **In progress** — plan being written after READY audit | — |
+| 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | Written — **waiting owner approval** | 18 steps: F1–F3 foundation/contract, S1–S13 screens (each with 07 + owner approval), E1 Playwright (dependency approval), S14 final pass; checklist all `todo`. No code changed by the plan. |
 | 07 Polish | per-screen review reports | Not started | — |
 
 ## Notes
