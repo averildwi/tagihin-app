@@ -23,7 +23,8 @@
   }
 
   if (params.get('chrome') === '0') root.dataset.chrome = '0';
-  applyVariant((params.get('v') || 'a').toLowerCase(), false);
+  // Direction B is the owner's choice; opening the lab without ?v= shows B (the switcher still offers A/C).
+  applyVariant((params.get('v') || 'b').toLowerCase(), false);
   picks.forEach((b) =>
     b.addEventListener('click', () => applyVariant(b.dataset.pick, true))
   );

@@ -410,6 +410,36 @@ for (const [pid, st] of [['auth', 'default'], ['invoice', 'open']]) {
   await ctx.close();
 }
 
+/* ---------- Default entry: open the HTML with no query string (must not be blank) ---------- */
+for (const [file, expect] of [
+  ['b-pages.html', { page: 'invoice', state: 'open' }],
+  ['index.html', { v: 'b' }],
+]) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 1000 } });
+  const page = await ctx.newPage();
+  const errs = [];
+  watch(page, errs);
+  await page.goto(pathToFileURL(path.join(__dirname, file)).href, { waitUntil: 'load' });
+  await page.waitForTimeout(250);
+  const info = await page.evaluate(() => {
+    const sec = document.querySelector('.pgsec:not([hidden])') || document.querySelector('.v:not([hidden])');
+    return {
+      page: sec ? sec.dataset.pg || null : null,
+      state: sec ? sec.dataset.state || null : null,
+      v: document.documentElement.dataset.v || null,
+      h1: sec ? (sec.querySelector('h1') || {}).textContent || '' : '',
+      hiddenSections: [...document.querySelectorAll('.pgsec, .v')].filter((s) => s.hidden).length,
+      overflow: document.documentElement.scrollWidth - innerWidth,
+    };
+  });
+  report.defaultEntry = report.defaultEntry || {};
+  report.defaultEntry[file] = { ...info, errors: errs };
+  if (!info.h1 || info.overflow > 0 || errs.length) fail(`default entry ${file}: ${JSON.stringify(info)} ${errs.join(' | ')}`);
+  if (expect.page && (info.page !== expect.page || info.state !== expect.state)) fail(`default entry ${file}: wrong page/state ${info.page}/${info.state}`);
+  if (expect.v && info.v !== expect.v) fail(`default entry ${file}: wrong variant ${info.v}`);
+  await ctx.close();
+}
+
 await browser.close();
 report.ok = report.failures.length === 0;
 fs.writeFileSync(path.join(OUT, 'verify-report.json'), JSON.stringify(report, null, 2));

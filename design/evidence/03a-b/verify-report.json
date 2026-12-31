@@ -1,6 +1,6 @@
 {
   "lab": "file:///C:/Workspace/Competition/tagihin-app/design/lab/03a/b-pages.html",
-  "generatedAt": "2026-12-31T06:20:58.290Z",
+  "generatedAt": "2026-12-31T08:58:53.960Z",
   "captures": {
     "auth": {
       "default": {
@@ -1909,5 +1909,25 @@
     }
   },
   "failures": [],
+  "defaultEntry": {
+    "b-pages.html": {
+      "page": "invoice",
+      "state": "open",
+      "v": null,
+      "h1": "INV-2026-018",
+      "hiddenSections": 3,
+      "overflow": 0,
+      "errors": []
+    },
+    "index.html": {
+      "page": null,
+      "state": null,
+      "v": "b",
+      "h1": "Dashboard",
+      "hiddenSections": 2,
+      "overflow": 0,
+      "errors": []
+    }
+  },
   "ok": true
 }

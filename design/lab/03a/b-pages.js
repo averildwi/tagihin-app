@@ -514,7 +514,8 @@
 
   secs.forEach(setup);
 
-  const startPage = byId[(params.get('p') || 'invoice').toLowerCase()] ? params.get('p').toLowerCase() : 'invoice';
+  const pParam = (params.get('p') || 'invoice').toLowerCase();
+  const startPage = byId[pParam] ? pParam : 'invoice';
   const startState = params.get('state') || 'open';
   applyPage(startPage, startState, false);
 })();

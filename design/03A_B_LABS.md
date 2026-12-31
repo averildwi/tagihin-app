@@ -9,6 +9,8 @@
 
 ## How to review
 
+**Serve it locally (recommended):** run `node design/lab/03a/serve.mjs` (prints `LAB_URL`, 127.0.0.1 only) and open `http://127.0.0.1:<port>/b-pages.html`; the lab can also be opened directly from `design/lab/03a/b-pages.html` (no query needed — it defaults to Invoice privat · `open`). The 2026-12-31 entry bug for opening without `?p=` is fixed and covered by `verify-report.json → defaultEntry`.
+
 Open `design/lab/03a/b-pages.html`. The bottom chrome has two rows: **Halaman** (Masuk · Invoice privat · Tinjau proposal · Invoice publik) and **State** (state buttons for the active page). Direct links: `?p=auth|invoice|proposal|public&state=<state>&chrome=0` for a clean capture.
 
 | Page | PG | States shown |

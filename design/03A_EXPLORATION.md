@@ -8,7 +8,7 @@
 
 ## How to review
 
-1. Open `design/lab/03a/index.html` in a browser. A switcher at the bottom flips **A · Buku Besar**, **B · Meja Kerja**, **C · Konsol Tagih**; `?v=a|b|c&chrome=0` gives a clean capture without the switcher.
+1. Open `design/lab/03a/index.html` in a browser (or run `node design/lab/03a/serve.mjs` and open the printed `LAB_URL_INDEX`). It opens on direction **B** by default; a switcher at the bottom flips **A · Buku Besar**, **B · Meja Kerja**, **C · Konsol Tagih**; `?v=a|b|c&chrome=0` gives a clean capture without the switcher.
 2. Everything is clickable in all three directions: **Jalankan cek agent** (750 ms pending → result + trace), **Jenis** filter → **Terapkan** / **Hapus filter**, numbered pagination (5 queue rows, 3 per page), **Buka / Tinjau / Lihat saran agent / Lihat semua proposal / nav items** → placeholder target with **Kembali ke Dashboard**, mobile **Menu** disclosure, and the skip link (**Tab** once → “Lewati ke konten”).
 3. Fake data is identical in A/B/C: workspace “Studio Averil” · demo@tagihin.test; totals Tercatat Rp 18.400.000 · Menunggu tinjauan pembayaran Rp 1.800.000 · Belum dibayar Rp 5.200.000 · Siap ditagih Rp 2.400.000 · Belum siap ditagih Rp 4.800.000; 5 queue rows (REVIEW_PAYMENT, BILL_MILESTONE, REVIEW_PROPOSAL, RECONCILE_PAYMENT, BILL_MILESTONE); 3 pending proposals; check result “2 proposal dibuat, 1 saran basi dibuang” with `read_invoice_context 412 ms OK 6 record` and `read_project_milestones 388 ms OK 4 record`.
 4. Evidence: `design/evidence/03a/` — 30 PNG (4 viewports full-page for each direction, 360/1280 fold, after-check, filtered, placeholder, mobile menu), `verify-report.json`, `typography.json`, `contrast.json`.
