@@ -111,7 +111,7 @@ const geometry = () => {
     .filter((el) => Number.parseFloat(getComputedStyle(el).fontSize) < 12)
     .map((el) => ({ text: (el.textContent || '').trim().slice(0, 40), size: getComputedStyle(el).fontSize }));
 
-  const filledPrimary = interactive.filter((el) => getComputedStyle(el).backgroundColor === 'rgb(0, 105, 95)').length;
+  const filledPrimary = interactive.filter((el) => getComputedStyle(el).backgroundColor === 'rgb(79, 70, 229)').length;
 
   function parseRgb(value) {
     const m = value.match(/rgba?\(([^)]+)\)/);
@@ -241,6 +241,22 @@ try {
 
   await page.setViewportSize({ width: 1280, height: 800 });
   await goto(page, '/');
+  const brand = await page.evaluate(() => {
+    const active = document.querySelector('aside nav a[aria-current="page"]');
+    return {
+      asideMark: document.querySelectorAll('aside svg[viewBox="0 0 40 40"]').length,
+      asideText: document.querySelector('aside a')?.textContent?.replace(/\s+/g, ' ').trim(),
+      bodyFont: getComputedStyle(document.body).fontFamily,
+      jakartaFaces: [...document.fonts].map((f) => f.family).filter((f) => /jakarta/i.test(f)),
+      canvas: getComputedStyle(document.body).backgroundColor,
+      navActiveBg: active ? getComputedStyle(active).backgroundColor : null,
+      iconHref: document.querySelector('link[rel~="icon"]')?.getAttribute('href') ?? null,
+    };
+  });
+  report.brand = brand;
+  check('brand.mark', brand.asideMark >= 1 && brand.asideText === 'Tagihin', brand);
+  check('brand.font', /jakarta/i.test(brand.bodyFont) || brand.jakartaFaces.length > 0, brand);
+  check('brand.theme', brand.canvas === 'rgb(248, 250, 252)' && brand.navActiveBg === 'rgb(238, 240, 255)' && (brand.iconHref ?? '').includes('icon.svg'), brand);
   const hover = await page.evaluate(() => {
     const row = document.querySelector('main ol > li');
     const action = row.querySelector('a');
@@ -250,7 +266,7 @@ try {
   await page.hover('main ol > li');
   await page.waitForTimeout(180);
   const hoverShadow = await page.evaluate(() => getComputedStyle(document.querySelector('main ol > li')).boxShadow);
-  check('interaction.row.hoverRing', hoverShadow.includes('rgb(224, 224, 218)'), hoverShadow.slice(-160));
+  check('interaction.row.hoverRing', hoverShadow.includes('rgb(203, 213, 225)'), hoverShadow.slice(-160));
 
   /* ---------- Interactions ---------- */
   await page.getByRole('button', { name: 'Jalankan cek agent' }).waitFor();

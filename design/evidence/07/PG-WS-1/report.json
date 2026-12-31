@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2026-12-31T15:03:40.800Z",
+  "generatedAt": "2026-12-31T17:11:32.572Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -25,7 +25,7 @@
       "id": "geometry.1280x800.contrast",
       "pass": true,
       "detail": {
-        "min": 6.55,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -74,7 +74,7 @@
       "id": "geometry.1024x768.contrast",
       "pass": true,
       "detail": {
-        "min": 6.55,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -123,7 +123,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.55,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -172,7 +172,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.55,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -220,6 +220,63 @@
       "detail": "sidebar hidden, menu button visible"
     },
     {
+      "id": "brand.mark",
+      "pass": true,
+      "detail": {
+        "asideMark": 1,
+        "asideText": "Tagihin",
+        "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "jakartaFaces": [
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans Fallback"
+        ],
+        "canvas": "rgb(248, 250, 252)",
+        "navActiveBg": "rgb(238, 240, 255)",
+        "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
+      }
+    },
+    {
+      "id": "brand.font",
+      "pass": true,
+      "detail": {
+        "asideMark": 1,
+        "asideText": "Tagihin",
+        "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "jakartaFaces": [
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans Fallback"
+        ],
+        "canvas": "rgb(248, 250, 252)",
+        "navActiveBg": "rgb(238, 240, 255)",
+        "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
+      }
+    },
+    {
+      "id": "brand.theme",
+      "pass": true,
+      "detail": {
+        "asideMark": 1,
+        "asideText": "Tagihin",
+        "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+        "jakartaFaces": [
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans",
+          "Plus Jakarta Sans Fallback"
+        ],
+        "canvas": "rgb(248, 250, 252)",
+        "navActiveBg": "rgb(238, 240, 255)",
+        "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
+      }
+    },
+    {
       "id": "geometry.row.radius",
       "pass": true,
       "detail": {
@@ -230,7 +287,7 @@
     {
       "id": "interaction.row.hoverRing",
       "pass": true,
-      "detail": "px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(224, 224, 218) 0px 0px 0px 1px, rgb(236, 236, 232) 0px 0px 0px 1px, rgba(10, 10, 10, 0.22) 0px 10px 24px -22px"
+      "detail": "px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(203, 213, 225) 0px 0px 0px 1px, rgb(229, 234, 242) 0px 0px 0px 1px, rgba(15, 23, 42, 0.22) 0px 10px 24px -22px"
     },
     {
       "id": "filter.initialLabel",
@@ -450,7 +507,7 @@
       "detail": {
         "text": "Lewati ke konten",
         "h": 44,
-        "w": 105,
+        "w": 106,
         "visible": true
       }
     },
@@ -480,7 +537,7 @@
         "scrim": true,
         "bodyOverflow": "hidden",
         "focusInAside": true,
-        "active": "TTagihin"
+        "active": "Tagihin"
       }
     },
     {
@@ -573,7 +630,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.55,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -581,7 +638,7 @@
           "top": 76,
           "bottom": 109.6,
           "height": 33.6,
-          "width": 387.1
+          "width": 394.3
         },
         "moneyPanel": {
           "top": 197.6,
@@ -616,7 +673,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.55,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -624,7 +681,7 @@
           "top": 76,
           "bottom": 109.6,
           "height": 33.6,
-          "width": 387.1
+          "width": 394.3
         },
         "moneyPanel": {
           "top": 197.6,
@@ -659,7 +716,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.55,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -667,7 +724,7 @@
           "top": 72,
           "bottom": 105.6,
           "height": 33.6,
-          "width": 387.1
+          "width": 394.3
         },
         "moneyPanel": {
           "top": 193.6,
@@ -702,7 +759,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.55,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -893,7 +950,7 @@
     "skipLink": {
       "text": "Lewati ke konten",
       "h": 44,
-      "w": 105,
+      "w": 106,
       "visible": true
     },
     "skipTarget": "workspace-content",
@@ -909,7 +966,7 @@
       "scrim": true,
       "bodyOverflow": "hidden",
       "focusInAside": true,
-      "active": "TTagihin"
+      "active": "Tagihin"
     },
     "mobileEscape": {
       "expanded": "false",
@@ -936,7 +993,22 @@
     }
   },
   "consoleErrors": [],
+  "brand": {
+    "asideMark": 1,
+    "asideText": "Tagihin",
+    "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
+    "jakartaFaces": [
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans Fallback"
+    ],
+    "canvas": "rgb(248, 250, 252)",
+    "navActiveBg": "rgb(238, 240, 255)",
+    "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
+  },
   "failuresCount": 0,
-  "passed": 72,
-  "total": 72
+  "passed": 75,
+  "total": 75
 }
