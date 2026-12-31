@@ -1,0 +1,27 @@
+# Tagihin frontend — kit progress
+
+Rebuild of the frontend documentation and UI for `tagihin-app` with the upgraded `prompt-kit-frontend` (track app 01–07).
+
+- **Mode:** `code-first` · **Tier:** `standard` · **First PG:** `PG-WS-1` Dashboard
+- **Core set:** `PG-WS-1`, `PG-AUTH-1`, `PG-WS-6`, `PG-WS-8`, `PG-PUB-1` (`lab`); the other 8 PGs are `pattern`.
+- **Kit copy:** `docs/prompts/frontend/` (40 files, hash-identical to `C:\Workspace\prompt-kit-frontend`; local notes `HANDOFF-*`, `KEPUTUSAN-*`, `P5.2-*` excluded).
+- **Archived pre-rebuild docs:** `docs/archive/pre-kit-rebuild/`.
+
+## Gate log
+
+| Gate | Artifact | Status | Owner evidence |
+|---|---|---|---|
+| 01 Brief | `docs/FE_BRIEF.md` (commit `f97f9f5`) | **Approved** 2026-12-31 | Owner: "oke lanjut" — confirms brief, mode/tier, first PG, core set, flow priorities, mood and dislikes. |
+| 02 UX | `docs/UX.md` (commit `f37d65c`) | **Approved** 2026-12-31 | Owner: "udah oke". |
+| 03A Exploration | `design/lab/03a/`, `design/evidence/03a/`, `design/03A_EXPLORATION.md` | Waiting owner selection | Not yet chosen. |
+| 03 DESIGN | `docs/DESIGN.md` (code-first: written after 03A selection; no 03B–03E) | Not started | — |
+| 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` | Not started (may run after UX approval) | — |
+| 05 Audit | `docs/FE_AUDIT.md` (fresh session) | Not started | — |
+| 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | Not started | — |
+| 07 Polish | per-screen review reports | Not started | — |
+
+## Notes
+
+- UI copy is Indonesian (`lang="id"`); docs are English.
+- The backend contract layer (`src/lib/api/**`, `src/app/api/**`, `src/proxy.ts`, tests) is kept and verified through 04–05; legacy `src/components/ui.tsx` primitives are retired per screen as 06/07 migrate them.
+- `feat/golden-screen-dashboard` (`9ef6eae`, `e2e7901`) stays archived; it is not merged.
