@@ -1,0 +1,992 @@
+{
+  "pg": "PG-PUB-1",
+  "generatedAt": "2026-12-31T22:22:55.629Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nested",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Invoice"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.publicShell",
+      "pass": true,
+      "detail": {
+        "chrome": 0,
+        "brand": 1
+      }
+    },
+    {
+      "id": "doc.desktop",
+      "pass": true,
+      "detail": {
+        "top": 64,
+        "bottom": 500.9,
+        "height": 436.9,
+        "width": 672,
+        "left": 304,
+        "radius": "20px",
+        "padding": "32px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nested",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Invoice"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.publicShell",
+      "pass": true,
+      "detail": {
+        "chrome": 0,
+        "brand": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nested",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Invoice"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.publicShell",
+      "pass": true,
+      "detail": {
+        "chrome": 0,
+        "brand": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12.5,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nested",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Invoice"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.publicShell",
+      "pass": true,
+      "detail": {
+        "chrome": 0,
+        "brand": 1
+      }
+    },
+    {
+      "id": "doc.mobile",
+      "pass": true,
+      "detail": {
+        "top": 64,
+        "bottom": 489,
+        "height": 425,
+        "width": 328,
+        "left": 16,
+        "radius": "20px",
+        "padding": "22px 18px"
+      }
+    },
+    {
+      "id": "state.open.content",
+      "pass": true,
+      "detail": {
+        "shellLabel": "Invoice publik",
+        "ref": "INV-2026-018",
+        "badge": "Belum dibayar",
+        "amount": "Rp 1.800.000",
+        "due": "Jatuh tempo 5 Jan 2027",
+        "parties": [
+          "Penerbit Studio Averil",
+          "Klien Nadya Studio"
+        ],
+        "sandbox": "Mode uji coba. Tidak ada pembayaran sungguhan.",
+        "buttons": [
+          "Tampilkan QRIS uji coba"
+        ]
+      }
+    },
+    {
+      "id": "state.open.actions",
+      "pass": true,
+      "detail": [
+        "Tampilkan QRIS uji coba"
+      ]
+    },
+    {
+      "id": "state.preparing",
+      "pass": true,
+      "detail": {
+        "text": "Menyiapkan QRIS…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "live": [
+          "Menyiapkan petunjuk pembayaran."
+        ]
+      }
+    },
+    {
+      "id": "state.qr",
+      "pass": true,
+      "detail": {
+        "path": 14638,
+        "viewBox": "0 0 53 53",
+        "note": [
+          "QRIS uji coba · Berlaku sampai 1 Jan 2027, 05.37 WIB",
+          "Pindai kode untuk simulasi pembayaran uji coba."
+        ],
+        "sandbox": true,
+        "buttons": [
+          "Perbarui status"
+        ],
+        "status": [
+          "QRIS uji coba siap dipindai."
+        ]
+      }
+    },
+    {
+      "id": "geometry.qr360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "frame": 164
+      }
+    },
+    {
+      "id": "state.refreshed",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "button": [
+          "Tampilkan QRIS uji coba"
+        ],
+        "status": [
+          "Status diperbarui. Pembayaran belum diterima."
+        ]
+      }
+    },
+    {
+      "id": "state.qrExpired",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "button": [
+          "Tampilkan QRIS uji coba"
+        ],
+        "status": [
+          "QRIS uji coba telah kedaluwarsa."
+        ],
+        "readsAfterQr": 1,
+        "readsAfter": 2
+      }
+    },
+    {
+      "id": "state.qrImmediatelyExpired",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "button": [
+          "Tampilkan QRIS uji coba"
+        ]
+      }
+    },
+    {
+      "id": "state.prepare503",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "status": [
+          "Petunjuk pembayaran belum tersedia."
+        ],
+        "buttons": [
+          {
+            "text": "Perbarui status",
+            "disabled": false
+          }
+        ],
+        "emptyTitle": "Petunjuk pembayaran belum tersedia"
+      }
+    },
+    {
+      "id": "state.prepareNetwork",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "status": [
+          "Petunjuk pembayaran belum tersedia."
+        ],
+        "buttons": [
+          {
+            "text": "Perbarui status",
+            "disabled": false
+          }
+        ],
+        "emptyTitle": "Petunjuk pembayaran belum tersedia"
+      }
+    },
+    {
+      "id": "state.prepare429",
+      "pass": true,
+      "detail": {
+        "qr": false,
+        "status": [
+          "Terlalu banyak percobaan. Coba lagi nanti."
+        ],
+        "buttons": [
+          {
+            "text": "Tampilkan QRIS uji coba",
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "state.prepare400",
+      "pass": true,
+      "detail": {
+        "lead": "Pembayaran terdeteksi, sedang ditinjau.",
+        "badge": "Pembayaran terdeteksi, sedang ditinjau",
+        "qr": false,
+        "buttons": [
+          "Perbarui status"
+        ]
+      }
+    },
+    {
+      "id": "state.unavailable",
+      "pass": true,
+      "detail": {
+        "badge": "Belum dibayar",
+        "sandbox": true,
+        "emptyTitle": "Petunjuk pembayaran belum tersedia",
+        "emptyDesc": "Petunjuk pembayaran belum tersedia. Coba perbarui status beberapa saat lagi.",
+        "buttons": [
+          "Perbarui status"
+        ]
+      }
+    },
+    {
+      "id": "state.unavailableRefresh",
+      "pass": true,
+      "detail": "no QR"
+    },
+    {
+      "id": "state.noOptions",
+      "pass": true,
+      "detail": {
+        "sandbox": false,
+        "emptyTitle": "Petunjuk pembayaran belum tersedia",
+        "refresh": true
+      }
+    },
+    {
+      "id": "state.review",
+      "pass": true,
+      "detail": {
+        "badge": "Pembayaran terdeteksi, sedang ditinjau",
+        "lead": "Pembayaran terdeteksi, sedang ditinjau.",
+        "help": "Tidak ada petunjuk pembayaran atau tindakan lain selama pembayaran menunggu tinjauan penerbit invoice.",
+        "sandbox": false,
+        "qr": false,
+        "buttons": [
+          "Perbarui status"
+        ]
+      }
+    },
+    {
+      "id": "geometry.review",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.reviewRefresh",
+      "pass": true,
+      "detail": "refresh note shown"
+    },
+    {
+      "id": "state.paid",
+      "pass": true,
+      "detail": {
+        "badge": "Lunas",
+        "lead": "Pembayaran sudah diterima dan invoice lunas.",
+        "help": "Tidak ada petunjuk pembayaran atau tindakan lain untuk invoice ini.",
+        "qr": false,
+        "buttons": 0,
+        "sandbox": false
+      }
+    },
+    {
+      "id": "geometry.paid360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": []
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "h1": "Invoice belum bisa dimuat",
+        "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Muat ulang data invoice. Coba lagi",
+        "retry": true,
+        "hasRef": false
+      }
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "h1": "Invoice belum bisa dimuat",
+        "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Muat ulang data invoice. Coba lagi",
+        "retry": true,
+        "hasRef": false
+      }
+    },
+    {
+      "id": "state.rateLimit",
+      "pass": true,
+      "detail": {
+        "h1": "Invoice belum bisa dimuat",
+        "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Terlalu banyak percobaan. Coba lagi nanti. Coba lagi",
+        "retry": true,
+        "hasRef": false
+      }
+    },
+    {
+      "id": "state.notFound.identical",
+      "pass": true,
+      "detail": {
+        "malformed": {
+          "url": "/invoices/short",
+          "h1": "Tautan invoice tidak ditemukan",
+          "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+          "chrome": 0,
+          "brand": 1,
+          "label": true,
+          "buttons": 0
+        },
+        "unknown": {
+          "url": "/invoices/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "h1": "Tautan invoice tidak ditemukan",
+          "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+          "chrome": 0,
+          "brand": 1,
+          "label": true,
+          "buttons": 0
+        },
+        "valid": {
+          "url": "/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXsA",
+          "h1": "Tautan invoice tidak ditemukan",
+          "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+          "chrome": 0,
+          "brand": 1,
+          "label": true,
+          "buttons": 0
+        }
+      }
+    },
+    {
+      "id": "geometry.notFound360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat invoice."
+        ],
+        "skeletons": 11
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "public-invoice-main"
+      }
+    },
+    {
+      "id": "keyboard.qrEnter",
+      "pass": true,
+      "detail": {
+        "text": "Lewati ke konten",
+        "visible": true,
+        "h": 44,
+        "target": "public-invoice-main",
+        "triggerStyle": {
+          "height": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "spinner": "spin"
+      }
+    },
+    {
+      "id": "keyboard.qrShown",
+      "pass": true,
+      "detail": "QR shown after keyboard activation"
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "public_open_1280x800.png",
+    "public_open_1024x768.png",
+    "public_open_768x1024.png",
+    "public_open_360x640.png",
+    "state_preparing_1280x800.png",
+    "state_qr_1280x800.png",
+    "state_qr_360x640.png",
+    "state_refreshed_1280x800.png",
+    "state_qr_expired_1280x800.png",
+    "state_prepare503_1280x800.png",
+    "state_prepareNetwork_1280x800.png",
+    "state_prepare429_1280x800.png",
+    "state_prepare_400_1280x800.png",
+    "state_unavailable_1280x800.png",
+    "state_review_1280x800.png",
+    "state_paid_1280x800.png",
+    "state_paid_360x640.png",
+    "state_readError_1280x800.png",
+    "state_readNetwork_1280x800.png",
+    "state_rateLimit_1280x800.png",
+    "state_notfound_1280x800.png",
+    "state_notfound_360x640.png",
+    "state_loading_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Invoice",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedShadowCards": 0,
+      "workspaceChrome": 0,
+      "brandMark": 1,
+      "doc": {
+        "top": 64,
+        "bottom": 500.9,
+        "height": 436.9,
+        "width": 672,
+        "left": 304,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "qrFrame": null
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Invoice",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedShadowCards": 0,
+      "workspaceChrome": 0,
+      "brandMark": 1,
+      "doc": {
+        "top": 64,
+        "bottom": 500.9,
+        "height": 436.9,
+        "width": 672,
+        "left": 176,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "qrFrame": null
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Invoice",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedShadowCards": 0,
+      "workspaceChrome": 0,
+      "brandMark": 1,
+      "doc": {
+        "top": 64,
+        "bottom": 500.9,
+        "height": 436.9,
+        "width": 672,
+        "left": 48,
+        "radius": "20px",
+        "padding": "32px"
+      },
+      "qrFrame": null
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Invoice",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedShadowCards": 0,
+      "workspaceChrome": 0,
+      "brandMark": 1,
+      "doc": {
+        "top": 64,
+        "bottom": 489,
+        "height": 425,
+        "width": 328,
+        "left": 16,
+        "radius": "20px",
+        "padding": "22px 18px"
+      },
+      "qrFrame": null
+    },
+    "qr360": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Invoice",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12.5,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedShadowCards": 0,
+      "workspaceChrome": 0,
+      "brandMark": 1,
+      "doc": {
+        "top": 64,
+        "bottom": 828.4,
+        "height": 764.4,
+        "width": 328,
+        "left": 16,
+        "radius": "20px",
+        "padding": "22px 18px"
+      },
+      "qrFrame": 164
+    }
+  },
+  "states": {
+    "open": {
+      "shellLabel": "Invoice publik",
+      "ref": "INV-2026-018",
+      "badge": "Belum dibayar",
+      "amount": "Rp 1.800.000",
+      "due": "Jatuh tempo 5 Jan 2027",
+      "parties": [
+        "Penerbit Studio Averil",
+        "Klien Nadya Studio"
+      ],
+      "sandbox": "Mode uji coba. Tidak ada pembayaran sungguhan.",
+      "buttons": [
+        "Tampilkan QRIS uji coba"
+      ]
+    },
+    "preparing": {
+      "text": "Menyiapkan QRIS…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "live": [
+        "Menyiapkan petunjuk pembayaran."
+      ]
+    },
+    "qr": {
+      "path": 14638,
+      "viewBox": "0 0 53 53",
+      "note": [
+        "QRIS uji coba · Berlaku sampai 1 Jan 2027, 05.37 WIB",
+        "Pindai kode untuk simulasi pembayaran uji coba."
+      ],
+      "sandbox": true,
+      "buttons": [
+        "Perbarui status"
+      ],
+      "status": [
+        "QRIS uji coba siap dipindai."
+      ]
+    },
+    "refreshed": {
+      "qr": false,
+      "button": [
+        "Tampilkan QRIS uji coba"
+      ],
+      "status": [
+        "Status diperbarui. Pembayaran belum diterima."
+      ]
+    },
+    "qrExpired": {
+      "qr": false,
+      "button": [
+        "Tampilkan QRIS uji coba"
+      ],
+      "status": [
+        "QRIS uji coba telah kedaluwarsa."
+      ],
+      "readsAfterQr": 1,
+      "readsAfter": 2
+    },
+    "prepare503": {
+      "qr": false,
+      "status": [
+        "Petunjuk pembayaran belum tersedia."
+      ],
+      "buttons": [
+        {
+          "text": "Perbarui status",
+          "disabled": false
+        }
+      ],
+      "emptyTitle": "Petunjuk pembayaran belum tersedia"
+    },
+    "prepareNetwork": {
+      "qr": false,
+      "status": [
+        "Petunjuk pembayaran belum tersedia."
+      ],
+      "buttons": [
+        {
+          "text": "Perbarui status",
+          "disabled": false
+        }
+      ],
+      "emptyTitle": "Petunjuk pembayaran belum tersedia"
+    },
+    "prepare429": {
+      "qr": false,
+      "status": [
+        "Terlalu banyak percobaan. Coba lagi nanti."
+      ],
+      "buttons": [
+        {
+          "text": "Tampilkan QRIS uji coba",
+          "disabled": false
+        }
+      ]
+    },
+    "prepare400": {
+      "lead": "Pembayaran terdeteksi, sedang ditinjau.",
+      "badge": "Pembayaran terdeteksi, sedang ditinjau",
+      "qr": false,
+      "buttons": [
+        "Perbarui status"
+      ]
+    },
+    "unavailable": {
+      "badge": "Belum dibayar",
+      "sandbox": true,
+      "emptyTitle": "Petunjuk pembayaran belum tersedia",
+      "emptyDesc": "Petunjuk pembayaran belum tersedia. Coba perbarui status beberapa saat lagi.",
+      "buttons": [
+        "Perbarui status"
+      ]
+    },
+    "noOptions": {
+      "sandbox": false,
+      "emptyTitle": "Petunjuk pembayaran belum tersedia",
+      "refresh": true
+    },
+    "review": {
+      "badge": "Pembayaran terdeteksi, sedang ditinjau",
+      "lead": "Pembayaran terdeteksi, sedang ditinjau.",
+      "help": "Tidak ada petunjuk pembayaran atau tindakan lain selama pembayaran menunggu tinjauan penerbit invoice.",
+      "sandbox": false,
+      "qr": false,
+      "buttons": [
+        "Perbarui status"
+      ]
+    },
+    "paid": {
+      "badge": "Lunas",
+      "lead": "Pembayaran sudah diterima dan invoice lunas.",
+      "help": "Tidak ada petunjuk pembayaran atau tindakan lain untuk invoice ini.",
+      "qr": false,
+      "buttons": 0,
+      "sandbox": false
+    },
+    "readError": {
+      "h1": "Invoice belum bisa dimuat",
+      "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Muat ulang data invoice. Coba lagi",
+      "retry": true,
+      "hasRef": false
+    },
+    "readNetwork": {
+      "h1": "Invoice belum bisa dimuat",
+      "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Muat ulang data invoice. Coba lagi",
+      "retry": true,
+      "hasRef": false
+    },
+    "rateLimit": {
+      "h1": "Invoice belum bisa dimuat",
+      "text": "Lewati ke konten Tagihin Invoice publik Invoice belum bisa dimuat Terlalu banyak percobaan. Coba lagi nanti. Coba lagi",
+      "retry": true,
+      "hasRef": false
+    },
+    "notFound": {
+      "malformed": {
+        "url": "/invoices/short",
+        "h1": "Tautan invoice tidak ditemukan",
+        "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+        "chrome": 0,
+        "brand": 1,
+        "label": true,
+        "buttons": 0
+      },
+      "unknown": {
+        "url": "/invoices/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "h1": "Tautan invoice tidak ditemukan",
+        "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+        "chrome": 0,
+        "brand": 1,
+        "label": true,
+        "buttons": 0
+      },
+      "valid": {
+        "url": "/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXsA",
+        "h1": "Tautan invoice tidak ditemukan",
+        "text": "Tautan invoice tidak ditemukanMinta tautan terbaru kepada penerbit invoice.",
+        "chrome": 0,
+        "brand": 1,
+        "label": true,
+        "buttons": 0
+      }
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat invoice."
+      ],
+      "skeletons": 11
+    }
+  },
+  "interactions": {},
+  "keyboard": {
+    "text": "Lewati ke konten",
+    "visible": true,
+    "h": 44,
+    "target": "public-invoice-main",
+    "triggerStyle": {
+      "height": 44,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px"
+    },
+    "spinner": "spin"
+  },
+  "reducedMotion": {
+    "animation": "spin",
+    "duration": "0.7s",
+    "iteration": "infinite"
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 64,
+  "total": 64
+}

@@ -10,6 +10,10 @@ let readsDelayMs = 0;
 let agentDelayMs = 0;
 let authDelayMs = 0;
 let proposalDelayMs = 0;
+let publicDelayMs = 0;
+let publicQrTtlMs = 0;
+let publicInvalidated = false;
+const PUBLIC_TOKEN = '7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXsA';
 
 const INVOICE_ID = '11111111-1111-4111-8111-111111111111';
 const SHARE_URL = 'https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs';
@@ -452,9 +456,12 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.agentDelayMs === 'number') agentDelayMs = body.agentDelayMs;
     if (typeof body.authDelayMs === 'number') authDelayMs = body.authDelayMs;
     if (typeof body.proposalDelayMs === 'number') proposalDelayMs = body.proposalDelayMs;
+    if (typeof body.publicDelayMs === 'number') publicDelayMs = body.publicDelayMs;
+    if (typeof body.publicQrTtlMs === 'number') publicQrTtlMs = body.publicQrTtlMs;
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs });
+    if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
+    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -780,6 +787,65 @@ const server = http.createServer(async (req, res) => {
       settlementProposal: false,
     };
     return send(200, envelope({ proposal: approved, invoiceId: INVOICE_ID, outcome: 'EXECUTED' }));
+  }
+  if (p.startsWith('/api/public-invoices/')) {
+    if (publicDelayMs > 0) await sleep(publicDelayMs);
+    const rest = p.slice('/api/public-invoices/'.length);
+    const isPrepare = rest.endsWith('/prepare-qr');
+    const token = isPrepare ? rest.slice(0, -'/prepare-qr'.length) : rest;
+    const isGet = req.method === 'GET' && !isPrepare;
+    const isPost = req.method === 'POST' && isPrepare;
+    if (isGet) {
+      if (scenario === 'public_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'public_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'public_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'public_notfound' || token !== PUBLIC_TOKEN) return send(404, failure(404, 'Link not found', 'Not Found'));
+      let status = 'OPEN';
+      let paymentOptions = [{ channel: 'QRIS', testMode: true, available: true }];
+      if (scenario === 'public_review' || publicInvalidated) {
+        status = 'PAYMENT_REVIEW';
+        paymentOptions = [];
+      } else if (scenario === 'public_paid') {
+        status = 'PAID';
+        paymentOptions = [];
+      } else if (scenario === 'public_unavailable') {
+        paymentOptions = [{ channel: 'QRIS', testMode: true, available: false }];
+      } else if (scenario === 'public_no_options') {
+        paymentOptions = [];
+      }
+      return send(200, envelope({
+        reference: 'INV-2026-018',
+        issuerName: 'Studio Averil',
+        clientName: 'Nadya Studio',
+        amountIdr: '1800000',
+        currency: 'IDR',
+        dueOn: '2027-01-05',
+        status,
+        statusLabel: null,
+        paymentOptions,
+      }));
+    }
+    if (isPost) {
+      if (token !== PUBLIC_TOKEN) return send(404, failure(404, 'Link not found', 'Not Found'));
+      if (scenario === 'public_prepare_503') return send(503, failure(503, 'Payment instructions unavailable', 'Service Unavailable'));
+      if (scenario === 'public_prepare_500') return send(500, failure(500, 'Internal error', 'Internal Error'));
+      if (scenario === 'public_prepare_network') { req.socket.destroy(); return; }
+      if (scenario === 'public_prepare_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'public_prepare_400' || publicInvalidated) {
+        publicInvalidated = true;
+        return send(400, failure(400, 'Invalid state', 'Bad Request'));
+      }
+      const expiresAt = scenario === 'public_qr_expired'
+        ? new Date(Date.now() - 60_000).toISOString()
+        : new Date(Date.now() + (publicQrTtlMs > 0 ? publicQrTtlMs : 900_000)).toISOString();
+      return send(200, envelope({
+        channel: 'QRIS',
+        testMode: true,
+        qrString: '00020101021226670014ID.CO.QRIS.WWW0215ID10200203030303UMI51440014ID.CO.QRIS.WWW0215ID1020020303030305204899360000000000000005802ID5911STUDIO AVE6007JAKARTA61051034062070703A0163041A2B',
+        expiresAt,
+      }));
+    }
+    return send(405, failure(405, 'Method not allowed', 'Method Not Allowed'));
   }
   if (req.method === 'POST' && p === '/api/agent-checks') {
     if (agentDelayMs > 0) await sleep(agentDelayMs);

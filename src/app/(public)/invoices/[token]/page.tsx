@@ -1,8 +1,11 @@
 import { Suspense } from 'react';
-import { Brand } from '@/components/tagihin/brand';
 import { notFound } from 'next/navigation';
-import { DataSkeleton, RetryState } from '@/components/data-state';
-import { PublicInvoiceDocument, RetryInvoiceRead } from '@/components/PrepareQrButton';
+import { PublicInvoiceDocument } from '@/components/public-invoice-document';
+import {
+  PublicInvoiceSkeleton,
+  PublicShell,
+} from '@/components/public-invoice-parts';
+import { RetryInvoiceRead } from '@/components/public-invoice-qr';
 import { NetworkError, ProtocolError } from '@/lib/api/errors';
 import { invoiceDocumentPath, projectPublicInvoice } from '@/lib/api/public-invoices';
 import { DOCUMENT_TOKEN, nestRequest } from '@/lib/server/nest';
@@ -17,36 +20,42 @@ export const metadata = {
 } as const;
 
 async function InvoiceContent({ token }: { token: string }) {
-  if (!DOCUMENT_TOKEN.test(token)) notFound();
-  const result = await nestRequest<PublicInvoice>(invoiceDocumentPath(token), { token: null }).catch((error: unknown) => {
-    if (error instanceof NetworkError || error instanceof ProtocolError) return null;
-    throw error;
-  });
+  const result = await nestRequest<PublicInvoice>(invoiceDocumentPath(token), { token: null }).catch(
+    (error: unknown) => {
+      if (error instanceof NetworkError || error instanceof ProtocolError) return null;
+      throw error;
+    },
+  );
   if (result?.status === 404) notFound();
   const invoice = projectPublicInvoice(result?.body?.data);
   if (!invoice) {
-    return <div className="space-y-gutter">
-      <h1 className="text-h1">Invoice belum bisa dimuat</h1>
-      <RetryState title="" action={<RetryInvoiceRead />}>
-        {result?.status === 429 && 'Terlalu banyak percobaan. Coba lagi nanti.'}
-      </RetryState>
-    </div>;
+    return (
+      <section className="mx-auto w-full max-w-[42rem] rounded-panel bg-surface p-6 shadow-panel tablet:p-8">
+        <h1 className="text-[1.625rem] leading-[1.15] font-[650] tracking-[-0.03em] text-ink tablet:text-h1">
+          Invoice belum bisa dimuat
+        </h1>
+        <p className="mt-2 max-w-[54ch] text-[0.90625rem] leading-[1.5] text-ink-muted">
+          {result?.status === 429
+            ? 'Terlalu banyak percobaan. Coba lagi nanti.'
+            : 'Muat ulang data invoice.'}
+        </p>
+        <div className="mt-5">
+          <RetryInvoiceRead />
+        </div>
+      </section>
+    );
   }
-  return <PublicInvoiceDocument key={token} token={token} initial={invoice} />;
+  return <PublicInvoiceDocument key={token} token={token} invoice={invoice} />;
 }
 
 export default async function PublicInvoicePage({ params }: PageProps<'/invoices/[token]'>) {
   const { token } = await params;
+  if (!DOCUMENT_TOKEN.test(token)) notFound();
   return (
-    <div className="px-gutter py-block tablet:px-section tablet:py-region">
-      <header className="mx-auto mb-section flex max-w-paper items-center gap-compact">
-        <Brand size="md" />
-      </header>
-      <main className="mx-auto max-w-paper">
-        <Suspense fallback={<div aria-busy="true"><DataSkeleton shape="invoice" label="Sedang memuat invoice." /></div>}>
-          <InvoiceContent token={token} />
-        </Suspense>
-      </main>
-    </div>
+    <PublicShell>
+      <Suspense fallback={<PublicInvoiceSkeleton />}>
+        <InvoiceContent token={token} />
+      </Suspense>
+    </PublicShell>
   );
 }
