@@ -261,7 +261,7 @@ F3 contract alignment ............. done
 R1 brand rebrand r2 ................ done
 S1 PG-WS-1 Dashboard (+07) ........ review
 S2 PG-AUTH-1 Login (+07) .......... review
-S3 PG-WS-6 Invoice privat (+07) ... todo
+S3 PG-WS-6 Invoice privat (+07) ... review
 S4 PG-WS-8 Tinjau proposal (+07) .. todo
 S5 PG-PUB-1 Invoice publik (+07) .. todo
 S6 PG-WS-2 Clients (+07) .......... todo

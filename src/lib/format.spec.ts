@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { errorMessage, formatDate, formatDateTime, formatIdr, statusLabel } from './format';
+import { errorMessage, formatDate, formatDateTime, formatIdr, formatWibDate, statusLabel } from './format';
 
 describe('format helpers', () => {
   it('formats whole-rupiah digit strings', () => {
@@ -16,6 +16,9 @@ describe('format helpers', () => {
     expect(formatDate('2027-02-30')).toBe('-');
     expect(formatDateTime('2027-01-04T17:12:00Z')).toBe('5 Jan 2027, 00.12 WIB');
     expect(formatDateTime('2027-01-05')).toBe('-');
+    expect(formatWibDate('2026-12-28T17:30:00.000Z')).toContain('2026');
+    expect(formatWibDate('2026-12-28T17:30:00.000Z')).toContain('29');
+    expect(formatWibDate(null)).toBe('-');
   });
 
   it('maps envelope errors and status labels', () => {

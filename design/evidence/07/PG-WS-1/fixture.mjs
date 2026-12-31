@@ -10,6 +10,79 @@ let readsDelayMs = 0;
 let agentDelayMs = 0;
 let authDelayMs = 0;
 
+const INVOICE_ID = '11111111-1111-4111-8111-111111111111';
+const SHARE_URL = 'https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs';
+const CLIENTS = [
+  { id: 'client-1', displayName: 'Nadya Studio', email: 'nadya@contoh.test', createdAt: '2026-01-05T03:00:00.000Z' },
+];
+let invoiceState = null;
+
+function resetInvoiceScenario() {
+  const base = {
+    id: INVOICE_ID,
+    reference: 'INV-2026-018',
+    clientId: 'client-1',
+    milestoneId: 'ms-2',
+    amountIdr: '1800000',
+    dueOn: '2027-01-05',
+    status: 'OPEN',
+    createdAt: '2026-12-28T03:00:00.000Z',
+    shareUrl: SHARE_URL,
+    reconciliation: null,
+  };
+  const detected = {
+    id: '33333333-3333-4333-8333-333333333333',
+    invoiceId: INVOICE_ID,
+    source: 'XENDIT_TEST',
+    status: 'DETECTED',
+    amountIdr: '1800000',
+    paidAt: '2026-12-31T02:14:00.000Z',
+    recordedAt: null,
+    recordedById: null,
+    bankReference: null,
+  };
+  const recorded = {
+    id: '44444444-4444-4444-8444-444444444444',
+    invoiceId: INVOICE_ID,
+    source: 'MANUAL_TRANSFER',
+    status: 'RECORDED',
+    amountIdr: '1800000',
+    paidAt: '2026-12-31T03:05:00.000Z',
+    recordedAt: '2026-12-31T03:06:00.000Z',
+    recordedById: 'user-001',
+    bankReference: 'BANK-DEMO-01',
+  };
+  const reconciliation = {
+    eventId: '55555555-5555-4555-8555-555555555555',
+    createdAt: '2026-12-31T03:30:00.000Z',
+    reconciliationStatus: 'NEEDS_REVIEW',
+    reason: 'Pembayaran ganda terdeteksi untuk invoice ini.',
+  };
+  if (scenario === 'invoice_review' || scenario === 'invoice_review_none' || scenario === 'invoice_settlement_error' || scenario.startsWith('invoice_agent_')) {
+    invoiceState = {
+      invoice: { ...base, status: 'PAYMENT_REVIEW' },
+      payments: [detected],
+      settlementProposal: scenario === 'invoice_review',
+    };
+  } else if (scenario === 'invoice_paid' || scenario === 'invoice_paid_recon' || scenario === 'invoice_paid_multi') {
+    const payments = scenario === 'invoice_paid_multi'
+      ? [
+          recorded,
+          { ...detected, id: '66666666-6666-4666-8666-666666666666' },
+          { ...detected, id: '77777777-7777-4777-8777-777777777777', paidAt: '2026-12-30T02:00:00.000Z' },
+        ]
+      : [recorded];
+    invoiceState = {
+      invoice: { ...base, status: 'PAID', reconciliation: scenario === 'invoice_paid_recon' ? reconciliation : null },
+      payments,
+      settlementProposal: false,
+    };
+  } else {
+    invoiceState = { invoice: { ...base }, payments: [], settlementProposal: false };
+  }
+  return invoiceState;
+}
+
 function envelope(data, meta) {
   return { statusCode: 200, message: 'OK', data, timestamp: now(), ...(meta ? { meta } : {}) };
 }
@@ -195,6 +268,7 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.readsDelayMs === 'number') readsDelayMs = body.readsDelayMs;
     if (typeof body.agentDelayMs === 'number') agentDelayMs = body.agentDelayMs;
     if (typeof body.authDelayMs === 'number') authDelayMs = body.authDelayMs;
+    if (scenario.startsWith('invoice_')) resetInvoiceScenario();
     return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
@@ -285,14 +359,137 @@ const server = http.createServer(async (req, res) => {
       return send(500, failure(500, 'Internal error', 'Internal Server Error'));
     }
     const status = url.searchParams.get('status');
+    const type = url.searchParams.get('type');
     const page = Number(url.searchParams.get('page') ?? '1');
     const limit = Number(url.searchParams.get('limit') ?? '20');
+    const invoiceId = url.searchParams.get('invoiceId');
+    if (invoiceId === INVOICE_ID) {
+      if (scenario === 'invoice_settlement_error') {
+        return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      }
+      const settlement = invoiceState?.settlementProposal
+        ? [{
+            id: '22222222-2222-4222-8222-222222222222',
+            type: 'SETTLE_PAYMENT',
+            status: 'PENDING',
+            version: 1,
+            milestoneId: null,
+            invoiceId: INVOICE_ID,
+            reason: 'Pembayaran QRIS uji coba terdeteksi untuk invoice ini.',
+            facts: [],
+            dueOn: null,
+            dueOnSource: null,
+            dueOnEditable: false,
+            recipientEmail: null,
+            emailSubject: null,
+            emailBody: null,
+            canApprove: true,
+            approvedById: null,
+            approvedAt: null,
+            createdAt: '2026-12-31T02:20:00.000Z',
+          }]
+        : [];
+      const rows = settlement.filter((item) => (!status || item.status === status) && (!type || item.type === type));
+      return send(200, envelope(rows, pageMeta(rows.length, page, limit)));
+    }
     const rows = (scenario === 'empty' ? [] : proposals).filter((item) => !status || item.status === status);
     const total = rows.length;
     return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
   }
+  if (req.method === 'GET' && p === '/api/clients') {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    const page = Number(url.searchParams.get('page') ?? '1');
+    const limit = Number(url.searchParams.get('limit') ?? '20');
+    return send(200, envelope(CLIENTS.slice((page - 1) * limit, page * limit), pageMeta(CLIENTS.length, page, limit)));
+  }
+  if (req.method === 'GET' && p === '/api/payments') {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    const invoiceId = url.searchParams.get('invoiceId');
+    const page = Number(url.searchParams.get('page') ?? '1');
+    const limit = Number(url.searchParams.get('limit') ?? '20');
+    if (scenario === 'invoice_payments_error') {
+      return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    }
+    const rows = invoiceId === INVOICE_ID && invoiceState ? invoiceState.payments : [];
+    const total = rows.length;
+    return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
+  }
+  if (req.method === 'GET' && p === `/api/invoices/${INVOICE_ID}`) {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario === 'invoice_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'invoice_notfound') return send(404, failure(404, 'Invoice not found', 'Not Found'));
+    if (scenario === 'invoice_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (!invoiceState) resetInvoiceScenario();
+    return send(200, envelope(invoiceState.invoice));
+  }
+  if (req.method === 'POST' && p === `/api/invoices/${INVOICE_ID}/payment-promises`) {
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = JSON.parse(raw); } catch { /* ignore */ }
+    if (scenario === 'invoice_promise_400') {
+      return send(400, { statusCode: 400, message: ['note: must be shorter than or equal to 1000 characters'], data: null, error: 'Bad Request', timestamp: now() });
+    }
+    if (scenario === 'invoice_promise_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'invoice_promise_500') return send(500, failure(500, 'Internal error', 'Internal Error'));
+    if (!body.promisedOn) {
+      return send(400, { statusCode: 400, message: ['promisedOn: must be a valid ISO date string'], data: null, error: 'Bad Request', timestamp: now() });
+    }
+    return send(200, envelope({
+      id: '88888888-8888-4888-8888-888888888888',
+      invoiceId: INVOICE_ID,
+      promisedOn: body.promisedOn,
+      ...(body.note ? { note: body.note } : {}),
+      createdAt: now(),
+    }));
+  }
+  if (req.method === 'POST' && p === `/api/invoices/${INVOICE_ID}/record-transfer`) {
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = JSON.parse(raw); } catch { /* ignore */ }
+    if (scenario === 'invoice_transfer_network') {
+      req.socket.destroy();
+      return;
+    }
+    if (scenario === 'invoice_transfer_500') return send(500, failure(500, 'Internal error', 'Internal Error'));
+    if (scenario === 'invoice_transfer_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'invoice_transfer_conflict') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (!invoiceState) resetInvoiceScenario();
+    if (invoiceState.invoice.status !== 'OPEN') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (body.amountIdr !== invoiceState.invoice.amountIdr) {
+      return send(400, { statusCode: 400, message: ['amountIdr: must be equal to the invoice amount'], data: null, error: 'Bad Request', timestamp: now() });
+    }
+    const payment = {
+      id: '99999999-9999-4999-8999-999999999999',
+      invoiceId: INVOICE_ID,
+      source: 'MANUAL_TRANSFER',
+      status: 'RECORDED',
+      amountIdr: body.amountIdr,
+      paidAt: body.paidAt,
+      recordedAt: now(),
+      recordedById: 'user-001',
+      bankReference: body.bankReference ?? null,
+    };
+    invoiceState.payments = [payment];
+    invoiceState.invoice.status = 'PAID';
+    invoiceState.invoice.reconciliation = null;
+    invoiceState.settlementProposal = false;
+    return send(200, envelope(payment));
+  }
   if (req.method === 'POST' && p === '/api/agent-checks') {
     if (agentDelayMs > 0) await sleep(agentDelayMs);
+    if (scenario === 'invoice_agent_503') return send(503, failure(503, 'Agent check unavailable', 'Service Unavailable'));
+    if (scenario === 'invoice_agent_uncertain') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'invoice_agent_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'invoice_agent_success' || scenario === 'invoice_review_none') {
+      if (invoiceState) invoiceState.settlementProposal = true;
+      return send(200, envelope({
+        proposalCount: 1,
+        discardedStaleCount: 0,
+        trace: [{ tool: 'read_invoice_context', durationMs: 312, outcome: 'OK', recordCount: 4 }],
+      }));
+    }
     if (scenario === 'agent_503') {
       return send(503, failure(503, 'Agent check unavailable', 'Service Unavailable'));
     }

@@ -1,0 +1,1209 @@
+{
+  "pg": "PG-WS-6",
+  "generatedAt": "2026-12-31T21:34:16.252Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "invoice.panel",
+      "pass": true,
+      "detail": {
+        "top": 241.3,
+        "bottom": 406.4,
+        "height": 165,
+        "width": 952,
+        "left": 292,
+        "radius": "20px",
+        "padding": "24px 28px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "invoice.panel.mobile",
+      "pass": true,
+      "detail": {
+        "top": 226.9,
+        "bottom": 574.9,
+        "height": 348,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "20px"
+      }
+    },
+    {
+      "id": "invoice.mobileOrder",
+      "pass": true,
+      "detail": {
+        "panel": {
+          "top": 226.9,
+          "bottom": 574.9,
+          "height": 348,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "20px"
+        },
+        "payments": {
+          "top": 594.9,
+          "bottom": 869.3,
+          "height": 274.4,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "promise": {
+          "top": 889.3,
+          "bottom": 1225.6,
+          "height": 336.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "transfer": {
+          "top": 1245.6,
+          "bottom": 1703.8,
+          "height": 458.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "status": {
+          "top": 1723.8,
+          "bottom": 1866.1,
+          "height": 142.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        }
+      }
+    },
+    {
+      "id": "state.open.content",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "eyebrow": "Invoice privat",
+        "badge": "Belum dibayar",
+        "amount": "Rp 1.800.000",
+        "linkUrl": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+        "meta": "Jatuh tempo 5 Jan 2027Client Nadya StudioDibuat 28 Des 2026",
+        "emptyTitle": "Belum ada pembayaran",
+        "emptyCta": "#invoice-transfer",
+        "promise": true,
+        "transfer": true,
+        "statusLead": "Belum ada pembayaran untuk invoice ini.",
+        "back": "/invoices"
+      }
+    },
+    {
+      "id": "state.open.forms",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "eyebrow": "Invoice privat",
+        "badge": "Belum dibayar",
+        "amount": "Rp 1.800.000",
+        "linkUrl": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+        "meta": "Jatuh tempo 5 Jan 2027Client Nadya StudioDibuat 28 Des 2026",
+        "emptyTitle": "Belum ada pembayaran",
+        "emptyCta": "#invoice-transfer",
+        "promise": true,
+        "transfer": true,
+        "statusLead": "Belum ada pembayaran untuk invoice ini.",
+        "back": "/invoices"
+      }
+    },
+    {
+      "id": "interaction.copy",
+      "pass": true,
+      "detail": {
+        "copied": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+        "statuses": [
+          "",
+          "Link publik disalin.",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "interaction.copyFallback",
+      "pass": true,
+      "detail": {
+        "statuses": [
+          "",
+          "Clipboard tidak tersedia. Pilih dan salin URL di atas.",
+          "",
+          ""
+        ],
+        "selection": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+        "urlVisible": true
+      }
+    },
+    {
+      "id": "state.promiseSaved",
+      "pass": true,
+      "detail": {
+        "statuses": [
+          "",
+          "Janji pembayaran tercatat. Jatuh tempo invoice tidak berubah.",
+          "",
+          ""
+        ],
+        "noteValue": "",
+        "due": "Jatuh tempo 5 Jan 2027Client Nadya StudioDibuat 28 Des 2026"
+      }
+    },
+    {
+      "id": "state.promiseDateRequired",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Tanggal janji wajib diisi."
+        ],
+        "invalid": "true"
+      }
+    },
+    {
+      "id": "state.promiseNoteMax",
+      "pass": true,
+      "detail": [
+        "Catatan maksimal 1000 karakter."
+      ]
+    },
+    {
+      "id": "state.promiseServerFields",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Catatan maksimal 1000 karakter."
+        ],
+        "invalid": "true"
+      }
+    },
+    {
+      "id": "state.transferMismatch",
+      "pass": true,
+      "detail": [
+        "Nominal transfer harus sama dengan nominal invoice."
+      ]
+    },
+    {
+      "id": "state.transferInvalidAmount",
+      "pass": true,
+      "detail": [
+        "Nominal harus berupa angka rupiah bulat lebih dari 0."
+      ]
+    },
+    {
+      "id": "state.transferTimeRequired",
+      "pass": true,
+      "detail": [
+        "Waktu transfer wajib diisi."
+      ]
+    },
+    {
+      "id": "state.transferReferenceMax",
+      "pass": true,
+      "detail": [
+        "Referensi bank maksimal 120 karakter."
+      ]
+    },
+    {
+      "id": "state.transferSuccess",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "badge": "Lunas",
+        "statuses": [
+          "",
+          "Transfer tercatat. Invoice lunas."
+        ],
+        "forms": false,
+        "paymentText": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01",
+        "statusLead": "Pembayaran Rp 1.800.000 sudah tercatat. Invoice lunas."
+      }
+    },
+    {
+      "id": "state.transferConflict",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Invoice sudah berubah. Muat ulang sebelum mencatat transfer."
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "id": "state.transferUnknown",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Hasil pencatatan transfer belum bisa dipastikan. Periksa invoice dan riwayat pembayaran sebelum mencoba lagi."
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "id": "state.transferNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Hasil pencatatan transfer belum bisa dipastikan. Periksa invoice dan riwayat pembayaran sebelum mencoba lagi."
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "id": "state.transferRateLimit",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Terlalu banyak percobaan. Coba lagi nanti."
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "id": "state.review",
+      "pass": true,
+      "detail": {
+        "badge": "Pembayaran terdeteksi, sedang ditinjau",
+        "payment": "PembayaranQRIS uji cobaTerdeteksiRp 1.800.000Dibayar 31 Des 2026, 09.14 WIB",
+        "forms": false,
+        "reviewHref": "/proposals/22222222-2222-4222-8222-222222222222",
+        "statusLead": "Pembayaran Rp 1.800.000 menunggu persetujuanmu sebelum tercatat."
+      }
+    },
+    {
+      "id": "geometry.review360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.reviewNone",
+      "pass": true,
+      "detail": {
+        "forms": false,
+        "statusLead": "Belum ada proposal pencatatan yang menunggu.",
+        "button": true
+      }
+    },
+    {
+      "id": "state.recheckSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Sedang mengevaluasi…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin"
+      }
+    },
+    {
+      "id": "state.reviewAfterCheck",
+      "pass": true,
+      "detail": {
+        "reviewHref": "/proposals/22222222-2222-4222-8222-222222222222",
+        "statusLead": "Pembayaran Rp 1.800.000 menunggu persetujuanmu sebelum tercatat."
+      }
+    },
+    {
+      "id": "state.agent503",
+      "pass": true,
+      "detail": {
+        "text": "Cek agent belum bisa dijalankan.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-danger-soft text-danger text-left tablet:max-w-[26rem]",
+        "buttonEnabled": true
+      }
+    },
+    {
+      "id": "state.agentUncertain",
+      "pass": true,
+      "detail": {
+        "text": "Hasil cek agent belum bisa dipastikan. Periksa proposal dan antrean terbaru.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-warning-soft text-warning text-left tablet:max-w-[26rem]",
+        "buttonEnabled": true
+      }
+    },
+    {
+      "id": "state.agent429",
+      "pass": true,
+      "detail": {
+        "text": "Terlalu banyak percobaan. Coba lagi nanti.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-danger-soft text-danger text-left tablet:max-w-[26rem]",
+        "buttonEnabled": true
+      }
+    },
+    {
+      "id": "state.paid",
+      "pass": true,
+      "detail": {
+        "badge": "Lunas",
+        "payment": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01",
+        "forms": false,
+        "reviewButton": false,
+        "statusLead": "Pembayaran Rp 1.800.000 sudah tercatat. Invoice lunas.",
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.reconciliation",
+      "pass": true,
+      "detail": {
+        "text": "Perlu rekonsiliasi · 31 Des 2026Pembayaran ganda terdeteksi untuk invoice ini. Pembayaran yang sudah tercatat tidak berubah. Tidak ada tindakan penyelesaian di halaman ini.",
+        "hasAction": false
+      }
+    },
+    {
+      "id": "interaction.paymentPagination",
+      "pass": true,
+      "detail": {
+        "rows": 1,
+        "info": "Halaman 1 dari 3",
+        "page2": {
+          "rows": 1,
+          "info": "Halaman 2 dari 3",
+          "url": "/invoices/manage/11111111-1111-4111-8111-111111111111?limit=1&page=2",
+          "text": "PembayaranQRIS uji cobaTerdeteksiRp 1.800.000Dibayar 31 Des 2026, 09.14 WIBHalaman 2 dari 3123"
+        }
+      }
+    },
+    {
+      "id": "interaction.paymentPagination.page2",
+      "pass": true,
+      "detail": {
+        "rows": 1,
+        "info": "Halaman 2 dari 3",
+        "url": "/invoices/manage/11111111-1111-4111-8111-111111111111?limit=1&page=2",
+        "text": "PembayaranQRIS uji cobaTerdeteksiRp 1.800.000Dibayar 31 Des 2026, 09.14 WIBHalaman 2 dari 3123"
+      }
+    },
+    {
+      "id": "state.paymentsError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Riwayat pembayaran belum bisa dimuatMuat ulang riwayat pembayaran.Coba lagi"
+        ],
+        "panel": true,
+        "forms": true
+      }
+    },
+    {
+      "id": "state.settlementError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Bagian ini belum bisa dimuatMuat ulang proposal pembayaran.Coba lagi"
+        ],
+        "badge": "Pembayaran terdeteksi, sedang ditinjau",
+        "headerReview": false
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Invoice belum bisa dimuatMuat ulang data invoice.Coba lagi"
+        ],
+        "hasInvoice": false
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke invoice ini",
+        "hasInvoice": false,
+        "back": "/"
+      }
+    },
+    {
+      "id": "state.notFound",
+      "pass": true,
+      "detail": {
+        "h1": "Invoice tidak ditemukan",
+        "copy": "Invoice yang kamu cari tidak tersedia di workspace ini.",
+        "link": "/invoices"
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "",
+          "Memuat invoice."
+        ],
+        "skeletons": 9
+      }
+    },
+    {
+      "id": "keyboard.input",
+      "pass": true,
+      "detail": {
+        "input": {
+          "id": "invoice-transfer-amount",
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "height": 44
+        },
+        "next": "invoice-transfer-time"
+      }
+    },
+    {
+      "id": "keyboard.copyEnter",
+      "pass": true,
+      "detail": [
+        "Link publik disalin."
+      ]
+    },
+    {
+      "id": "keyboard.emptyCtaAnchor",
+      "pass": true,
+      "detail": {
+        "hash": "#invoice-transfer",
+        "transferTop": 358,
+        "viewport": 800
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "invoice_open_1280x800.png",
+    "invoice_open_1024x768.png",
+    "invoice_open_768x1024.png",
+    "invoice_open_360x640.png",
+    "state_copied_1280x800.png",
+    "state_copy_fallback_1280x800.png",
+    "state_promise_saved_1280x800.png",
+    "state_promise_validation_1280x800.png",
+    "state_promise_server_fields_1280x800.png",
+    "state_transfer_mismatch_1280x800.png",
+    "state_transfer_success_1280x800.png",
+    "state_transfer_success_360x640.png",
+    "state_transferConflict_1280x800.png",
+    "state_transferUnknown_1280x800.png",
+    "state_transferRateLimit_1280x800.png",
+    "state_review_1280x800.png",
+    "state_review_360x640.png",
+    "state_recheck_submitting_1280x800.png",
+    "state_review_after_check_1280x800.png",
+    "state_agent503_1280x800.png",
+    "state_agentUncertain_1280x800.png",
+    "state_agent429_1280x800.png",
+    "state_paid_1280x800.png",
+    "state_paid_360x640.png",
+    "state_reconciliation_1280x800.png",
+    "state_payment_pagination_1280x800.png",
+    "state_payments_error_1280x800.png",
+    "state_settlement_error_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_notfound_1280x800.png",
+    "state_loading_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "INV-2026-018",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "panel": {
+        "top": 241.3,
+        "bottom": 406.4,
+        "height": 165,
+        "width": 952,
+        "left": 292,
+        "radius": "20px",
+        "padding": "24px 28px"
+      },
+      "order": {
+        "panel": {
+          "top": 241.3,
+          "bottom": 406.4,
+          "height": 165,
+          "width": 952,
+          "left": 292,
+          "radius": "20px",
+          "padding": "24px 28px"
+        },
+        "payments": {
+          "top": 426.4,
+          "bottom": 693.6,
+          "height": 267.2,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "promise": {
+          "top": 713.6,
+          "bottom": 929.6,
+          "height": 216,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "transfer": {
+          "top": 949.6,
+          "bottom": 1287.6,
+          "height": 338,
+          "width": 566.5,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "status": {
+          "top": 426.4,
+          "bottom": 580.6,
+          "height": 154.3,
+          "width": 365.5,
+          "left": 878.5,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "INV-2026-018",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "panel": {
+        "top": 241.3,
+        "bottom": 428.7,
+        "height": 187.4,
+        "width": 696,
+        "left": 292,
+        "radius": "20px",
+        "padding": "24px 28px"
+      },
+      "order": {
+        "panel": {
+          "top": 241.3,
+          "bottom": 428.7,
+          "height": 187.4,
+          "width": 696,
+          "left": 292,
+          "radius": "20px",
+          "padding": "24px 28px"
+        },
+        "payments": {
+          "top": 448.7,
+          "bottom": 715.9,
+          "height": 267.2,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "promise": {
+          "top": 735.9,
+          "bottom": 951.9,
+          "height": 216,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "transfer": {
+          "top": 971.9,
+          "bottom": 1293.9,
+          "height": 322,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "status": {
+          "top": 1313.9,
+          "bottom": 1447.9,
+          "height": 134,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "INV-2026-018",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "panel": {
+        "top": 237.4,
+        "bottom": 537.8,
+        "height": 300.4,
+        "width": 696,
+        "left": 36,
+        "radius": "20px",
+        "padding": "24px 28px"
+      },
+      "order": {
+        "panel": {
+          "top": 237.4,
+          "bottom": 537.8,
+          "height": 300.4,
+          "width": 696,
+          "left": 36,
+          "radius": "20px",
+          "padding": "24px 28px"
+        },
+        "payments": {
+          "top": 557.8,
+          "bottom": 825,
+          "height": 267.2,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "promise": {
+          "top": 845,
+          "bottom": 1061,
+          "height": 216,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "transfer": {
+          "top": 1081,
+          "bottom": 1403,
+          "height": 322,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "status": {
+          "top": 1423,
+          "bottom": 1557,
+          "height": 134,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "INV-2026-018",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "panel": {
+        "top": 226.9,
+        "bottom": 574.9,
+        "height": 348,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "20px"
+      },
+      "order": {
+        "panel": {
+          "top": 226.9,
+          "bottom": 574.9,
+          "height": 348,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "20px"
+        },
+        "payments": {
+          "top": 594.9,
+          "bottom": 869.3,
+          "height": 274.4,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "promise": {
+          "top": 889.3,
+          "bottom": 1225.6,
+          "height": 336.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "transfer": {
+          "top": 1245.6,
+          "bottom": 1703.8,
+          "height": 458.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "status": {
+          "top": 1723.8,
+          "bottom": 1866.1,
+          "height": 142.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        }
+      }
+    }
+  },
+  "states": {
+    "open": {
+      "h1": "INV-2026-018",
+      "eyebrow": "Invoice privat",
+      "badge": "Belum dibayar",
+      "amount": "Rp 1.800.000",
+      "linkUrl": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+      "meta": "Jatuh tempo 5 Jan 2027Client Nadya StudioDibuat 28 Des 2026",
+      "emptyTitle": "Belum ada pembayaran",
+      "emptyCta": "#invoice-transfer",
+      "promise": true,
+      "transfer": true,
+      "statusLead": "Belum ada pembayaran untuk invoice ini.",
+      "back": "/invoices"
+    },
+    "promiseSaved": {
+      "statuses": [
+        "",
+        "Janji pembayaran tercatat. Jatuh tempo invoice tidak berubah.",
+        "",
+        ""
+      ],
+      "noteValue": "",
+      "due": "Jatuh tempo 5 Jan 2027Client Nadya StudioDibuat 28 Des 2026"
+    },
+    "promiseValidation": {
+      "alerts": [
+        "Tanggal janji wajib diisi."
+      ],
+      "invalid": "true"
+    },
+    "promiseServerFields": {
+      "alerts": [
+        "Catatan maksimal 1000 karakter."
+      ],
+      "invalid": "true"
+    },
+    "transferSuccess": {
+      "h1": "INV-2026-018",
+      "badge": "Lunas",
+      "statuses": [
+        "",
+        "Transfer tercatat. Invoice lunas."
+      ],
+      "forms": false,
+      "paymentText": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01",
+      "statusLead": "Pembayaran Rp 1.800.000 sudah tercatat. Invoice lunas."
+    },
+    "transferConflict": {
+      "alerts": [
+        "Invoice sudah berubah. Muat ulang sebelum mencatat transfer."
+      ],
+      "disabled": false
+    },
+    "transferUnknown": {
+      "alerts": [
+        "Hasil pencatatan transfer belum bisa dipastikan. Periksa invoice dan riwayat pembayaran sebelum mencoba lagi."
+      ],
+      "disabled": false
+    },
+    "transferNetwork": {
+      "alerts": [
+        "Hasil pencatatan transfer belum bisa dipastikan. Periksa invoice dan riwayat pembayaran sebelum mencoba lagi."
+      ],
+      "disabled": false
+    },
+    "transferRateLimit": {
+      "alerts": [
+        "Terlalu banyak percobaan. Coba lagi nanti."
+      ],
+      "disabled": false
+    },
+    "review": {
+      "badge": "Pembayaran terdeteksi, sedang ditinjau",
+      "payment": "PembayaranQRIS uji cobaTerdeteksiRp 1.800.000Dibayar 31 Des 2026, 09.14 WIB",
+      "forms": false,
+      "reviewHref": "/proposals/22222222-2222-4222-8222-222222222222",
+      "statusLead": "Pembayaran Rp 1.800.000 menunggu persetujuanmu sebelum tercatat."
+    },
+    "reviewNone": {
+      "forms": false,
+      "statusLead": "Belum ada proposal pencatatan yang menunggu.",
+      "button": true
+    },
+    "recheckSubmitting": {
+      "text": "Sedang mengevaluasi…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin"
+    },
+    "reviewAfterCheck": {
+      "reviewHref": "/proposals/22222222-2222-4222-8222-222222222222",
+      "statusLead": "Pembayaran Rp 1.800.000 menunggu persetujuanmu sebelum tercatat."
+    },
+    "agent503": {
+      "text": "Cek agent belum bisa dijalankan.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-danger-soft text-danger text-left tablet:max-w-[26rem]",
+      "buttonEnabled": true
+    },
+    "agentUncertain": {
+      "text": "Hasil cek agent belum bisa dipastikan. Periksa proposal dan antrean terbaru.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-warning-soft text-warning text-left tablet:max-w-[26rem]",
+      "buttonEnabled": true
+    },
+    "agent429": {
+      "text": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-[0.875rem] leading-[1.45] bg-danger-soft text-danger text-left tablet:max-w-[26rem]",
+      "buttonEnabled": true
+    },
+    "paid": {
+      "badge": "Lunas",
+      "payment": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01",
+      "forms": false,
+      "reviewButton": false,
+      "statusLead": "Pembayaran Rp 1.800.000 sudah tercatat. Invoice lunas.",
+      "primary": 0
+    },
+    "reconciliation": {
+      "text": "Perlu rekonsiliasi · 31 Des 2026Pembayaran ganda terdeteksi untuk invoice ini. Pembayaran yang sudah tercatat tidak berubah. Tidak ada tindakan penyelesaian di halaman ini.",
+      "hasAction": false
+    },
+    "paymentsError": {
+      "alerts": [
+        "Riwayat pembayaran belum bisa dimuatMuat ulang riwayat pembayaran.Coba lagi"
+      ],
+      "panel": true,
+      "forms": true
+    },
+    "settlementError": {
+      "alerts": [
+        "Bagian ini belum bisa dimuatMuat ulang proposal pembayaran.Coba lagi"
+      ],
+      "badge": "Pembayaran terdeteksi, sedang ditinjau",
+      "headerReview": false
+    },
+    "readError": {
+      "alerts": [
+        "Invoice belum bisa dimuatMuat ulang data invoice.Coba lagi"
+      ],
+      "hasInvoice": false
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke invoice ini",
+      "hasInvoice": false,
+      "back": "/"
+    },
+    "notFound": {
+      "h1": "Invoice tidak ditemukan",
+      "copy": "Invoice yang kamu cari tidak tersedia di workspace ini.",
+      "link": "/invoices"
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "",
+        "Memuat invoice."
+      ],
+      "skeletons": 9
+    }
+  },
+  "interactions": {
+    "copy": {
+      "copied": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+      "statuses": [
+        "",
+        "Link publik disalin.",
+        "",
+        ""
+      ]
+    },
+    "copyFallback": {
+      "statuses": [
+        "",
+        "Clipboard tidak tersedia. Pilih dan salin URL di atas.",
+        "",
+        ""
+      ],
+      "selection": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXs",
+      "urlVisible": true
+    },
+    "paymentPagination": {
+      "rows": 1,
+      "info": "Halaman 1 dari 3",
+      "page2": {
+        "rows": 1,
+        "info": "Halaman 2 dari 3",
+        "url": "/invoices/manage/11111111-1111-4111-8111-111111111111?limit=1&page=2",
+        "text": "PembayaranQRIS uji cobaTerdeteksiRp 1.800.000Dibayar 31 Des 2026, 09.14 WIBHalaman 2 dari 3123"
+      }
+    }
+  },
+  "keyboard": {
+    "input": {
+      "id": "invoice-transfer-amount",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "height": 44
+    },
+    "next": "invoice-transfer-time"
+  },
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "spinner": {
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 71,
+  "total": 71
+}

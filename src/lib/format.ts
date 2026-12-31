@@ -25,6 +25,13 @@ export function formatDate(value: string | null | undefined): string {
   return dateFormatter.format(date);
 }
 
+export function formatWibDate(value: string | null | undefined): string {
+  if (!value || !/T/.test(value)) return '-';
+  const date = new Date(value);
+  if (!Number.isFinite(date.getTime())) return '-';
+  return dateFormatter.format(date);
+}
+
 export function todayWib(offsetDays = 0): string {
   const date = new Date(Date.now() + offsetDays * 86_400_000);
   const parts = new Intl.DateTimeFormat('en-CA', {
