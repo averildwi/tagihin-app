@@ -88,7 +88,7 @@ export function AgentCheckButton({
       {result && (
         <>
           {!heading && adviceLink}
-          <ul role="list" className={heading ? 'mt-compact divide-y divide-divider border-t border-divider' : 'divide-y divide-border'} aria-label="Jejak alat agent">
+          <ul role="list" className={heading ? 'mt-compact divide-y divide-divider border-t border-divider' : 'divide-y divide-divider'} aria-label="Jejak alat agent">
             {result.trace.map((entry, index) => (
               <li key={`${entry.tool}-${index}`} className="flex flex-wrap items-center gap-x-row gap-y-unit py-compact [&>.rounded-pill]:[inline-size:auto]">
                 <span className="font-mono">{entry.tool}</span>

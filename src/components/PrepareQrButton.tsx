@@ -145,7 +145,7 @@ export function PublicInvoiceDocument({ token, initial }: { token: string; initi
           {!available && <p className="text-small text-ink-muted">{unavailable}</p>}
           {code && available && checked && (
             <figure className="space-y-compact">
-              <svg role="img" aria-label="Kode QRIS uji coba untuk invoice ini" width="240" height="240" viewBox={`0 0 ${code.extent} ${code.extent}`} shapeRendering="crispEdges" className="block h-auto max-w-full border border-border bg-surface text-ink forced-color-adjust-none">
+              <svg role="img" aria-label="Kode QRIS uji coba untuk invoice ini" width="240" height="240" viewBox={`0 0 ${code.extent} ${code.extent}`} shapeRendering="crispEdges" className="block h-auto max-w-full border border-divider bg-surface text-ink forced-color-adjust-none">
                 <path d={code.path} fill="currentColor" />
               </svg>
               <figcaption className="max-w-reading text-small text-ink-muted">Pindai kode untuk simulasi. Berlaku sampai <time dateTime={code.expiresAt}>{formatDateTime(code.expiresAt)}</time>.</figcaption>

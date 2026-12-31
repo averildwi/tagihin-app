@@ -190,7 +190,7 @@ export function WorkspaceNavigation({ displayName, email }: { displayName: strin
                         className="group control-press flex min-h-target min-w-0 items-center gap-compact rounded-control px-row py-compact text-small text-ink-muted underline-offset-4 hover:bg-surface-muted hover:text-ink hover:underline focus-visible:underline active:bg-surface-muted active:underline active:decoration-2 aria-[current]:bg-surface-muted aria-[current]:font-control aria-[current]:text-ink"
                         onNavigate={closeMenu}
                       >
-                        <span aria-hidden="true" className="h-icon w-unit shrink-0 rounded-indicator bg-transparent group-aria-[current]:bg-accent" />
+                        <span aria-hidden="true" className="h-icon w-unit shrink-0 rounded-indicator bg-transparent group-aria-[current]:bg-primary" />
                         <NavIcon name={icon} />
                         <span className="min-w-0 wrap-anywhere">{linkLabel}</span>
                       </Link>

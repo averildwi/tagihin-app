@@ -1,82 +1,158 @@
 @import "tailwindcss";
 
-@theme inline {
-  --color-canvas: #FAFAFA;
-  --color-surface: #FFFFFF;
-  --color-surface-muted: #F5F5F5;
-  --color-border: #71717A;
-  --color-divider: #E5E5E5;
-  --color-control-soft: #85858D;
-  --color-ink: #0A0A0A;
-  --color-ink-muted: #52525B;
-  --color-primary: #171717;
-  --color-primary-fg: #FAFAFA;
-  --color-danger: #9C2637;
-  --color-danger-fg: #FFFFFF;
-  --color-warning: #80500C;
-  --color-success: #11634E;
-  --color-info: #2458BD;
-  --color-focus: #2458BD;
-  --color-accent: #007B70;
-
-  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-}
+@custom-variant dark (&:where(.dark, .dark *)); /* inert: light-only brief */
 
 @theme {
-  --text-display: 2.25rem;
+  /* Direction B — Meja Kerja: semantic colour roles (DESIGN 6) */
+  --color-canvas: #F6F6F3;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F5F5F2;
+  --color-surface-muted-2: #EDEDE8;
+  --color-divider: #ECECE8;
+  --color-border-strong: #E0E0DA;
+  --color-control: #71717A;
+  --color-ink: #0A0A0A;
+  --color-ink-secondary: #27272A;
+  --color-ink-muted: #52525B;
+  --color-primary: #00695F;
+  --color-primary-hover: #005950;
+  --color-primary-fg: #FFFFFF;
+  --color-accent-soft: #E6F4F1;
+  --color-accent-ink: #0B5D54;
+  --color-danger: #9C2637;
+  --color-danger-fg: #FFFFFF;
+  --color-danger-soft: #F8E9EC;
+  --color-warning: #80500C;
+  --color-warning-soft: #F7EFE2;
+  --color-success: #11634E;
+  --color-success-soft: #E6F2EE;
+  --color-info: #2458BD;
+  --color-info-soft: #E9EFFA;
+  --color-focus: #2458BD;
+  --color-ink-disabled: #A1A1AA;
+  --color-scrim: rgba(10, 10, 10, 0.42);
+  --color-invalid-ring: rgba(156, 38, 55, 0.16);
+
+  /* DS v1.0.0 / shadcn alias layer (vendored components read these names) */
+  --color-background: var(--color-canvas);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-ink);
+  --color-popover: var(--color-surface);
+  --color-popover-foreground: var(--color-ink);
+  --color-secondary: var(--color-surface-muted);
+  --color-secondary-foreground: var(--color-ink);
+  --color-muted: var(--color-surface-muted);
+  --color-muted-foreground: var(--color-ink-muted);
+  --color-accent: var(--color-accent-soft);
+  --color-accent-foreground: var(--color-accent-ink);
+  --color-destructive: var(--color-danger);
+  --color-border: var(--color-divider);
+  --color-input: var(--color-control);
+  --color-ring: var(--color-focus);
+  --color-sidebar: var(--color-surface);
+  --color-sidebar-foreground: var(--color-ink);
+  --color-sidebar-primary: var(--color-primary);
+  --color-sidebar-primary-foreground: var(--color-primary-fg);
+  --color-sidebar-accent: var(--color-accent-soft);
+  --color-sidebar-accent-foreground: var(--color-accent-ink);
+  --color-sidebar-border: var(--color-divider);
+  --color-sidebar-ring: var(--color-focus);
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans), "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Type scale: size / line-height / weight / tracking */
+  --text-display: 2.5rem;
   --text-display--line-height: 2.75rem;
-  --text-display--font-weight: 700;
-  --text-h1: 1.75rem;
-  --text-h1--line-height: 2.25rem;
-  --text-h1--font-weight: 700;
-  --text-h2: 1.25rem;
-  --text-h2--line-height: 1.75rem;
-  --text-h2--font-weight: 600;
-  --text-h3: 1rem;
-  --text-h3--line-height: 1.5rem;
-  --text-h3--font-weight: 600;
-  --text-body: 1rem;
-  --text-body--line-height: 1.5rem;
+  --text-display--font-weight: 650;
+  --text-display--letter-spacing: -0.045em;
+  --text-stat-xl: 2.75rem;
+  --text-stat-xl--line-height: 2.75rem;
+  --text-stat-xl--font-weight: 650;
+  --text-stat-xl--letter-spacing: -0.045em;
+  --text-stat-md: 1.25rem;
+  --text-stat-md--line-height: 1.5rem;
+  --text-stat-md--font-weight: 620;
+  --text-stat-md--letter-spacing: -0.025em;
+  --text-h1: 1.875rem;
+  --text-h1--line-height: 2.125rem;
+  --text-h1--font-weight: 650;
+  --text-h1--letter-spacing: -0.03em;
+  --text-h2: 1.0625rem;
+  --text-h2--line-height: 1.5rem;
+  --text-h2--font-weight: 640;
+  --text-h2--letter-spacing: -0.015em;
+  --text-h3: 0.9375rem;
+  --text-h3--line-height: 1.375rem;
+  --text-h3--font-weight: 620;
+  --text-h3--letter-spacing: -0.01em;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.375rem;
   --text-body--font-weight: 400;
-  --text-small: 0.875rem;
-  --text-small--line-height: 1.25rem;
+  --text-body-strong: 0.9375rem;
+  --text-body-strong--line-height: 1.375rem;
+  --text-body-strong--font-weight: 560;
+  --text-small: 0.8125rem;
+  --text-small--line-height: 1.125rem;
   --text-small--font-weight: 400;
   --text-caption: 0.75rem;
   --text-caption--line-height: 1rem;
   --text-caption--font-weight: 500;
-  --text-numerals: 1.5rem;
-  --text-numerals--line-height: 2rem;
-  --text-numerals--font-weight: 600;
-  --font-weight-control: 600;
 
+  /* Spacing scale (4 px base) + 44 px target */
   --spacing-unit: 0.25rem;
   --spacing-compact: 0.5rem;
   --spacing-row: 0.75rem;
   --spacing-gutter: 1rem;
+  --spacing-stack: 1.25rem;
   --spacing-section: 1.5rem;
   --spacing-block: 2rem;
-  --spacing-region: 3rem;
-  --spacing-page: 4rem;
+  --spacing-region: 2.5rem;
+  --spacing-page: 3rem;
+  --spacing-page-xl: 4rem;
   --spacing-target: 2.75rem;
   --spacing-icon: 1rem;
-  --radius-indicator: 0.25rem;
-  --radius-control: 0.5rem;
-  --radius-panel: 0.75rem;
-  --radius-pill: 9999px;
-  --shadow-overlay: 0 8px 24px rgb(24 24 27 / 16%);
-  --ease-ui: cubic-bezier(0.2, 0, 0, 1);
-  --default-transition-duration: 120ms;
-  --default-transition-timing-function: var(--ease-ui);
 
+  /* Radius */
+  --radius-mark: 0.5625rem;
+  --radius-control: 0.75rem;
+  --radius-row: 1rem;
+  --radius-card: 1.125rem;
+  --radius-panel: 1.25rem;
+
+  /* Elevation */
+  --shadow-row: 0 0 0 1px #ECECE8, 0 10px 24px -22px rgba(10, 10, 10, 0.22);
+  --shadow-card: 0 0 0 1px #ECECE8, 0 12px 30px -26px rgba(10, 10, 10, 0.22);
+  --shadow-panel: 0 0 0 1px #ECECE8, 0 1px 2px rgba(10, 10, 10, 0.04),
+    0 18px 40px -28px rgba(10, 10, 10, 0.25);
+  --shadow-primary: 0 8px 18px -10px rgba(0, 105, 95, 0.65);
+  --shadow-primary-hover: 0 12px 22px -10px rgba(0, 105, 95, 0.6);
+  --shadow-overlay: 0 24px 60px -24px rgba(10, 10, 10, 0.45);
+
+  /* Breakpoints */
   --breakpoint-phone: 22.5rem;
   --breakpoint-tablet: 48rem;
   --breakpoint-laptop: 64rem;
   --breakpoint-wide: 80rem;
+
+  /* Containers */
+  --container-public: 42rem;
+  --container-auth: 26.5rem;
+  --container-workspace: 72.5rem;
+  --container-reading: 65ch;
+
+  /* Legacy bridge: unmigrated screens only; retire each use as its screen moves to the DS */
+  --font-weight-control: 600;
+  --radius-indicator: 0.25rem;
   --container-paper: 44rem;
   --container-sign-in: 28rem;
-  --container-workspace: 80rem;
-  --container-reading: 65ch;
+
+  /* Motion defaults (base interactions) */
+  --ease-ui: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: var(--ease-ui);
 }
 
 :root {

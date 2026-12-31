@@ -53,7 +53,7 @@ export default async function ProposalsPage({
                 className={`${filterClass} ${
                   active
                     ? 'border-primary bg-primary text-primary-fg'
-                    : 'border-control-soft bg-surface text-ink-muted hover:bg-surface-muted hover:text-ink hover:underline'
+                    : 'border-control bg-surface text-ink-muted hover:bg-surface-muted hover:text-ink hover:underline'
                 }`}
               >
                 {filter.label}

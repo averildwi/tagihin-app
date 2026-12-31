@@ -99,7 +99,7 @@ function QueueRow({ item }: { item: ActionQueueItem }) {
         {item.dueOn && <p className="text-caption text-ink-muted">Jatuh tempo {formatDate(item.dueOn)}</p>}
       </div>
       {target && (
-        <Link href={target.href} className={`${link} control-press justify-self-end rounded-control border border-control-soft px-compact text-center hover:bg-surface-muted active:border-primary active:bg-surface-muted`}>
+        <Link href={target.href} className={`${link} control-press justify-self-end rounded-control border border-control px-compact text-center hover:bg-surface-muted active:border-primary active:bg-surface-muted`}>
           {target.label}<span className="sr-only">: {item.title}</span>
         </Link>
       )}
@@ -229,7 +229,7 @@ function DashboardLoading() {
 export default async function DashboardPage({ searchParams }: PageProps<'/'>) {
   const query = queueQuery(await searchParams);
   return (
-    <div className="@container mx-auto w-full max-w-5xl space-y-section wrap-anywhere [--control-border:var(--color-control-soft)] [--list-divider:var(--color-divider)]">
+    <div className="@container mx-auto w-full max-w-5xl space-y-section wrap-anywhere">
       <Suspense fallback={<DashboardLoading />}>
         <Dashboard query={query} />
       </Suspense>

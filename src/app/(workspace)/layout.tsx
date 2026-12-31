@@ -51,7 +51,7 @@ export default async function WorkspaceLayout({ children }: { children: ReactNod
   if (profile && workspaceResult.status === 404) {
     return (
       <WorkspaceNotice title={AUTH_COPY.workspaceMissing}>
-        <div className="space-y-gutter rounded-panel border border-border bg-surface p-gutter">
+        <div className="space-y-gutter rounded-panel border border-divider bg-surface p-gutter">
           <p className="wrap-anywhere text-small text-ink-muted">Akun {profile.email} belum terhubung ke workspace.</p>
           <LogoutButton />
         </div>

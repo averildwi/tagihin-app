@@ -1,6 +1,6 @@
 # Tagihin — Frontend implementation plan (FE_IMPLEMENTATION_PLAN)
 
-**Status: Draft for owner approval (prompt 06).** Plan only — this document changes no code, adds no dependency and runs no generator. Inputs: `docs/FE_BRIEF.md`, approved `docs/UX.md` (r2), `docs/DESIGN.md` (r1 + 05-audit corrections), `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md`, `docs/FE_AUDIT.md` (**READY**, r4), `docs/prompts/frontend/platforms/next.md` §3 and §7, `docs/prompts/frontend/app/07-prompt-polish.md` acceptance checks, `docs/prompts/frontend/app/design/03f-design-rubric.md`, `AGENTS.md`, and `docs/prompts/frontend/skills/git-workflow/SKILL.md`.
+**Status: Approved by owner 2026-12-31 ("gas"); execution started at F1.** Plan only — this document changes no code, adds no dependency and runs no generator. Inputs: `docs/FE_BRIEF.md`, approved `docs/UX.md` (r2), `docs/DESIGN.md` (r1 + 05-audit corrections), `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md`, `docs/FE_AUDIT.md` (**READY**, r4), `docs/prompts/frontend/platforms/next.md` §3 and §7, `docs/prompts/frontend/app/07-prompt-polish.md` acceptance checks, `docs/prompts/frontend/app/design/03f-design-rubric.md`, `AGENTS.md`, and `docs/prompts/frontend/skills/git-workflow/SKILL.md`.
 
 - **Audited revision:** `docs/FE_AUDIT.md` READY at HEAD `4ff6b99` (audit r4, 0 findings); plan based on `dff9768`.
 - **Mode / tier:** `code-first` / `standard` · **First PG:** `PG-WS-1` Dashboard.
@@ -255,7 +255,7 @@
 ## Step → status checklist (initially `todo`)
 
 ```text
-F1 tokens + legacy bridge ......... todo
+F1 tokens + legacy bridge ......... done
 F2 DS primitives + adapters ....... todo
 F3 contract alignment ............. todo
 S1 PG-WS-1 Dashboard (+07) ........ todo

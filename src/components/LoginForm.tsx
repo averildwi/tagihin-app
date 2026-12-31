@@ -38,7 +38,7 @@ function serverFieldErrors(body: LoginErrorBody | null): AuthFieldErrors {
 }
 
 const inputClasses =
-  'min-h-region w-full min-w-0 rounded-control border border-border bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted enabled:hover:border-ink disabled:bg-surface-muted disabled:text-ink-muted aria-invalid:border-danger aria-invalid:hover:border-danger';
+  'min-h-region w-full min-w-0 rounded-control border border-control bg-surface px-row py-compact text-body text-ink placeholder:text-ink-muted enabled:hover:border-ink disabled:bg-surface-muted disabled:text-ink-muted aria-invalid:border-danger aria-invalid:hover:border-danger';
 
 export function LoginForm({ returnTo = '/', sessionExpired = false }: LoginFormProps) {
   const router = useRouter();

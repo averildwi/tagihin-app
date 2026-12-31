@@ -144,7 +144,7 @@ function ReviewLoading() {
 export default async function ProposalDetailPage({ params, searchParams }: PageProps<'/proposals/[proposalId]'>) {
   const [{ proposalId }, search] = await Promise.all([params, searchParams]);
   return (
-    <div className="@container mx-auto w-full max-w-5xl space-y-section wrap-anywhere [--control-border:var(--color-control-soft)] [--list-divider:var(--color-divider)]">
+    <div className="@container mx-auto w-full max-w-5xl space-y-section wrap-anywhere">
       <Suspense fallback={<ReviewLoading />}>
         <ProposalReview id={proposalId} query={historyQuery(search)} />
       </Suspense>

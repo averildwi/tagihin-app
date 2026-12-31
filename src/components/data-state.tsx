@@ -17,7 +17,7 @@ function DataState({ title, children, action, tone, titleTone = 'text-ink' }: St
 }
 
 export function EmptyState({ appearance = 'dashed', ...props }: StateProps & { appearance?: 'dashed' | 'quiet' }) {
-  return <DataState {...props} tone={appearance === 'quiet' ? 'border-divider' : 'border-dashed border-control-soft'} />;
+  return <DataState {...props} tone={appearance === 'quiet' ? 'border-divider' : 'border-dashed border-strong'} />;
 }
 
 export function ForbiddenState({ title = 'Akses ditolak', children = 'Anda tidak memiliki akses ke data ini.', action }: StateProps) {
@@ -40,7 +40,7 @@ export function DataSkeleton({
   return (
     <div>
       <p role="status" className="sr-only">{label}</p>
-      <div aria-hidden="true" className={`rounded-panel border bg-surface p-gutter tablet:p-section ${shape === 'invoice' ? 'border-border' : 'border-divider'}`}>
+      <div aria-hidden="true" className={`rounded-panel border bg-surface p-gutter tablet:p-section ${shape === 'invoice' ? 'border-strong' : 'border-divider'}`}>
         {shape === 'summary' ? (
           <div className="divide-y divide-divider">
             {Array.from({ length: 5 }, (_, index) => (
@@ -55,7 +55,7 @@ export function DataSkeleton({
             <div className={`${bar} h-5 w-32 max-w-full`} />
             <div className={`${bar} h-11 w-52 max-w-full`} />
             <div className={`${bar} h-4 w-36 max-w-full`} />
-            <div className="space-y-row border-t border-border pt-section">
+            <div className="space-y-row border-t border-divider pt-section">
               <div className={`${bar} h-5 w-40 max-w-full`} />
               <div className={`${bar} h-5 w-48 max-w-full`} />
             </div>
