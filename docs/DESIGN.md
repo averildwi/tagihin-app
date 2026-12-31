@@ -1,6 +1,6 @@
 # Tagihin — Design System (DESIGN)
 
-**Status: Approved by the owner (2026-12-31: "oke boleh"); r1 with 05-audit corrections (2026-12-31; see `docs/STATUS.md`).** Written from the owner-selected direction **B — Meja Kerja** after 03A lab approval (2026-12-31). Inputs: `docs/FE_BRIEF.md`, `docs/UX.md`, `design/03A_EXPLORATION.md`, `design/03A_B_LABS.md`. This document does not edit the app.
+**Status: Approved by the owner (2026-12-31: "oke boleh"); r1 with 05-audit corrections (2026-12-31); r2 brand rebrand approved by the owner (2026-12-31: "B, terus sisanya sesuai rekomendasimu"; see `docs/STATUS.md`).** Written from the owner-selected direction **B — Meja Kerja** after 03A lab approval (2026-12-31). Inputs: `docs/FE_BRIEF.md`, `docs/UX.md`, `design/03A_EXPLORATION.md`, `design/03A_B_LABS.md`. r2 updates the palette to the AA-corrected Tagihin Brand Assets tokens and switches the sans to Plus Jakarta Sans; inputs include `C:\Users\LOQ 31\Downloads\Tagihin-Brand-Assets\README.md`. This document does not edit the app.
 
 ## 1. Direction
 
@@ -15,39 +15,40 @@
   - `PG-WS-8` Tinjau proposal → `…b-pages.html?p=proposal&state=pending|filled|settlement|advisory|outcome|stale`; `design/evidence/03a-b/proposal_*.png`.
   - `PG-PUB-1` Invoice publik → `…b-pages.html?p=public&state=open|qr|unavailable|review|paid|notfound`; `design/evidence/03a-b/public_*.png`.
 - **03F results:** V1–V5 PASS (every pair differs 5/5) and H/N/C/T PASS for the three A/B/C Dashboard directions (03A exploration; K/P n/a for that single-screen set). For the required `lab` set in code-first (Dashboard B + the four matching labs) 03F requires H, N, C, T and K: per-ID evidence is recorded in `design/03A_B_LABS.md` §03F evidence, with geometry QA in `design/evidence/03a-b/geometry-qa.json` plus 3× zoom crops and a K3 state map. P (prototype) is N/A because `code-first` skips 03D. Scoped SHOULD exceptions: none. Authoring-time corrections (H3/T4/T1/H4) happened before the first capture run; after-fix measurements are in `design/evidence/03a/typography.json` and `verify-report.json` (no pre-fix captures retained; see the correction log in `design/03A_EXPLORATION.md`).
-- **Mood:** calm, precise, tidy, modern, low-noise — with warmth ("Meja Kerja": a tidy desk for a solo freelancer, not an enterprise admin panel).
+- **Mood:** calm, precise, tidy, modern, low-noise — approachable rather than corporate ("Meja Kerja": a tidy desk for a solo freelancer, not an enterprise admin panel). r2 keeps the layout/hierarchy but moves the surface temperature to the brand's cool canvas with indigo/navy.
+- **Brand rebrand (r2, 2026-12-31):** owner approved option B — adopt the Tagihin Brand Assets palette with AA corrections and Plus Jakarta Sans. Primary indigo `#4F46E5` (hover `#4338CA`), navy ink `#0F172A`, muted `#475569`, cool canvas `#F8FAFC`; logo redrawn as SVG (indigo top bar + navy stem, light/dark lockups) replacing the text "T" tile. Supersedes the r1 warm canvas/teal palette and Geist sans; r1 lab B stays the authority for layout, hierarchy and sizes, and 07 evidence is regenerated with r2 tokens. The frozen DS v1.0.0 repo is not modified.
 - **References — take / avoid:**
-  - `docs/reference/lumbung-panel-toko.html` (AdminCN Free, MIT): take neutral surface hierarchy, calm density, Geist, sidebar shell with labelled nav; avoid low-contrast borders (`#e5e5e5`) and muted (`#737373`), charts, percentage bars, illustrative metrics, Pro links, dead controls, sample data.
+  - `docs/reference/lumbung-panel-toko.html` (AdminCN Free, MIT): take neutral surface hierarchy, calm density, type hierarchy, sidebar shell with labelled nav; avoid low-contrast borders (`#e5e5e5`) and muted (`#737373`), charts, percentage bars, illustrative metrics, Pro links, dead controls, sample data.
   - Tagihin DS v1.0.0 (`tagihin-design-system` repo, `/kit`): take component anatomy, state vocabulary and accessible targets; it is not the colour/primary-action authority for this direction (see §8.4).
   - Old Tagihin UI (pre-rebuild screens, archived docs, Stitch mock-ups): take nothing.
 - **Three signature decisions:**
-  1. **Soft bento focus** — the five totals live in one white, rounded (20 px) money panel lifted on a warm canvas `#F6F6F3`: `Tercatat` 44 px at left, the other four in a plain 2×2 grid behind one hairline (no nested tiles or cards).
-  2. **Teal single action accent** — filled primary actions are teal `#00695F` with white text and a soft teal shadow; secondary actions are soft (`#F5F5F2`) or ghost, never outline. Active navigation is a teal-soft pill (`#E6F4F1` / `#0B5D54`).
+  1. **Soft bento focus** — the five totals live in one white, rounded (20 px) money panel lifted on a cool brand canvas `#F8FAFC`: `Tercatat` 44 px at left, the other four in a plain 2×2 grid behind one hairline (no nested tiles or cards).
+  2. **Indigo single action accent** — filled primary actions are brand indigo `#4F46E5` with white text and a soft indigo shadow; secondary actions are soft (`#F1F5F9`) or ghost, never outline. Active navigation is an indigo-soft pill (`#EEF0FF` / `#3730A3`).
   3. **White row cards + soft pills** — dashboard queue rows are standalone white cards (16 px radius) on the canvas, while in-card lists use hairlines; statuses are soft pills (radius 999, no border), never bordered badges.
 - **Mascot header:** none.
-- **Revision:** r1 — initial DESIGN from direction B, 2026-12-31.
+- **Revision:** r1 — initial DESIGN from direction B, 2026-12-31; r2 — brand rebrand (owner option B: brand palette with AA corrections, Plus Jakarta Sans, SVG logo), 2026-12-31.
 
 ## 2. Color roles
 
-Semantic tokens only. Light theme only (brief).
+Semantic tokens only. Light theme only (brief). r2 brand palette (owner-approved 2026-12-31): indigo primary, navy ink, cool canvas. The Brand Assets README values are AA-corrected here: prototype `#6366F1` is 4.47:1 on white and 4.27:1 on the canvas, and prototype muted `#94A3B8` is 2.45:1 on the canvas, so primary uses `#4F46E5` and muted/disabled use `#475569`/`#94A3B8` (disabled-only).
 
 | Role | Value | Used for |
 |---|---|---|
-| `canvas` | `#F6F6F3` | App background behind the shell content; public invoice and auth pages |
+| `canvas` | `#F8FAFC` | App background behind the shell content; public invoice and auth pages |
 | `surface` | `#FFFFFF` | Cards, money/invoice panels, sidebar, inputs, dialogs, row cards |
-| `surface-muted` | `#F5F5F2` | Soft fills: secondary buttons, neutral pills, inset notes, QR box, read-only fields, skeleton blocks |
-| `surface-muted-2` | `#EDEDE8` | Avatar fills, soft hover/pressed depth on muted surfaces |
-| `border` | `#ECECE8` | Decorative hairlines, card rings, row separators |
-| `border-strong` | `#E0E0DA` | Hover ring on white row cards and cards |
-| `control` | `#71717A` | The only boundary for form controls (inputs, selects, textareas) and unchecked box/radio strokes |
-| `ink` | `#0A0A0A` | Primary text, amounts, headings |
-| `ink-secondary` | `#27272A` | Row titles, reasons, labels, strong metadata |
-| `ink-muted` | `#52525B` | Descriptions, helper text, metadata, placeholders, neutral pill text |
-| `primary` | `#00695F` | Filled primary action, brand-focus accents, teal links/actions |
-| `primary-hover` | `#005950` | Primary hover/active |
+| `surface-muted` | `#F1F5F9` | Soft fills: secondary buttons, neutral pills, inset notes, QR box, read-only fields, skeleton blocks |
+| `surface-muted-2` | `#E2E8F0` | Avatar fills, soft hover/pressed depth on muted surfaces |
+| `border` | `#E5EAF2` | Decorative hairlines, card rings, row separators |
+| `border-strong` | `#CBD5E1` | Hover ring on white row cards and cards |
+| `control` | `#64748B` | The only boundary for form controls (inputs, selects, textareas) and unchecked box/radio strokes |
+| `ink` | `#0F172A` | Primary text, amounts, headings (brand navy) |
+| `ink-secondary` | `#1E293B` | Row titles, reasons, labels, strong metadata |
+| `ink-muted` | `#475569` | Descriptions, helper text, metadata, placeholders, neutral pill text |
+| `primary` | `#4F46E5` | Filled primary action, brand accents, indigo links/actions |
+| `primary-hover` | `#4338CA` | Primary hover/active |
 | `primary-fg` | `#FFFFFF` | Text/icon on primary |
-| `accent-soft` | `#E6F4F1` | Active nav pill, result banner, empty-state icon tile, sandbox note |
-| `accent-ink` | `#0B5D54` | Text/icon on `accent-soft` |
+| `accent-soft` | `#EEF0FF` | Active nav pill, result banner, empty-state icon tile, sandbox note, brand tint |
+| `accent-ink` | `#3730A3` | Text/icon on `accent-soft` |
 | `danger` | `#9C2637` | Error text, invalid borders, destructive actions |
 | `danger-fg` | `#FFFFFF` | Text on destructive |
 | `danger-soft` | `#F8E9EC` | Error alerts, danger badges |
@@ -57,36 +58,36 @@ Semantic tokens only. Light theme only (brief).
 | `success-soft` | `#E6F2EE` | Success alerts and badges |
 | `info` | `#2458BD` | Review/detected/in-progress text and icons |
 | `info-soft` | `#E9EFFA` | Info alerts and badges |
-| `focus` | `#2458BD` | Focus outline (`2px solid`, offset `2px`) on all interactive elements |
-| `ink-disabled` | `#A1A1AA` | Disabled-control text/icons only (disabled-control exemption; never for enabled text) |
-| `scrim` | `rgba(10,10,10,0.42)` | Drawer and dialog overlay |
+| `focus` | `#4338CA` | Focus outline (`2px solid`, offset `2px`) on all interactive elements |
+| `ink-disabled` | `#94A3B8` | Disabled-control text/icons only (disabled-control exemption; never for enabled text) |
+| `scrim` | `rgba(15,23,42,0.45)` | Drawer and dialog overlay |
 | `invalid-ring` | `rgba(156,38,55,0.16)` | 3 px halo behind an invalid control (the `danger` border carries the required contrast) |
 
-Rules: colours exist only in the token block (§6); every tone has a matching soft tint for badges and alerts; never put `ink-muted` on `surface-muted-2`; teal is never a decorative fill (only action, active or positive accent).
+Rules: colours exist only in the token block (§6); every tone has a matching soft tint for badges and alerts; never put `ink-muted` on `surface-muted-2`; brand indigo is never a decorative fill (only action, active or positive accent); semantic `danger`/`warning`/`success`/`info` stay reserved for state feedback.
 
 ### Contrast ratios (WCAG 2.x, computed; text pairs ≥ 4.5:1, boundaries/indicators ≥ 3:1)
 
 | Pair | Ratio | Min | Result |
 |---|---:|---:|:---:|
-| `ink` on canvas / surface / surface-muted / accent-soft | 18.29 / 19.80 / 18.13 / 17.51 | 4.5 | PASS |
-| `ink-secondary` on surface / canvas / surface-muted | 14.89 / 13.76 / 13.64 | 4.5 | PASS |
-| `ink-muted` on surface / canvas / surface-muted / accent-soft | 7.73 / 7.14 / 7.08 / 6.84 | 4.5 | PASS |
-| `primary-fg` on `primary` / `primary-hover` | 6.59 / 8.25 | 4.5 | PASS |
-| `primary` as text on surface / canvas / surface-muted | 6.59 / 6.09 / 6.03 | 4.5 | PASS |
-| `accent-ink` on `accent-soft` | 6.86 | 4.5 | PASS |
-| `danger` on surface / canvas / danger-soft | 7.65 / 7.06 / 6.50 | 4.5 | PASS |
+| `ink` on canvas / surface / surface-muted / accent-soft | 17.06 / 17.85 / 16.30 / 15.76 | 4.5 | PASS |
+| `ink-secondary` on surface / canvas / surface-muted | 14.63 / 13.98 / 13.35 | 4.5 | PASS |
+| `ink-muted` on surface / canvas / surface-muted / accent-soft | 7.58 / 7.24 / 6.92 / 6.69 | 4.5 | PASS |
+| `primary-fg` on `primary` / `primary-hover` | 6.29 / 7.90 | 4.5 | PASS |
+| `primary` as text on surface / canvas / surface-muted | 6.29 / 6.01 / 5.74 | 4.5 | PASS |
+| `accent-ink` on `accent-soft` | 8.77 | 4.5 | PASS |
+| `danger` on surface / canvas / danger-soft | 7.65 / 7.31 / 6.50 | 4.5 | PASS |
 | `danger-fg` on `danger` | 7.65 | 4.5 | PASS |
-| `warning` on surface / warning-soft / surface-muted | 6.84 / 5.99 / 6.26 | 4.5 | PASS |
+| `warning` on surface / warning-soft / surface-muted | 6.84 / 5.99 / 6.24 | 4.5 | PASS |
 | `success` on surface / success-soft | 7.20 / 6.27 | 4.5 | PASS |
 | `info` on surface / info-soft | 6.55 / 5.67 | 4.5 | PASS |
-| `control` on surface / canvas (boundary) | 4.83 / 4.46 | 3.0 | PASS |
-| `focus` on surface / canvas / surface-muted | 6.55 / 6.05 / 6.00 | 3.0 | PASS |
-| `border` `#ECECE8` on surface (decorative hairline) | 1.2 | exempt | N/A |
+| `control` on surface / canvas (boundary) | 4.76 / 4.55 | 3.0 | PASS |
+| `focus` on surface / canvas / surface-muted | 7.90 / 7.55 / 7.21 | 3.0 | PASS |
+| `border` `#E5EAF2` on surface (decorative hairline) | 1.21 | exempt | N/A |
 | `ink-disabled` on surface (disabled controls only) | 2.56 | exempt (WCAG inactive controls) | N/A — never used for enabled text |
-| `border-strong` on surface (hover ring) / `scrim` over canvas (overlay) | 1.33 / overlay | exempt (decorative / overlay) | N/A |
+| `border-strong` on surface (hover ring) / `scrim` over canvas (overlay) | 1.48 / overlay | exempt (decorative / overlay) | N/A |
 | `invalid-ring` halo over surface (invalid control) | rgba halo | exempt (decorative halo; the `danger` border 7.65:1 is the required indicator) | N/A |
 
-Ratios computed from the r1 tokens (2026-12-31) and consistent with the measured lab evidence (`design/evidence/03a/contrast.json`, `design/03A_B_LABS.md`).
+Ratios computed from the r2 brand tokens (2026-12-31); the rebrand implementation updates `src/app/globals.spec.ts` to lock them; `design/evidence/03a/contrast.json` and `design/03A_B_LABS.md` tint ratios are r1 lab evidence (warm/teal palette) and are superseded for colour by this section, while remaining the approved layout/hierarchy reference.
 
 ## 3. Status mapping
 
@@ -131,7 +132,7 @@ Badges are soft pills: `background = <tone>-soft`, `text = <tone>`, `border = no
 | Enum | Label | Text/dot token |
 |---|---|---|
 | `REVIEW_PAYMENT` | "Tinjau pembayaran" | `info` `#2458BD` |
-| `REVIEW_PROPOSAL` | "Tinjau proposal" | `primary` `#00695F` |
+| `REVIEW_PROPOSAL` | "Tinjau proposal" | `primary` `#4F46E5` |
 | `RECONCILE_PAYMENT` | "Rekonsiliasi pembayaran" | `warning` `#80500C` |
 | `BILL_MILESTONE` | "Tagih termin" | `success` `#11634E` |
 
@@ -150,7 +151,7 @@ Rules: the overdue marker does not imply reminder eligibility; public status nev
 
 ## 4. Typography
 
-**Fonts (Next.js):** `Geist` + `Geist_Mono` via `next/font/google` in `src/app/layout.tsx` (already present) exposing `--font-geist-sans` and `--font-geist-mono`; tokens `--font-sans` / `--font-mono` point to them. No other families, no CDN.
+**Fonts (Next.js):** `Plus_Jakarta_Sans` (brand sans, r2) + `Geist_Mono` (technical mono) via `next/font/google` in `src/app/layout.tsx`, exposing `--font-plus-jakarta-sans` and `--font-geist-mono`; tokens `--font-sans` / `--font-mono` point to them. Plus Jakarta Sans replaces Geist as the brand sans per the Brand Assets README; no other families, no CDN.
 
 | Role | Size / line height | Weight | Tracking | Use |
 |---|---|---|---|---|
@@ -164,9 +165,9 @@ Rules: the overdue marker does not imply reminder eligibility; public status nev
 | `body-strong` | 15 / 22 | 560–600 | −0.005em | Row titles, queue titles, strong labels |
 | `small` | 13 / 18 | 400–550 | 0 | Metadata, helper text, field labels (13/550) |
 | `caption` | 12 / 16 | 500–600 | 0 (mono micro-labels 0.07–0.1em, uppercase) | Badges, chips, mono kicker/eyebrow, captions |
-| `mono-meta` | 12.5–13 / 18 | 400–500 (Geist Mono) | 0.02em | Share URL, reference, trace chips, `IDR · WIB`, pg chips, version chip, counts |
+| `mono-meta` | 12.5–13 / 18 | 400–500 (Geist Mono) | 0.02em | Share URL, reference, trace chips, `IDR · WIB`, pg chips, version chip, counts; all sans roles render in Plus Jakarta Sans |
 
-Rules: minimum text size 12 px; body copy never below 14 px; never shrink text to satisfy H4 and never disable zoom; at most three heading sizes per view (h1 + h2 + h3) and one h1; max line length body 65ch, descriptions 54–58ch, helpers 46ch; `tabular-nums` on every amount, count, trace duration and date column; IDR values stay digit strings; Geist Mono is reserved for references, URLs, traces, micro labels and version/number chips — never body copy.
+Rules: minimum text size 12 px; body copy never below 14 px; never shrink text to satisfy H4 and never disable zoom; at most three heading sizes per view (h1 + h2 + h3) and one h1; max line length body 65ch, descriptions 54–58ch, helpers 46ch; `tabular-nums` on every amount, count, trace duration and date column; IDR values stay digit strings; Geist Mono is reserved for references, URLs, traces, micro labels and version/number chips — never body copy; Plus Jakarta Sans sets every other text role.
 
 ## 5. Space, radius, elevation, motion
 
@@ -175,14 +176,14 @@ Rules: minimum text size 12 px; body copy never below 14 px; never shrink text t
 - Content padding: 16 px at 360, 20 px at 768, 36 px at ≥1024; panels 24–28 px desktop / 20 px mobile; cards 24 px desktop / 18 px mobile.
 - Rhythm: 20 px between cards/panels in a stack, 12 px between row cards, 24 px page-header → content, 16 px card-head → body, 14–16 px form rows.
 - Control height: **44 px** (`--spacing-target`) for inputs, selects, textareas (min-height 132 px), buttons, pagination items, nav items, menu toggles and skip link.
-- Icons: 16 px inline/buttons, 18 px nav/alerts/fields, 20 px empty-state tiles; brand mark is a text "T" tile (26–30 px).
+- Icons: 16 px inline/buttons, 18 px nav/alerts/fields, 20 px empty-state tiles; brand mark is the redrawn SVG symbol (30 px sidebar, 26 px compact mobile) followed by the "Tagihin" wordmark in Plus Jakarta Sans 640–700.
 
 **Radius**
 
 | Token | Value | Use |
 |---|---|---|
 | pill | 999 px | Badges, chips, count chip, avatars, workspace chip |
-| `radius-mark` | 9 px (8 px at 26 px) | Brand mark tile |
+| `radius-mark` | 9 px (8 px at 26 px) | Brand symbol tile / app icon |
 | `radius-control` | 12 px | Buttons, inputs, textareas, selects, nav items, soft row buttons, QR image, notes |
 | `radius-row` | 16 px | Standalone row cards, result banner, empty/QR boxes |
 | `radius-card` | 18 px | Cards, public document, auth card, 404 card (dialog uses 20) |
@@ -191,7 +192,7 @@ Rules: minimum text size 12 px; body copy never below 14 px; never shrink text t
 **Elevation — border vs shadow rule**
 - Form controls are the only elements with a real border: `1px solid var(--color-control)`.
 - Containers get definition from a 1 px ring via `box-shadow` plus a soft shadow; never combine a CSS border and a ring on the same container; never nest cards.
-- T0 flat: canvas and hairlines (`1px solid #ECECE8`) inside cards/lists.
+- T0 flat: canvas and hairlines (`1px solid #E5EAF2`) inside cards/lists.
 - T1 row card: `--shadow-row`; hover ring uses `border-strong` (background stays `surface`).
 - T2 card: `--shadow-card`.
 - T3 panel (money, invoice, auth, public doc, 404): `--shadow-panel`; dialog/overlay card `--shadow-overlay` above the `scrim` token.
@@ -208,7 +209,7 @@ Rules: minimum text size 12 px; body copy never below 14 px; never shrink text t
 | Mobile sidebar drawer | open | translateX −104%→0; scrim fades in | 220 ms | cubic-bezier(.2,.8,.2,1) |
 | Mobile sidebar drawer | close | translateX 0→−104%; scrim fades out | 180 ms | ease-in |
 | Select listbox / menu | open / close | opacity + translateY 4px; exit opacity | 140 / 100 ms | ease-out / ease-in |
-| Primary button | hover | background `#00695F→#005950`, translateY −1px, shadow grows | 150 ms | cubic-bezier(.2,.8,.2,1) |
+| Primary button | hover | background `#4F46E5→#4338CA`, translateY −1px, shadow grows | 150 ms | cubic-bezier(.2,.8,.2,1) |
 | Primary button | press | scale .985 | 100 ms | ease-out |
 | Soft / ghost / row action | hover | background `surface-muted` or `accent-soft`; row ring `border-strong` | 140 ms | ease |
 | Inputs / selects | hover, focus | border/bg shift; focus outline appears immediately | 140 ms | ease |
@@ -221,31 +222,31 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
 
 ## 6. Tokens file
 
-**Target file:** `src/app/globals.css` (Tailwind CSS v4 `@theme`). This block replaces the old Soft Minimalism/Lumbung token layer in the 06 foundation step; it is **not** applied by this document. It keeps the existing `--spacing-*` names, uses Tailwind v4 syntax, and adds the DS/shadcn alias names so vendored DS v1.0.0 components resolve their classes. `next/font` variables come from `src/app/layout.tsx`.
+**Target file:** `src/app/globals.css` (Tailwind CSS v4 `@theme`). This block is the r2 brand token layer for the rebrand implementation (applied after the r2 re-audit; the runtime currently holds the r1 block from F1); it keeps the existing `--spacing-*` names, uses Tailwind v4 syntax, and adds the DS/shadcn alias names so vendored DS v1.0.0 components resolve their classes. `next/font` variables come from `src/app/layout.tsx`.
 
 ```css
-/* src/app/globals.css — target token layer (DESIGN 6; applied in 06) */
+/* src/app/globals.css — token layer (DESIGN 6 r2 brand; applied in F1, rebranded) */
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *)); /* inert: light-only brief */
 
 @theme {
-  /* Direction B — Meja Kerja: semantic colour roles */
-  --color-canvas: #F6F6F3;
+  /* Brand r2 — Tagihin: semantic colour roles */
+  --color-canvas: #F8FAFC;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #F5F5F2;
-  --color-surface-muted-2: #EDEDE8;
-  --color-divider: #ECECE8;
-  --color-border-strong: #E0E0DA;
-  --color-control: #71717A;
-  --color-ink: #0A0A0A;
-  --color-ink-secondary: #27272A;
-  --color-ink-muted: #52525B;
-  --color-primary: #00695F;
-  --color-primary-hover: #005950;
+  --color-surface-muted: #F1F5F9;
+  --color-surface-muted-2: #E2E8F0;
+  --color-divider: #E5EAF2;
+  --color-border-strong: #CBD5E1;
+  --color-control: #64748B;
+  --color-ink: #0F172A;
+  --color-ink-secondary: #1E293B;
+  --color-ink-muted: #475569;
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
   --color-primary-fg: #FFFFFF;
-  --color-accent-soft: #E6F4F1;
-  --color-accent-ink: #0B5D54;
+  --color-accent-soft: #EEF0FF;
+  --color-accent-ink: #3730A3;
   --color-danger: #9C2637;
   --color-danger-fg: #FFFFFF;
   --color-danger-soft: #F8E9EC;
@@ -255,9 +256,9 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
   --color-success-soft: #E6F2EE;
   --color-info: #2458BD;
   --color-info-soft: #E9EFFA;
-  --color-focus: #2458BD;
-  --color-ink-disabled: #A1A1AA;
-  --color-scrim: rgba(10, 10, 10, 0.42);
+  --color-focus: #4338CA;
+  --color-ink-disabled: #94A3B8;
+  --color-scrim: rgba(15, 23, 42, 0.45);
   --color-invalid-ring: rgba(156, 38, 55, 0.16);
 
   /* DS v1.0.0 / shadcn alias layer (vendored components read these names) */
@@ -287,7 +288,7 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
   --color-sidebar-ring: var(--color-focus);
 
   /* Fonts */
-  --font-sans: var(--font-geist-sans), "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-plus-jakarta-sans), "Segoe UI", system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
   /* Type scale: size / line-height / weight / tracking */
@@ -350,13 +351,13 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
   --radius-panel: 1.25rem;
 
   /* Elevation */
-  --shadow-row: 0 0 0 1px #ECECE8, 0 10px 24px -22px rgba(10, 10, 10, 0.22);
-  --shadow-card: 0 0 0 1px #ECECE8, 0 12px 30px -26px rgba(10, 10, 10, 0.22);
-  --shadow-panel: 0 0 0 1px #ECECE8, 0 1px 2px rgba(10, 10, 10, 0.04),
-    0 18px 40px -28px rgba(10, 10, 10, 0.25);
-  --shadow-primary: 0 8px 18px -10px rgba(0, 105, 95, 0.65);
-  --shadow-primary-hover: 0 12px 22px -10px rgba(0, 105, 95, 0.6);
-  --shadow-overlay: 0 24px 60px -24px rgba(10, 10, 10, 0.45);
+  --shadow-row: 0 0 0 1px #E5EAF2, 0 10px 24px -22px rgba(15, 23, 42, 0.22);
+  --shadow-card: 0 0 0 1px #E5EAF2, 0 12px 30px -26px rgba(15, 23, 42, 0.22);
+  --shadow-panel: 0 0 0 1px #E5EAF2, 0 1px 2px rgba(15, 23, 42, 0.04),
+    0 18px 40px -28px rgba(15, 23, 42, 0.25);
+  --shadow-primary: 0 8px 18px -10px rgba(79, 70, 229, 0.55);
+  --shadow-primary-hover: 0 12px 22px -10px rgba(79, 70, 229, 0.5);
+  --shadow-overlay: 0 24px 60px -24px rgba(15, 23, 42, 0.45);
 
   /* Breakpoints */
   --breakpoint-phone: 22.5rem;
@@ -372,7 +373,7 @@ Reduced motion (`prefers-reduced-motion: reduce`): transforms, reveals and trans
 }
 ```
 
-Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #F6F6F3`; `primary #171717 → #00695F`; `primary-fg #FAFAFA → #FFFFFF`; old `accent #007B70` removed (replaced by `accent-soft`/`accent-ink` + teal `primary`); old `border #71717A` becomes `control #71717A` while `border` aliases the decorative divider `#ECECE8`; `surface-muted #F5F5F5 → #F5F5F2`; muted, danger, success, warning, info and focus keep their accessible values. Base-library mapping: Tailwind v4 reads `--color-*`, `--text-*`, `--spacing-*`, `--radius-*`, `--shadow-*`, `--breakpoint-*`, `--container-*`, `--font-*`; vendored DS v1.0.0 components read the shadcn-style names listed above (`bg-card`, `text-foreground`, `border-input`, `bg-muted`, `text-muted-foreground`, `bg-primary`, `text-primary-foreground`, `bg-secondary`, `bg-accent`, `ring-ring`, …). DS size utilities (`h-9`, `rounded-md`) are superseded by the app-level overrides in §8.1 and must not lower the 44 px target or the 12 px control radius.
+r1 → r2 mapping when the rebrand replaces the r1 tokens: `canvas #F6F6F3 → #F8FAFC`; `primary #00695F → #4F46E5`; `primary-hover #005950 → #4338CA`; `accent-soft #E6F4F1 → #EEF0FF`; `accent-ink #0B5D54 → #3730A3`; `ink #0A0A0A → #0F172A`; `ink-secondary #27272A → #1E293B`; `ink-muted #52525B → #475569`; `surface-muted #F5F5F2 → #F1F5F9`; `surface-muted-2 #EDEDE8 → #E2E8F0`; `divider #ECECE8 → #E5EAF2`; `border-strong #E0E0DA → #CBD5E1`; `control #71717A → #64748B`; `focus #2458BD → #4338CA`; `ink-disabled #A1A1AA → #94A3B8`; `scrim rgba(10,10,10,0.42) → rgba(15,23,42,0.45)`. Semantic `danger`/`warning`/`success`/`info` and `invalid-ring` are unchanged. The runtime file additionally carries the legacy bridge tokens (`--font-weight-control`, `--radius-indicator`, `--container-paper`, `--container-sign-in`) and motion defaults (`--ease-ui`, `--default-transition-duration`, `--duration-overlay`) for unmigrated screens; the alias layer keeps the same 24 DS/shadcn names. Tailwind v4 reads `--color-*`, `--text-*`, `--spacing-*`, `--radius-*`, `--shadow-*`, `--breakpoint-*`, `--container-*`, `--font-*`; vendored DS v1.0.0 components read the shadcn-style names listed above (`bg-card`, `text-foreground`, `border-input`, `bg-muted`, `text-muted-foreground`, `bg-primary`, `text-primary-foreground`, `bg-secondary`, `bg-accent`, `ring-ring`, …). DS size utilities (`h-9`, `rounded-md`) are superseded by the app-level overrides in §8.1 and must not lower the 44 px target or the 12 px control radius.
 
 ## 7. Layout shells
 
@@ -383,7 +384,7 @@ Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #
 ```text
 >= 1024 px                                              < 1024 px
 +----------+-----------------------------------+  +---------------------------+
-| Tagihin  | Invoice / INV-2026-018            |  | [Menu] [T] Tagihin        |
+| Tagihin  | Invoice / INV-2026-018            |  | [Menu] [logo] Tagihin        |
 |          |                [Studio Averil][SA]|  +---------------------------+
 | Dashboard|                                   |  | Back link                 |
 | Klien    |  <main max 1160 px, pad 36>       |  | Page header + full-width  |
@@ -402,28 +403,28 @@ Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #
   drawer: 308 px, overlay = scrim token, Esc closes, focus returns to Menu
 ```
 
-**Auth shell (PG-AUTH-1):** no workspace chrome; centred column on canvas, brand mark + wordmark above a 424 px white card (radius 20, padding 32; mobile 24/20), footer line 12.5 px muted.
+**Auth shell (PG-AUTH-1):** no workspace chrome; centred column on canvas, brand lockup (SVG symbol + wordmark) above a 424 px white card (radius 20, padding 32; mobile 24/20), footer line 12.5 px muted.
 
 ```text
 +----------------------------------+
-|            [T] Tagihin           |
+|         [logo] Tagihin           |
 |  +----------------------------+  |
 |  | Masuk ke Tagihin    28/650 |  |
 |  | description 14.5 muted     |  |
 |  | [alert: error / expired]   |  |
 |  | Email                      |  |
 |  | Kata sandi                 |  |
-|  | [        Masuk   (teal)  ] |  |
+|  | [       Masuk   (indigo) ] |  |
 |  +----------------------------+  |
 |  Tagihin · Workspace ... 12.5    |
 +----------------------------------+
 ```
 
-**Public document shell (PG-PUB-1):** canvas background, no workspace chrome; brand row (max 42 rem) with mark + “Tagihin” and “Invoice publik”; white document max 42 rem (672 px), radius 20, padding 32 (mobile 22/18); an identical 404 card replaces the document for an invalid or unknown token.
+**Public document shell (PG-PUB-1):** canvas background, no workspace chrome; brand row (max 42 rem) with the brand lockup (SVG symbol + “Tagihin”) and “Invoice publik”; white document max 42 rem (672 px), radius 20, padding 32 (mobile 22/18); an identical 404 card replaces the document for an invalid or unknown token.
 
 ```text
 +--------------------------------------+
-| [T] Tagihin            Invoice publik|
+| [logo] Tagihin         Invoice publik|
 |  +--------------------------------+  |
 |  | Invoice            [status pill]|  |
 |  | INV-2026-018  mono 13 muted     |  |
@@ -445,7 +446,7 @@ Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #
 
 ## 8. Components
 
-**Icon set:** Lucide (`lucide-react`), 24 viewBox, stroke 1.8, round caps/joins; sizes 16 px (inline, buttons, chips), 18 px (nav, alerts, fields), 20 px (empty-state tile); the brand mark is a text “T” tile (26–30 px). No emoji, no mixed icon libraries; icon-only controls require `aria-label` and 44×44 hit area.
+**Icon set:** Lucide (`lucide-react`), 24 viewBox, stroke 1.8, round caps/joins; sizes 16 px (inline, buttons, chips), 18 px (nav, alerts, fields), 20 px (empty-state tile); the brand mark is the redrawn SVG symbol (indigo top bar + navy stem) with the Plus Jakarta Sans wordmark lockup (`tagihin-horizontal-light.svg` on light surfaces, `-dark.svg` on dark surfaces); 30 px mark in the sidebar, 26 px compact in the mobile top bar. No emoji, no mixed icon libraries; icon-only controls require `aria-label` and 44×44 hit area.
 
 **Interaction states (every interactive component):** `default`, `hover`, `focus-visible` (2 px solid `focus`, offset 2 px — never removed), `active/pressed`, `disabled` (opacity .5, `cursor: not-allowed`, no hover/transform), `loading` (`aria-busy="true"`, `aria-disabled="true"`, in-place label + spinner, duplicate submits ignored), `invalid` (border `danger` + `box-shadow 0 0 0 3px invalid-ring` + `aria-invalid` + `aria-describedby`). Every interactive element is ≥44 px high (icon buttons ≥44 px wide).
 
@@ -453,36 +454,36 @@ Old → new mapping when 06 replaces the current `@theme`: `canvas #FAFAFA → #
 
 | Component | Anatomy, sizes, variants | States | DS mapping / app override |
 |---|---|---|---|
-| **Button** | `primary`: teal `primary`, white text, height 44, radius 12, padding 0 20, weight 600, `--shadow-primary`; `soft` (the only secondary): `surface-muted`, ink text, height 44, padding 0 16; `ghost`: transparent, ink, padding 0 10; `danger`: `danger` bg + `danger-fg` (destructive confirm only); `min-width 44`; full width in mobile stacks and the auth card | hover (primary `primary-hover` + translateY −1px; soft `surface-muted-2`; ghost `surface-muted`; danger darken), press scale .985, focus ring, disabled, loading (spinner 14 px + label: “Memeriksa…”, “Memproses…”, “Sedang mengevaluasi…”, “Menyimpan…”, “Menyiapkan QRIS…”), `aria-disabled` while busy | `ButtonApp` vendored; app layer maps primary to teal `primary`, forces `h-11 rounded-xl` (44 px), and does not expose the `outline` variant in product screens (soft replaces it). DS md 36 px must not be used as-is. |
-| **Text action / link button** | Teal 13.5/600 with 16 px arrow (`Buka`, `Tinjau`, `Lihat saran agent`, `Lihat semua proposal`, `Buka invoice`) or ink ghost with arrow-left for back rows (`Kembali ke Dashboard`, `Semua invoice`, `Semua proposal`); 44 px height, padding 0 10, radius 11; hover `accent-soft` + arrow translateX 2 px | hover, focus, active, disabled | composed from ButtonApp soft/ghost + Lucide; route links use Next `Link` |
+| **Button** | `primary`: indigo `primary`, white text, height 44, radius 12, padding 0 20, weight 600, `--shadow-primary`; `soft` (the only secondary): `surface-muted`, ink text, height 44, padding 0 16; `ghost`: transparent, ink, padding 0 10; `danger`: `danger` bg + `danger-fg` (destructive confirm only); `min-width 44`; full width in mobile stacks and the auth card | hover (primary `primary-hover` + translateY −1px; soft `surface-muted-2`; ghost `surface-muted`; danger darken), press scale .985, focus ring, disabled, loading (spinner 14 px + label: “Memeriksa…”, “Memproses…”, “Sedang mengevaluasi…”, “Menyimpan…”, “Menyiapkan QRIS…”), `aria-disabled` while busy | `ButtonApp` vendored; app layer maps primary to indigo `primary`, forces `h-11 rounded-xl` (44 px), and does not expose the `outline` variant in product screens (soft replaces it). DS md 36 px must not be used as-is. |
+| **Text action / link button** | Indigo 13.5/600 with 16 px arrow (`Buka`, `Tinjau`, `Lihat saran agent`, `Lihat semua proposal`, `Buka invoice`) or ink ghost with arrow-left for back rows (`Kembali ke Dashboard`, `Semua invoice`, `Semua proposal`); 44 px height, padding 0 10, radius 11; hover `accent-soft` + arrow translateX 2 px | hover, focus, active, disabled | composed from ButtonApp soft/ghost + Lucide; route links use Next `Link` |
 | **Icon button** | 44×44, radius 12, ghost/soft, icon 18, required `aria-label` | hover/focus/press/disabled | ButtonApp icon size, app-forced 44×44 |
 | **Field (Input / Textarea)** | Label 13/550 `ink-secondary` above (`(opsional)` muted 400); control height 44 (textarea min 132), radius 12, `1px solid control`, white bg, 14.5 px text, placeholder `ink-muted`; helper 12.5 muted; error 12.5/500 `danger`; Rp prefix variant (prefix 14/500 muted, padding-left 40, tabular numerals); read-only = `surface-muted` bg + hairline border + `aria-readonly="true"` | hover (background `canvas`), focus (outline + border `focus`), invalid (border `danger` + ring), disabled, read-only, owning-button pending | `InputApp` / `TextareaApp` vendored at radius 12 / 44 px with `--color-input = control`; the `Field` wrapper (label + helper + error + `aria-describedby`) is app-level — DS v1.1.0 candidate |
 | **Select** | Trigger 44 px, radius 12, `1px solid control`, white, 14.5 px, chevron 16 muted; listbox white, radius 14, T3 shadow, item 44 px, selected check `primary`; label 13/550 above; queue filter applies on “Terapkan” (URL `kind`, page resets) | hover, focus, open, invalid, disabled | `SelectApp` (Radix) vendored; trigger `h-11 rounded-xl` override |
 | **Checkbox / Radio / Switch** | Checkbox 20 px radius 6, checked `primary` + white check; radio 20 px circle; switch 44×26; each inside a 44 px hit area; label 14.5 | hover, focus, checked, indeterminate, disabled, invalid | Radix primitives through DS when vendored; not used on P0 screens yet (reserved) |
-| **Badge / Chip** | Soft pill: radius 999, min-height 24, padding 2 10, 12/600, no border; tones neutral/info/success/warning/danger/teal (soft tint + tone text); version chip neutral mono 12/500; count chip 24 px min-width; pg-chip teal-soft mono 12 (lab overlays only) | static (no interactive badges in P0) | `BadgeApp` vendored; tones mapped to `*-soft` tokens; `StatusBadge` adapter maps enums → tone + label (§3); no bordered pills |
-| **Alert banner** | Radius 14, padding 12 14, icon 18 + title 14/600 + body 14 (1.45); tones danger/warning/success/info/teal on their soft tint with tone text; no border; optional button inside (“Muat ulang versi terbaru”, “Buka invoice”) | enter (fade + rise 240 ms); errors never auto-dismiss | `AlertApp` vendored with tones mapped to soft tokens; app sets radius 14 |
+| **Badge / Chip** | Soft pill: radius 999, min-height 24, padding 2 10, 12/600, no border; tones neutral/info/success/warning/danger/brand (soft tint + tone text); version chip neutral mono 12/500; count chip 24 px min-width; pg-chip accent-soft mono 12 (lab overlays only) | static (no interactive badges in P0) | `BadgeApp` vendored; tones mapped to `*-soft` tokens; `StatusBadge` adapter maps enums → tone + label (§3); no bordered pills |
+| **Alert banner** | Radius 14, padding 12 14, icon 18 + title 14/600 + body 14 (1.45); tones danger/warning/success/info/brand on their soft tint with tone text; no border; optional button inside (“Muat ulang versi terbaru”, “Buka invoice”) | enter (fade + rise 240 ms); errors never auto-dismiss | `AlertApp` vendored with tones mapped to soft tokens; app sets radius 14 |
 | **Inline notice** | 13 px text under a control or block (`Link publik disalin.`, `Janji pembayaran tercatat. Jatuh tempo invoice tidak berubah.`, `Revisi tersimpan sebagai versi 2.`, skip/refresh notes); success `success`, danger `danger`, neutral `ink-muted`; `role="status"`/`aria-live="polite"` | enter/exit 140/100 ms | composed (not in DS) |
 | **Card** | White, radius 18, padding 24 24 20 (mobile 18 16 14), ring + `--shadow-card`; header: h2 17/640 + optional count chip, filter/action right, wraps on mobile | static | `CardApp` vendored with B tokens/radius/shadow |
-| **Money / Stat panel** | White, radius 20, padding 24 28 (mobile 20), `--shadow-panel`; left: label 13.5/550 muted with teal dot, key amount `stat-xl` 44 px, optional hint 13 muted; right behind a vertical hairline (`padding-left: 28px`): 2×2 grid (`gap: 16px 24px`) of label 12.5 muted + value `stat-md` 20 px; no inner tiles/cards; stacks to one column ≤1099 px (hairline becomes top border) | static; values update after check | app-level `MoneyPanel` (replaces `StatCardApp` for this direction); DS v1.1.0 candidate |
+| **Money / Stat panel** | White, radius 20, padding 24 28 (mobile 20), `--shadow-panel`; left: label 13.5/550 muted with indigo dot, key amount `stat-xl` 44 px, optional hint 13 muted; right behind a vertical hairline (`padding-left: 28px`): 2×2 grid (`gap: 16px 24px`) of label 12.5 muted + value `stat-md` 20 px; no inner tiles/cards; stacks to one column ≤1099 px (hairline becomes top border) | static; values update after check | app-level `MoneyPanel` (replaces `StatCardApp` for this direction); DS v1.1.0 candidate |
 | **Invoice panel** (PG-WS-6) | White, radius 20, padding 24 28, `--shadow-panel`; left: status Badge, amount `stat-xl` 44/36, meta 13.5 muted with strong values; right behind a hairline: “Link publik” 13/550 + share URL mono 12.5 wrapped + copy Button + copy note; single column ≤899 px | state-driven badge/amount; copy note | app-level composition |
 | **Row card (queue item)** | White, radius 16, padding 16 16 16 18, ring + `--shadow-row`; grid `1fr auto` (stacks ≤419 px); kind dot label 12/600, title 15/600, meta 13 muted with amount strong + optional warning tag; action = white soft “Buka” button (44 px, radius 11, ring shadow, arrow 16; hover `accent-soft`/`accent-ink`) | hover ring `border-strong` (background stays `surface`), focus on buttons | app-level `QueueRow`; DS v1.1.0 candidate |
-| **In-card list rows** (proposals, payments, history, facts, milestones) | Hairline `1px solid divider` between rows, no row fills (hover `canvas` on read-only rows); proposal row: type 12.5/600 + version chip, reason 14/1.45 clamped 2 lines, foot due 12.5 muted + teal “Tinjau”; payment row: icon tile 38/12 `surface-muted`, source 14/600, Badge, amount 15/620, meta 13; history row: action 14/600 + Badge, sub 13 muted (actor · version), side time 12.5 right (left on mobile); facts: 6 px teal dot + 14/1.5 `ink-secondary` | hover on read-only rows, focus on actions | `ListRowApp` adapted; app-level row groups |
+| **In-card list rows** (proposals, payments, history, facts, milestones) | Hairline `1px solid divider` between rows, no row fills (hover `canvas` on read-only rows); proposal row: type 12.5/600 + version chip, reason 14/1.45 clamped 2 lines, foot due 12.5 muted + indigo “Tinjau”; payment row: icon tile 38/12 `surface-muted`, source 14/600, Badge, amount 15/620, meta 13; history row: action 14/600 + Badge, sub 13 muted (actor · version), side time 12.5 right (left on mobile); facts: 6 px indigo dot + 14/1.5 `ink-secondary` | hover on read-only rows, focus on actions | `ListRowApp` adapted; app-level row groups |
 
 ### 8.2 Composite patterns and states
 
 | Pattern | Anatomy / behaviour | States | Used by |
 |---|---|---|---|
-| **Agent check result** | Teal-soft banner radius 16, padding 12 16: white icon tile 34/11 with check, summary 14/600 + regular text (“Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.”), mono trace chips 12 (white `surface` chips on `accent-soft`, `OK` in `success`), wrap on mobile | hidden → enter on check (240 ms); pending on the button; error via AlertApp danger/warning | PG-WS-1, PG-WS-6, PG-WS-8 |
+| **Agent check result** | Indigo-soft banner (`accent-soft`) radius 16, padding 12 16: white icon tile 34/11 with check, summary 14/600 + regular text (“Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.”), mono trace chips 12 (white `surface` chips on `accent-soft`, `OK` in `success`), wrap on mobile | hidden → enter on check (240 ms); pending on the button; error via AlertApp danger/warning | PG-WS-1, PG-WS-6, PG-WS-8 |
 | **Page header** | h1 30/650 + description 14.5 muted; actions right, wrap; full-width actions on mobile; optional eyebrow/kicker mono caption above (auth/public/lab only) | static | all workspace PGs; `PageHeaderApp` vendored with h1 size override (30 / 26 mobile) |
 | **Back row** | Ghost text action with arrow-left, 44 px, `margin-left: -12px`, above the page header | hover/focus | PG-WS-6, PG-WS-8 |
 | **Queue filter** | Label “Jenis” + SelectApp + soft “Terapkan” + underlined ghost “Hapus filter” (visible when a filter is active); submit updates URL `kind`, resets page to 1; client state drives the SelectApp while the URL carries the filter | applied state, reset visible, invalid filter → inline reset + copy | PG-WS-1; same bar reused for list filters on pattern PGs |
 | **Pagination** | “Halaman x dari y” mono 12 muted left; right group of 44×44 radius-12 buttons: prev (aria-label “Halaman sebelumnya”), page numbers, next; current = `accent-soft` bg + `accent-ink` text + inset 2 px ink underline (not filled); disabled text `ink-disabled` (disabled-control exemption; never enabled text), no hover | current, hover `surface-muted`, disabled | PG-WS-1 queue, PG-WS-8 history, all list PGs (`ListPagination` with Next `Link` for pattern pages) |
 | **Dialog / confirm** | Radix Dialog: scrim `scrim`, card max 420 px, radius 20, padding 28, `--shadow-overlay`; title 22/650, body 14.5 muted; actions stacked full width on mobile / right row on desktop — confirm `primary` (normal) or `danger` solid (destructive), cancel `soft`; focus trapped, Esc closes, focus returns to opener. Logout-all dialog: title “Keluar dari semua perangkat?”, body “Semua sesi, termasuk perangkat ini, akan berakhir. Kamu perlu masuk lagi.”, actions “Batal” (soft) and “Keluar dari semua perangkat” (danger). | open/close 200/140 ms; submitting (confirm spinner + disabled); failure closes to inline Alert “Belum bisa memastikan semua sesi berakhir.” | PG-WS-11 (logout-all), PG-WS-4 (issue invoice confirm), future destructive actions |
 | **Skeleton** | Blocks `surface-muted` radius 12, pulse opacity .55↔1; shapes mirror the final layout: text line 12–14 h, title 20 h, chip 24×72, row card 76 h, card 180 h, panel 214 h, avatar circle 36; rendered inside the real shell; no full-screen spinner when the shape is known; button spinner only for in-place action pending | loading; reduced motion = static blocks (opacity .7) | every screen loading state in UX [C] |
-| **Empty state** | In-card: centred stack padding 16 12 10: teal-soft icon tile 40/13, title 15/600, description 13.5 muted ≤42ch, one CTA below (required on every list empty state — “Buka invoice”, “Buka Dashboard”, or the in-card “Catat transfer manual” — optional on non-list blocks); page-level: white card max 480 px padding 36 on canvas | static; CTA hover | Dashboard queue/preview, payment history, lists, PG-WS-3 no clients, PG-PUB-1 unavailable |
+| **Empty state** | In-card: centred stack padding 16 12 10: indigo-soft (`accent-soft`) icon tile 40/13, title 15/600, description 13.5 muted ≤42ch, one CTA below (required on every list empty state — “Buka invoice”, “Buka Dashboard”, or the in-card “Catat transfer manual” — optional on non-list blocks); page-level: white card max 480 px padding 36 on canvas | static; CTA hover | Dashboard queue/preview, payment history, lists, PG-WS-3 no clients, PG-PUB-1 unavailable |
 | **Error state** | Block-level Alert (danger-soft) or error text + “Coba lagi” soft button; partial failures keep successful blocks; page-level read error card with retry; field errors inline; never zeros for failed sums | idle / retry pending / failed | all reads (PG-WS-1 partial, PG-WS-6 payment block, lists, detail pages) |
 | **Forbidden / 404** | Private 403: white card with icon tile, h1 24–26/650 “Anda tidak memiliki akses ke …”, helper 14 muted, primary “Kembali ke dashboard”; private 404: “&lt;resource&gt; tidak ditemukan” + soft back link; public invalid/unknown token: identical 404 card on the public canvas, no workspace chrome, “Tautan invoice tidak ditemukan” + “Minta tautan terbaru kepada penerbit invoice.” | static | PG-WS-1–11, PG-PUB-1 |
-| **Public document** | `pub` canvas wrapper, `pub-top` brand row, `doc` article (radius 20, padding 32 / 22 18, `--shadow-panel`): head (h1 “Invoice” 30, ref mono 13 muted, status Badge), amount `display` 40/34, due 14, parties 2-col `dl` (Penerbit / Klien), payment area: sandbox note (teal-soft 13), QR box (`surface-muted` radius 16 padding 18, white QR frame 180/164 px radius 12 ring, notes 13 muted), actions: primary “Tampilkan QRIS uji coba” (open) or soft “Perbarui status”; review/paid show only status lead + help; 404 replaces the doc | open, pending QR, qr, unavailable, review, paid, notfound (identical); refresh notes | PG-PUB-1 |
+| **Public document** | `pub` canvas wrapper, `pub-top` brand row, `doc` article (radius 20, padding 32 / 22 18, `--shadow-panel`): head (h1 “Invoice” 30, ref mono 13 muted, status Badge), amount `display` 40/34, due 14, parties 2-col `dl` (Penerbit / Klien), payment area: sandbox note (`accent-soft` 13), QR box (`surface-muted` radius 16 padding 18, white QR frame 180/164 px radius 12 ring, notes 13 muted), actions: primary “Tampilkan QRIS uji coba” (open) or soft “Perbarui status”; review/paid show only status lead + help; 404 replaces the doc | open, pending QR, qr, unavailable, review, paid, notfound (identical); refresh notes | PG-PUB-1 |
 | **Auth card** | Centred card 424 px, radius 20, padding 32 / 24 20, `--shadow-panel`; h1 28/650, description 14.5 muted; alerts: `expired` info, `error` danger (`role="alert"`); fields stacked 16 px; full-width primary “Masuk” (44 px) with spinner + “Memeriksa…”; footer 12.5 muted | default, submitting, error (neutral copy for 401/403), expired notice | PG-AUTH-1 |
 | **Placeholder overlay (lab only)** | Scrim + white card 420 px for out-of-scope destinations in the lab. Not a production component; do not ship. | — | Lab only |
 
@@ -506,7 +507,7 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 **Reused from DS v1.0.0 with the B token layer/overrides** (vendored under `src/components/tagihin/` in 06): `ButtonApp`, `InputApp`, `TextareaApp`, `SelectApp` (Radix), `AlertApp`, `CardApp`, `BadgeApp`, `AvatarApp`, `PageHeaderApp` (h1 overridden to 30/26, description 14.5), `HeaderApp`/`NavItemApp` (shell; `next/link`), `ListPagination` (app adapter, DS look), `StatusBadge` (adapter).
 
 **App-level composition / variants (not in DS v1.0.0 or deliberately different in B):**
-- Primary teal `primary` + radius 12 + 44 px height on `ButtonApp`; soft is the only secondary (no `outline` variant exposed in product screens).
+- Primary indigo `primary` + radius 12 + 44 px height on `ButtonApp`; soft is the only secondary (no `outline` variant exposed in product screens).
 - `MoneyPanel` / `InvoicePanel` (replacing `StatCardApp` for the five-total focus and invoice header), `RowCard` queue items, in-card list rows (proposal / payment / history / facts / milestones), `Field` wrapper with label/helper/error, inline notices, auth card, public document + QR box, empty/error/forbidden/404 states, skeleton blocks, filter/reset bar, pattern-PG inline forms and confirmation dialog.
 - DS v1.0.0 keeps `h-9` / `rounded-md` defaults on several components; the app layer must enforce 44 px heights and radius 12 on form controls — never lower the target.
 
@@ -520,16 +521,16 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 1. `code` — No raw hex, rgb/hsl or oklch colours outside `src/app/globals.css` (tokens); components use semantic utilities (`bg-surface`, `text-ink-muted`, `border-input`, `shadow-card`). [C1]
 2. `code` — No `bg-[--x]`, no inline `style={{ color/background }}`, no Tailwind v3 arbitrary-variable syntax; Tailwind v4 utilities or `bg-(--x)` only.
 3. `code` — No second component library and no legacy primitives: `src/components/ui.tsx` imports are forbidden on migrated screens; no `buttonClass` / `inputClass` / `secondaryButtonClass`. [brief dislike]
-4. `code` — No default shadcn/indigo palette, no gradients (purple, indigo or any other), no glassmorphism or decorative blobs.
+4. `code` — No off-brand colours and no default shadcn/indigo-500 palette: brand indigo `primary` is the only filled-action colour; no gradients (purple, indigo or any other), no glassmorphism or decorative blobs.
 5. `code` — No icon library other than Lucide; no emoji as icons; every icon-only control has an `aria-label` and 44×44 hit area. [brief dislike]
-6. `code` — No font other than Geist / Geist Mono via `next/font`; no CDN fonts; no text below 12 px and no body copy below 14 px. [T1]
+6. `code` — No font other than Plus Jakarta Sans / Geist Mono via `next/font`; no CDN fonts; no text below 12 px and no body copy below 14 px. [T1]
 7. `code` — Every interactive control (button, input, select, textarea, nav item, pagination item, menu toggle) is at least 44 px high; DS md/sm sizes must not leak into forms or actions.
 8. `code` — Lists are URL-backed: `page`, `limit` (≤100) and declared filters only; no invented `sort` params; changing a filter resets `page=1`. [platform §2]
 9. `code` — Every failed read renders an error/offline state; never `.catch(() => [])` or zero-filled summaries for failed reads.
 10. `code` — No `dangerouslySetInnerHTML` for backend copy (email bodies render as text with `pre-wrap`); React escaping handles all dynamic values.
 
 **Render**
-11. `render` — At most one filled primary action per view (teal `primary`); secondary actions are soft or ghost, never outline or bordered buttons; the active pagination item is a soft tint + underline, not a filled button. [H3]
+11. `render` — At most one filled primary action per view (indigo `primary`); secondary actions are soft or ghost, never outline or bordered buttons; the active pagination item is a soft tint + underline, not a filled button. [H3]
 12. `render` — No card inside a card and no nested independent surfaces; inside cards use hairlines or plain grids; soft metric groups are plain text, not tiles. [T4]
 13. `render` — No bordered pill badges/chips and no double outlines (border + ring) on the same container; containers use a ring (`box-shadow`) or a hairline, form controls use `1px solid control`. [brief dislike, T4]
 14. `render` — No horizontal scroll at 360 px; amounts never wrap or clip (`data-fit` in lab, same assertion class in app); long URLs/emails/IDs use `overflow-wrap: anywhere`; lists stack on mobile. [platform §3]
@@ -566,12 +567,13 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 | Check | Result | Evidence |
 |---|---|---|
 | PG coverage | PASS | All 13 PGs mapped: 5 core `lab` references (Dashboard + 4 matching labs in `design/03A_B_LABS.md`), 8 `pattern` PGs mapped in §8.3 to shell, components, responsive and states; matches the UX [A] core/non-core table. |
-| Status mappings | PASS | Every PRD state and displayed resource role is mapped in §3 (Milestone, Invoice, Payment, Payment source, Proposal, Proposal type, queue kinds, overdue, reconciliation, trace, public sandbox/status, app role); unknown values fall back to neutral “Status tidak dikenal”. |
-| AA contrast | PASS | §2 table: all rendered text pairs ≥ 4.5:1 (lowest 5.67:1 info on info-soft; body 18.29:1; muted 7.08–7.73:1); boundaries ≥ 3:1 (control 4.46–4.83:1); focus ≥ 3:1 (6.00–6.55:1). `ink-disabled` (2.56:1 on surface) is restricted to disabled controls (WCAG inactive-control exemption) and never used for enabled text; `border-strong` / `scrim` are decorative/overlay only. Lab: `design/evidence/03a/contrast.json`; tint ratios in `design/03A_B_LABS.md`. |
-| Token agreement | PASS (spec) | §6 matches the §2/§4/§5/§7 scales and counts after the 05-audit corrections: 28 colour roles (+ DS alias layer), 10 type steps, 12 spacing tokens (10 scale steps + `target` + `icon`), 5 radii, 6 shadows, 4 breakpoints, 4 containers. Component specs in §8 reference §2/§6 semantic tokens only (0 raw colours in §8–§10). Documented optical insets and sub-step values outside the token block are intentional: layout paddings 36/28/18/14 px, control text 13.5/14.5/12.5 px, and control/nav radii 11/14 px. Runtime `src/app/globals.css` is not updated yet; 06 applies the block and 05/06 compare the runtime file. |
-| Observable negative rules | PASS | §9 lists 27 rules labelled code/render/interaction; lab checks: 0 overflow, no nested cards, one filled primary, min font 12 px, 44 px targets, no raw hex outside lab CSS files (`design/lab/03a/*.css`), no emoji/chart/placeholder controls. |
-| 03F gate | PASS | V1–V5 PASS (every pair 5/5) and H/N/C/T PASS for the A/B/C Dashboard set at 03A (K/P n/a for that exploration set; `03A_EXPLORATION.md`). Matching labs (03A after selection, code-first): H/N/C/T/K accounted per lab and ID in `design/03A_B_LABS.md` §03F evidence, with geometry QA in `design/evidence/03a-b/geometry-qa.json` + 3× zoom crops and the K3 state map; P N/A (no 03D prototype in code-first). Scoped SHOULD exceptions: none. Authoring-time corrections (H3/T4/T1/H4) are recorded in the `03A_EXPLORATION.md` correction log with after-fix evidence (no pre-fix captures retained). |
-| No raw component colours | PASS (spec) | After the 05-audit corrections §8 component specs reference semantic roles only (`primary`, `surface-muted`, `accent-soft`, `border-strong`, `ink-disabled`, `scrim`, `canvas`, …), never raw hex; raw values live only in §2/§5 value tables and the §6 token block. |
-| No unsupported visual PASS | PASS | No visual PASS comes from wireframes: every verdict rests on rendered lab captures (`design/evidence/03a/`, `design/evidence/03a-b/`) or computed ratios. |
+| Status mappings | PASS | Every PRD state and displayed resource role is mapped in §3 (Milestone, Invoice, Payment, Payment source, Proposal, Proposal type, queue kinds, overdue, reconciliation, trace, public sandbox/status, app role); unknown values fall back to neutral "Status tidak dikenal". |
+| AA contrast | PASS | §2 r2 table: all rendered text pairs ≥ 4.5:1 (lowest 5.67:1 info on info-soft; ink on surface 17.85:1; muted 6.69–7.58:1); boundaries ≥ 3:1 (control 4.55–4.76:1); focus ≥ 3:1 (7.21–7.90:1). `ink-disabled` (2.56:1 on surface) is restricted to disabled controls (WCAG inactive-control exemption) and never used for enabled text; `border-strong` / `scrim` are decorative/overlay only. The rebrand implementation updates `src/app/globals.spec.ts` to lock all r2 ratios (currently r1); `design/evidence/03a/contrast.json` is r1 lab evidence, superseded for colour. |
+| Token agreement | PASS | §6 matches the §2/§4/§5/§7 scales and counts after the r2 rebrand: 28 colour roles (+ 24-name DS alias layer), 10 type steps, 12 spacing tokens (10 scale steps + `target` + `icon`), 5 radii, 6 shadows, 4 breakpoints, 4 containers. Component specs in §8 reference §2/§6 semantic tokens only (0 raw colours in §8–§10). Documented optical insets and sub-step values outside the token block are intentional: layout paddings 36/28/18/14 px, control text 13.5/14.5/12.5 px, and control/nav radii 11/14 px. Runtime `src/app/globals.css` and `src/app/globals.spec.ts` currently hold the r1 block; the rebrand implementation replaces them with this §6 block (+ legacy bridge/motion tokens) and the §2 ratios after this re-audit. |
+| Brand rebrand (r2) | PASS (spec) | Owner approved option B (2026-12-31): brand palette with AA corrections (`#6366F1`→`#4F46E5`, muted `#94A3B8`→`#475569`, disabled-only `#94A3B8`), Plus Jakarta Sans + Geist Mono, redrawn SVG symbol/lockups (indigo top bar + navy stem) replacing the text "T" tile, §9 rules 4 and 6 updated, DS v1.0.0 repo untouched. Applied in the rebrand implementation after this re-audit. |
+| Observable negative rules | PASS | §9 lists 27 rules labelled code/render/interaction; 07 evidence for PG-WS-1 (r1 tokens; regeneration with r2 tokens is part of the rebrand implementation) checks: 0 overflow, no nested cards, one filled primary, min font 12 px, 44 px targets, rendered contrast ≥ 6.55:1, no raw hex outside `globals.css`, no emoji/chart/placeholder controls. |
+| 03F gate | PASS | V1–V5 PASS and H/N/C/T PASS for the A/B/C Dashboard exploration at 03A (r1 palette/type; layout and hierarchy reference); matching labs H/N/C/T/K accounted in `design/03A_B_LABS.md` §03F evidence with `design/evidence/03a-b/geometry-qa.json`. 07 per-screen evidence `design/evidence/07/PG-WS-1/` (fixture, verify, captures, report, H/N/C/T/K table) currently uses r1 tokens and is regenerated with the r2 tokens in the rebrand implementation. P N/A (no 03D prototype in code-first). |
+| No raw component colours | PASS | §8 component specs reference semantic roles only (`primary`, `surface-muted`, `accent-soft`, `border-strong`, `ink-disabled`, `scrim`, `canvas`, …), never raw hex; raw values live only in §2/§5 value tables, the r1→r2 mapping note and the §6 token block. |
+| No unsupported visual PASS | PASS | No visual PASS comes from wireframes: every verdict rests on rendered lab captures (r1 layout evidence) or 07 app captures (`design/evidence/07/PG-WS-1/`, regenerated with r2 tokens in the rebrand implementation). |
 
-**Open items for 05–06:** runtime token application and component overrides in 06 step F1; DS v1.1.0 candidates in §8.4; 05 re-audit of this revision; 06 applies the block and 05/06 compare the runtime file.
+**Open items for 06–07:** r2 rebrand independent re-audit (this revision); after READY apply r2 tokens/fonts/SVG logo in the rebrand implementation, regenerate PG-WS-1 07 evidence, then continue S2–S14 on the r2 tokens; DS v1.1.0 candidates in §8.4 stay deferred (DS v1.0.0 frozen).
