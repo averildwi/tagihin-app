@@ -1,6 +1,6 @@
 # 03A — Direction B matching labs (PG-AUTH-1, PG-WS-6, PG-WS-8, PG-PUB-1)
 
-**Status: waiting for owner approval of the labs before `docs/DESIGN.md` (2026-12-31).** The owner selected direction **B — Meja Kerja** for `PG-WS-1` Dashboard; code-first requires one matching `lab` preview for each remaining core PG before the DESIGN handoff, covering the applicable states and viewports.
+**Status: approved by the owner (2026-12-31: "gas lanjut", after selecting B with "aku pilih B").** Direction B — Meja Kerja is the visual authority for `docs/DESIGN.md`; the matching `lab` previews in `design/lab/03a/b-pages.html` are approved lab references for the four remaining core PGs. No production code, route or backend call was touched; fake data only.
 
 - Lab: `design/lab/03a/b-pages.html` (reuses `base.css` + `b.css`, adds `b-pages.css` + `b-pages.js`).
 - Dashboard lab (reference): `design/lab/03a/index.html?v=b`.
