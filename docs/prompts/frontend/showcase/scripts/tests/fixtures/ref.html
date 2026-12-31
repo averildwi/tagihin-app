@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Brightpaw Vet — Calm care for anxious pets</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ea;--ink:#1d2a24;--accent:#2f7d5b;--soft:#e4efe8;--r:22px;--r-sm:12px;--pad:104px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;font-size:17px}
+h1,h2{font-family:"Fraunces",serif;letter-spacing:-.02em}
+h1{font-size:clamp(44px,6vw,84px)}h2{font-size:clamp(34px,4.4vw,60px)}h3{font-size:21px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 40px}
+section{padding:var(--pad) 40px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.btn{border-radius:999px;padding:14px 24px;background:var(--accent);color:#fff;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{transform:translateY(-2px)}
+.chip{border-radius:999px;padding:6px 12px;background:#fff;font-size:14px;animation:bob 4s ease-in-out infinite}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border-radius:var(--r);padding:28px;background:#fff;box-shadow:0 10px 30px rgba(29,42,36,.08)}
+.card.wide{grid-column:span 2;background:var(--soft)}
+.step{border-radius:var(--r-sm);padding:22px;border:1.5px solid #d8cfc2}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@keyframes blink{0%,96%,100%{transform:scaleY(1)}98%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><a href="#top">Brightpaw</a><nav><a href="#care">Care</a> <a href="#visit">Visit</a></nav><a class="btn" href="#visit">Book a calm visit</a></header>
+<section class="hero" id="top"><div><span class="chip">Fear-free certified</span><h1>Calm care for anxious pets</h1><p>Quiet rooms, slow intros and vets who kneel to say hello.</p><a class="btn" href="#visit">Book a calm visit</a></div>
+<svg viewBox="0 0 200 200" width="320" aria-hidden="true"><circle cx="100" cy="110" r="70" fill="#e4efe8"/><path d="M60 90q40-50 80 0" fill="none" stroke="#1d2a24" stroke-width="3" stroke-linecap="round"/><g style="animation:blink 5s infinite;transform-origin:100px 100px"><circle cx="80" cy="105" r="5" fill="#1d2a24"/><circle cx="120" cy="105" r="5" fill="#1d2a24"/></g></svg></section>
+<section id="care"><h2>Care that slows down</h2><div class="grid"><article class="card wide reveal"><h3>Quiet exam rooms</h3><p>Soundproofed, warm floors, no steel tables.</p></article><article class="card reveal"><h3>2,400 calm visits</h3><p>Logged last year across both clinics.</p></article><article class="card reveal"><h3>Treat-first exams</h3><p>Every check starts with a snack.</p></article></div></section>
+<section id="how"><h2>Your first visit</h2><ol class="grid"><li class="step reveal"><h3>Call ahead</h3><p>Tell us what scares them.</p></li><li class="step reveal"><h3>Park and text</h3><p>We bring you straight to a room.</p></li><li class="step reveal"><h3>Go slow</h3><p>Breaks whenever your pet needs one.</p></li></ol></section>
+<section id="visit"><h2>Book a calm visit</h2><form onsubmit="event.preventDefault()"><input aria-label="Your name" placeholder="Your name"><button class="btn">Request a time</button></form></section>
+<footer><p>Brightpaw Vet · Open daily 8–8</p></footer>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -2% 0px'});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body></html>
