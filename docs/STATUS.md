@@ -14,9 +14,9 @@ Rebuild of the frontend documentation and UI for `tagihin-app` with the upgraded
 | 01 Brief | `docs/FE_BRIEF.md` (commit `f97f9f5`) | **Approved** 2026-12-31 | Owner: "oke lanjut" — confirms brief, mode/tier, first PG, core set, flow priorities, mood and dislikes. |
 | 02 UX | `docs/UX.md` (commit `f37d65c`) | **Approved** 2026-12-31 | Owner: "udah oke". |
 | 03A Exploration | `design/lab/03a/`, `design/evidence/03a/`, `design/03A_EXPLORATION.md`, `design/lab/03a/b-pages.html`, `design/evidence/03a-b/`, `design/03A_B_LABS.md` | **Approved** 2026-12-31 | Owner selected **B — Meja Kerja** ("aku pilih B"), then approved the matching labs for the 4 remaining core PGs and asked to proceed ("gas lanjut"). VERIFY-B PASS; entry bug fixed in `14c19eb`. |
-| 03 DESIGN | `docs/DESIGN.md` (code-first: written from B after lab approval; no 03B–03E) | Written — **waiting owner approval** | 11 sections from direction B, token layer, component map and DS gap list. |
-| 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` (prompt 04) | Written — **waiting owner approval** | 11 decisions covering platform §4, target tree, config table; 30-endpoint map, error copy, auth flow, lists, projections, gaps, validation checklist. |
-| 05 Audit | `docs/FE_AUDIT.md` (fresh session, after DESIGN + 04 approval) | Not started | — |
+| 03 DESIGN | `docs/DESIGN.md` (commit `28c2bc3`) | **Approved** 2026-12-31 | Owner "oke boleh" — approves DESIGN + 04 and launches 05. 11 sections from direction B, token layer, component map (DS v1.0.0 reuse / app-level / v1.1.0 candidates), 27 negative rules, self-check 8/8 PASS. |
+| 04 Tech + contract | `docs/FE_DECISIONS.md`, `docs/FE_CONTRACT.md` (commit `2fb62b1`) | **Approved** 2026-12-31 | Owner "oke boleh". 11 decisions covering platform §4, target tree, config table; 30-endpoint map, error copy, auth flow, lists, projections, gaps, validation 5/5 PASS. |
+| 05 Audit | `docs/FE_AUDIT.md` | **In progress** — independent audit in a fresh subagent session | Audit inputs frozen at the commit after this one; the auditor writes only `docs/FE_AUDIT.md` and does not edit inputs. |
 | 06 Plan | `docs/FE_IMPLEMENTATION_PLAN.md` | Not started | — |
 | 07 Polish | per-screen review reports | Not started | — |
 
