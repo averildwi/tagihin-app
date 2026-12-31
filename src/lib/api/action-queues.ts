@@ -1,9 +1,8 @@
 import { nestRequest } from '../server/nest';
 import type { ActionQueueItem } from '../types';
+import { queueKinds } from './queue-kinds';
 
-export const queueKinds: ActionQueueItem['kind'][] = [
-  'RECONCILE_PAYMENT', 'REVIEW_PAYMENT', 'REVIEW_PROPOSAL', 'BILL_MILESTONE',
-];
+export { queueKinds };
 
 type Search = Record<string, string | string[] | undefined>;
 

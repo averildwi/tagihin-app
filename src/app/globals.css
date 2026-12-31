@@ -233,7 +233,11 @@ dialog::backdrop {
 }
 
 @keyframes agent-result-in {
-  from { opacity: 0; }
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(10px); }
 }
 
 @keyframes skeleton-pulse {
@@ -277,6 +281,10 @@ dialog::backdrop {
   .agent-feedback[data-result] {
     animation: agent-result-in var(--default-transition-duration) var(--ease-ui);
   }
+
+  .page-enter {
+    animation: page-enter 400ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
 }
 
 @media (width < 64rem) {
@@ -316,5 +324,10 @@ dialog::backdrop {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0ms !important;
+  }
+
+  .animate-spin {
+    animation-duration: 700ms !important;
+    animation-iteration-count: infinite !important;
   }
 }

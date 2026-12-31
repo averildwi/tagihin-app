@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { statusBadgeMeta, type StatusTone } from './status-badge';
+import { proposalTypeLabel, statusBadgeMeta, type StatusTone } from './status-badge';
 
 describe('statusBadgeMeta', () => {
   const cases: Array<[string, string | undefined, string, StatusTone, boolean]> = [
@@ -54,5 +54,15 @@ describe('statusBadgeMeta', () => {
   it('handles empty values', () => {
     expect(statusBadgeMeta(null)).toEqual({ label: '-', tone: 'neutral', icon: null });
     expect(statusBadgeMeta('')).toEqual({ label: '-', tone: 'neutral', icon: null });
+  });
+
+  it('labels proposal types as DESIGN section 3 specifies', () => {
+    expect(proposalTypeLabel('ISSUE_INVOICE')).toBe('Terbitkan invoice');
+    expect(proposalTypeLabel('SEND_REMINDER')).toBe('Kirim pengingat');
+    expect(proposalTypeLabel('SETTLE_PAYMENT')).toBe('Pencatatan pembayaran');
+    expect(proposalTypeLabel('WAIT')).toBe('Tunggu');
+    expect(proposalTypeLabel('NEEDS_CONTEXT')).toBe('Butuh konteks');
+    expect(proposalTypeLabel('UNKNOWN')).toBe('Proposal');
+    expect(proposalTypeLabel(null)).toBe('-');
   });
 });

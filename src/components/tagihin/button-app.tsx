@@ -81,7 +81,7 @@ export const ButtonApp = React.forwardRef<HTMLButtonElement, ButtonAppProps>(
         ) : (
           <>
             {busy ? (
-              <Loader2 className="size-3.5 shrink-0 animate-spin" aria-hidden="true" />
+              <Loader2 className="size-3.5 shrink-0 animate-spin [animation-duration:700ms]" aria-hidden="true" />
             ) : (
               leftIcon
             )}

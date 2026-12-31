@@ -1,0 +1,942 @@
+{
+  "pg": "PG-WS-1",
+  "generatedAt": "2026-12-31T15:03:40.800Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.55,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "preview": 3
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.55,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "preview": 3
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.55,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "preview": 3
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.55,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "preview": 3
+      }
+    },
+    {
+      "id": "fold.360.summary",
+      "pass": true,
+      "detail": {
+        "top": 267.1,
+        "bottom": 564.8,
+        "height": 297.7,
+        "width": 328
+      }
+    },
+    {
+      "id": "shell.1024.sidebar",
+      "pass": true,
+      "detail": "sidebar visible 256 wide, no menu button"
+    },
+    {
+      "id": "shell.768.drawer",
+      "pass": true,
+      "detail": "sidebar hidden, menu button visible"
+    },
+    {
+      "id": "geometry.row.radius",
+      "pass": true,
+      "detail": {
+        "rowRadius": "16px",
+        "actionRadius": "11px"
+      }
+    },
+    {
+      "id": "interaction.row.hoverRing",
+      "pass": true,
+      "detail": "px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(224, 224, 218) 0px 0px 0px 1px, rgb(236, 236, 232) 0px 0px 0px 1px, rgba(10, 10, 10, 0.22) 0px 10px 24px -22px"
+    },
+    {
+      "id": "filter.initialLabel",
+      "pass": true,
+      "detail": "Semua jenis"
+    },
+    {
+      "id": "interaction.filter",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:3002/?limit=20&kind=REVIEW_PROPOSAL",
+        "rows": 1,
+        "reset": true,
+        "count": "Antrean tindakan1"
+      }
+    },
+    {
+      "id": "interaction.filterReset",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "id": "interaction.pagination.page2",
+      "pass": true,
+      "detail": {
+        "rows": 2,
+        "info": "Halaman 2 dari 3",
+        "page3": {
+          "rows": 1,
+          "info": "Halaman 3 dari 3",
+          "disabledNext": true
+        }
+      }
+    },
+    {
+      "id": "interaction.filterResetsPage",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/?limit=2&kind=REVIEW_PROPOSAL"
+    },
+    {
+      "id": "interaction.pagination.next",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/?limit=2&page=2"
+    },
+    {
+      "id": "interaction.pagination.page3",
+      "pass": true,
+      "detail": {
+        "rows": 1,
+        "info": "Halaman 3 dari 3",
+        "disabledNext": true
+      }
+    },
+    {
+      "id": "state.submitting",
+      "pass": true,
+      "detail": {
+        "text": "Sedang mengevaluasi.",
+        "disabled": true,
+        "ariaBusy": "true",
+        "ariaDisabled": "true",
+        "spinner": "spin"
+      }
+    },
+    {
+      "id": "state.checkResult",
+      "pass": true,
+      "detail": {
+        "text": "Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.read_invoice_context412 msOK6 dataread_project_milestones388 msOK4 dataLihat saran agent",
+        "traceItems": 2,
+        "adviceHref": "/proposals?status=ADVISORY"
+      }
+    },
+    {
+      "id": "state.check503",
+      "pass": true,
+      "detail": {
+        "text": "Cek agent belum bisa dijalankan.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-danger-soft text-danger mt-4"
+      }
+    },
+    {
+      "id": "state.checkUncertain",
+      "pass": true,
+      "detail": {
+        "text": "Hasil cek agent belum bisa dipastikan. Periksa proposal dan antrean terbaru.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-warning-soft text-warning mt-4"
+      }
+    },
+    {
+      "id": "state.check429",
+      "pass": true,
+      "detail": {
+        "text": "Terlalu banyak percobaan. Coba lagi nanti.",
+        "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-danger-soft text-danger mt-4"
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "totals": [
+          "Rp 0",
+          "Rp 0",
+          "Rp 0",
+          "Rp 0",
+          "Rp 0"
+        ],
+        "queueTitle": "Belum ada aksi yang perlu ditinjau",
+        "previewTitle": "Belum ada proposal menunggu",
+        "queueCta": true
+      }
+    },
+    {
+      "id": "state.emptyCtaRunsCheck",
+      "pass": true,
+      "detail": {
+        "result": true,
+        "busyText": false
+      }
+    },
+    {
+      "id": "state.partial.summary",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Bagian ini belum bisa dimuatMuat ulang ringkasan nominal.Coba lagi"
+        ],
+        "rows": 5,
+        "preview": 3,
+        "hasMoneyPanel": false,
+        "zero": false
+      }
+    },
+    {
+      "id": "state.partial.retryRecovers",
+      "pass": true,
+      "detail": "Rp 18.400.000"
+    },
+    {
+      "id": "state.error.preview",
+      "pass": true,
+      "detail": {
+        "previewAlert": "Bagian ini belum bisa dimuatMuat ulang proposal menunggu.Coba lagi",
+        "rows": 5,
+        "money": true
+      }
+    },
+    {
+      "id": "state.error.all",
+      "pass": true,
+      "detail": {
+        "alerts": 3,
+        "rows": 0,
+        "zero": false
+      }
+    },
+    {
+      "id": "state.rateLimit",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Bagian ini belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi",
+          "Bagian ini belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "preview": 3
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke Dashboard",
+        "money": false,
+        "rows": 0,
+        "logout": true
+      }
+    },
+    {
+      "id": "state.invalidFilter",
+      "pass": true,
+      "detail": {
+        "alert": "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+        "resetHref": "/",
+        "money": true,
+        "rows": 0
+      }
+    },
+    {
+      "id": "state.invalidFilter.reset",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "",
+          "Memuat ringkasan nominal.",
+          "Memuat antrean tindakan.",
+          "Memuat proposal menunggu."
+        ],
+        "skeletons": 31,
+        "rows": 0
+      }
+    },
+    {
+      "id": "amounts.fit360",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "keyboard.skipLink",
+      "pass": true,
+      "detail": {
+        "text": "Lewati ke konten",
+        "h": 44,
+        "w": 105,
+        "visible": true
+      }
+    },
+    {
+      "id": "keyboard.skipTarget",
+      "pass": true,
+      "detail": "workspace-content"
+    },
+    {
+      "id": "keyboard.select",
+      "pass": true,
+      "detail": "Rekonsiliasi pembayaran"
+    },
+    {
+      "id": "keyboard.pagination",
+      "pass": true,
+      "detail": "http://127.0.0.1:3002/?limit=2&page=2"
+    },
+    {
+      "id": "keyboard.mobileOpen",
+      "pass": true,
+      "detail": {
+        "expanded": "true",
+        "visibility": "visible",
+        "x": 0,
+        "w": 308,
+        "scrim": true,
+        "bodyOverflow": "hidden",
+        "focusInAside": true,
+        "active": "TTagihin"
+      }
+    },
+    {
+      "id": "keyboard.mobileFocusTrap",
+      "pass": true,
+      "detail": {
+        "focusables": 10,
+        "trapped": true
+      }
+    },
+    {
+      "id": "keyboard.mobileEscape",
+      "pass": true,
+      "detail": {
+        "expanded": "false",
+        "visibility": "hidden",
+        "bodyOverflow": "",
+        "focusOnMenu": true
+      }
+    },
+    {
+      "id": "keyboard.mobileScrim",
+      "pass": true,
+      "detail": {
+        "visibility": "hidden",
+        "focusOnMenu": true
+      }
+    },
+    {
+      "id": "keyboard.mobileLinkClose",
+      "pass": true,
+      "detail": {
+        "visibility": "hidden",
+        "expanded": "false"
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "dashboard_default_1280x800.png",
+    "dashboard_default_1024x768.png",
+    "dashboard_default_768x1024.png",
+    "dashboard_default_360x640.png",
+    "state_filtered_1280x800.png",
+    "state_pagination_page3_1280x800.png",
+    "state_submitting_1280x800.png",
+    "state_check_result_1280x800.png",
+    "state_check503_1280x800.png",
+    "state_checkUncertain_1280x800.png",
+    "state_check429_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_partial_summary_1280x800.png",
+    "state_error_preview_1280x800.png",
+    "state_error_all_1280x800.png",
+    "state_rate_limit_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_loading_1280x800.png",
+    "state_long_amounts_360x640.png",
+    "state_long_amounts_1280x800.png",
+    "state_mobile_menu_360x640.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.55,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "folds": {
+        "h1": {
+          "top": 76,
+          "bottom": 109.6,
+          "height": 33.6,
+          "width": 387.1
+        },
+        "moneyPanel": {
+          "top": 197.6,
+          "bottom": 357.3,
+          "height": 159.8,
+          "width": 952
+        },
+        "firstQueueRow": {
+          "top": 458.3,
+          "bottom": 561.1,
+          "height": 102.8,
+          "width": 566.5
+        },
+        "previewCard": {
+          "top": 381.3,
+          "bottom": 988.1,
+          "height": 606.8,
+          "width": 365.5
+        }
+      },
+      "rows": 5,
+      "previewRows": 3
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.55,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "folds": {
+        "h1": {
+          "top": 76,
+          "bottom": 109.6,
+          "height": 33.6,
+          "width": 387.1
+        },
+        "moneyPanel": {
+          "top": 197.6,
+          "bottom": 486,
+          "height": 288.4,
+          "width": 696
+        },
+        "firstQueueRow": {
+          "top": 587,
+          "bottom": 689.8,
+          "height": 102.8,
+          "width": 696
+        },
+        "previewCard": {
+          "top": 1181,
+          "bottom": 1690.8,
+          "height": 509.9,
+          "width": 696
+        }
+      },
+      "rows": 5,
+      "previewRows": 3
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.55,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "folds": {
+        "h1": {
+          "top": 72,
+          "bottom": 105.6,
+          "height": 33.6,
+          "width": 387.1
+        },
+        "moneyPanel": {
+          "top": 193.6,
+          "bottom": 482,
+          "height": 288.4,
+          "width": 696
+        },
+        "firstQueueRow": {
+          "top": 583,
+          "bottom": 685.8,
+          "height": 102.8,
+          "width": 696
+        },
+        "previewCard": {
+          "top": 1177,
+          "bottom": 1686.8,
+          "height": 509.9,
+          "width": 696
+        }
+      },
+      "rows": 5,
+      "previewRows": 3
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.55,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "folds": {
+        "h1": {
+          "top": 68,
+          "bottom": 97.1,
+          "height": 29.1,
+          "width": 328
+        },
+        "moneyPanel": {
+          "top": 267.1,
+          "bottom": 564.8,
+          "height": 297.7,
+          "width": 328
+        },
+        "firstQueueRow": {
+          "top": 697.8,
+          "bottom": 842.6,
+          "height": 144.8,
+          "width": 328
+        },
+        "previewCard": {
+          "top": 1539.6,
+          "bottom": 2134.4,
+          "height": 594.8,
+          "width": 328
+        }
+      },
+      "rows": 5,
+      "previewRows": 3
+    },
+    "longAmounts360": {
+      "overflow": 0,
+      "items": [
+        {
+          "value": "Rp 999.999.999.999.999",
+          "font": "26px",
+          "scrollWidth": 288,
+          "container": 288,
+          "fits": true,
+          "lines": 1
+        },
+        {
+          "value": "Rp 999.999.999.999.999",
+          "font": "12px",
+          "scrollWidth": 136,
+          "container": 136,
+          "fits": true,
+          "lines": 1
+        },
+        {
+          "value": "Rp 999.999.999.999.999",
+          "font": "12px",
+          "scrollWidth": 136,
+          "container": 136,
+          "fits": true,
+          "lines": 1
+        },
+        {
+          "value": "Rp 999.999.999.999.999",
+          "font": "12px",
+          "scrollWidth": 136,
+          "container": 136,
+          "fits": true,
+          "lines": 1
+        },
+        {
+          "value": "Rp 999.999.999.999.999",
+          "font": "12px",
+          "scrollWidth": 136,
+          "container": 136,
+          "fits": true,
+          "lines": 1
+        }
+      ]
+    }
+  },
+  "states": {
+    "submitting": {
+      "text": "Sedang mengevaluasi.",
+      "disabled": true,
+      "ariaBusy": "true",
+      "ariaDisabled": "true",
+      "spinner": "spin"
+    },
+    "checkResult": {
+      "text": "Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.read_invoice_context412 msOK6 dataread_project_milestones388 msOK4 dataLihat saran agent",
+      "traceItems": 2,
+      "adviceHref": "/proposals?status=ADVISORY"
+    },
+    "check503": {
+      "text": "Cek agent belum bisa dijalankan.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-danger-soft text-danger mt-4"
+    },
+    "checkUncertain": {
+      "text": "Hasil cek agent belum bisa dipastikan. Periksa proposal dan antrean terbaru.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-warning-soft text-warning mt-4"
+    },
+    "check429": {
+      "text": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "cls": "grid w-full grid-cols-[auto_1fr] items-start gap-x-3 gap-y-0.5 rounded-[0.875rem] px-3.5 py-3 text-left text-[0.875rem] leading-[1.45] bg-danger-soft text-danger mt-4"
+    },
+    "empty": {
+      "totals": [
+        "Rp 0",
+        "Rp 0",
+        "Rp 0",
+        "Rp 0",
+        "Rp 0"
+      ],
+      "queueTitle": "Belum ada aksi yang perlu ditinjau",
+      "previewTitle": "Belum ada proposal menunggu",
+      "queueCta": true
+    },
+    "emptyCtaCheck": {
+      "result": true,
+      "busyText": false
+    },
+    "partial": {
+      "alerts": [
+        "Bagian ini belum bisa dimuatMuat ulang ringkasan nominal.Coba lagi"
+      ],
+      "rows": 5,
+      "preview": 3,
+      "hasMoneyPanel": false,
+      "zero": false
+    },
+    "errorPreview": {
+      "previewAlert": "Bagian ini belum bisa dimuatMuat ulang proposal menunggu.Coba lagi",
+      "rows": 5,
+      "money": true
+    },
+    "errorAll": {
+      "alerts": 3,
+      "rows": 0,
+      "zero": false
+    },
+    "rateLimit": {
+      "alerts": [
+        "Bagian ini belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi",
+        "Bagian ini belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "preview": 3
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke Dashboard",
+      "money": false,
+      "rows": 0,
+      "logout": true
+    },
+    "invalidFilter": {
+      "alert": "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter",
+      "resetHref": "/",
+      "money": true,
+      "rows": 0
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "",
+        "Memuat ringkasan nominal.",
+        "Memuat antrean tindakan.",
+        "Memuat proposal menunggu."
+      ],
+      "skeletons": 31,
+      "rows": 0
+    }
+  },
+  "interactions": {
+    "filterInitialLabel": "Semua jenis",
+    "filter": {
+      "url": "http://127.0.0.1:3002/?limit=20&kind=REVIEW_PROPOSAL",
+      "rows": 1,
+      "reset": true,
+      "count": "Antrean tindakan1"
+    },
+    "pagination": {
+      "rows": 2,
+      "info": "Halaman 2 dari 3",
+      "page3": {
+        "rows": 1,
+        "info": "Halaman 3 dari 3",
+        "disabledNext": true
+      }
+    }
+  },
+  "keyboard": {
+    "skipLink": {
+      "text": "Lewati ke konten",
+      "h": 44,
+      "w": 105,
+      "visible": true
+    },
+    "skipTarget": "workspace-content",
+    "select": {
+      "selected": "Rekonsiliasi pembayaran"
+    },
+    "pagination": "http://127.0.0.1:3002/?limit=2&page=2",
+    "mobileOpen": {
+      "expanded": "true",
+      "visibility": "visible",
+      "x": 0,
+      "w": 308,
+      "scrim": true,
+      "bodyOverflow": "hidden",
+      "focusInAside": true,
+      "active": "TTagihin"
+    },
+    "mobileEscape": {
+      "expanded": "false",
+      "visibility": "hidden",
+      "bodyOverflow": "",
+      "focusOnMenu": true
+    },
+    "mobileScrim": {
+      "visibility": "hidden",
+      "focusOnMenu": true
+    },
+    "mobileLinkClose": {
+      "visibility": "hidden",
+      "expanded": "false"
+    }
+  },
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "transition": "0s",
+    "spinner": {
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 72,
+  "total": 72
+}

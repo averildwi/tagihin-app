@@ -19,7 +19,7 @@ export function PageHeaderApp({ id, title, description, actions, className }: Pa
       )}
     >
       <div className="min-w-0">
-        <h1 className="text-[1.625rem] leading-8 font-[650] tracking-[-0.03em] text-ink wrap-anywhere tablet:text-h1">
+        <h1 className="text-[1.625rem] leading-[1.12] font-[650] tracking-[-0.03em] text-ink wrap-anywhere tablet:text-h1">
           {title}
         </h1>
         {description != null ? (

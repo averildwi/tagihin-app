@@ -2,9 +2,19 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { ErrorText, secondaryButtonClass } from './ui';
+import { LogOut } from 'lucide-react';
+import { AUTH_COPY } from '@/lib/api/auth';
+import { ButtonApp } from './tagihin/button-app';
+import { InlineNotice } from './tagihin/inline-notice';
+import { cn } from './tagihin/cn';
 
-export function LogoutButton() {
+export function LogoutButton({
+  variant = 'ghost',
+  className,
+}: {
+  variant?: 'ghost' | 'soft';
+  className?: string;
+}) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -24,34 +34,41 @@ export function LogoutButton() {
         setError(
           typeof body?.message === 'string' && body.message.length > 0
             ? body.message
-            : 'Gagal keluar dari perangkat ini. Coba lagi.',
+            : AUTH_COPY.localLogoutFailed,
         );
         return;
       }
       router.push('/login');
       router.refresh();
     } catch {
-      setError('Gagal keluar dari perangkat ini. Coba lagi.');
+      setError(AUTH_COPY.localLogoutFailed);
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <div className="space-y-compact">
-      <button
+    <div className={cn('min-w-0', className)}>
+      <ButtonApp
         type="button"
-        onClick={logout}
+        variant={variant}
+        onClick={() => void logout()}
         disabled={busy}
-        aria-busy={busy}
-        className={`${secondaryButtonClass} w-full`}
+        aria-busy={busy || undefined}
+        isLoading={busy}
+        leftIcon={<LogOut className="size-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />}
+        className="justify-start"
       >
-        {busy ? 'Sedang keluar…' : 'Keluar dari perangkat ini'}
-      </button>
+        {busy ? 'Sedang keluar.' : 'Keluar dari perangkat ini'}
+      </ButtonApp>
       <p role="status" aria-live="polite" className="sr-only">
         {busy ? 'Sedang keluar dari perangkat ini.' : ''}
       </p>
-      <ErrorText message={error} />
+      {error ? (
+        <InlineNotice tone="danger" className="mt-1.5">
+          {error}
+        </InlineNotice>
+      ) : null}
     </div>
   );
 }

@@ -69,7 +69,7 @@ export function ErrorState({
   );
 }
 
-interface StateCardProps {
+export interface StateCardProps {
   icon: LucideIcon;
   title: React.ReactNode;
   description?: React.ReactNode;
@@ -77,7 +77,7 @@ interface StateCardProps {
   className?: string;
 }
 
-function StateCard({ icon: Icon, title, description, action, className }: StateCardProps) {
+export function StateCard({ icon: Icon, title, description, action, className }: StateCardProps) {
   return (
     <section
       className={cn(

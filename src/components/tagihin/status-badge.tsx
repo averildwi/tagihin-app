@@ -48,6 +48,19 @@ const UNKNOWN: StatusBadgeMeta = {
   icon: null,
 };
 
+const PROPOSAL_TYPE_LABELS: Record<string, string> = {
+  ISSUE_INVOICE: 'Terbitkan invoice',
+  SEND_REMINDER: 'Kirim pengingat',
+  SETTLE_PAYMENT: 'Pencatatan pembayaran',
+  WAIT: 'Tunggu',
+  NEEDS_CONTEXT: 'Butuh konteks',
+};
+
+export function proposalTypeLabel(type: string | null | undefined): string {
+  if (!type) return '-';
+  return Object.hasOwn(PROPOSAL_TYPE_LABELS, type) ? PROPOSAL_TYPE_LABELS[type] : 'Proposal';
+}
+
 export function statusBadgeMeta(value: string | null | undefined, proposalType?: string): StatusBadgeMeta {
   if (!value) return { label: '-', tone: 'neutral', icon: null };
   if (value === 'EXECUTED') {

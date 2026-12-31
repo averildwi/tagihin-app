@@ -1,28 +1,35 @@
 'use client';
 
 import { useTransition } from 'react';
-import { RetryState } from '@/components/data-state';
-import { secondaryButtonClass } from '@/components/ui';
+import { RotateCcw } from 'lucide-react';
+import { ButtonApp } from '@/components/tagihin/button-app';
+import { StateCard } from '@/components/tagihin/states';
 
-export default function WorkspaceError({
-  retry,
-}: {
-  retry: () => void;
-}) {
+export default function WorkspaceError({ retry }: { retry: () => void }) {
   const [pending, startTransition] = useTransition();
   return (
-    <section className="max-w-reading space-y-gutter py-section" aria-labelledby="workspace-error-title">
-      <h1 id="workspace-error-title" className="text-h1">Halaman belum bisa dimuat</h1>
-      <RetryState title="" action={
-        <>
-          <button type="button" onClick={() => startTransition(retry)} disabled={pending} aria-busy={pending} className={secondaryButtonClass}>
-            Coba lagi
-          </button>
-          <span role="status" className="sr-only">{pending ? 'Sedang memuat halaman.' : ''}</span>
-        </>
-      }>
-        Muat ulang data untuk membuka halaman ini.
-      </RetryState>
-    </section>
+    <div className="grid min-h-[60svh] place-items-center py-8">
+      <StateCard
+        icon={RotateCcw}
+        title="Halaman belum bisa dimuat"
+        description="Muat ulang data untuk membuka halaman ini."
+        action={
+          <>
+            <ButtonApp
+              type="button"
+              variant="soft"
+              disabled={pending}
+              isLoading={pending}
+              onClick={() => startTransition(retry)}
+            >
+              {pending ? 'Memuat ulang.' : 'Coba lagi'}
+            </ButtonApp>
+            <span role="status" className="sr-only">
+              {pending ? 'Sedang memuat halaman.' : ''}
+            </span>
+          </>
+        }
+      />
+    </div>
   );
 }

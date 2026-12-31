@@ -258,7 +258,7 @@
 F1 tokens + legacy bridge ......... done
 F2 DS primitives + adapters ....... done
 F3 contract alignment ............. done
-S1 PG-WS-1 Dashboard (+07) ........ todo
+S1 PG-WS-1 Dashboard (+07) ........ review
 S2 PG-AUTH-1 Login (+07) .......... todo
 S3 PG-WS-6 Invoice privat (+07) ... todo
 S4 PG-WS-8 Tinjau proposal (+07) .. todo

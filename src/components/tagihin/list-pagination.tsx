@@ -20,7 +20,7 @@ export function paginationHref(
 }
 
 const itemClass =
-  'inline-flex min-h-target min-w-target items-center justify-center rounded-control px-2.5 text-small leading-none font-semibold tabular-nums transition-colors duration-140';
+  'inline-flex min-h-target min-w-target items-center justify-center rounded-control px-2.5 font-mono text-[0.8125rem] leading-none font-medium tabular-nums transition-colors duration-140';
 
 const linkClass = `${itemClass} text-ink hover:bg-surface-muted`;
 
@@ -29,11 +29,13 @@ export function ListPagination({
   pathname,
   query,
   label = 'Navigasi halaman daftar',
+  bordered = true,
 }: {
   meta: Pick<PageMeta, 'page' | 'totalPages'>;
   pathname: string;
   query: Record<string, string | string[] | undefined>;
   label?: string;
+  bordered?: boolean;
 }) {
   const { page, totalPages } = meta;
   const lastPage = Math.max(1, totalPages);
@@ -59,7 +61,10 @@ export function ListPagination({
   return (
     <nav
       aria-label={label}
-      className="flex flex-wrap items-center justify-between gap-row border-t border-divider pt-gutter"
+      className={cn(
+        'flex flex-wrap items-center justify-between gap-row',
+        bordered && 'border-t border-divider pt-gutter',
+      )}
     >
       <p className="font-mono text-caption leading-4 text-ink-muted tabular-nums">
         Halaman {page} dari {totalPages}
@@ -88,7 +93,7 @@ export function ListPagination({
                   aria-label={`Halaman ${page}, saat ini`}
                   className={cn(
                     itemClass,
-                    'bg-accent-soft text-accent-ink underline decoration-ink decoration-2 underline-offset-4',
+                    'bg-accent-soft font-semibold text-accent-ink underline decoration-ink decoration-2 underline-offset-4',
                   )}
                 >
                   {page}
