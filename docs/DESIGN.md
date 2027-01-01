@@ -1,6 +1,6 @@
 # Tagihin — Design System (DESIGN)
 
-**Status: Approved by the owner (2026-12-31: "oke boleh"); r1 with 05-audit corrections (2026-12-31); r2 brand rebrand approved by the owner (2026-12-31: "B, terus sisanya sesuai rekomendasimu"; see `docs/STATUS.md`).** Written from the owner-selected direction **B — Meja Kerja** after 03A lab approval (2026-12-31). Inputs: `docs/FE_BRIEF.md`, `docs/UX.md`, `design/03A_EXPLORATION.md`, `design/03A_B_LABS.md`. r2 updates the palette to the AA-corrected Tagihin Brand Assets tokens and switches the sans to Plus Jakarta Sans; inputs include `C:\Users\LOQ 31\Downloads\Tagihin-Brand-Assets\README.md`. This document does not edit the app.
+**Status: Approved by the owner (2026-12-31: "oke boleh"); r1 with 05-audit corrections (2026-12-31); r2 brand rebrand approved by the owner (2026-12-31: "B, terus sisanya sesuai rekomendasimu"); r3 workspace shell approved by the owner (2027-01-02: "lanjut shell"), pending affected 05 re-audit r8. See `docs/STATUS.md`.** Written from the owner-selected direction **B — Meja Kerja** after 03A lab approval (2026-12-31). Inputs: `docs/FE_BRIEF.md`, `docs/UX.md`, `design/03A_EXPLORATION.md`, `design/03A_B_LABS.md`. r2 updates the palette to the AA-corrected Tagihin Brand Assets tokens and switches the sans to Plus Jakarta Sans; inputs include `C:\Users\LOQ 31\Downloads\Tagihin-Brand-Assets\README.md`. r3 aligns the workspace shell with the frozen DS v1.0.0 kit shell (`SidebarApp` + `HeaderApp` + `BreadcrumbApp`): sticky 56 px header + breadcrumb, collapsible 256/48 px sidebar, 288 px mobile sheet. This document does not edit the app.
 
 ## 1. Direction
 
@@ -26,7 +26,7 @@
   2. **Indigo single action accent** — filled primary actions are brand indigo `#4F46E5` with white text and a soft indigo shadow; secondary actions are soft (`#F1F5F9`) or ghost, never outline. Active navigation is an indigo-soft pill (`#EEF0FF` / `#3730A3`).
   3. **White row cards + soft pills** — dashboard queue rows are standalone white cards (16 px radius) on the canvas, while in-card lists use hairlines; statuses are soft pills (radius 999, no border), never bordered badges.
 - **Mascot header:** none.
-- **Revision:** r1 — initial DESIGN from direction B, 2026-12-31; r2 — brand rebrand (owner option B: brand palette with AA corrections, Plus Jakarta Sans, SVG logo), 2026-12-31.
+- **Revision:** r1 — initial DESIGN from direction B, 2026-12-31; r2 — brand rebrand (owner option B: brand palette with AA corrections, Plus Jakarta Sans, SVG logo), 2026-12-31; r3 — workspace shell aligned to the DS kit shell (`SidebarApp` + `HeaderApp` + `BreadcrumbApp`): sticky 56 px header + breadcrumb, collapsible 256/48 px sidebar, 288 px mobile sheet, 2027-01-02.
 
 ## 2. Color roles
 
@@ -176,7 +176,7 @@ Rules: minimum text size 12 px; body copy never below 14 px; never shrink text t
 - Content padding: 16 px at 360, 20 px at 768, 36 px at ≥1024; panels 24–28 px desktop / 20 px mobile; cards 24 px desktop / 18 px mobile.
 - Rhythm: 20 px between cards/panels in a stack, 12 px between row cards, 24 px page-header → content, 16 px card-head → body, 14–16 px form rows.
 - Control height: **44 px** (`--spacing-target`) for inputs, selects, textareas (min-height 132 px), buttons, pagination items, nav items, menu toggles and skip link.
-- Icons: 16 px inline/buttons, 18 px nav/alerts/fields, 20 px empty-state tiles; brand mark is the redrawn SVG symbol (30 px sidebar, 26 px compact mobile) followed by the "Tagihin" wordmark in Plus Jakarta Sans 640–700.
+- Icons: 16 px inline/buttons, 18 px nav/alerts/fields, 20 px empty-state tiles; brand mark is the redrawn SVG symbol (30 px sidebar header and 48 px rail; 26 px compact public/auth brand rows) followed by the "Tagihin" wordmark in Plus Jakarta Sans 640–700.
 
 **Radius**
 
@@ -206,8 +206,10 @@ Rules: minimum text size 12 px; body copy never below 14 px; never shrink text t
 | Page content | route / view enter | opacity 0→1, translateY 10px→0 | 400 ms | cubic-bezier(.2,.8,.2,1) |
 | Dialog / overlay card | open | opacity 0→1, scale .98→1 (translateY 6px→0), scrim fade | 200 ms | cubic-bezier(.2,.8,.2,1) |
 | Dialog / overlay card | close | opacity 1→0, scale 1→.98; focus returns to opener immediately | 140 ms | ease-in |
-| Mobile sidebar drawer | open | translateX −104%→0; scrim fades in | 220 ms | cubic-bezier(.2,.8,.2,1) |
-| Mobile sidebar drawer | close | translateX 0→−104%; scrim fades out | 180 ms | ease-in |
+| Mobile sidebar sheet | open | translateX −100%→0; scrim fades in | 220 ms | cubic-bezier(.2,.8,.2,1) |
+| Mobile sidebar sheet | close | translateX 0→−100%; scrim fades out | 180 ms | ease-in |
+| Sidebar rail collapse / expand | toggle | instant width swap 256 ↔ 48 px; labels appear/disappear; no width animation (rule 25) | 0 ms | — |
+| Sidebar tooltip | open / close | opacity 0→1 + translateX −4px→0; exit opacity→0 | 140 / 100 ms | ease-out / ease-in |
 | Select listbox / menu | open / close | opacity + translateY 4px; exit opacity | 140 / 100 ms | ease-out / ease-in |
 | Primary button | hover | background `#4F46E5→#4338CA`, translateY −1px, shadow grows | 150 ms | cubic-bezier(.2,.8,.2,1) |
 | Primary button | press | scale .985 | 100 ms | ease-out |
@@ -379,28 +381,31 @@ r1 → r2 mapping when the rebrand replaces the r1 tokens: `canvas #F6F6F3 → #
 
 **Breakpoints:** 360 (phone, minimum), 768 (tablet), 1024 (laptop — sidebar appears), 1280 (wide); content max 1160 px. Required viewports for 03/07: 360×640, 768×1024, 1280×800, plus 1024×768 for the shell switch.
 
-**Workspace shell (PG-WS-1..11):** 256 px sticky sidebar (`surface`, right hairline), 64 px top bar (`canvas`), content max 1160 px; below 1024 px the sidebar becomes a 308 px off-canvas drawer opened from a 44 px “Menu” button plus scrim; mobile top bar shows “Menu” + brand mark/word, desktop shows breadcrumb + workspace chip + avatar.
+**Workspace shell (PG-WS-1..11):** the DS kit shell composed from `AppShellApp` + `SidebarApp` + `HeaderApp` + `BreadcrumbApp` (vendored/adapted under `src/components/tagihin/`). At ≥1024 px (laptop) the left sidebar is 256 px (`sidebar` token = `surface`, right hairline) and collapses to a 48 px icon rail (`sidebar_state` cookie, `Ctrl/Cmd+B`, header trigger) with tooltips on rail items; items are 44 px rows and the active item is an accent-soft pill with accent-ink text/icon. The top bar is `HeaderApp`: sticky `top-0 z-30`, 56 px tall (`h-14`), `canvas` with a bottom hairline, holding a 44 px sidebar trigger (`PanelLeft` icon), a 16 px vertical separator, `BreadcrumbApp`, and the account cluster (workspace display-name chip + avatar at ≥1024; avatar only below 1024). Content max 1160 px. Below 1024 px the sidebar becomes a 288 px off-canvas sheet from the header trigger, over the `scrim` token, with focus trap, Esc/scrim/link close and focus returning to the trigger. Breadcrumb trail: `Workspace › <section>` on list pages (section = sidebar label: Dashboard, Klien, Proyek, Invoice, Proposal, Pembayaran, Riwayat tindakan, Keamanan akun); 3 levels on detail routes: `Workspace › Proyek › Detail proyek`, `Workspace › Invoice › Kelola invoice`, `Workspace › Proposal › Tinjau proposal`; ancestors are muted links (44 px hit height), the last item is current (`aria-current="page"`, 13/600 ink); below the tablet breakpoint (768 px) only the current item is shown (truncated). Sidebar footer: avatar + display name + email and a ghost "Keluar dari perangkat ini" (rail: avatar + 44×44 icon-only logout with tooltip).
 
 ```text
->= 1024 px                                              < 1024 px
-+----------+-----------------------------------+  +---------------------------+
-| Tagihin  | Invoice / INV-2026-018            |  | [Menu] [logo] Tagihin        |
-|          |                [Studio Averil][SA]|  +---------------------------+
-| Dashboard|                                   |  | Back link                 |
-| Klien    |  <main max 1160 px, pad 36>       |  | Page header + full-width  |
-| Proyek   |  Back row                         |  | action                    |
-| Invoice  |  Page header 30/650 + actions     |  | <main pad 16-20>          |
-| Proposal |  Panels / cards (stack or bento)  |  | Stacked panels and cards  |
-| Pembayaran|                                  |  |                           |
-| Riwayat  |                                   |  |                           |
-| Keamanan |                                   |  |                           |
-|----------|                                   |  |                           |
-| [SA]     |                                   |  |                           |
-| Studio A.|                                   |  |                           |
-| Keluar   |                                   |  |                           |
-+----------+-----------------------------------+  +---------------------------+
-  active item = accent-soft pill + accent-ink text/icon, 44 px rows
-  drawer: 308 px, overlay = scrim token, Esc closes, focus returns to Menu
+>= 1024 px (expanded 256 / rail 48)             < 1024 px (sheet 288)
++------------+---------------------------------+  +--------------------------------+
+| Tagihin    | [btn] | Workspace > Invoice     |  | [btn] | Workspace > Invoice    |
+|            |              [Studio Averil] [SA] |  |                             [SA] |
+| Dashboard  |                                 |  |                                |
+| Klien      |  <main max 1160 px, pad 36>     |  +--------------------------------+
+| Proyek     |  Back row                       |  | Page header + full-width       |
+| Invoice    |  Page header 30/650 + actions   |  | action                         |
+| Proposal   |  Panels / cards (stack/bento)   |  | Panels / cards (stacked)       |
+| Pembayaran |                                 |  |                                |
+| Riwayat    |                                 |  |                                |
+| Keamanan   |                                 |  |                                |
+| ---------- | --------------------------------- |  |                                |
+| [SA]       |                                 |  |                                |
+| Studio A.  |                                 |  |                                |
+| Keluar     |                                 |  |                                |
++------------+---------------------------------+  +--------------------------------+
+  header: sticky 56 px, trigger 44x44 + separator + BreadcrumbApp + account cluster
+  sidebar: 256 px expanded / 48 px rail (44x44 items + tooltips), 44 px rows
+  active item = accent-soft pill + accent-ink text/icon
+  mobile sheet: 288 px, overlay = scrim token, Esc/scrim close, focus returns to trigger
+  mobile top bar: trigger 44x44 + separator + current breadcrumb item (truncated) + avatar
 ```
 
 **Auth shell (PG-AUTH-1):** no workspace chrome; centred column on canvas, brand lockup (SVG symbol + wordmark) above a 424 px white card (radius 20, padding 32; mobile 24/20), footer line 12.5 px muted.
@@ -440,13 +445,13 @@ r1 → r2 mapping when the rebrand replaces the r1 tokens: `canvas #F6F6F3 → #
 +--------------------------------------+
 ```
 
-**Navigation by size:** `<1024` Menu button → workspace drawer; `≥1024` sticky 256 px sidebar. No bottom tabs (N5 n/a). The active nav item carries `aria-current="page"` + accent-soft pill; the brand links to `/`. Max content widths: workspace 1160 px, public 672 px, auth 424 px.
+**Navigation by size:** `<1024` header trigger (`PanelLeft`, 44 px) → 288 px workspace sheet; `≥1024` sidebar 256 px (collapsible to 48 px rail via header trigger, `Ctrl/Cmd+B`, persisted in `sidebar_state`). No bottom tabs (N5 n/a). The active nav item carries `aria-current="page"` on exact routes (detail routes use `aria-current="location"` on their section parent) + accent-soft pill; the brand links to `/`. Breadcrumb ancestors link to their list route; the last item carries `aria-current="page"`. Max content widths: workspace 1160 px, public 672 px, auth 424 px.
 
 **Body grid:** ≥1100 px `minmax(0,1.55fr) minmax(0,1fr)` with `gap: var(--spacing-stack)` (20 px; primary column + rail, rail card sticky 20 px from the top); 740–1099 px single column (money panel stacks: key above the 2×2 grid at ≤1099); <740 px stacked, page padding 16 px, primary actions full width.
 
 ## 8. Components
 
-**Icon set:** Lucide (`lucide-react`), 24 viewBox, stroke 1.8, round caps/joins; sizes 16 px (inline, buttons, chips), 18 px (nav, alerts, fields), 20 px (empty-state tile); the brand mark is the redrawn SVG symbol (indigo top bar + navy stem) with the Plus Jakarta Sans wordmark lockup (`tagihin-horizontal-light.svg` on light surfaces, `-dark.svg` on dark surfaces); 30 px mark in the sidebar, 26 px compact in the mobile top bar. No emoji, no mixed icon libraries; icon-only controls require `aria-label` and 44×44 hit area.
+**Icon set:** Lucide (`lucide-react`), 24 viewBox, stroke 1.8, round caps/joins; sizes 16 px (inline, buttons, chips), 18 px (nav, alerts, fields), 20 px (empty-state tile); the brand mark is the redrawn SVG symbol (indigo top bar + navy stem) with the Plus Jakarta Sans wordmark lockup (`tagihin-horizontal-light.svg` on light surfaces, `-dark.svg` on dark surfaces); 30 px mark in the sidebar header and 48 px rail; 26 px in the compact public/auth brand rows. No emoji, no mixed icon libraries; icon-only controls require `aria-label` and 44×44 hit area.
 
 **Interaction states (every interactive component):** `default`, `hover`, `focus-visible` (2 px solid `focus`, offset 2 px — never removed), `active/pressed`, `disabled` (opacity .5, `cursor: not-allowed`, no hover/transform), `loading` (`aria-busy="true"`, `aria-disabled="true"`, in-place label + spinner, duplicate submits ignored), `invalid` (border `danger` + `box-shadow 0 0 0 3px invalid-ring` + `aria-invalid` + `aria-describedby`). Every interactive element is ≥44 px high (icon buttons ≥44 px wide).
 
@@ -473,6 +478,7 @@ r1 → r2 mapping when the rebrand replaces the r1 tokens: `canvas #F6F6F3 → #
 
 | Pattern | Anatomy / behaviour | States | Used by |
 |---|---|---|---|
+| **Workspace shell** | DS kit shell: `AppShellApp` wraps `SidebarProvider` + `SidebarApp` + sticky `HeaderApp` (56 px: 44 px trigger, separator, `BreadcrumbApp`, workspace chip + avatar) and the content region (`main#workspace-content`, max 1160 px, pad 36 / 20 / 16); sidebar 256 px expanded / 48 px icon rail (tooltips) at ≥1024, 288 px sheet below 1024; skip link "Lewati ke konten" as the first tab stop. Nav landmark `aria-label="Navigasi workspace"`; sidebar is an `<aside aria-label="Sidebar workspace">` | expanded / collapsed rail (cookie `sidebar_state`, `Ctrl/Cmd+B`); mobile sheet open/closed; focus trap, Esc/scrim/link close, focus returns to trigger; reduced motion = instant sheet | all workspace PGs |
 | **Agent check result** | Indigo-soft banner (`accent-soft`) radius 16, padding 12 16: white icon tile 34/11 with check, summary 14/600 + regular text (“Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.”), mono trace chips 12 (white `surface` chips on `accent-soft`, `OK` in `success`), wrap on mobile | hidden → enter on check (240 ms); pending on the button; error via AlertApp danger/warning | PG-WS-1, PG-WS-6, PG-WS-8 |
 | **Page header** | h1 30/650 + description 14.5 muted; actions right, wrap; full-width actions on mobile; optional eyebrow/kicker mono caption above (auth/public/lab only) | static | all workspace PGs; `PageHeaderApp` vendored with h1 size override (30 / 26 mobile) |
 | **Back row** | Ghost text action with arrow-left, 44 px, `margin-left: -12px`, above the page header | hover/focus | PG-WS-6, PG-WS-8 |
@@ -489,7 +495,7 @@ r1 → r2 mapping when the rebrand replaces the r1 tokens: `canvas #F6F6F3 → #
 
 ### 8.3 Pattern PGs → shell, components, responsive, states, approved examples
 
-All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active pill on the matching nav item), content max 1160 px, page padding 36 / 20 / 16 px.
+All pattern PGs use the workspace shell (256 px sidebar collapsible to a 48 px rail + sticky 56 px header with breadcrumb, §7; active pill on the matching nav item), content max 1160 px, page padding 36 / 20 / 16 px.
 
 | PG | Shell + nav | Components | Responsive | States (UX [C]) | Approved example |
 |---|---|---|---|---|---|
@@ -504,12 +510,13 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 
 ### 8.4 DS v1.0.0 map and gap list
 
-**Reused from DS v1.0.0 with the B token layer/overrides** (vendored under `src/components/tagihin/` in 06): `ButtonApp`, `InputApp`, `TextareaApp`, `SelectApp` (Radix), `AlertApp`, `CardApp`, `BadgeApp`, `AvatarApp`, `PageHeaderApp` (h1 overridden to 30/26, description 14.5), `HeaderApp`/`NavItemApp` (shell; `next/link`), `ListPagination` (app adapter, DS look), `StatusBadge` (adapter).
+**Reused from DS v1.0.0 with the B token layer/overrides** (vendored under `src/components/tagihin/`): `ButtonApp`, `InputApp`, `TextareaApp`, `SelectApp` (Radix), `AlertApp`, `CardApp`, `BadgeApp`, `AvatarApp`, `PageHeaderApp` (h1 overridden to 30/26, description 14.5), `AppShellApp` + `SidebarApp` + `HeaderApp` + `BreadcrumbApp` (r3 workspace shell; `next/link`; see app overrides below), `SeparatorApp`, `ListPagination` (app adapter, DS look), `StatusBadge` (adapter).
 
 **App-level composition / variants (not in DS v1.0.0 or deliberately different in B):**
 - Primary indigo `primary` + radius 12 + 44 px height on `ButtonApp`; soft is the only secondary (no `outline` variant exposed in product screens).
 - `MoneyPanel` / `InvoicePanel` (replacing `StatCardApp` for the five-total focus and invoice header), `RowCard` queue items, in-card list rows (proposal / payment / history / facts / milestones), `Field` wrapper with label/helper/error, inline notices, auth card, public document + QR box, empty/error/forbidden/404 states, skeleton blocks, filter/reset bar, pattern-PG inline forms and confirmation dialog.
 - DS v1.0.0 keeps `h-9` / `rounded-md` defaults on several components; the app layer must enforce 44 px heights and radius 12 on form controls — never lower the target.
+- Workspace shell overrides on the DS kit shell: breakpoint 1024 (`laptop`, not shadcn's 768) for the mobile sheet; 44 px targets on sidebar rows/menu buttons (44×44 in the rail), trigger, breadcrumb links and rail logout; sheet and tooltip styles built from app tokens/keyframes (`scrim`, `divider`, `shadow-overlay`; no tw-animate classes); no 16 px drag rail handle (toggle via header trigger, `Ctrl/Cmd+B`, cookie); instant width swap (no layout-property animation); sidebar rendered as `<aside aria-label="Sidebar workspace">` and menu wrapped in `<nav aria-label="Navigasi workspace">`; skip link kept in the shell.
 
 **Candidates for DS v1.1.0** (after the app rollout, Gate 1–4 + owner approval; v1.0.0 stays frozen): `Field`/`FormField`, `MoneyPanel`/`StatPanel` soft variant, `InvoicePanel`, `RowCard`, data-list rows (payment row, history row, facts list), soft `DialogApp`/`Tabs`/`Dropdown`/`Tooltip`/`Toast` if adopted, `Skeleton`, `EmptyState`, `Pagination` link variant, `PublicDocument` shell, `AuthCard`.
 
@@ -571,9 +578,10 @@ All pattern PGs use the workspace shell (256 px sidebar + 64 px top bar; active 
 | AA contrast | PASS | §2 r2 table: all rendered text pairs ≥ 4.5:1 (lowest 5.67:1 info on info-soft; ink on surface 17.85:1; muted 6.69–7.58:1); boundaries ≥ 3:1 (control 4.55–4.76:1); focus ≥ 3:1 (7.21–7.90:1). `ink-disabled` (2.56:1 on surface) is restricted to disabled controls (WCAG inactive-control exemption) and never used for enabled text; `border-strong` / `scrim` are decorative/overlay only. `src/app/globals.spec.ts` locks all r2 ratios; `design/evidence/03a/contrast.json` is r1 lab evidence, superseded for colour. |
 | Token agreement | PASS | §6 matches the §2/§4/§5/§7 scales and counts after the r2 rebrand: 28 colour roles (+ 24-name DS alias layer), 10 type steps, 12 spacing tokens (10 scale steps + `target` + `icon`), 5 radii, 6 shadows, 4 breakpoints, 4 containers. Component specs in §8 reference §2/§6 semantic tokens only (0 raw colours in §8–§10). Documented optical insets and sub-step values outside the token block are intentional: layout paddings 36/28/18/14 px, control text 13.5/14.5/12.5 px, and control/nav radii 11/14 px. Runtime `src/app/globals.css` carries this §6 block (+ documented legacy bridge/motion tokens) and `src/app/globals.spec.ts` locks the §2 ratios. |
 | Brand rebrand (r2) | PASS | Owner approved option B (2026-12-31): brand palette with AA corrections (`#6366F1`→`#4F46E5`, muted `#94A3B8`→`#475569`, disabled-only `#94A3B8`), Plus Jakarta Sans + Geist Mono, redrawn SVG symbol/lockups (indigo top bar + navy stem) replacing the text "T" tile, §9 rules 4 and 6 updated, DS v1.0.0 repo untouched. Applied: runtime tokens/tests, Plus Jakarta Sans in `src/app/layout.tsx`, `Brand`/`BrandMark` + `public/brand/*` + `src/app/icon.svg`, lockup applied in shell/login/public/404; 07 PG-WS-1 evidence regenerated (75/75 checks). |
+| Workspace shell (r3) | PASS | Owner approved applying the DS kit shell (`BreadcrumbApp` + `SidebarApp` + `HeaderApp`) to the workspace and a sticky header/breadcrumb (2027-01-02: "lanjut shell"); DESIGN r3 §5/§7/§8 updated (sticky 56 px header + breadcrumb, 256/48 px collapsible sidebar, 288 px mobile sheet, 44 px targets, instant collapse, sheet/tooltip motion). No token, scope, flow, endpoint or dependency change (`radix-ui` primitives already declared; DS v1.0.0 repo untouched). 05 affected re-audit r8 pending at this commit; implementation + 13-suite 07 evidence follow after READY. |
 | Observable negative rules | PASS | §9 lists 27 rules labelled code/render/interaction. Lab 03A evidence (r1 layout evidence, superseded for colour by r2): rendered captures at 360/768/1024/1280 plus the measured typography, geometry (16 targets, 3 gap groups) and interaction/keyboard/reduced-motion results recorded in `design/evidence/03a/verify-report.json`, `design/evidence/03a/typography.json`, `design/evidence/03a-b/verify-report.json` and `design/evidence/03a-b/geometry-qa.json`; the labs intentionally include the placeholder destination overlay. 07 evidence for PG-WS-1 (r2 tokens) checks: 0 overflow, no nested cards, one filled primary, min font 12 px, 44 px targets, rendered text contrast ≥ 6.15:1, 0 console errors, brand.mark/font/theme. `src/app/globals.spec.ts` scans components for raw colours outside `globals.css` and rejects Tailwind v3 arbitrary-variable syntax. |
 | 03F gate | PASS | V1–V5 PASS and H/N/C/T PASS for the A/B/C Dashboard exploration at 03A (r1 palette/type; layout and hierarchy reference); matching labs H/N/C/T/K accounted in `design/03A_B_LABS.md` §03F evidence with `design/evidence/03a-b/geometry-qa.json`. 07 per-screen evidence `design/evidence/07/PG-WS-1/` (fixture, verify, captures, report, H/N/C/T/K table) uses the r2 tokens (75/75 checks) and matches lab B layout within ~1 px (text widths differ with Plus Jakarta Sans). P N/A (no 03D prototype in code-first). |
 | No raw component colours | PASS | §8 component specs reference semantic roles only (`primary`, `surface-muted`, `accent-soft`, `border-strong`, `ink-disabled`, `scrim`, `canvas`, …), never raw hex; raw values live only in §2/§5 value tables, the r1→r2 mapping note and the §6 token block. |
 | No unsupported visual PASS | PASS | No visual PASS comes from wireframes: every verdict rests on rendered lab captures (r1 layout evidence) or 07 app captures with r2 tokens (`design/evidence/07/PG-WS-1/`). |
 
-**Open items for 06–07:** r2 rebrand applied and verified by 07 PG-WS-1 (75/75); continue S2–S14 on the r2 tokens; DS v1.1.0 candidates in §8.4 stay deferred (DS v1.0.0 frozen).
+**Open items for 06–07:** r2 rebrand applied and verified by 07 PG-WS-1 (75/75); r3 workspace shell implementation + 13-suite 07 evidence follow the affected re-audit r8 READY; continue S14 on the r2 tokens; DS v1.1.0 candidates in §8.4 stay deferred (DS v1.0.0 frozen).

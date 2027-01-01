@@ -836,6 +836,8 @@ MOBILE  : One column: account identity, password form with consequence and feedb
 
 Small-screen layouts first; each box represents content placement only. Focus comes first, secondary blocks next, tertiary chrome last.
 
+**Workspace shell note (r3, 2027-01-02):** in every workspace wireframe below, the top row `Tagihin | ["Menu"]` is schematic for the shared workspace top bar: a 44 px sidebar trigger + `BreadcrumbApp` (current item only below tablet) on the left and the account avatar on the right (DESIGN §7). Content placement, states and flows below are unchanged.
+
 **PG-WS-1 — dashboard**
 
 ```text

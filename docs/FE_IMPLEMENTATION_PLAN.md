@@ -234,6 +234,17 @@
 | Advisors | None. |
 | Open items | Owner review before it folds into S14. |
 
+### FIX-S — Workspace shell kit (post-S13; branch `feat/app-shell-navigation`)
+
+| Field | Detail |
+|---|---|
+| Change | Apply the DS kit shell to the workspace: vendor/adapt `AppShellApp`, `SidebarApp`, `HeaderApp`, `BreadcrumbApp` (+ `SeparatorApp`, app-owned sidebar/sheet/tooltip primitives) under `src/components/tagihin/`; wire `(workspace)/layout.tsx` + `workspace-navigation.tsx`: sticky 56 px header with breadcrumb, 256 px sidebar collapsible to a 48 px rail (tooltips, `Ctrl/Cmd+B`, cookie `sidebar_state`), 288 px mobile sheet below 1024 px; keep skip link, focus trap, 44 px targets and `LogoutButton`. |
+| Design | Owner request approved 2027-01-02 ("lanjut shell"); DESIGN r3 §5/§7/§8 + UX shell note. No token/scope/flow/endpoint/dependency change; affected 05 re-audit r8 required before coding. |
+| Tests | Update PG-WS-1 shell/geometry/mobile/keyboard checks and shell-dependent selectors across the 13 suites; unit tests for breadcrumb mapping, sidebar cookie default and shell markup; re-run all 13 suites + `enter-motion`; 07 captures for the default 4 viewports, collapsed rail, mobile sheet and sticky scrolled header; gates. |
+| Flow results | n/a (presentation/navigation shell; flows unchanged). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -284,6 +295,7 @@ S11 PG-WS-9 Payments (+07) ........ review
 S12 PG-WS-10 Audit (+07) .......... review
 S13 PG-WS-11 Security (+07) ....... review
 FIX-L loading entrance motion ....... review
+FIX-S workspace shell kit .......... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```
