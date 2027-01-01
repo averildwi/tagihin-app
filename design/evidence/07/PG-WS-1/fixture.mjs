@@ -100,6 +100,33 @@ const PROJECTS_FILLED = [
 ];
 let projectState = null;
 let projectsDelayMs = 0;
+const DETAIL_PROJECT_ID = 'c0ffee00-0000-4000-8000-000000000201';
+const milestoneId = (n) => `d00d0000-0000-4000-8000-${String(n).padStart(12, '0')}`;
+function baseDetailProject() {
+  return {
+    id: DETAIL_PROJECT_ID,
+    clientId: PC1,
+    title: 'Website company profile',
+    createdAt: '2026-12-30T04:10:00.000Z',
+    milestones: [
+      { id: milestoneId(201), label: 'DP 50%', amountIdr: '1200000', trigger: 'DATE', readyOn: '2027-01-05', progressCondition: null, progressConfirmedAt: null, agreedDueOn: null, status: 'BLOCKED', invoiceId: null },
+      { id: milestoneId(202), label: 'Revisi desain', amountIdr: '800000', trigger: 'PROGRESS', readyOn: null, progressCondition: 'Revisi desain disetujui', progressConfirmedAt: null, agreedDueOn: null, status: 'BLOCKED', invoiceId: null },
+      { id: milestoneId(203), label: 'Pelunasan', amountIdr: '1800000', trigger: 'DATE', readyOn: '2026-12-20', progressCondition: null, progressConfirmedAt: null, agreedDueOn: '2027-01-15', status: 'READY', invoiceId: null },
+      { id: milestoneId(204), label: 'Pemeliharaan', amountIdr: '600000', trigger: 'PROGRESS', readyOn: null, progressCondition: 'Masa pemeliharaan 30 hari selesai', progressConfirmedAt: '2026-12-28T02:00:00.000Z', agreedDueOn: null, status: 'READY', invoiceId: null },
+      { id: milestoneId(205), label: 'Setup hosting', amountIdr: '450000', trigger: 'DATE', readyOn: '2026-12-10', progressCondition: null, progressConfirmedAt: null, agreedDueOn: null, status: 'INVOICED', invoiceId: INVOICE_ID },
+    ],
+  };
+}
+let projectDetailState = null;
+function resetProjectDetailScenario() {
+  const project = baseDetailProject();
+  if (scenario === 'project_empty') {
+    project.title = 'Audit merek';
+    project.milestones = [];
+  }
+  projectDetailState = { project, issued: {}, seq: 0 };
+  return projectDetailState;
+}
 
 function resetInvoiceScenario() {
   const base = {
@@ -186,7 +213,7 @@ function resetProjectsScenario() {
   return projectState;
 }
 function activeProjects() {
-  if (scenario.startsWith('projects_')) {
+  if (scenario.startsWith('projects_') || scenario.startsWith('project_')) {
     if (!projectState) resetProjectsScenario();
     return projectState.projects;
   }
@@ -195,7 +222,7 @@ function activeProjects() {
 function activeClients() {
   if (scenario === 'projects_no_clients') return [];
   if (scenario === 'projects_many_clients') return PROJECT_CLIENTS_MANY;
-  if (scenario.startsWith('projects_')) return PROJECT_CLIENTS;
+  if (scenario.startsWith('projects_') || scenario.startsWith('project_')) return PROJECT_CLIENTS;
   if (scenario.startsWith('clients_')) {
     if (!clientsState) resetClientsScenario();
     return clientsState;
@@ -576,6 +603,7 @@ const server = http.createServer(async (req, res) => {
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
+    if (scenarioChanged && scenario.startsWith('project_')) resetProjectDetailScenario();
     return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs, projectsDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
@@ -620,7 +648,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
-    if (scenario === 'clients_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'clients_read_401' || scenario === 'project_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -720,9 +748,98 @@ const server = http.createServer(async (req, res) => {
     }
     return send(405, failure(405, 'Method not allowed', 'Method Not Allowed'));
   }
+  const confirmProgressMatch = /^\/api\/milestones\/([^/]+)\/confirm-progress$/.exec(p);
+  if (confirmProgressMatch && req.method === 'POST') {
+    const mid = decodeURIComponent(confirmProgressMatch[1]);
+    if (projectsDelayMs > 0) await sleep(projectsDelayMs);
+    if (scenario === 'project_confirm_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'project_confirm_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'project_confirm_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'project_confirm_network') { req.socket.destroy(); return; }
+    if (scenario === 'project_confirm_400') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (scenario === 'project_confirm_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'project_confirm_404') return send(404, failure(404, 'Milestone not found', 'Not Found'));
+    if (!projectDetailState) resetProjectDetailScenario();
+    const milestone = projectDetailState.project.milestones.find((item) => item.id === mid);
+    if (!milestone) return send(404, failure(404, 'Milestone not found', 'Not Found'));
+    if (milestone.trigger !== 'PROGRESS') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (!milestone.progressConfirmedAt) {
+      milestone.progressConfirmedAt = new Date().toISOString();
+      if (milestone.status === 'BLOCKED') milestone.status = 'READY';
+    }
+    return send(200, envelope(milestone));
+  }
+  const issueInvoiceMatch = /^\/api\/milestones\/([^/]+)\/issue-invoice$/.exec(p);
+  if (issueInvoiceMatch && req.method === 'POST') {
+    const mid = decodeURIComponent(issueInvoiceMatch[1]);
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = raw ? JSON.parse(raw) : {}; } catch { return send(400, failure(400, 'Bad Request', 'Bad Request')); }
+    if (projectsDelayMs > 0) await sleep(projectsDelayMs);
+    if (scenario === 'project_issue_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'project_issue_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'project_issue_404') return send(404, failure(404, 'Milestone not found', 'Not Found'));
+    if (scenario === 'project_issue_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'project_issue_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'project_issue_network') { req.socket.destroy(); return; }
+    if (scenario === 'project_issue_notready') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (scenario === 'project_issue_conflict') return send(400, failure(400, ['dueOn: dueOn must match the agreed due date'], 'Bad Request'));
+    if (!projectDetailState) resetProjectDetailScenario();
+    const milestone = projectDetailState.project.milestones.find((item) => item.id === mid);
+    if (!milestone) return send(404, failure(404, 'Milestone not found', 'Not Found'));
+    if (scenario === 'project_issue_409') {
+      milestone.status = 'INVOICED';
+      milestone.invoiceId = INVOICE_ID;
+      return send(409, failure(409, 'Milestone already invoiced', 'Conflict'));
+    }
+    if (milestone.status === 'INVOICED') return send(409, failure(409, 'Milestone already invoiced', 'Conflict'));
+    if (milestone.status !== 'READY') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    const dueOn = typeof body.dueOn === 'string' ? body.dueOn.trim() : '';
+    const isDate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+      && !Number.isNaN(Date.parse(`${value}T00:00:00Z`))
+      && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
+    if (milestone.agreedDueOn) {
+      if (dueOn && dueOn !== milestone.agreedDueOn) return send(400, failure(400, ['dueOn: dueOn must match the agreed due date'], 'Bad Request'));
+    } else {
+      if (!dueOn) return send(400, failure(400, ['dueOn: should not be empty'], 'Bad Request'));
+      if (!isDate(dueOn)) return send(400, failure(400, ['dueOn: dueOn must be a valid date'], 'Bad Request'));
+    }
+    projectDetailState.seq += 1;
+    const effectiveDueOn = milestone.agreedDueOn ?? dueOn;
+    const invoiceId = `f00d0000-0000-4000-8000-${String(900 + projectDetailState.seq).padStart(12, '0')}`;
+    const invoice = {
+      id: invoiceId,
+      reference: `INV-2027-${String(projectDetailState.seq).padStart(3, '0')}`,
+      clientId: projectDetailState.project.clientId,
+      milestoneId: milestone.id,
+      amountIdr: milestone.amountIdr,
+      dueOn: effectiveDueOn,
+      status: 'OPEN',
+      createdAt: new Date().toISOString(),
+      shareUrl: SHARE_URL,
+      reconciliation: null,
+    };
+    projectDetailState.issued[invoiceId] = invoice;
+    milestone.status = 'INVOICED';
+    milestone.invoiceId = invoiceId;
+    return send(201, envelope(invoice, undefined, 201));
+  }
   const projectDetailMatch = /^\/api\/projects\/([^/]+)$/.exec(p);
   if (projectDetailMatch && req.method === 'GET') {
     const id = decodeURIComponent(projectDetailMatch[1]);
+    if (scenario.startsWith('project_')) {
+      if (readsDelayMs > 0) await sleep(readsDelayMs);
+      if (scenario === 'project_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'project_notfound') return send(404, failure(404, 'Project not found', 'Not Found'));
+      if (scenario === 'project_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'project_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'project_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'project_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+      if (!projectDetailState) resetProjectDetailScenario();
+      if (id === projectDetailState.project.id) return send(200, envelope(projectDetailState.project));
+      return send(404, failure(404, 'Project not found', 'Not Found'));
+    }
     if (scenario.startsWith('projects_')) {
       if (!projectState) resetProjectsScenario();
       const detail = projectState.details[id];
@@ -874,6 +991,11 @@ const server = http.createServer(async (req, res) => {
     const rows = invoiceId === INVOICE_ID && invoiceState ? invoiceState.payments : [];
     const total = rows.length;
     return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
+  }
+  const issuedInvoiceMatch = /^\/api\/invoices\/([^/]+)$/.exec(p);
+  if (issuedInvoiceMatch && req.method === 'GET' && projectDetailState) {
+    const issued = projectDetailState.issued[decodeURIComponent(issuedInvoiceMatch[1])];
+    if (issued) return send(200, envelope(issued));
   }
   if (req.method === 'GET' && p === `/api/invoices/${INVOICE_ID}`) {
     if (readsDelayMs > 0) await sleep(readsDelayMs);

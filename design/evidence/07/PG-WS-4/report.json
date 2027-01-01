@@ -1,0 +1,1856 @@
+{
+  "pg": "PG-WS-4",
+  "generatedAt": "2027-01-01T07:29:54.538Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Website company profile"
+      }
+    },
+    {
+      "id": "geometry.1280x800.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:location"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "back": {
+          "top": 76,
+          "bottom": 120,
+          "height": 44,
+          "width": 172.4,
+          "left": 280,
+          "radius": "12px",
+          "padding": "0px 10px"
+        },
+        "header": {
+          "top": 134,
+          "bottom": 221.6,
+          "height": 87.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "card": {
+          "top": 241.6,
+          "bottom": 934.3,
+          "height": 692.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 241.6,
+        "bottom": 934.3,
+        "height": 692.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Website company profile"
+      }
+    },
+    {
+      "id": "geometry.1024x768.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:location"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "back": {
+          "top": 76,
+          "bottom": 120,
+          "height": 44,
+          "width": 172.4,
+          "left": 280,
+          "radius": "12px",
+          "padding": "0px 10px"
+        },
+        "header": {
+          "top": 134,
+          "bottom": 221.6,
+          "height": 87.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "card": {
+          "top": 241.6,
+          "bottom": 953.2,
+          "height": 711.6,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Website company profile"
+      }
+    },
+    {
+      "id": "geometry.768x1024.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:location"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "back": {
+          "top": 72,
+          "bottom": 116,
+          "height": 44,
+          "width": 172.4,
+          "left": 24,
+          "radius": "12px",
+          "padding": "0px 10px"
+        },
+        "header": {
+          "top": 130,
+          "bottom": 217.6,
+          "height": 87.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "card": {
+          "top": 237.6,
+          "bottom": 1219.4,
+          "height": 981.8,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Website company profile"
+      }
+    },
+    {
+      "id": "geometry.360x640.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:location"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": {
+        "rows": 5,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "back": {
+          "top": 68,
+          "bottom": 112,
+          "height": 44,
+          "width": 172.4,
+          "left": 4,
+          "radius": "12px",
+          "padding": "0px 10px"
+        },
+        "header": {
+          "top": 126,
+          "bottom": 209.1,
+          "height": 83.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "card": {
+          "top": 227.1,
+          "bottom": 1234.6,
+          "height": 1007.5,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 227.1,
+        "bottom": 1234.6,
+        "height": 1007.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "state.filled.header",
+      "pass": true,
+      "detail": {
+        "back": {
+          "text": "Kembali ke projects",
+          "href": "/projects"
+        },
+        "header": "PROJECT Website company profile Client Studio Averil Dibuat 30 Des 2026",
+        "cardTitle": "Milestone 5",
+        "count": "5"
+      }
+    },
+    {
+      "id": "state.filled.rowBlockedDate",
+      "pass": true,
+      "detail": {
+        "text": "DP 50% Belum siap ditagih Rp 1.200.000 Siap pada 5 Jan 2027",
+        "badge": "Belum siap ditagih",
+        "buttons": [],
+        "links": []
+      }
+    },
+    {
+      "id": "state.filled.rowConfirm",
+      "pass": true,
+      "detail": {
+        "text": "Revisi desain Belum siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Konfirmasi progres Menandai progres selesai membuka kesiapan tagih. Tidak menerbitkan invoice atau mengirim email.",
+        "badge": "Belum siap ditagih",
+        "buttons": [
+          "Konfirmasi progres"
+        ],
+        "links": [],
+        "help": "Menandai progres selesai membuka kesiapan tagih. Tidak menerbitkan invoice atau mengirim email."
+      }
+    },
+    {
+      "id": "state.filled.rowReadyAgreed",
+      "pass": true,
+      "detail": {
+        "text": "Pelunasan Siap ditagih Rp 1.800.000 Siap pada 20 Des 2026 Jatuh tempo disepakati 15 Jan 2027 Terbitkan invoice",
+        "badge": "Siap ditagih",
+        "buttons": [
+          "Terbitkan invoice"
+        ],
+        "links": []
+      }
+    },
+    {
+      "id": "state.filled.rowReadyProgress",
+      "pass": true,
+      "detail": {
+        "text": "Pemeliharaan Siap ditagih Rp 600.000 Syarat progres: Masa pemeliharaan 30 hari selesai Progres dikonfirmasi 28 Des 2026 Terbitkan invoice",
+        "badge": "Siap ditagih",
+        "buttons": [
+          "Terbitkan invoice"
+        ],
+        "links": []
+      }
+    },
+    {
+      "id": "state.filled.rowInvoiced",
+      "pass": true,
+      "detail": {
+        "text": "Setup hosting Sudah ditagih Rp 450.000 Siap pada 10 Des 2026 Buka invoice",
+        "badge": "Sudah ditagih",
+        "buttons": [],
+        "links": [
+          {
+            "text": "Buka invoice",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111"
+          }
+        ]
+      }
+    },
+    {
+      "id": "state.confirmSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Mengonfirmasi…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "otherDisabled": false,
+        "live": [
+          "Mengonfirmasi progres."
+        ],
+        "id": "d00d0000-0000-4000-8000-000000000202"
+      }
+    },
+    {
+      "id": "state.confirmSuccess",
+      "pass": true,
+      "detail": {
+        "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 1 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
+        "badge": "Siap ditagih",
+        "alert": "Progres dikonfirmasi.",
+        "alertTone": "success",
+        "buttons": [
+          "Terbitkan invoice"
+        ],
+        "live": []
+      }
+    },
+    {
+      "id": "state.confirmNeverIssues",
+      "pass": true,
+      "detail": [
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        },
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        },
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        }
+      ]
+    },
+    {
+      "id": "geometry.confirmSuccess",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "primary": 0
+      }
+    },
+    {
+      "id": "confirm.repeatIdempotent",
+      "pass": true,
+      "detail": {
+        "firstStatus": 200,
+        "secondStatus": 200,
+        "firstCode": 200,
+        "secondCode": 200,
+        "id": "d00d0000-0000-4000-8000-000000000202",
+        "sameConfirmedAt": true,
+        "confirmedAt": "2027-01-01T07:30:00.857Z"
+      }
+    },
+    {
+      "id": "state.confirm400",
+      "pass": true,
+      "detail": {
+        "alert": "Status milestone berubah. Muat ulang.",
+        "alertTone": "danger",
+        "badge": "Belum siap ditagih",
+        "button": "Konfirmasi progres",
+        "disabled": false,
+        "form": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.confirm403",
+      "pass": true,
+      "detail": {
+        "alert": "Status milestone berubah. Muat ulang.",
+        "alertTone": "danger",
+        "badge": "Belum siap ditagih",
+        "button": "Konfirmasi progres",
+        "disabled": false,
+        "form": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.confirm429",
+      "pass": true,
+      "detail": {
+        "alert": "Terlalu banyak percobaan. Coba lagi nanti.",
+        "alertTone": "danger",
+        "badge": "Belum siap ditagih",
+        "button": "Konfirmasi progres",
+        "disabled": false,
+        "form": false,
+        "rsc": 0
+      }
+    },
+    {
+      "id": "state.confirm500",
+      "pass": true,
+      "detail": {
+        "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+        "button": "Konfirmasi progres",
+        "disabled": true,
+        "live": [
+          "Memuat ulang project."
+        ]
+      }
+    },
+    {
+      "id": "state.confirm500Reread",
+      "pass": true,
+      "detail": {
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.confirmNetwork",
+      "pass": true,
+      "detail": {
+        "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+        "button": "Konfirmasi progres",
+        "disabled": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issueAgreed",
+      "pass": true,
+      "detail": {
+        "focus": "issue-submit-d00d0000-0000-4000-8000-000000000203",
+        "buttons": [
+          "Batal",
+          "Terbitkan invoice"
+        ],
+        "labels": [
+          "Jatuh tempo sesuai kesepakatan"
+        ],
+        "input": {
+          "id": "issue-agreed-d00d0000-0000-4000-8000-000000000203",
+          "value": "15 Jan 2027",
+          "readOnly": true,
+          "readOnlyAttr": "true"
+        },
+        "helper": "Tanggal mengikuti kesepakatan dan tidak diubah di sini.",
+        "text": "Jatuh tempo sesuai kesepakatan Tanggal mengikuti kesepakatan dan tidak diubah di sini. Invoice terbit dengan link publik. Email tidak dikirim otomatis. Batal Terbitkan invoice",
+        "submit": {
+          "text": "Terbitkan invoice",
+          "bg": "rgb(241, 245, 249)",
+          "h": 44
+        },
+        "cancel": {
+          "variant": "ghost",
+          "h": 44
+        },
+        "panelBg": "rgb(241, 245, 249)"
+      }
+    },
+    {
+      "id": "state.issueAgreed.triggerHidden",
+      "pass": true,
+      "detail": "single Terbitkan invoice control"
+    },
+    {
+      "id": "geometry.issueAgreed",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "primary": 0,
+        "panel": {
+          "top": 494.3,
+          "bottom": 632.3,
+          "height": 138,
+          "width": 904,
+          "left": 316,
+          "radius": "14px",
+          "padding": "16px"
+        },
+        "card": {
+          "top": 64.6,
+          "bottom": 911.3,
+          "height": 846.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "geometry.issueAgreed360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "panel": {
+          "top": 617.8,
+          "bottom": 909.5,
+          "height": 291.7,
+          "width": 296,
+          "left": 32,
+          "radius": "14px",
+          "padding": "16px"
+        }
+      }
+    },
+    {
+      "id": "state.issueCancel",
+      "pass": true,
+      "detail": {
+        "panel": false,
+        "focus": "issue-trigger-d00d0000-0000-4000-8000-000000000203",
+        "focusText": "Terbitkan invoice",
+        "trigger": "Terbitkan invoice"
+      }
+    },
+    {
+      "id": "state.issueSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Menerbitkan…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "cancelDisabled": true,
+        "live": [
+          "Menerbitkan invoice."
+        ]
+      }
+    },
+    {
+      "id": "state.issueNavigatesToInvoice",
+      "pass": true,
+      "detail": {
+        "url": "/invoices/manage/f00d0000-0000-4000-8000-000000000901",
+        "h1": "INV-2027-001",
+        "hasAmount": true,
+        "hasDue": true,
+        "hasClient": true,
+        "hasBadge": true
+      }
+    },
+    {
+      "id": "state.issuePayload",
+      "pass": true,
+      "detail": [
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000203/issue-invoice",
+          "body": {
+            "dueOn": "2027-01-15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "state.issueRequired",
+      "pass": true,
+      "detail": {
+        "focus": "issue-due-d00d0000-0000-4000-8000-000000000204",
+        "labels": [
+          "Jatuh tempo invoice"
+        ],
+        "input": {
+          "id": "issue-due-d00d0000-0000-4000-8000-000000000204",
+          "type": "date",
+          "value": "",
+          "required": true
+        },
+        "text": "Jatuh tempo invoice Invoice terbit dengan link publik. Email tidak dikirim otomatis. Batal Terbitkan invoice",
+        "agreed": false
+      }
+    },
+    {
+      "id": "state.issue400Missing",
+      "pass": true,
+      "detail": {
+        "error": "Jatuh tempo invoice wajib diisi.",
+        "role": "alert",
+        "invalid": "true",
+        "described": "issue-due-d00d0000-0000-4000-8000-000000000204-error",
+        "focus": "issue-due-d00d0000-0000-4000-8000-000000000204",
+        "panel": true,
+        "submit": "Terbitkan invoice",
+        "submitDisabled": false,
+        "alerts": [
+          "Jatuh tempo invoice wajib diisi."
+        ]
+      }
+    },
+    {
+      "id": "geometry.issue400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.issueDueErrorClears",
+      "pass": true,
+      "detail": {
+        "error": false,
+        "invalid": "false",
+        "value": "2027-02-10"
+      }
+    },
+    {
+      "id": "state.issueRequiredNavigates",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2027-001",
+        "hasAmount": true,
+        "hasDue": true
+      }
+    },
+    {
+      "id": "state.issueRequiredPayload",
+      "pass": true,
+      "detail": [
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000204/issue-invoice",
+          "body": {}
+        },
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000204/issue-invoice",
+          "body": {
+            "dueOn": "2027-02-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "state.issueConflict",
+      "pass": true,
+      "detail": {
+        "error": "Jatuh tempo tidak sesuai kesepakatan.",
+        "invalid": "true",
+        "described": "issue-agreed-d00d0000-0000-4000-8000-000000000203-error",
+        "focus": "issue-agreed-d00d0000-0000-4000-8000-000000000203",
+        "value": "15 Jan 2027",
+        "panel": true,
+        "submit": "Terbitkan invoice",
+        "alerts": [
+          "Jatuh tempo tidak sesuai kesepakatan."
+        ]
+      }
+    },
+    {
+      "id": "state.issue409",
+      "pass": true,
+      "detail": {
+        "badge": "Sudah ditagih",
+        "alert": "Milestone ini sudah ditagih.",
+        "link": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "linkHeight": 44,
+        "panel": false,
+        "buttons": [],
+        "rsc": 1
+      }
+    },
+    {
+      "id": "geometry.issue409",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67
+      }
+    },
+    {
+      "id": "state.issue409OpensInvoice",
+      "pass": true,
+      "detail": "INV-2026-018"
+    },
+    {
+      "id": "state.issueNotReady",
+      "pass": true,
+      "detail": {
+        "panel": true,
+        "alert": "Termin belum bisa ditagih. Periksa kesiapan dan jatuh tempo.",
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issue429",
+      "pass": true,
+      "detail": {
+        "alert": "Terlalu banyak percobaan. Coba lagi nanti.",
+        "value": "2027-02-10",
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "rsc": 0
+      }
+    },
+    {
+      "id": "state.issue500",
+      "pass": true,
+      "detail": {
+        "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+        "submit": "Terbitkan invoice",
+        "disabled": true,
+        "spinner": null,
+        "value": "2027-02-10",
+        "live": [
+          "Memuat ulang project."
+        ]
+      }
+    },
+    {
+      "id": "state.issue500Reread",
+      "pass": true,
+      "detail": {
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "value": "2027-02-10",
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issueNetwork",
+      "pass": true,
+      "detail": {
+        "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "value": "2027-02-10",
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issue404",
+      "pass": true,
+      "detail": {
+        "alert": "Status milestone berubah. Muat ulang.",
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issue403",
+      "pass": true,
+      "detail": {
+        "alert": "Status milestone berubah. Muat ulang.",
+        "submit": "Terbitkan invoice",
+        "disabled": false,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.issue401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp",
+        "email": ""
+      }
+    },
+    {
+      "id": "state.confirm401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp"
+      }
+    },
+    {
+      "id": "state.invoicedLink",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "badge": "Belum dibayar"
+      }
+    },
+    {
+      "id": "state.notFound",
+      "pass": true,
+      "detail": {
+        "h1": "Project tidak ditemukan",
+        "text": "Project tidak ditemukan Project yang kamu cari tidak tersedia di workspace ini. Kembali ke projects",
+        "link": "/projects",
+        "card": false,
+        "buttons": 0
+      }
+    },
+    {
+      "id": "geometry.notFound",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.notFound.unknownId",
+      "pass": true,
+      "detail": {
+        "h1": "Project tidak ditemukan",
+        "text": "Project tidak ditemukan Project yang kamu cari tidak tersedia di workspace ini. Kembali ke projects"
+      }
+    },
+    {
+      "id": "state.notFound.malformed",
+      "pass": true,
+      "detail": {
+        "h1": "Project tidak ditemukan",
+        "text": "Project tidak ditemukan Project yang kamu cari tidak tersedia di workspace ini. Kembali ke projects"
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke project ini",
+        "text": "Anda tidak memiliki akses ke project ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+        "back": "/",
+        "card": false,
+        "rows": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke project ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Project belum bisa dimuatMuat ulang data project.Coba lagi"
+        ],
+        "retry": true,
+        "h1": 0,
+        "card": false
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": "retry recovered"
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Project belum bisa dimuatMuat ulang data project.Coba lagi"
+        ],
+        "retry": true,
+        "h1": 0,
+        "card": false
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Project belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "retry": true,
+        "h1": 0,
+        "card": false
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk "
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201%3Ftab%3Dmilestone",
+        "email": true
+      }
+    },
+    {
+      "id": "geometry.emptyMilestones.1280x800",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Audit merek"
+      }
+    },
+    {
+      "id": "state.emptyMilestones",
+      "pass": true,
+      "detail": {
+        "header": "PROJECT Audit merek Client Studio Averil Dibuat 30 Des 2026",
+        "cardTitle": "Milestone 0",
+        "text": "Milestone 0 Project ini belum memiliki milestone. Tidak ada tindakan tambah atau ubah milestone di halaman ini.",
+        "controls": 0
+      }
+    },
+    {
+      "id": "geometry.emptyMilestones.360x640",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "h1": 1,
+        "text": "Audit merek"
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 0
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat project."
+        ],
+        "skeletons": 21,
+        "buttons": 0,
+        "h1": 0,
+        "card": false
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.backLink",
+      "pass": true,
+      "detail": {
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px",
+        "text": "Kembali ke projects"
+      }
+    },
+    {
+      "id": "keyboard.confirmEnter",
+      "pass": true,
+      "detail": {
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.openIssue",
+      "pass": true,
+      "detail": {
+        "focus": "issue-due-d00d0000-0000-4000-8000-000000000204",
+        "tag": "INPUT",
+        "type": "date"
+      }
+    },
+    {
+      "id": "keyboard.issueTabOrder",
+      "pass": true,
+      "detail": {
+        "afterDue": {
+          "presses": 4,
+          "id": "",
+          "text": "Batal",
+          "variant": "ghost"
+        },
+        "submit": {
+          "id": "issue-submit-d00d0000-0000-4000-8000-000000000204",
+          "text": "Terbitkan invoice",
+          "type": "submit"
+        }
+      }
+    },
+    {
+      "id": "keyboard.issueEnter",
+      "pass": true,
+      "detail": "issued via keyboard"
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "text": "Menerbitkan…",
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    },
+    {
+      "id": "reducedMotion.issueCompletes",
+      "pass": true,
+      "detail": "issued under reduced motion"
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "project_detail_1280x800.png",
+    "project_detail_1024x768.png",
+    "project_detail_768x1024.png",
+    "project_detail_360x640.png",
+    "state_confirm_submitting_1280x800.png",
+    "state_confirm_success_1280x800.png",
+    "state_confirm_changed_1280x800.png",
+    "state_confirm_429_1280x800.png",
+    "state_confirm_ambiguous_1280x800.png",
+    "state_issue_confirm_agreed_1280x800.png",
+    "state_issue_confirm_agreed_360x640.png",
+    "state_issue_submitting_1280x800.png",
+    "state_issue_invoice_detail_1280x800.png",
+    "state_issue_confirm_required_1280x800.png",
+    "state_issue_400_missing_due_1280x800.png",
+    "state_issue_400_conflict_1280x800.png",
+    "state_issue_409_1280x800.png",
+    "state_issue_notready_1280x800.png",
+    "state_issue_429_1280x800.png",
+    "state_issue_ambiguous_1280x800.png",
+    "state_issue_401_login_1280x800.png",
+    "state_notfound_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_empty_milestones_1280x800.png",
+    "state_empty_milestones_360x640.png",
+    "state_loading_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Website company profile",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:location"
+      ],
+      "rows": 5,
+      "firstRowCols": 2,
+      "backRect": {
+        "top": 76,
+        "bottom": 120,
+        "height": 44,
+        "width": 172.4,
+        "left": 280,
+        "radius": "12px",
+        "padding": "0px 10px"
+      },
+      "headerRect": {
+        "top": 134,
+        "bottom": 221.6,
+        "height": 87.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "cardRect": {
+        "top": 241.6,
+        "bottom": 934.3,
+        "height": 692.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "panelRect": null
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Website company profile",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:location"
+      ],
+      "rows": 5,
+      "firstRowCols": 2,
+      "backRect": {
+        "top": 76,
+        "bottom": 120,
+        "height": 44,
+        "width": 172.4,
+        "left": 280,
+        "radius": "12px",
+        "padding": "0px 10px"
+      },
+      "headerRect": {
+        "top": 134,
+        "bottom": 221.6,
+        "height": 87.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "cardRect": {
+        "top": 241.6,
+        "bottom": 953.2,
+        "height": 711.6,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "panelRect": null
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Website company profile",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:location"
+      ],
+      "rows": 5,
+      "firstRowCols": 1,
+      "backRect": {
+        "top": 72,
+        "bottom": 116,
+        "height": 44,
+        "width": 172.4,
+        "left": 24,
+        "radius": "12px",
+        "padding": "0px 10px"
+      },
+      "headerRect": {
+        "top": 130,
+        "bottom": 217.6,
+        "height": 87.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "cardRect": {
+        "top": 237.6,
+        "bottom": 1219.4,
+        "height": 981.8,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "panelRect": null
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Website company profile",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:location"
+      ],
+      "rows": 5,
+      "firstRowCols": 1,
+      "backRect": {
+        "top": 68,
+        "bottom": 112,
+        "height": 44,
+        "width": 172.4,
+        "left": 4,
+        "radius": "12px",
+        "padding": "0px 10px"
+      },
+      "headerRect": {
+        "top": 126,
+        "bottom": 209.1,
+        "height": 83.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "cardRect": {
+        "top": 227.1,
+        "bottom": 1234.6,
+        "height": 1007.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "panelRect": null
+    }
+  },
+  "states": {
+    "filled": {
+      "back": {
+        "text": "Kembali ke projects",
+        "href": "/projects"
+      },
+      "header": "PROJECT Website company profile Client Studio Averil Dibuat 30 Des 2026",
+      "cardTitle": "Milestone 5",
+      "count": "5",
+      "rows": [
+        {
+          "text": "DP 50% Belum siap ditagih Rp 1.200.000 Siap pada 5 Jan 2027",
+          "badge": "Belum siap ditagih",
+          "buttons": [],
+          "links": []
+        },
+        {
+          "text": "Revisi desain Belum siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Konfirmasi progres Menandai progres selesai membuka kesiapan tagih. Tidak menerbitkan invoice atau mengirim email.",
+          "badge": "Belum siap ditagih",
+          "buttons": [
+            "Konfirmasi progres"
+          ],
+          "links": [],
+          "help": "Menandai progres selesai membuka kesiapan tagih. Tidak menerbitkan invoice atau mengirim email."
+        },
+        {
+          "text": "Pelunasan Siap ditagih Rp 1.800.000 Siap pada 20 Des 2026 Jatuh tempo disepakati 15 Jan 2027 Terbitkan invoice",
+          "badge": "Siap ditagih",
+          "buttons": [
+            "Terbitkan invoice"
+          ],
+          "links": []
+        },
+        {
+          "text": "Pemeliharaan Siap ditagih Rp 600.000 Syarat progres: Masa pemeliharaan 30 hari selesai Progres dikonfirmasi 28 Des 2026 Terbitkan invoice",
+          "badge": "Siap ditagih",
+          "buttons": [
+            "Terbitkan invoice"
+          ],
+          "links": []
+        },
+        {
+          "text": "Setup hosting Sudah ditagih Rp 450.000 Siap pada 10 Des 2026 Buka invoice",
+          "badge": "Sudah ditagih",
+          "buttons": [],
+          "links": [
+            {
+              "text": "Buka invoice",
+              "href": "/invoices/manage/11111111-1111-4111-8111-111111111111"
+            }
+          ]
+        }
+      ]
+    },
+    "confirmSubmitting": {
+      "text": "Mengonfirmasi…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "otherDisabled": false,
+      "live": [
+        "Mengonfirmasi progres."
+      ],
+      "id": "d00d0000-0000-4000-8000-000000000202"
+    },
+    "confirmSuccess": {
+      "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 1 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
+      "badge": "Siap ditagih",
+      "alert": "Progres dikonfirmasi.",
+      "alertTone": "success",
+      "buttons": [
+        "Terbitkan invoice"
+      ],
+      "live": [],
+      "posts": [
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        },
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        },
+        {
+          "url": "/milestones/d00d0000-0000-4000-8000-000000000202/confirm-progress",
+          "body": null
+        }
+      ]
+    },
+    "confirm400": {
+      "alert": "Status milestone berubah. Muat ulang.",
+      "alertTone": "danger",
+      "badge": "Belum siap ditagih",
+      "button": "Konfirmasi progres",
+      "disabled": false,
+      "form": false,
+      "rsc": 1
+    },
+    "confirm403": {
+      "alert": "Status milestone berubah. Muat ulang.",
+      "alertTone": "danger",
+      "badge": "Belum siap ditagih",
+      "button": "Konfirmasi progres",
+      "disabled": false,
+      "form": false,
+      "rsc": 1
+    },
+    "confirm429": {
+      "alert": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "alertTone": "danger",
+      "badge": "Belum siap ditagih",
+      "button": "Konfirmasi progres",
+      "disabled": false,
+      "form": false,
+      "rsc": 0
+    },
+    "confirm500": {
+      "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+      "button": "Konfirmasi progres",
+      "disabled": true,
+      "live": [
+        "Memuat ulang project."
+      ],
+      "rsc": 1
+    },
+    "confirm500After": {
+      "rsc": 1
+    },
+    "confirmNetwork": {
+      "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+      "button": "Konfirmasi progres",
+      "disabled": false,
+      "rsc": 1
+    },
+    "issueAgreed": {
+      "focus": "issue-submit-d00d0000-0000-4000-8000-000000000203",
+      "buttons": [
+        "Batal",
+        "Terbitkan invoice"
+      ],
+      "labels": [
+        "Jatuh tempo sesuai kesepakatan"
+      ],
+      "input": {
+        "id": "issue-agreed-d00d0000-0000-4000-8000-000000000203",
+        "value": "15 Jan 2027",
+        "readOnly": true,
+        "readOnlyAttr": "true"
+      },
+      "helper": "Tanggal mengikuti kesepakatan dan tidak diubah di sini.",
+      "text": "Jatuh tempo sesuai kesepakatan Tanggal mengikuti kesepakatan dan tidak diubah di sini. Invoice terbit dengan link publik. Email tidak dikirim otomatis. Batal Terbitkan invoice",
+      "submit": {
+        "text": "Terbitkan invoice",
+        "bg": "rgb(241, 245, 249)",
+        "h": 44
+      },
+      "cancel": {
+        "variant": "ghost",
+        "h": 44
+      },
+      "panelBg": "rgb(241, 245, 249)"
+    },
+    "issueClosed": {
+      "panel": false,
+      "focus": "issue-trigger-d00d0000-0000-4000-8000-000000000203",
+      "focusText": "Terbitkan invoice",
+      "trigger": "Terbitkan invoice"
+    },
+    "issueSubmitting": {
+      "text": "Menerbitkan…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "cancelDisabled": true,
+      "live": [
+        "Menerbitkan invoice."
+      ]
+    },
+    "issueInvoice": {
+      "url": "/invoices/manage/f00d0000-0000-4000-8000-000000000901",
+      "h1": "INV-2027-001",
+      "hasAmount": true,
+      "hasDue": true,
+      "hasClient": true,
+      "hasBadge": true
+    },
+    "issueRequired": {
+      "focus": "issue-due-d00d0000-0000-4000-8000-000000000204",
+      "labels": [
+        "Jatuh tempo invoice"
+      ],
+      "input": {
+        "id": "issue-due-d00d0000-0000-4000-8000-000000000204",
+        "type": "date",
+        "value": "",
+        "required": true
+      },
+      "text": "Jatuh tempo invoice Invoice terbit dengan link publik. Email tidak dikirim otomatis. Batal Terbitkan invoice",
+      "agreed": false
+    },
+    "issue400Missing": {
+      "error": "Jatuh tempo invoice wajib diisi.",
+      "role": "alert",
+      "invalid": "true",
+      "described": "issue-due-d00d0000-0000-4000-8000-000000000204-error",
+      "focus": "issue-due-d00d0000-0000-4000-8000-000000000204",
+      "panel": true,
+      "submit": "Terbitkan invoice",
+      "submitDisabled": false,
+      "alerts": [
+        "Jatuh tempo invoice wajib diisi."
+      ]
+    },
+    "issueInvoiceRequired": {
+      "h1": "INV-2027-001",
+      "hasAmount": true,
+      "hasDue": true
+    },
+    "issueConflict": {
+      "error": "Jatuh tempo tidak sesuai kesepakatan.",
+      "invalid": "true",
+      "described": "issue-agreed-d00d0000-0000-4000-8000-000000000203-error",
+      "focus": "issue-agreed-d00d0000-0000-4000-8000-000000000203",
+      "value": "15 Jan 2027",
+      "panel": true,
+      "submit": "Terbitkan invoice",
+      "alerts": [
+        "Jatuh tempo tidak sesuai kesepakatan."
+      ]
+    },
+    "issue409": {
+      "badge": "Sudah ditagih",
+      "alert": "Milestone ini sudah ditagih.",
+      "link": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "linkHeight": 44,
+      "panel": false,
+      "buttons": [],
+      "rsc": 1
+    },
+    "issueNotReady": {
+      "panel": true,
+      "alert": "Termin belum bisa ditagih. Periksa kesiapan dan jatuh tempo.",
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "rsc": 1
+    },
+    "issue429": {
+      "alert": "Terlalu banyak percobaan. Coba lagi nanti.",
+      "value": "2027-02-10",
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "rsc": 0
+    },
+    "issue500": {
+      "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+      "submit": "Terbitkan invoice",
+      "disabled": true,
+      "spinner": null,
+      "value": "2027-02-10",
+      "live": [
+        "Memuat ulang project."
+      ],
+      "rsc": 1
+    },
+    "issue500After": {
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "value": "2027-02-10",
+      "rsc": 1
+    },
+    "issueNetwork": {
+      "alert": "Hasil tindakan belum bisa dipastikan. Periksa project sebelum mencoba lagi.",
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "value": "2027-02-10",
+      "rsc": 1
+    },
+    "issue404": {
+      "alert": "Status milestone berubah. Muat ulang.",
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "rsc": 1
+    },
+    "issue403": {
+      "alert": "Status milestone berubah. Muat ulang.",
+      "submit": "Terbitkan invoice",
+      "disabled": false,
+      "rsc": 1
+    },
+    "issue401": {
+      "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp",
+      "email": ""
+    },
+    "confirm401": {
+      "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp"
+    },
+    "invoicedLink": {
+      "h1": "INV-2026-018",
+      "badge": "Belum dibayar"
+    },
+    "notFound": {
+      "h1": "Project tidak ditemukan",
+      "text": "Project tidak ditemukan Project yang kamu cari tidak tersedia di workspace ini. Kembali ke projects",
+      "link": "/projects",
+      "card": false,
+      "buttons": 0
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke project ini",
+      "text": "Anda tidak memiliki akses ke project ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+      "back": "/",
+      "card": false,
+      "rows": 0
+    },
+    "readError": {
+      "alerts": [
+        "Project belum bisa dimuatMuat ulang data project.Coba lagi"
+      ],
+      "retry": true,
+      "h1": 0,
+      "card": false
+    },
+    "readNetwork": {
+      "alerts": [
+        "Project belum bisa dimuatMuat ulang data project.Coba lagi"
+      ],
+      "retry": true,
+      "h1": 0,
+      "card": false
+    },
+    "read429": {
+      "alerts": [
+        "Project belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "retry": true,
+      "h1": 0,
+      "card": false
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk "
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Fprojects%2Fc0ffee00-0000-4000-8000-000000000201%3Ftab%3Dmilestone",
+      "email": true
+    },
+    "emptyMilestones": {
+      "header": "PROJECT Audit merek Client Studio Averil Dibuat 30 Des 2026",
+      "cardTitle": "Milestone 0",
+      "text": "Milestone 0 Project ini belum memiliki milestone. Tidak ada tindakan tambah atau ubah milestone di halaman ini.",
+      "controls": 0
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat project."
+      ],
+      "skeletons": 21,
+      "buttons": 0,
+      "h1": 0,
+      "card": false
+    }
+  },
+  "interactions": {
+    "confirmRepeat": {
+      "firstStatus": 200,
+      "secondStatus": 200,
+      "firstCode": 200,
+      "secondCode": 200,
+      "id": "d00d0000-0000-4000-8000-000000000202",
+      "sameConfirmedAt": true,
+      "confirmedAt": "2027-01-01T07:30:00.857Z"
+    }
+  },
+  "keyboard": {},
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "spinner": {
+      "text": "Menerbitkan…",
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 114,
+  "total": 114
+}
