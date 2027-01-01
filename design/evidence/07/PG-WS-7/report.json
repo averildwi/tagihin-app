@@ -1,0 +1,3150 @@
+{
+  "pg": "PG-WS-7",
+  "generatedAt": "2027-01-01T12:11:51.851Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Proposals"
+      }
+    },
+    {
+      "id": "geometry.1280x800.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Proposal:page"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1280x800.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 281.6,
+          "height": 124,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 297.6,
+          "bottom": 3208.8,
+          "height": 2911.2,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 362.6,
+          "bottom": 499.9,
+          "height": 137.3,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3127.8,
+          "bottom": 3188.8,
+          "height": 61,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 297.6,
+        "bottom": 3208.8,
+        "height": 2911.2,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Proposals"
+      }
+    },
+    {
+      "id": "geometry.1024x768.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Proposal:page"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1024x768.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 281.6,
+          "height": 124,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 297.6,
+          "bottom": 3229.1,
+          "height": 2931.5,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 362.6,
+          "bottom": 520.2,
+          "height": 157.6,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3148.1,
+          "bottom": 3209.1,
+          "height": 61,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1024x768.card",
+      "pass": true,
+      "detail": {
+        "top": 297.6,
+        "bottom": 3229.1,
+        "height": 2931.5,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Proposals"
+      }
+    },
+    {
+      "id": "geometry.768x1024.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Proposal:page"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.768x1024.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 72,
+          "bottom": 133.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 153.6,
+          "bottom": 277.6,
+          "height": 124,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 293.6,
+          "bottom": 3225.1,
+          "height": 2931.5,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 358.6,
+          "bottom": 516.2,
+          "height": 157.6,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3144.1,
+          "bottom": 3205.1,
+          "height": 61,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.768x1024.card",
+      "pass": true,
+      "detail": {
+        "top": 293.6,
+        "bottom": 3225.1,
+        "height": 2931.5,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Proposals"
+      }
+    },
+    {
+      "id": "geometry.360x640.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Proposal:page"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.360x640.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 68,
+          "bottom": 147.1,
+          "height": 79.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 167.1,
+          "bottom": 371.1,
+          "height": 204,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 387.1,
+          "bottom": 4395.7,
+          "height": 4008.6,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "row": {
+          "top": 446.1,
+          "bottom": 633.7,
+          "height": 187.6,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 4292.7,
+          "bottom": 4381.7,
+          "height": 89,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 387.1,
+        "bottom": 4395.7,
+        "height": 4008.6,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "layout.360.reasonClamp",
+      "pass": true,
+      "detail": {
+        "height": 40.6,
+        "lineHeight": 20.3,
+        "clamp": "2",
+        "overflow": "hidden",
+        "textLen": 172
+      }
+    },
+    {
+      "id": "state.filled.content",
+      "pass": true,
+      "detail": {
+        "title": "Proposals Review rekomendasi agent sebelum ada invoice atau email yang dikirim.",
+        "headerActions": 0,
+        "filterLabels": [
+          "Status",
+          "Jenis"
+        ],
+        "statusValue": "Semua status",
+        "typeValue": "Semua jenis",
+        "apply": [
+          {
+            "text": "Terapkan",
+            "variant": "soft"
+          }
+        ],
+        "filterReset": 0,
+        "notices": 0,
+        "cardTitle": "Daftar proposal 23",
+        "count": "23",
+        "data": [
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v2",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000101",
+            "action": "Tinjau proposal Kirim pengingat versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Pencatatan pembayaran",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000102",
+            "action": "Tinjau proposal Pencatatan pembayaran versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v2",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000103",
+            "action": "Tinjau proposal Terbitkan invoice versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Tunggu",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000104",
+            "action": "Tinjau proposal Tunggu versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v2",
+            "badge": "Email diterima penyedia untuk dikirim",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000105",
+            "action": "Tinjau proposal Kirim pengingat versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v2",
+            "badge": "Email diterima penyedia untuk dikirim",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000106",
+            "action": "Tinjau proposal Terbitkan invoice versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Pencatatan pembayaran",
+            "version": "v1",
+            "badge": "Pembayaran tercatat",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000107",
+            "action": "Tinjau proposal Pencatatan pembayaran versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v1",
+            "badge": "Dilewati",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000108",
+            "action": "Tinjau proposal Kirim pengingat versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000109",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v3",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000110",
+            "action": "Tinjau proposal Kirim pengingat versi 3",
+            "linkHeight": 44,
+            "height": 157.6,
+            "hasDue": true
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v2",
+            "badge": "Disetujui, sedang diproses",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000111",
+            "action": "Tinjau proposal Terbitkan invoice versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Pencatatan pembayaran",
+            "version": "v1",
+            "badge": "Disetujui, sedang diproses",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000112",
+            "action": "Tinjau proposal Pencatatan pembayaran versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Dilewati",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000113",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Dibatalkan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000114",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Tunggu",
+            "version": "v2",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000115",
+            "action": "Tinjau proposal Tunggu versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000116",
+            "action": "Tinjau proposal Kirim pengingat versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v2",
+            "badge": "Hasil pengiriman email belum terkonfirmasi",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000117",
+            "action": "Tinjau proposal Kirim pengingat versi 2",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": true
+          },
+          {
+            "type": "Pencatatan pembayaran",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000118",
+            "action": "Tinjau proposal Pencatatan pembayaran versi 1",
+            "linkHeight": 44,
+            "height": 137.3,
+            "hasDue": false
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Email gagal dikirim",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000119",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "linkHeight": 44,
+            "height": 136.3,
+            "hasDue": true
+          }
+        ],
+        "texts": [
+          "Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+          "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+          "Pencatatan pembayaran v1 Menunggu tinjauan Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-019. Dibuat 28 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+          "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+          "Tunggu v1 Saran Tunggu konfirmasi klien sebelum mengingatkan kembali. Dibuat 26 Des 2026 Tinjau proposal Tunggu versi 1",
+          "Kirim pengingat v2 Email diterima penyedia untuk dikirim Pengingat dikirim untuk INV-2026-014 yang lewat jatuh tempo. Jatuh tempo 27 Des 2026 Dibuat 25 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+          "Terbitkan invoice v2 Email diterima penyedia untuk dikirim Termin Pelunasan siap ditagihkan; invoice terbit dengan link publik. Jatuh tempo 10 Jan 2027 Dibuat 24 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+          "Pencatatan pembayaran v1 Pembayaran tercatat Pembayaran transfer manual Rp 1.800.000 tercatat untuk INV-2026-018. Dibuat 23 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+          "Kirim pengingat v1 Dilewati Pengingat dilewati karena klien sudah berjanji membayar. Jatuh tempo 15 Des 2026 Dibuat 22 Des 2026 Tinjau proposal Kirim pengingat versi 1",
+          "Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+          "Kirim pengingat v3 Menunggu tinjauan Invoice INV-2026-009 lewat jatuh tempo 5 hari; belum ada pembayaran atau janji pembayaran, dan klien belum membalas pengingat sebelumnya yang dikirim ke alamat email utama. Jatuh tempo 5 Jan 2027 Dibuat 20 Des 2026 Tinjau proposal Kirim pengingat versi 3",
+          "Terbitkan invoice v2 Disetujui, sedang diproses Termin Revisi disetujui; menunggu penerbitan invoice. Jatuh tempo 8 Jan 2027 Dibuat 19 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+          "Pencatatan pembayaran v1 Disetujui, sedang diproses Pembayaran QRIS uji coba Rp 900.000 disetujui; menunggu pencatatan. Dibuat 18 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+          "Terbitkan invoice v1 Dilewati Termin Desain dilewati untuk saat ini. Jatuh tempo 15 Jan 2027 Dibuat 17 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+          "Terbitkan invoice v1 Dibatalkan Termin Desain dibatalkan karena milestone berubah. Jatuh tempo 3 Jan 2027 Dibuat 16 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+          "Tunggu v2 Saran Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya. Dibuat 15 Des 2026 Tinjau proposal Tunggu versi 2",
+          "Kirim pengingat v1 Saran Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 18 Des 2026 Dibuat 14 Des 2026 Tinjau proposal Kirim pengingat versi 1",
+          "Kirim pengingat v2 Hasil pengiriman email belum terkonfirmasi Hasil pengiriman pengingat sebelumnya belum terkonfirmasi. Jatuh tempo 22 Des 2026 Dibuat 13 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+          "Pencatatan pembayaran v1 Menunggu tinjauan Pembayaran transfer manual Rp 600.000 menunggu tinjauan. Dibuat 12 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+          "Terbitkan invoice v1 Email gagal dikirim Penerbitan invoice gagal dikirim; periksa email klien. Jatuh tempo 22 Jan 2027 Dibuat 11 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+        ],
+        "firstHref": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "linkCount": 20,
+        "pagination": "Halaman 1 dari 2",
+        "current": "1",
+        "next": "/proposals?page=2",
+        "posts": 0,
+        "applyOnlyButton": [],
+        "filterWidths": [
+          470,
+          470
+        ]
+      }
+    },
+    {
+      "id": "state.rowToReview",
+      "pass": true,
+      "detail": {
+        "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h1": "Tinjau proposal",
+        "summary": [
+          "Tinjau proposal",
+          "Terbitkan invoice · Versi 1 · Menunggu tinjauan"
+        ],
+        "reviewLinks": [
+          "/proposals"
+        ]
+      }
+    },
+    {
+      "id": "filter.chooseUpdatesControlOnly",
+      "pass": true,
+      "detail": {
+        "statusValue": "Saran",
+        "url": "/proposals",
+        "rows": 20
+      }
+    },
+    {
+      "id": "filter.applyStatus",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=ADVISORY",
+        "rows": 5,
+        "data": [
+          {
+            "type": "Tunggu",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000104",
+            "action": "Tinjau proposal Tunggu versi 1",
+            "height": 137.3
+          },
+          {
+            "type": "Tunggu",
+            "version": "v2",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000115",
+            "action": "Tinjau proposal Tunggu versi 2",
+            "height": 137.3
+          },
+          {
+            "type": "Kirim pengingat",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000116",
+            "action": "Tinjau proposal Kirim pengingat versi 1",
+            "height": 137.3
+          },
+          {
+            "type": "Butuh konteks",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000120",
+            "action": "Tinjau proposal Butuh konteks versi 1",
+            "height": 137.3
+          },
+          {
+            "type": "Butuh konteks",
+            "version": "v1",
+            "badge": "Saran",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000122",
+            "action": "Tinjau proposal Butuh konteks versi 1",
+            "height": 136.3
+          }
+        ],
+        "texts": [
+          "Tunggu v1 Saran Tunggu konfirmasi klien sebelum mengingatkan kembali. Dibuat 26 Des 2026 Tinjau proposal Tunggu versi 1",
+          "Tunggu v2 Saran Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya. Dibuat 15 Des 2026 Tinjau proposal Tunggu versi 2",
+          "Kirim pengingat v1 Saran Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 18 Des 2026 Dibuat 14 Des 2026 Tinjau proposal Kirim pengingat versi 1",
+          "Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1",
+          "Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1"
+        ],
+        "count": "5",
+        "listText": "Daftar proposal 5 Tunggu v1 Saran Tunggu konfirmasi klien sebelum mengingatkan kembali. Dibuat 26 Des 2026 Tinjau proposal Tunggu versi 1 Tunggu v2 Saran Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya. Dibuat 15 Des 2026 Tinjau proposal Tunggu versi 2 Kirim pengingat v1 Saran Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 18 Des 2026 Dibuat 14 Des 2026 Tinjau proposal Kirim pengingat versi 1 Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1 Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1",
+        "filterPresent": true,
+        "statusValue": "Saran",
+        "typeValue": "Semua jenis",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "notice": null,
+        "current": null,
+        "pageIds": [],
+        "prev": null,
+        "next": null
+      }
+    },
+    {
+      "id": "geometry.filteredStatus",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "filter.clear",
+      "pass": true,
+      "detail": {
+        "url": "/proposals",
+        "rows": 20,
+        "count": "23",
+        "statusValue": "Semua status",
+        "typeValue": "Semua jenis",
+        "resets": []
+      }
+    },
+    {
+      "id": "filter.combined",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=PENDING&type=ISSUE_INVOICE",
+        "rows": 3,
+        "data": [
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "height": 137.3
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v2",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000103",
+            "action": "Tinjau proposal Terbitkan invoice versi 2",
+            "height": 137.3
+          },
+          {
+            "type": "Terbitkan invoice",
+            "version": "v1",
+            "badge": "Menunggu tinjauan",
+            "clamp": "2",
+            "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000109",
+            "action": "Tinjau proposal Terbitkan invoice versi 1",
+            "height": 136.3
+          }
+        ],
+        "texts": [
+          "Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+          "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+          "Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+        ],
+        "count": "3",
+        "listText": "Daftar proposal 3 Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1 Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2 Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+        "filterPresent": true,
+        "statusValue": "Menunggu tinjauan",
+        "typeValue": "Terbitkan invoice",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "notice": null,
+        "current": null,
+        "pageIds": [],
+        "prev": null,
+        "next": null
+      }
+    },
+    {
+      "id": "state.typeFilterDirect",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?type=SETTLE_PAYMENT",
+        "types": [
+          "Pencatatan pembayaran",
+          "Pencatatan pembayaran",
+          "Pencatatan pembayaran",
+          "Pencatatan pembayaran",
+          "Pencatatan pembayaran"
+        ],
+        "versions": [
+          "v1",
+          "v1",
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "badges": [
+          "Menunggu tinjauan",
+          "Pembayaran tercatat",
+          "Disetujui, sedang diproses",
+          "Menunggu tinjauan",
+          "Dibatalkan"
+        ],
+        "count": "5",
+        "typeValue": "Pencatatan pembayaran",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "entry.dashboardAdvisory",
+      "pass": true,
+      "detail": {
+        "entry": "/proposals?status=ADVISORY",
+        "url": "/proposals?status=ADVISORY",
+        "rows": 5,
+        "badges": [
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran"
+        ],
+        "statusValue": "Saran"
+      }
+    },
+    {
+      "id": "context.invoice",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals",
+          "resetVariant": "soft"
+        },
+        "types": [
+          "Kirim pengingat",
+          "Pencatatan pembayaran"
+        ],
+        "versions": [
+          "v2",
+          "v1"
+        ],
+        "badges": [
+          "Menunggu tinjauan",
+          "Pembayaran tercatat"
+        ],
+        "count": "2",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "texts": [
+          "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+          "Pencatatan pembayaran v1 Pembayaran tercatat Pembayaran transfer manual Rp 1.800.000 tercatat untuk INV-2026-018. Dibuat 23 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1"
+        ]
+      }
+    },
+    {
+      "id": "geometry.contextInvoice",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "filter": {
+          "top": 157.6,
+          "bottom": 389.9,
+          "height": 232.3,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "notice": {
+          "top": 293.6,
+          "bottom": 389.9,
+          "height": 96.3,
+          "width": 952,
+          "left": 292,
+          "radius": "14px",
+          "padding": "12px 14px"
+        }
+      }
+    },
+    {
+      "id": "geometry.contextInvoice360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "cols": 1,
+        "notice": {
+          "top": 383.1,
+          "bottom": 479.4,
+          "height": 96.3,
+          "width": 328,
+          "left": 16,
+          "radius": "14px",
+          "padding": "12px 14px"
+        }
+      }
+    },
+    {
+      "id": "context.clearInvoice",
+      "pass": true,
+      "detail": {
+        "url": "/proposals",
+        "rows": 20,
+        "notice": null
+      }
+    },
+    {
+      "id": "context.milestone",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?milestoneId=d00d0000-0000-4000-8000-000000000202",
+        "notice": {
+          "title": "Untuk milestone ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals",
+          "resetVariant": "soft"
+        },
+        "types": [
+          "Terbitkan invoice",
+          "Terbitkan invoice"
+        ],
+        "versions": [
+          "v2",
+          "v1"
+        ],
+        "count": "2",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "texts": [
+          "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+          "Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+        ]
+      }
+    },
+    {
+      "id": "context.clearMilestone",
+      "pass": true,
+      "detail": "reset to full list"
+    },
+    {
+      "id": "context.combined",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111&status=EXECUTED",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals?status=EXECUTED",
+          "resetVariant": "soft"
+        },
+        "types": [
+          "Pencatatan pembayaran"
+        ],
+        "badges": [
+          "Pembayaran tercatat"
+        ],
+        "count": "1",
+        "statusValue": "Tindakan selesai",
+        "typeValue": "Semua jenis",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/proposals?status=EXECUTED",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "context.clearContextKeepsFilter",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=EXECUTED",
+        "types": [
+          "Kirim pengingat",
+          "Terbitkan invoice",
+          "Pencatatan pembayaran"
+        ],
+        "badges": [
+          "Email diterima penyedia untuk dikirim",
+          "Email diterima penyedia untuk dikirim",
+          "Pembayaran tercatat"
+        ],
+        "notice": null,
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "statusValue": "Tindakan selesai"
+      }
+    },
+    {
+      "id": "context.clearFilterKeepsContext",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+        "rows": 2,
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals",
+          "resetVariant": "soft"
+        },
+        "statusValue": "Semua status",
+        "typeValue": "Semua jenis",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "filter.keepsContext",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?type=SEND_REMINDER&invoiceId=11111111-1111-4111-8111-111111111111",
+        "rows": 1,
+        "typeValue": "Kirim pengingat",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals?type=SEND_REMINDER",
+          "resetVariant": "soft"
+        },
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/proposals?type=SEND_REMINDER",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "text": "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2"
+      }
+    },
+    {
+      "id": "filter.resetsKeepLimit",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?limit=10&invoiceId=11111111-1111-4111-8111-111111111111&status=EXECUTED",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111&limit=10",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/proposals?status=EXECUTED&limit=10",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals?status=EXECUTED&limit=10",
+          "resetVariant": "soft"
+        }
+      }
+    },
+    {
+      "id": "state.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=ADVISORY&type=SETTLE_PAYMENT",
+        "listText": "Daftar proposal 0 Tidak ada proposal yang cocok Coba ubah atau hapus filter untuk melihat proposal lain. Hapus filter",
+        "count": "0",
+        "statusValue": "Saran",
+        "typeValue": "Pencatatan pembayaran",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "geometry.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.filteredEmpty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.filteredEmptyReset",
+      "pass": true,
+      "detail": {
+        "url": "/proposals",
+        "rows": 20,
+        "statusValue": "Semua status",
+        "typeValue": "Semua jenis"
+      }
+    },
+    {
+      "id": "state.unownedContext",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?invoiceId=c9999999-9999-4999-8999-999999999999",
+        "listText": "Daftar proposal 0 Tidak ada proposal yang cocok Coba ubah atau hapus filter untuk melihat proposal lain. Hapus filter",
+        "count": "0",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/proposals",
+          "resetVariant": "soft"
+        },
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "context"
+          },
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ],
+        "leaksId": false
+      }
+    },
+    {
+      "id": "pagination.page2",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?page=2",
+        "types": [
+          "Butuh konteks",
+          "Pencatatan pembayaran",
+          "Butuh konteks"
+        ],
+        "badges": [
+          "Saran",
+          "Dibatalkan",
+          "Saran"
+        ],
+        "texts": [
+          "Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1",
+          "Pencatatan pembayaran v1 Dibatalkan Pembayaran ganda dibatalkan setelah dicek manual. Dibuat 9 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+          "Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1"
+        ],
+        "count": "23",
+        "info": "Halaman 2 dari 2",
+        "current": "2",
+        "prev": "/proposals?page=1",
+        "next": null
+      }
+    },
+    {
+      "id": "pagination.nextLink",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?page=2",
+        "info": "Halaman 2 dari 2",
+        "current": "2"
+      }
+    },
+    {
+      "id": "pagination.backRestores",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "current": "1"
+      }
+    },
+    {
+      "id": "pagination.limit",
+      "pass": true,
+      "detail": {
+        "rows": 10,
+        "info": "Halaman 1 dari 3",
+        "next": "/proposals?limit=10&page=2",
+        "last": {
+          "type": "Terbitkan invoice",
+          "version": "v1",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000109",
+          "action": "Tinjau proposal Terbitkan invoice versi 1",
+          "height": 136.3
+        }
+      }
+    },
+    {
+      "id": "pagination.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?limit=10&page=2",
+        "rows": 10,
+        "info": "Halaman 2 dari 3",
+        "first": "Kirim pengingat v3 Menunggu tinjauan Invoice INV-2026-009 lewat jatuh tempo 5 hari; belum ada pembayaran atau janji pembayaran, dan klien belum membalas pengingat sebelumnya yang dikirim ke alamat email utama. Jatuh tempo 5 Jan 2027 Dibuat 20 Des 2026 Tinjau proposal Kirim pengingat versi 3",
+        "last": "Terbitkan invoice v1 Email gagal dikirim Penerbitan invoice gagal dikirim; periksa email klien. Jatuh tempo 22 Jan 2027 Dibuat 11 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+        "prev": "/proposals?limit=10&page=1"
+      }
+    },
+    {
+      "id": "filter.keepsLimitResetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?limit=10&status=ADVISORY",
+        "rows": 5,
+        "count": "5",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals?limit=10",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "filter.resetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=PENDING",
+        "rows": 7,
+        "count": "7"
+      }
+    },
+    {
+      "id": "state.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?page=9",
+        "listText": "Daftar proposal Halaman ini di luar jangkauan Daftar proposal tidak punya halaman ini. Kembali ke halaman 1",
+        "count": null,
+        "rows": 0,
+        "pagination": null,
+        "retryHref": "/proposals",
+        "retryVariant": "soft",
+        "retryHeight": 44
+      }
+    },
+    {
+      "id": "geometry.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeReset",
+      "pass": true,
+      "detail": {
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeFiltered",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Halaman ini di luar jangkauan Daftar proposal tidak punya halaman ini. Kembali ke halaman 1",
+        "statusValue": "Saran",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "retryHref": "/proposals?status=ADVISORY",
+        "retryVariant": "soft"
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeFilteredReset",
+      "pass": true,
+      "detail": "filtered page 1"
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar proposal belum bisa dimuatMuat ulang daftar proposal.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Proposals"
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "first": "Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+      }
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar proposal belum bisa dimuatMuat ulang daftar proposal.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Proposals"
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar proposal belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Proposals"
+      }
+    },
+    {
+      "id": "state.api400",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=PENDING",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/proposals",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ],
+        "filterPresent": true,
+        "statusValue": "Menunggu tinjauan"
+      }
+    },
+    {
+      "id": "geometry.api400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.api400Reset",
+      "pass": true,
+      "detail": {
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke data ini",
+        "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+        "back": "/",
+        "primary": 1,
+        "list": false,
+        "filter": false,
+        "rows": 0,
+        "buttons": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke data ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fproposals%3Fstatus%3DADVISORY&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fproposals%3Fstatus%3DPENDING",
+        "email": true
+      }
+    },
+    {
+      "id": "state.invalidParams.status",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "geometry.invalidParams",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.invalidParamsReset",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "filter": true
+      }
+    },
+    {
+      "id": "state.invalidParams.type",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.invoiceId",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.milestoneId",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.page0",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.limit500",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/proposals",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "text": "Daftar proposal 0 Belum ada proposal Jalankan cek agent dari Dashboard untuk membuat proposal baru. Buka Dashboard",
+        "count": "0",
+        "ctas": [
+          {
+            "text": "Buka Dashboard",
+            "href": "/",
+            "variant": "soft",
+            "height": 44
+          }
+        ],
+        "resets": 0,
+        "rows": 0,
+        "pagination": false,
+        "filters": true
+      }
+    },
+    {
+      "id": "geometry.empty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.empty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "failures": [],
+        "cols": 1
+      }
+    },
+    {
+      "id": "state.emptyToDashboard",
+      "pass": true,
+      "detail": {
+        "path": "/",
+        "pending": true
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": [],
+        "h1": 1,
+        "text": "Proposals",
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat daftar proposal."
+        ],
+        "skeletons": 38,
+        "buttons": 0,
+        "filter": false,
+        "list": false,
+        "h1": "Proposals",
+        "description": "Proposals Review rekomendasi agent sebelum ada invoice atau email yang dikirim.",
+        "busy": true
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.statusFocus",
+      "pass": true,
+      "detail": {
+        "id": "proposal-filter-status",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.selectStatus",
+      "pass": true,
+      "detail": {
+        "opened": {
+          "open": true,
+          "highlighted": "Semua status"
+        },
+        "moved": "Saran",
+        "selected": {
+          "text": "Saran",
+          "focus": "proposal-filter-status",
+          "url": "/proposals"
+        }
+      }
+    },
+    {
+      "id": "keyboard.tabToType",
+      "pass": true,
+      "detail": {
+        "id": "proposal-filter-type",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.tabOrder",
+      "pass": true,
+      "detail": {
+        "typeFocus": {
+          "id": "proposal-filter-type",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "applyFocus": {
+          "text": "Terapkan",
+          "type": "submit",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "linkFocus": {
+          "tag": "A",
+          "text": "Tinjau proposal Terbitkan invoice versi 1",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        }
+      }
+    },
+    {
+      "id": "keyboard.reviewByEnter",
+      "pass": true,
+      "detail": {
+        "h1": "Tinjau proposal",
+        "summary": [
+          "Tinjau proposal",
+          "Terbitkan invoice · Versi 1 · Menunggu tinjauan"
+        ]
+      }
+    },
+    {
+      "id": "keyboard.filterByEnter",
+      "pass": true,
+      "detail": {
+        "focusText": "Terapkan",
+        "url": "/proposals?status=ADVISORY",
+        "rows": 5,
+        "statusValue": "Saran",
+        "badges": [
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran"
+        ]
+      }
+    },
+    {
+      "id": "reducedMotion.skeleton",
+      "pass": true,
+      "detail": {
+        "found": true,
+        "animation": "none",
+        "opacity": "0.7"
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none",
+        "skeletonBlocks": 0
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "proposals_filled_1280x800.png",
+    "proposals_filled_1024x768.png",
+    "proposals_filled_768x1024.png",
+    "proposals_filled_360x640.png",
+    "state_row_to_review_1280x800.png",
+    "state_filtered_status_1280x800.png",
+    "state_filtered_combined_1280x800.png",
+    "state_filtered_type_1280x800.png",
+    "state_context_invoice_1280x800.png",
+    "state_context_invoice_360x640.png",
+    "state_context_milestone_1280x800.png",
+    "state_context_combined_1280x800.png",
+    "state_filtered_empty_1280x800.png",
+    "state_filtered_empty_360x640.png",
+    "state_filtered_empty_context_1280x800.png",
+    "state_page2_1280x800.png",
+    "state_limit_page2_1280x800.png",
+    "state_page_out_of_range_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_network_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_invalid_params_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_loading_1280x800.png",
+    "state_loading_reduced_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Proposals",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proposal:page"
+      ],
+      "rows": 20,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 281.6,
+        "height": 124,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 297.6,
+        "bottom": 3208.8,
+        "height": 2911.2,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 362.6,
+        "bottom": 499.9,
+        "height": 137.3,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3127.8,
+        "bottom": 3188.8,
+        "height": 61,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Proposals",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proposal:page"
+      ],
+      "rows": 20,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 281.6,
+        "height": 124,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 297.6,
+        "bottom": 3229.1,
+        "height": 2931.5,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 362.6,
+        "bottom": 520.2,
+        "height": 157.6,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3148.1,
+        "bottom": 3209.1,
+        "height": 61,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Proposals",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proposal:page"
+      ],
+      "rows": 20,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 72,
+        "bottom": 133.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 153.6,
+        "bottom": 277.6,
+        "height": 124,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 293.6,
+        "bottom": 3225.1,
+        "height": 2931.5,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 358.6,
+        "bottom": 516.2,
+        "height": 157.6,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3144.1,
+        "bottom": 3205.1,
+        "height": 61,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Proposals",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proposal:page"
+      ],
+      "rows": 20,
+      "filterCols": 1,
+      "headerRect": {
+        "top": 68,
+        "bottom": 147.1,
+        "height": 79.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 167.1,
+        "bottom": 371.1,
+        "height": 204,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 387.1,
+        "bottom": 4395.7,
+        "height": 4008.6,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "rowRect": {
+        "top": 446.1,
+        "bottom": 633.7,
+        "height": 187.6,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 4292.7,
+        "bottom": 4381.7,
+        "height": 89,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "clamp360": {
+      "height": 40.6,
+      "lineHeight": 20.3,
+      "clamp": "2",
+      "overflow": "hidden",
+      "textLen": 172
+    }
+  },
+  "states": {
+    "filled": {
+      "title": "Proposals Review rekomendasi agent sebelum ada invoice atau email yang dikirim.",
+      "headerActions": 0,
+      "filterLabels": [
+        "Status",
+        "Jenis"
+      ],
+      "statusValue": "Semua status",
+      "typeValue": "Semua jenis",
+      "apply": [
+        {
+          "text": "Terapkan",
+          "variant": "soft"
+        }
+      ],
+      "filterReset": 0,
+      "notices": 0,
+      "cardTitle": "Daftar proposal 23",
+      "count": "23",
+      "data": [
+        {
+          "type": "Terbitkan invoice",
+          "version": "v1",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "action": "Tinjau proposal Terbitkan invoice versi 1",
+          "linkHeight": 44,
+          "height": 137.3,
+          "hasDue": false
+        },
+        {
+          "type": "Kirim pengingat",
+          "version": "v2",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000101",
+          "action": "Tinjau proposal Kirim pengingat versi 2",
+          "linkHeight": 44,
+          "height": 137.3,
+          "hasDue": true
+        },
+        {
+          "type": "Pencatatan pembayaran",
+          "version": "v1",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000102",
+          "action": "Tinjau proposal Pencatatan pembayaran versi 1",
+          "linkHeight": 44,
+          "height": 137.3,
+          "hasDue": false
+        },
+        {
+          "type": "Terbitkan invoice",
+          "version": "v2",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000103",
+          "action": "Tinjau proposal Terbitkan invoice versi 2",
+          "linkHeight": 44,
+          "height": 137.3,
+          "hasDue": true
+        }
+      ],
+      "texts": [
+        "Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+        "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+        "Pencatatan pembayaran v1 Menunggu tinjauan Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-019. Dibuat 28 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+        "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2"
+      ],
+      "firstHref": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "linkCount": 20,
+      "pagination": "Halaman 1 dari 2",
+      "current": "1",
+      "next": "/proposals?page=2",
+      "posts": 0,
+      "applyOnlyButton": [],
+      "filterWidths": [
+        470,
+        470
+      ]
+    },
+    "rowToReview": {
+      "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "h1": "Tinjau proposal",
+      "summary": [
+        "Tinjau proposal",
+        "Terbitkan invoice · Versi 1 · Menunggu tinjauan"
+      ],
+      "reviewLinks": [
+        "/proposals"
+      ]
+    },
+    "typeFilter": {
+      "url": "/proposals?type=SETTLE_PAYMENT",
+      "types": [
+        "Pencatatan pembayaran",
+        "Pencatatan pembayaran",
+        "Pencatatan pembayaran",
+        "Pencatatan pembayaran",
+        "Pencatatan pembayaran"
+      ],
+      "versions": [
+        "v1",
+        "v1",
+        "v1",
+        "v1",
+        "v1"
+      ],
+      "badges": [
+        "Menunggu tinjauan",
+        "Pembayaran tercatat",
+        "Disetujui, sedang diproses",
+        "Menunggu tinjauan",
+        "Dibatalkan"
+      ],
+      "count": "5",
+      "typeValue": "Pencatatan pembayaran",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ]
+    },
+    "contextInvoice": {
+      "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals",
+        "resetVariant": "soft"
+      },
+      "types": [
+        "Kirim pengingat",
+        "Pencatatan pembayaran"
+      ],
+      "versions": [
+        "v2",
+        "v1"
+      ],
+      "badges": [
+        "Menunggu tinjauan",
+        "Pembayaran tercatat"
+      ],
+      "count": "2",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "texts": [
+        "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2",
+        "Pencatatan pembayaran v1 Pembayaran tercatat Pembayaran transfer manual Rp 1.800.000 tercatat untuk INV-2026-018. Dibuat 23 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1"
+      ]
+    },
+    "contextMilestone": {
+      "url": "/proposals?milestoneId=d00d0000-0000-4000-8000-000000000202",
+      "notice": {
+        "title": "Untuk milestone ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals",
+        "resetVariant": "soft"
+      },
+      "types": [
+        "Terbitkan invoice",
+        "Terbitkan invoice"
+      ],
+      "versions": [
+        "v2",
+        "v1"
+      ],
+      "count": "2",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "texts": [
+        "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+        "Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+      ]
+    },
+    "filteredEmpty": {
+      "url": "/proposals?status=ADVISORY&type=SETTLE_PAYMENT",
+      "listText": "Daftar proposal 0 Tidak ada proposal yang cocok Coba ubah atau hapus filter untuk melihat proposal lain. Hapus filter",
+      "count": "0",
+      "statusValue": "Saran",
+      "typeValue": "Pencatatan pembayaran",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ]
+    },
+    "unownedContext": {
+      "url": "/proposals?invoiceId=c9999999-9999-4999-8999-999999999999",
+      "listText": "Daftar proposal 0 Tidak ada proposal yang cocok Coba ubah atau hapus filter untuk melihat proposal lain. Hapus filter",
+      "count": "0",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals",
+        "resetVariant": "soft"
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "context"
+        },
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ],
+      "leaksId": false
+    },
+    "pageOutOfRange": {
+      "url": "/proposals?page=9",
+      "listText": "Daftar proposal Halaman ini di luar jangkauan Daftar proposal tidak punya halaman ini. Kembali ke halaman 1",
+      "count": null,
+      "rows": 0,
+      "pagination": null,
+      "retryHref": "/proposals",
+      "retryVariant": "soft",
+      "retryHeight": 44
+    },
+    "pageOutOfRangeFiltered": {
+      "listText": "Daftar proposal Halaman ini di luar jangkauan Daftar proposal tidak punya halaman ini. Kembali ke halaman 1",
+      "statusValue": "Saran",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "retryHref": "/proposals?status=ADVISORY",
+      "retryVariant": "soft"
+    },
+    "readError": {
+      "alerts": [
+        "Daftar proposal belum bisa dimuatMuat ulang daftar proposal.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Proposals"
+    },
+    "readNetwork": {
+      "alerts": [
+        "Daftar proposal belum bisa dimuatMuat ulang daftar proposal.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Proposals"
+    },
+    "read429": {
+      "alerts": [
+        "Daftar proposal belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Proposals"
+    },
+    "api400": {
+      "url": "/proposals?status=PENDING",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ],
+      "filterPresent": true,
+      "statusValue": "Menunggu tinjauan"
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke data ini",
+      "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+      "back": "/",
+      "primary": 1,
+      "list": false,
+      "filter": false,
+      "rows": 0,
+      "buttons": 0
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Fproposals%3Fstatus%3DADVISORY&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Fproposals%3Fstatus%3DPENDING",
+      "email": true
+    },
+    "invalid_status": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_type": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_invoiceId": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_milestoneId": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_page0": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_limit500": {
+      "listText": "Daftar proposal Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/proposals",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "empty": {
+      "text": "Daftar proposal 0 Belum ada proposal Jalankan cek agent dari Dashboard untuk membuat proposal baru. Buka Dashboard",
+      "count": "0",
+      "ctas": [
+        {
+          "text": "Buka Dashboard",
+          "href": "/",
+          "variant": "soft",
+          "height": 44
+        }
+      ],
+      "resets": 0,
+      "rows": 0,
+      "pagination": false,
+      "filters": true
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat daftar proposal."
+      ],
+      "skeletons": 38,
+      "buttons": 0,
+      "filter": false,
+      "list": false,
+      "h1": "Proposals",
+      "description": "Proposals Review rekomendasi agent sebelum ada invoice atau email yang dikirim.",
+      "busy": true
+    }
+  },
+  "interactions": {
+    "filterStatus": {
+      "url": "/proposals?status=ADVISORY",
+      "rows": 5,
+      "data": [
+        {
+          "type": "Tunggu",
+          "version": "v1",
+          "badge": "Saran",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000104",
+          "action": "Tinjau proposal Tunggu versi 1",
+          "height": 137.3
+        },
+        {
+          "type": "Tunggu",
+          "version": "v2",
+          "badge": "Saran",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000115",
+          "action": "Tinjau proposal Tunggu versi 2",
+          "height": 137.3
+        },
+        {
+          "type": "Kirim pengingat",
+          "version": "v1",
+          "badge": "Saran",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000116",
+          "action": "Tinjau proposal Kirim pengingat versi 1",
+          "height": 137.3
+        },
+        {
+          "type": "Butuh konteks",
+          "version": "v1",
+          "badge": "Saran",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000120",
+          "action": "Tinjau proposal Butuh konteks versi 1",
+          "height": 137.3
+        },
+        {
+          "type": "Butuh konteks",
+          "version": "v1",
+          "badge": "Saran",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000122",
+          "action": "Tinjau proposal Butuh konteks versi 1",
+          "height": 136.3
+        }
+      ],
+      "texts": [
+        "Tunggu v1 Saran Tunggu konfirmasi klien sebelum mengingatkan kembali. Dibuat 26 Des 2026 Tinjau proposal Tunggu versi 1",
+        "Tunggu v2 Saran Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya. Dibuat 15 Des 2026 Tinjau proposal Tunggu versi 2",
+        "Kirim pengingat v1 Saran Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 18 Des 2026 Dibuat 14 Des 2026 Tinjau proposal Kirim pengingat versi 1",
+        "Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1",
+        "Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1"
+      ],
+      "count": "5",
+      "listText": "Daftar proposal 5 Tunggu v1 Saran Tunggu konfirmasi klien sebelum mengingatkan kembali. Dibuat 26 Des 2026 Tinjau proposal Tunggu versi 1 Tunggu v2 Saran Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya. Dibuat 15 Des 2026 Tinjau proposal Tunggu versi 2 Kirim pengingat v1 Saran Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 18 Des 2026 Dibuat 14 Des 2026 Tinjau proposal Kirim pengingat versi 1 Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1 Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1",
+      "filterPresent": true,
+      "statusValue": "Saran",
+      "typeValue": "Semua jenis",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "notice": null,
+      "current": null,
+      "pageIds": [],
+      "prev": null,
+      "next": null
+    },
+    "filterClear": {
+      "url": "/proposals",
+      "rows": 20,
+      "count": "23",
+      "statusValue": "Semua status",
+      "typeValue": "Semua jenis",
+      "resets": []
+    },
+    "filterCombined": {
+      "url": "/proposals?status=PENDING&type=ISSUE_INVOICE",
+      "rows": 3,
+      "data": [
+        {
+          "type": "Terbitkan invoice",
+          "version": "v1",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "action": "Tinjau proposal Terbitkan invoice versi 1",
+          "height": 137.3
+        },
+        {
+          "type": "Terbitkan invoice",
+          "version": "v2",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000103",
+          "action": "Tinjau proposal Terbitkan invoice versi 2",
+          "height": 137.3
+        },
+        {
+          "type": "Terbitkan invoice",
+          "version": "v1",
+          "badge": "Menunggu tinjauan",
+          "clamp": "2",
+          "href": "/proposals/b0b0b0b0-0000-4000-8000-000000000109",
+          "action": "Tinjau proposal Terbitkan invoice versi 1",
+          "height": 136.3
+        }
+      ],
+      "texts": [
+        "Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+        "Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2",
+        "Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1"
+      ],
+      "count": "3",
+      "listText": "Daftar proposal 3 Terbitkan invoice v1 Menunggu tinjauan Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan. Dibuat 30 Des 2026 Tinjau proposal Terbitkan invoice versi 1 Terbitkan invoice v2 Menunggu tinjauan Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027. Jatuh tempo 12 Jan 2027 Dibuat 27 Des 2026 Tinjau proposal Terbitkan invoice versi 2 Terbitkan invoice v1 Menunggu tinjauan Milestone Pemeliharaan selesai; siap ditagihkan. Jatuh tempo 18 Jan 2027 Dibuat 21 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+      "filterPresent": true,
+      "statusValue": "Menunggu tinjauan",
+      "typeValue": "Terbitkan invoice",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "notice": null,
+      "current": null,
+      "pageIds": [],
+      "prev": null,
+      "next": null
+    },
+    "dashboardAdvisory": {
+      "entry": "/proposals?status=ADVISORY",
+      "url": "/proposals?status=ADVISORY",
+      "rows": 5,
+      "badges": [
+        "Saran",
+        "Saran",
+        "Saran",
+        "Saran",
+        "Saran"
+      ],
+      "statusValue": "Saran"
+    },
+    "contextCombined": {
+      "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111&status=EXECUTED",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals?status=EXECUTED",
+        "resetVariant": "soft"
+      },
+      "types": [
+        "Pencatatan pembayaran"
+      ],
+      "badges": [
+        "Pembayaran tercatat"
+      ],
+      "count": "1",
+      "statusValue": "Tindakan selesai",
+      "typeValue": "Semua jenis",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/proposals?status=EXECUTED",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ]
+    },
+    "clearContextKeepsFilter": {
+      "url": "/proposals?status=EXECUTED",
+      "types": [
+        "Kirim pengingat",
+        "Terbitkan invoice",
+        "Pencatatan pembayaran"
+      ],
+      "badges": [
+        "Email diterima penyedia untuk dikirim",
+        "Email diterima penyedia untuk dikirim",
+        "Pembayaran tercatat"
+      ],
+      "notice": null,
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "statusValue": "Tindakan selesai"
+    },
+    "clearFilterKeepsContext": {
+      "url": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+      "rows": 2,
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals",
+        "resetVariant": "soft"
+      },
+      "statusValue": "Semua status",
+      "typeValue": "Semua jenis",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ]
+    },
+    "filterKeepsContext": {
+      "url": "/proposals?type=SEND_REMINDER&invoiceId=11111111-1111-4111-8111-111111111111",
+      "rows": 1,
+      "typeValue": "Kirim pengingat",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals?type=SEND_REMINDER",
+        "resetVariant": "soft"
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/proposals?type=SEND_REMINDER",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "text": "Kirim pengingat v2 Menunggu tinjauan Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran. Jatuh tempo 28 Des 2026 Dibuat 29 Des 2026 Tinjau proposal Kirim pengingat versi 2"
+    },
+    "resetsKeepLimit": {
+      "url": "/proposals?limit=10&invoiceId=11111111-1111-4111-8111-111111111111&status=EXECUTED",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals?invoiceId=11111111-1111-4111-8111-111111111111&limit=10",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/proposals?status=EXECUTED&limit=10",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/proposals?status=EXECUTED&limit=10",
+        "resetVariant": "soft"
+      }
+    },
+    "page2": {
+      "url": "/proposals?page=2",
+      "types": [
+        "Butuh konteks",
+        "Pencatatan pembayaran",
+        "Butuh konteks"
+      ],
+      "badges": [
+        "Saran",
+        "Dibatalkan",
+        "Saran"
+      ],
+      "texts": [
+        "Butuh konteks v1 Saran Butuh konteks biaya proyek untuk menilai margin sebelum menagih. Dibuat 10 Des 2026 Tinjau proposal Butuh konteks versi 1",
+        "Pencatatan pembayaran v1 Dibatalkan Pembayaran ganda dibatalkan setelah dicek manual. Dibuat 9 Des 2026 Tinjau proposal Pencatatan pembayaran versi 1",
+        "Butuh konteks v1 Saran Butuh konteks status kontrak sebelum memberi saran pengingat. Dibuat 8 Des 2026 Tinjau proposal Butuh konteks versi 1"
+      ],
+      "count": "23",
+      "info": "Halaman 2 dari 2",
+      "current": "2",
+      "prev": "/proposals?page=1",
+      "next": null
+    },
+    "limitPage2": {
+      "url": "/proposals?limit=10&page=2",
+      "rows": 10,
+      "info": "Halaman 2 dari 3",
+      "first": "Kirim pengingat v3 Menunggu tinjauan Invoice INV-2026-009 lewat jatuh tempo 5 hari; belum ada pembayaran atau janji pembayaran, dan klien belum membalas pengingat sebelumnya yang dikirim ke alamat email utama. Jatuh tempo 5 Jan 2027 Dibuat 20 Des 2026 Tinjau proposal Kirim pengingat versi 3",
+      "last": "Terbitkan invoice v1 Email gagal dikirim Penerbitan invoice gagal dikirim; periksa email klien. Jatuh tempo 22 Jan 2027 Dibuat 11 Des 2026 Tinjau proposal Terbitkan invoice versi 1",
+      "prev": "/proposals?limit=10&page=1"
+    },
+    "limitFilter": {
+      "url": "/proposals?limit=10&status=ADVISORY",
+      "rows": 5,
+      "count": "5",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/proposals?limit=10",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ]
+    },
+    "filterResetsPage": {
+      "url": "/proposals?status=PENDING",
+      "rows": 7,
+      "count": "7"
+    }
+  },
+  "keyboard": {
+    "skip": {
+      "skip": {
+        "text": "Lewati ke konten",
+        "visible": true,
+        "h": 44
+      },
+      "target": "workspace-content"
+    },
+    "selectStatus": {
+      "opened": {
+        "open": true,
+        "highlighted": "Semua status"
+      },
+      "moved": "Saran",
+      "selected": {
+        "text": "Saran",
+        "focus": "proposal-filter-status",
+        "url": "/proposals"
+      }
+    },
+    "tabOrder": {
+      "typeFocus": {
+        "id": "proposal-filter-type",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "applyFocus": {
+        "text": "Terapkan",
+        "type": "submit",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "linkFocus": {
+        "tag": "A",
+        "text": "Tinjau proposal Terbitkan invoice versi 1",
+        "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    "filterByEnter": {
+      "focusText": "Terapkan",
+      "url": "/proposals?status=ADVISORY",
+      "rows": 5,
+      "statusValue": "Saran",
+      "badges": [
+        "Saran",
+        "Saran",
+        "Saran",
+        "Saran",
+        "Saran"
+      ]
+    }
+  },
+  "reducedMotion": {
+    "skeleton": {
+      "found": true,
+      "animation": "none",
+      "opacity": "0.7"
+    },
+    "pageAnimation": "none",
+    "skeletonBlocks": 0
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 121,
+  "total": 121
+}

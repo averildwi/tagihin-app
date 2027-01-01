@@ -612,6 +612,68 @@ function resetProposalScenario() {
   return proposalState;
 }
 
+/* ---------- PG-WS-7 proposals list ---------- */
+const PROPOSAL_LIST_MS = 'd00d0000-0000-4000-8000-000000000202';
+let proposalsListState = null;
+
+const PROPOSALS_FILLED_SPECS = [
+  { type: 'ISSUE_INVOICE', status: 'PENDING', version: 1, reason: 'Revisi sudah dikonfirmasi; termin Rp 2.400.000 siap ditagihkan. Tentukan jatuh tempo invoice sebelum menyetujui penerbitan.' },
+  { type: 'SEND_REMINDER', status: 'PENDING', version: 2, dueOn: '2026-12-28', invoiceId: INVOICE_ID, reason: 'Invoice INV-2026-018 lewat jatuh tempo 3 hari dan belum ada janji pembayaran.' },
+  { type: 'SETTLE_PAYMENT', status: 'PENDING', version: 1, reason: 'Pembayaran QRIS uji coba Rp 1.800.000 terdeteksi untuk INV-2026-019.' },
+  { type: 'ISSUE_INVOICE', status: 'PENDING', version: 2, dueOn: '2027-01-12', milestoneId: PROPOSAL_LIST_MS, reason: 'Revisi siap ditagihkan; jatuh tempo disepakati 12 Jan 2027.' },
+  { type: 'WAIT', status: 'ADVISORY', version: 1, reason: 'Tunggu konfirmasi klien sebelum mengingatkan kembali.' },
+  { type: 'SEND_REMINDER', status: 'EXECUTED', version: 2, dueOn: '2026-12-27', reason: 'Pengingat dikirim untuk INV-2026-014 yang lewat jatuh tempo.' },
+  { type: 'ISSUE_INVOICE', status: 'EXECUTED', version: 2, dueOn: '2027-01-10', reason: 'Termin Pelunasan siap ditagihkan; invoice terbit dengan link publik.' },
+  { type: 'SETTLE_PAYMENT', status: 'EXECUTED', version: 1, invoiceId: INVOICE_ID, reason: 'Pembayaran transfer manual Rp 1.800.000 tercatat untuk INV-2026-018.' },
+  { type: 'SEND_REMINDER', status: 'SKIPPED', version: 1, dueOn: '2026-12-15', reason: 'Pengingat dilewati karena klien sudah berjanji membayar.' },
+  { type: 'ISSUE_INVOICE', status: 'PENDING', version: 1, dueOn: '2027-01-18', milestoneId: PROPOSAL_LIST_MS, reason: 'Milestone Pemeliharaan selesai; siap ditagihkan.' },
+  { type: 'SEND_REMINDER', status: 'PENDING', version: 3, dueOn: '2027-01-05', reason: 'Invoice INV-2026-009 lewat jatuh tempo 5 hari; belum ada pembayaran atau janji pembayaran, dan klien belum membalas pengingat sebelumnya yang dikirim ke alamat email utama.' },
+  { type: 'ISSUE_INVOICE', status: 'APPROVED', version: 2, dueOn: '2027-01-08', reason: 'Termin Revisi disetujui; menunggu penerbitan invoice.' },
+  { type: 'SETTLE_PAYMENT', status: 'APPROVED', version: 1, reason: 'Pembayaran QRIS uji coba Rp 900.000 disetujui; menunggu pencatatan.' },
+  { type: 'ISSUE_INVOICE', status: 'SKIPPED', version: 1, dueOn: '2027-01-15', reason: 'Termin Desain dilewati untuk saat ini.' },
+  { type: 'ISSUE_INVOICE', status: 'CANCELLED', version: 1, dueOn: '2027-01-03', reason: 'Termin Desain dibatalkan karena milestone berubah.' },
+  { type: 'WAIT', status: 'ADVISORY', version: 2, reason: 'Tunggu penyelesaian rekonsiliasi sebelum tindakan berikutnya.' },
+  { type: 'SEND_REMINDER', status: 'ADVISORY', version: 1, dueOn: '2026-12-18', reason: 'Invoice INV-2026-006 lewat jatuh tempo 3 hari dan belum ada janji pembayaran.' },
+  { type: 'SEND_REMINDER', status: 'UNCONFIRMED', version: 2, dueOn: '2026-12-22', reason: 'Hasil pengiriman pengingat sebelumnya belum terkonfirmasi.' },
+  { type: 'SETTLE_PAYMENT', status: 'PENDING', version: 1, reason: 'Pembayaran transfer manual Rp 600.000 menunggu tinjauan.' },
+  { type: 'ISSUE_INVOICE', status: 'FAILED', version: 1, dueOn: '2027-01-22', reason: 'Penerbitan invoice gagal dikirim; periksa email klien.' },
+  { type: 'NEEDS_CONTEXT', status: 'ADVISORY', version: 1, reason: 'Butuh konteks biaya proyek untuk menilai margin sebelum menagih.' },
+  { type: 'SETTLE_PAYMENT', status: 'CANCELLED', version: 1, reason: 'Pembayaran ganda dibatalkan setelah dicek manual.' },
+  { type: 'NEEDS_CONTEXT', status: 'ADVISORY', version: 1, reason: 'Butuh konteks status kontrak sebelum memberi saran pengingat.' },
+];
+
+function buildProposalList() {
+  return PROPOSALS_FILLED_SPECS.map((spec, index) => {
+    const n = index + 1;
+    return {
+      id: n === 1 ? PROPOSAL_ID : `b0b0b0b0-0000-4000-8000-${String(99 + n).padStart(12, '0')}`,
+      type: spec.type,
+      status: spec.status,
+      version: spec.version,
+      milestoneId: spec.milestoneId ?? null,
+      invoiceId: spec.invoiceId ?? null,
+      reason: spec.reason,
+      facts: [],
+      dueOn: spec.dueOn ?? null,
+      dueOnSource: spec.dueOn ? 'AGREED' : null,
+      dueOnEditable: false,
+      recipientEmail: null,
+      emailSubject: null,
+      emailBody: null,
+      canApprove: false,
+      approvedById: null,
+      approvedAt: null,
+      createdAt: new Date(Date.UTC(2026, 11, 30 - (n - 1), 9, 42)).toISOString(),
+    };
+  });
+}
+
+function resetProposalsScenario() {
+  proposalState = null;
+  proposalsListState = { rows: scenario === 'proposals_empty' ? [] : buildProposalList() };
+  return proposalsListState;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const p = url.pathname;
@@ -638,6 +700,7 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.invoicesDelayMs === 'number') invoicesDelayMs = body.invoicesDelayMs;
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
+    if (scenarioChanged && scenario.startsWith('proposals_')) resetProposalsScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
@@ -687,7 +750,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
-    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -730,6 +793,27 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === 'GET' && p === '/api/proposals') {
     if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario.startsWith('proposals_')) {
+      if (scenario === 'proposals_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'proposals_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'proposals_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'proposals_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'proposals_filter_400') return send(400, failure(400, ['status: status must be one of the allowed values'], 'Bad Request'));
+      if (!proposalsListState) resetProposalsScenario();
+      const pStatus = (url.searchParams.get('status') ?? '').trim();
+      const pType = (url.searchParams.get('type') ?? '').trim();
+      const pInvoice = (url.searchParams.get('invoiceId') ?? '').trim().toLowerCase();
+      const pMilestone = (url.searchParams.get('milestoneId') ?? '').trim().toLowerCase();
+      const pPage = Number(url.searchParams.get('page') ?? '1');
+      const pLimit = Number(url.searchParams.get('limit') ?? '20');
+      const rows = proposalsListState.rows.filter((item) =>
+        (!pStatus || item.status === pStatus)
+        && (!pType || item.type === pType)
+        && (!pInvoice || (item.invoiceId ?? '').toLowerCase() === pInvoice)
+        && (!pMilestone || (item.milestoneId ?? '').toLowerCase() === pMilestone),
+      );
+      return send(200, envelope(rows.slice((pPage - 1) * pLimit, pPage * pLimit), pageMeta(rows.length, pPage, pLimit)));
+    }
     if (scenario === 'error_preview' || scenario === 'error_all') {
       return send(500, failure(500, 'Internal error', 'Internal Server Error'));
     }

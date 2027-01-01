@@ -183,7 +183,7 @@
 
 | Field | Detail |
 |---|---|
-| Change | `src/app/(workspace)/proposals/page.tsx` (server list + client filter bar: SelectApp status/jenis, context notice + reset, rows with type/version chip/badge/reason clamp/due/“Tinjau”, empty states with CTA “Buka Dashboard”, pagination). |
+| Change | `src/app/(workspace)/proposals/page.tsx`, `src/lib/api/proposals.ts` (list parse/query/guard), `src/components/proposal-filter.tsx` (SelectApp status/jenis, soft Terapkan, ghost reset, context notice + reset), `proposals-list.tsx` (rows with type/version chip/badge/reason clamp/due/“Tinjau”, empty/filtered-empty/error/invalid/out-of-range states, `ListPagination`). |
 | Design | UX PG-WS-7 [C]+[D]; DESIGN §8.3 (Proposals row), §3 proposal types/statuses; PRIORITAS: Daftar proposal; secondary filters + context notice. F-IDs F-AGENT-1/2/3. |
 | Tests | States: loading; empty “Belum ada proposal” + CTA “Buka Dashboard” → PG-WS-1; filtered-empty “Hapus filter”; 400 filter; 403; `status=ADVISORY` entry from Dashboard; context filters invoiceId/milestoneId + reset; row → PG-WS-8; 07 + owner approval. |
 | Flow results | `UF-FREELANCER-4`, `UF-FREELANCER-6` — pending. |
@@ -268,7 +268,7 @@ S6 PG-WS-2 Clients (+07) .......... review
 S7 PG-WS-3 Projects (+07) ......... review
 S8 PG-WS-4 Project detail (+07) ... review
 S9 PG-WS-5 Invoices (+07) ......... review
-S10 PG-WS-7 Proposals (+07) ....... todo
+S10 PG-WS-7 Proposals (+07) ....... review
 S11 PG-WS-9 Payments (+07) ........ todo
 S12 PG-WS-10 Audit (+07) .......... todo
 S13 PG-WS-11 Security (+07) ....... todo
