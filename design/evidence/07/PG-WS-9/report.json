@@ -1,0 +1,3503 @@
+{
+  "pg": "PG-WS-9",
+  "generatedAt": "2027-01-01T13:08:31.271Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Payments"
+      }
+    },
+    {
+      "id": "geometry.1280x800.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Pembayaran:page"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1280x800.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 281.6,
+          "height": 124,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 297.6,
+          "bottom": 2087.5,
+          "height": 1789.9,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 362.6,
+          "bottom": 445.4,
+          "height": 82.8,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 2006.5,
+          "bottom": 2067.5,
+          "height": 61,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 297.6,
+        "bottom": 2087.5,
+        "height": 1789.9,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.1280x800.actionWidth",
+      "pass": true,
+      "detail": {
+        "link": 128,
+        "inner": 904,
+        "h": 44
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Payments"
+      }
+    },
+    {
+      "id": "geometry.1024x768.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Pembayaran:page"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1024x768.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 281.6,
+          "height": 124,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 297.6,
+          "bottom": 2238.2,
+          "height": 1940.6,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 362.6,
+          "bottom": 464.3,
+          "height": 101.7,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 2157.2,
+          "bottom": 2218.2,
+          "height": 61,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1024x768.card",
+      "pass": true,
+      "detail": {
+        "top": 297.6,
+        "bottom": 2238.2,
+        "height": 1940.6,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.1024x768.actionWidth",
+      "pass": true,
+      "detail": {
+        "link": 128,
+        "inner": 648,
+        "h": 44
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Payments"
+      }
+    },
+    {
+      "id": "geometry.768x1024.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Pembayaran:page"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.768x1024.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 2
+      }
+    },
+    {
+      "id": "geometry.768x1024.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 72,
+          "bottom": 133.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 153.6,
+          "bottom": 277.6,
+          "height": 124,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 293.6,
+          "bottom": 3282.8,
+          "height": 2989.3,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 358.6,
+          "bottom": 497.4,
+          "height": 138.8,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3201.8,
+          "bottom": 3262.8,
+          "height": 61,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.768x1024.card",
+      "pass": true,
+      "detail": {
+        "top": 293.6,
+        "bottom": 3282.8,
+        "height": 2989.3,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.768x1024.actionWidth",
+      "pass": true,
+      "detail": {
+        "link": 648,
+        "inner": 648,
+        "h": 44
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Payments"
+      }
+    },
+    {
+      "id": "geometry.360x640.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Pembayaran:page"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.360x640.filterCols",
+      "pass": true,
+      "detail": {
+        "filterCols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 68,
+          "bottom": 147.1,
+          "height": 79.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 167.1,
+          "bottom": 371.1,
+          "height": 204,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 387.1,
+          "bottom": 4252.5,
+          "height": 3865.4,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "row": {
+          "top": 446.1,
+          "bottom": 648.9,
+          "height": 202.8,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 4149.5,
+          "bottom": 4238.5,
+          "height": 89,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 387.1,
+        "bottom": 4252.5,
+        "height": 3865.4,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "layout.360x640.actionWidth",
+      "pass": true,
+      "detail": {
+        "link": 296,
+        "inner": 296,
+        "h": 44
+      }
+    },
+    {
+      "id": "state.filled.content",
+      "pass": true,
+      "detail": {
+        "title": "Payments Pembayaran terdeteksi dari QRIS uji coba dan transfer manual yang tercatat.",
+        "headerActions": 0,
+        "filterLabels": [
+          "Status",
+          "Sumber"
+        ],
+        "statusValue": "Semua status",
+        "sourceValue": "Semua sumber",
+        "apply": [
+          {
+            "text": "Terapkan",
+            "variant": "soft"
+          }
+        ],
+        "filterReset": 0,
+        "notices": 0,
+        "cardTitle": "Daftar pembayaran 23",
+        "count": "23",
+        "data": [
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 1.800.000",
+            "meta": "Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 1.800.000",
+            "meta": "Dibayar 31 Des 2026, 09.14 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 2.400.000",
+            "meta": "Transfer 30 Des 2026, 13.20 WIB · Tercatat 30 Des 2026, 13.25 WIB · Referensi TRF-2026-12-30-0007",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 2.400.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 950.000",
+            "meta": "Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 450.000",
+            "meta": "Dibayar 29 Des 2026, 11.40 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 1.200.000",
+            "meta": "Transfer 28 Des 2026, 14.30 WIB · Tercatat 28 Des 2026, 14.32 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000118",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 1.200.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 600.000",
+            "meta": "Dibayar 27 Des 2026, 10.10 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 300.000",
+            "meta": "Transfer 26 Des 2026, 16.00 WIB · Tercatat 26 Des 2026, 16.03 WIB · Referensi BANK-DEMO-02",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 300.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 750.000",
+            "meta": "Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 5.000.000",
+            "meta": "Transfer 24 Des 2026, 09.45 WIB · Tercatat 24 Des 2026, 09.50 WIB · Referensi TRF-2026-12-24-0011",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 5.000.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 400.000",
+            "meta": "Dibayar 23 Des 2026, 13.00 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000118",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 125.000.000",
+            "meta": "Transfer 22 Des 2026, 15.05 WIB · Tercatat 22 Des 2026, 15.08 WIB · Referensi TRF-2026-12-22-0002",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 125.000.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 850.000",
+            "meta": "Dibayar 21 Des 2026, 11.15 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 2.100.000",
+            "meta": "Transfer 20 Des 2026, 14.00 WIB · Tercatat 20 Des 2026, 14.04 WIB · Referensi BANK-DEMO-03",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 2.100.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 1.800.000",
+            "meta": "Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 900.000",
+            "meta": "Transfer 18 Des 2026, 16.10 WIB · Tercatat 18 Des 2026, 16.11 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 900.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 700.000",
+            "meta": "Dibayar 17 Des 2026, 13.50 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 1.600.000",
+            "meta": "Transfer 16 Des 2026, 09.25 WIB · Tercatat 16 Des 2026, 09.30 WIB · Referensi TRF-2026-12-16-0005",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000118",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 1.600.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 82.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 1.250.000",
+            "meta": "Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          },
+          {
+            "source": "Transfer manual",
+            "badge": "Tercatat",
+            "amount": "Rp 450.000",
+            "meta": "Transfer 14 Des 2026, 12.05 WIB · Tercatat 14 Des 2026, 12.06 WIB · Referensi BANK-DEMO-04",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+            "action": "Buka invoice untuk pembayaran Transfer manual Rp 450.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "tile": {
+              "w": 38,
+              "h": 38,
+              "bg": "rgb(241, 245, 249)",
+              "color": "rgb(30, 41, 59)"
+            }
+          }
+        ],
+        "texts": [
+          "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+          "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "Transfer manual Tercatat Rp 2.400.000 Transfer 30 Des 2026, 13.20 WIB · Tercatat 30 Des 2026, 13.25 WIB · Referensi TRF-2026-12-30-0007 Buka invoice untuk pembayaran Transfer manual Rp 2.400.000",
+          "QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+          "QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+          "Transfer manual Tercatat Rp 1.200.000 Transfer 28 Des 2026, 14.30 WIB · Tercatat 28 Des 2026, 14.32 WIB Buka invoice untuk pembayaran Transfer manual Rp 1.200.000",
+          "QRIS uji coba Terdeteksi Rp 600.000 Dibayar 27 Des 2026, 10.10 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+          "Transfer manual Tercatat Rp 300.000 Transfer 26 Des 2026, 16.00 WIB · Tercatat 26 Des 2026, 16.03 WIB · Referensi BANK-DEMO-02 Buka invoice untuk pembayaran Transfer manual Rp 300.000",
+          "QRIS uji coba Tercatat Rp 750.000 Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+          "Transfer manual Tercatat Rp 5.000.000 Transfer 24 Des 2026, 09.45 WIB · Tercatat 24 Des 2026, 09.50 WIB · Referensi TRF-2026-12-24-0011 Buka invoice untuk pembayaran Transfer manual Rp 5.000.000",
+          "QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+          "Transfer manual Tercatat Rp 125.000.000 Transfer 22 Des 2026, 15.05 WIB · Tercatat 22 Des 2026, 15.08 WIB · Referensi TRF-2026-12-22-0002 Buka invoice untuk pembayaran Transfer manual Rp 125.000.000",
+          "QRIS uji coba Terdeteksi Rp 850.000 Dibayar 21 Des 2026, 11.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+          "Transfer manual Tercatat Rp 2.100.000 Transfer 20 Des 2026, 14.00 WIB · Tercatat 20 Des 2026, 14.04 WIB · Referensi BANK-DEMO-03 Buka invoice untuk pembayaran Transfer manual Rp 2.100.000",
+          "QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "Transfer manual Tercatat Rp 900.000 Transfer 18 Des 2026, 16.10 WIB · Tercatat 18 Des 2026, 16.11 WIB Buka invoice untuk pembayaran Transfer manual Rp 900.000",
+          "QRIS uji coba Terdeteksi Rp 700.000 Dibayar 17 Des 2026, 13.50 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+          "Transfer manual Tercatat Rp 1.600.000 Transfer 16 Des 2026, 09.25 WIB · Tercatat 16 Des 2026, 09.30 WIB · Referensi TRF-2026-12-16-0005 Buka invoice untuk pembayaran Transfer manual Rp 1.600.000",
+          "QRIS uji coba Tercatat Rp 1.250.000 Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+          "Transfer manual Tercatat Rp 450.000 Transfer 14 Des 2026, 12.05 WIB · Tercatat 14 Des 2026, 12.06 WIB · Referensi BANK-DEMO-04 Buka invoice untuk pembayaran Transfer manual Rp 450.000"
+        ],
+        "linkCount": 20,
+        "pagination": "Halaman 1 dari 2",
+        "current": "1",
+        "next": "/payments?page=2",
+        "posts": 0,
+        "applyOnlyButton": [],
+        "filterWidths": [
+          470,
+          470
+        ]
+      }
+    },
+    {
+      "id": "state.rowToInvoice",
+      "pass": true,
+      "detail": {
+        "url": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "h1": "INV-2026-018",
+        "badges": [
+          "Belum dibayar",
+          "Tercatat",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Tercatat",
+          "Tercatat",
+          "Tercatat"
+        ],
+        "hasPaymentsCard": true
+      }
+    },
+    {
+      "id": "filter.chooseUpdatesControlOnly",
+      "pass": true,
+      "detail": {
+        "statusValue": "Terdeteksi",
+        "url": "/payments",
+        "rows": 20
+      }
+    },
+    {
+      "id": "filter.applyStatus",
+      "pass": true,
+      "detail": {
+        "url": "/payments?status=DETECTED",
+        "rows": 7,
+        "data": [
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 1.800.000",
+            "meta": "Dibayar 31 Des 2026, 09.14 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 450.000",
+            "meta": "Dibayar 29 Des 2026, 11.40 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 600.000",
+            "meta": "Dibayar 27 Des 2026, 10.10 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 400.000",
+            "meta": "Dibayar 23 Des 2026, 13.00 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000118",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 850.000",
+            "meta": "Dibayar 21 Des 2026, 11.15 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 700.000",
+            "meta": "Dibayar 17 Des 2026, 13.50 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Terdeteksi",
+            "amount": "Rp 550.000",
+            "meta": "Dibayar 13 Des 2026, 10.55 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 80.8,
+            "width": 904
+          }
+        ],
+        "texts": [
+          "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+          "QRIS uji coba Terdeteksi Rp 600.000 Dibayar 27 Des 2026, 10.10 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+          "QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+          "QRIS uji coba Terdeteksi Rp 850.000 Dibayar 21 Des 2026, 11.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+          "QRIS uji coba Terdeteksi Rp 700.000 Dibayar 17 Des 2026, 13.50 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+          "QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000"
+        ],
+        "count": "7",
+        "listText": "Daftar pembayaran 7 QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000 QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000 QRIS uji coba Terdeteksi Rp 600.000 Dibayar 27 Des 2026, 10.10 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 600.000 QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000 QRIS uji coba Terdeteksi Rp 850.000 Dibayar 21 Des 2026, 11.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 850.000 QRIS uji coba Terdeteksi Rp 700.000 Dibayar 17 Des 2026, 13.50 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 700.000 QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+        "filterPresent": true,
+        "statusValue": "Terdeteksi",
+        "sourceValue": "Semua sumber",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "notice": null,
+        "current": null,
+        "prev": null,
+        "next": null
+      }
+    },
+    {
+      "id": "geometry.filteredStatus",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "filter.clear",
+      "pass": true,
+      "detail": {
+        "url": "/payments",
+        "rows": 20,
+        "count": "23",
+        "statusValue": "Semua status",
+        "sourceValue": "Semua sumber",
+        "resets": []
+      }
+    },
+    {
+      "id": "filter.combined",
+      "pass": true,
+      "detail": {
+        "url": "/payments?status=RECORDED&source=XENDIT_TEST",
+        "rows": 4,
+        "data": [
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 950.000",
+            "meta": "Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 750.000",
+            "meta": "Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 1.800.000",
+            "meta": "Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB",
+            "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 81.8,
+            "width": 904
+          },
+          {
+            "source": "QRIS uji coba",
+            "badge": "Tercatat",
+            "amount": "Rp 1.250.000",
+            "meta": "Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB",
+            "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+            "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+            "linkHeight": 44,
+            "linkWidth": 128,
+            "height": 80.8,
+            "width": 904
+          }
+        ],
+        "texts": [
+          "QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+          "QRIS uji coba Tercatat Rp 750.000 Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+          "QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "QRIS uji coba Tercatat Rp 1.250.000 Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000"
+        ],
+        "count": "4",
+        "listText": "Daftar pembayaran 4 QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000 QRIS uji coba Tercatat Rp 750.000 Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 750.000 QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000 QRIS uji coba Tercatat Rp 1.250.000 Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+        "filterPresent": true,
+        "statusValue": "Tercatat",
+        "sourceValue": "QRIS uji coba",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "notice": null,
+        "current": null,
+        "prev": null,
+        "next": null
+      }
+    },
+    {
+      "id": "state.sourceDirect",
+      "pass": true,
+      "detail": {
+        "url": "/payments?source=MANUAL_TRANSFER",
+        "rows": 12,
+        "sources": [
+          "Transfer manual"
+        ],
+        "badges": [
+          "Tercatat"
+        ],
+        "amounts": [
+          "Rp 1.800.000",
+          "Rp 2.400.000",
+          "Rp 1.200.000",
+          "Rp 300.000",
+          "Rp 5.000.000",
+          "Rp 125.000.000",
+          "Rp 2.100.000",
+          "Rp 900.000",
+          "Rp 1.600.000",
+          "Rp 450.000",
+          "Rp 1.100.000",
+          "Rp 200.000"
+        ],
+        "count": "12",
+        "typeValue": "Transfer manual",
+        "statusValue": "Semua status",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "state.sourceXenditDirect",
+      "pass": true,
+      "detail": {
+        "rows": 11,
+        "badges": [
+          "Terdeteksi",
+          "Tercatat",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Tercatat",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Tercatat",
+          "Terdeteksi",
+          "Tercatat",
+          "Terdeteksi"
+        ],
+        "count": "11",
+        "sourceValue": "QRIS uji coba",
+        "notice": null,
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "context.invoice",
+      "pass": true,
+      "detail": {
+        "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments",
+          "resetVariant": "soft"
+        },
+        "sources": [
+          "Transfer manual",
+          "QRIS uji coba",
+          "QRIS uji coba",
+          "Transfer manual",
+          "QRIS uji coba",
+          "Transfer manual"
+        ],
+        "badges": [
+          "Tercatat",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Tercatat",
+          "Tercatat",
+          "Tercatat"
+        ],
+        "amounts": [
+          "Rp 1.800.000",
+          "Rp 1.800.000",
+          "Rp 450.000",
+          "Rp 300.000",
+          "Rp 1.800.000",
+          "Rp 200.000"
+        ],
+        "count": "6",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "texts": [
+          "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+          "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+          "Transfer manual Tercatat Rp 300.000 Transfer 26 Des 2026, 16.00 WIB · Tercatat 26 Des 2026, 16.03 WIB · Referensi BANK-DEMO-02 Buka invoice untuk pembayaran Transfer manual Rp 300.000",
+          "QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "Transfer manual Tercatat Rp 200.000 Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB Buka invoice untuk pembayaran Transfer manual Rp 200.000"
+        ]
+      }
+    },
+    {
+      "id": "geometry.contextInvoice",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "filter": {
+          "top": 157.6,
+          "bottom": 389.9,
+          "height": 232.3,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "notice": {
+          "top": 293.6,
+          "bottom": 389.9,
+          "height": 96.3,
+          "width": 952,
+          "left": 292,
+          "radius": "14px",
+          "padding": "12px 14px"
+        }
+      }
+    },
+    {
+      "id": "geometry.contextInvoice360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "cols": 1,
+        "notice": {
+          "top": 383.1,
+          "bottom": 479.4,
+          "height": 96.3,
+          "width": 328,
+          "left": 16,
+          "radius": "14px",
+          "padding": "12px 14px"
+        }
+      }
+    },
+    {
+      "id": "context.clearInvoice",
+      "pass": true,
+      "detail": {
+        "url": "/payments",
+        "rows": 20,
+        "notice": null
+      }
+    },
+    {
+      "id": "context.combined",
+      "pass": true,
+      "detail": {
+        "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111&status=DETECTED",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments?status=DETECTED",
+          "resetVariant": "soft"
+        },
+        "rows": 2,
+        "amounts": [
+          "Rp 1.800.000",
+          "Rp 450.000"
+        ],
+        "badges": [
+          "Terdeteksi",
+          "Terdeteksi"
+        ],
+        "count": "2",
+        "statusValue": "Terdeteksi",
+        "sourceValue": "Semua sumber",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/payments?status=DETECTED",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "context.clearContextKeepsFilter",
+      "pass": true,
+      "detail": {
+        "url": "/payments?status=DETECTED",
+        "rows": 7,
+        "badges": [
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi"
+        ],
+        "notice": null,
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "statusValue": "Terdeteksi"
+      }
+    },
+    {
+      "id": "context.clearFilterKeepsContext",
+      "pass": true,
+      "detail": {
+        "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+        "rows": 6,
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments",
+          "resetVariant": "soft"
+        },
+        "statusValue": "Semua status",
+        "sourceValue": "Semua sumber",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "filter.keepsContext",
+      "pass": true,
+      "detail": {
+        "url": "/payments?source=MANUAL_TRANSFER&invoiceId=11111111-1111-4111-8111-111111111111",
+        "rows": 3,
+        "amounts": [
+          "Rp 1.800.000",
+          "Rp 300.000",
+          "Rp 200.000"
+        ],
+        "sourceValue": "Transfer manual",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments?source=MANUAL_TRANSFER",
+          "resetVariant": "soft"
+        },
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/payments?source=MANUAL_TRANSFER",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "text": "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000"
+      }
+    },
+    {
+      "id": "filter.resetsKeepLimit",
+      "pass": true,
+      "detail": {
+        "url": "/payments?limit=10&invoiceId=11111111-1111-4111-8111-111111111111&status=DETECTED",
+        "rows": 2,
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111&limit=10",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/payments?status=DETECTED&limit=10",
+            "variant": "soft",
+            "scope": "context"
+          }
+        ],
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments?status=DETECTED&limit=10",
+          "resetVariant": "soft"
+        }
+      }
+    },
+    {
+      "id": "state.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "url": "/payments?status=DETECTED&source=MANUAL_TRANSFER",
+        "listText": "Daftar pembayaran 0 Tidak ada pembayaran yang cocok Coba ubah atau hapus filter untuk melihat pembayaran lain. Hapus filter",
+        "count": "0",
+        "statusValue": "Terdeteksi",
+        "sourceValue": "Transfer manual",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ]
+      }
+    },
+    {
+      "id": "geometry.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.filteredEmpty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.filteredEmptyReset",
+      "pass": true,
+      "detail": {
+        "url": "/payments",
+        "rows": 20,
+        "statusValue": "Semua status",
+        "sourceValue": "Semua sumber"
+      }
+    },
+    {
+      "id": "state.unownedContext",
+      "pass": true,
+      "detail": {
+        "url": "/payments?invoiceId=c9999999-9999-4999-8999-999999999999",
+        "listText": "Daftar pembayaran 0 Tidak ada pembayaran yang cocok Coba ubah atau hapus filter untuk melihat pembayaran lain. Hapus filter",
+        "count": "0",
+        "notice": {
+          "title": "Untuk invoice ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/payments",
+          "resetVariant": "soft"
+        },
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "context"
+          },
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ],
+        "leaksId": false
+      }
+    },
+    {
+      "id": "pagination.page2",
+      "pass": true,
+      "detail": {
+        "url": "/payments?page=2",
+        "sources": [
+          "QRIS uji coba",
+          "Transfer manual",
+          "Transfer manual"
+        ],
+        "badges": [
+          "Terdeteksi",
+          "Tercatat",
+          "Tercatat"
+        ],
+        "amounts": [
+          "Rp 550.000",
+          "Rp 1.100.000",
+          "Rp 200.000"
+        ],
+        "metas": [
+          "Dibayar 13 Des 2026, 10.55 WIB",
+          "Transfer 12 Des 2026, 14.20 WIB · Tercatat 12 Des 2026, 14.22 WIB · Referensi TRF-2026-12-12-0009",
+          "Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB"
+        ],
+        "texts": [
+          "QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+          "Transfer manual Tercatat Rp 1.100.000 Transfer 12 Des 2026, 14.20 WIB · Tercatat 12 Des 2026, 14.22 WIB · Referensi TRF-2026-12-12-0009 Buka invoice untuk pembayaran Transfer manual Rp 1.100.000",
+          "Transfer manual Tercatat Rp 200.000 Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB Buka invoice untuk pembayaran Transfer manual Rp 200.000"
+        ],
+        "count": "23",
+        "info": "Halaman 2 dari 2",
+        "current": "2",
+        "prev": "/payments?page=1",
+        "next": null
+      }
+    },
+    {
+      "id": "pagination.nextLink",
+      "pass": true,
+      "detail": {
+        "url": "/payments?page=2",
+        "info": "Halaman 2 dari 2",
+        "current": "2"
+      }
+    },
+    {
+      "id": "pagination.backRestores",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "current": "1"
+      }
+    },
+    {
+      "id": "pagination.limit",
+      "pass": true,
+      "detail": {
+        "rows": 10,
+        "info": "Halaman 1 dari 3",
+        "next": "/payments?limit=10&page=2",
+        "last": {
+          "source": "Transfer manual",
+          "badge": "Tercatat",
+          "amount": "Rp 5.000.000",
+          "meta": "Transfer 24 Des 2026, 09.45 WIB · Tercatat 24 Des 2026, 09.50 WIB · Referensi TRF-2026-12-24-0011",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+          "action": "Buka invoice untuk pembayaran Transfer manual Rp 5.000.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        }
+      }
+    },
+    {
+      "id": "pagination.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/payments?limit=10&page=2",
+        "rows": 10,
+        "info": "Halaman 2 dari 3",
+        "first": "QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+        "last": "Transfer manual Tercatat Rp 450.000 Transfer 14 Des 2026, 12.05 WIB · Tercatat 14 Des 2026, 12.06 WIB · Referensi BANK-DEMO-04 Buka invoice untuk pembayaran Transfer manual Rp 450.000",
+        "prev": "/payments?limit=10&page=1"
+      }
+    },
+    {
+      "id": "filter.keepsLimitResetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/payments?limit=10&status=DETECTED",
+        "rows": 7,
+        "count": "7",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments?limit=10",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "filter.resetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/payments?source=XENDIT_TEST",
+        "rows": 11,
+        "count": "11"
+      }
+    },
+    {
+      "id": "state.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "url": "/payments?page=9",
+        "listText": "Daftar pembayaran Halaman ini di luar jangkauan Daftar pembayaran tidak punya halaman ini. Kembali ke halaman 1",
+        "count": null,
+        "rows": 0,
+        "pagination": null,
+        "retryHref": "/payments",
+        "retryVariant": "soft",
+        "retryHeight": 44
+      }
+    },
+    {
+      "id": "geometry.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeReset",
+      "pass": true,
+      "detail": {
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeFiltered",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Halaman ini di luar jangkauan Daftar pembayaran tidak punya halaman ini. Kembali ke halaman 1",
+        "statusValue": "Terdeteksi",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          }
+        ],
+        "retryHref": "/payments?status=DETECTED",
+        "retryVariant": "soft"
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeFilteredReset",
+      "pass": true,
+      "detail": "filtered page 1"
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar pembayaran belum bisa dimuatMuat ulang daftar pembayaran.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Payments"
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "first": "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000"
+      }
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar pembayaran belum bisa dimuatMuat ulang daftar pembayaran.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Payments"
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar pembayaran belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "filter": true,
+        "h1": "Payments"
+      }
+    },
+    {
+      "id": "state.api400",
+      "pass": true,
+      "detail": {
+        "url": "/payments?status=DETECTED",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "ghost",
+            "scope": "filter"
+          },
+          {
+            "tag": "A",
+            "href": "/payments",
+            "variant": "soft",
+            "scope": "empty"
+          }
+        ],
+        "filterPresent": true,
+        "statusValue": "Terdeteksi"
+      }
+    },
+    {
+      "id": "geometry.api400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.api400Reset",
+      "pass": true,
+      "detail": {
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke data ini",
+        "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+        "back": "/",
+        "primary": 1,
+        "list": false,
+        "filter": false,
+        "rows": 0,
+        "buttons": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke data ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fpayments%3Fstatus%3DDETECTED&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fpayments%3Fsource%3DMANUAL_TRANSFER",
+        "email": true
+      }
+    },
+    {
+      "id": "state.invalidParams.status",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/payments",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "geometry.invalidParams",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.invalidParamsReset",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "filter": true
+      }
+    },
+    {
+      "id": "state.invalidParams.source",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/payments",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.invoiceId",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/payments",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.page0",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/payments",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.invalidParams.limit500",
+      "pass": true,
+      "detail": {
+        "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/payments",
+        "linkVariant": "soft",
+        "rows": 0,
+        "filter": false,
+        "resets": 1
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "text": "Daftar pembayaran 0 Belum ada pembayaran Pembayaran yang terdeteksi atau tercatat akan muncul di sini. Buka invoice",
+        "count": "0",
+        "ctas": [
+          {
+            "text": "Buka invoice",
+            "href": "/invoices",
+            "variant": "soft",
+            "height": 44
+          }
+        ],
+        "resets": 0,
+        "rows": 0,
+        "pagination": false,
+        "filters": true
+      }
+    },
+    {
+      "id": "geometry.empty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.empty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "failures": [],
+        "cols": 1
+      }
+    },
+    {
+      "id": "state.emptyToInvoices",
+      "pass": true,
+      "detail": {
+        "path": "/invoices",
+        "h1": "Invoices",
+        "hasList": true
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": [],
+        "h1": 1,
+        "text": "Payments",
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat daftar pembayaran."
+        ],
+        "skeletons": 30,
+        "buttons": 0,
+        "filter": false,
+        "list": false,
+        "h1": "Payments",
+        "description": "Payments Pembayaran terdeteksi dari QRIS uji coba dan transfer manual yang tercatat.",
+        "busy": true
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.statusFocus",
+      "pass": true,
+      "detail": {
+        "id": "payment-filter-status",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.selectStatus",
+      "pass": true,
+      "detail": {
+        "opened": {
+          "open": true,
+          "highlighted": "Semua status"
+        },
+        "moved": "Terdeteksi",
+        "selected": {
+          "text": "Terdeteksi",
+          "focus": "payment-filter-status",
+          "url": "/payments"
+        }
+      }
+    },
+    {
+      "id": "keyboard.tabToSource",
+      "pass": true,
+      "detail": {
+        "id": "payment-filter-source",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.tabOrder",
+      "pass": true,
+      "detail": {
+        "sourceFocus": {
+          "id": "payment-filter-source",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "applyFocus": {
+          "text": "Terapkan",
+          "type": "submit",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "linkFocus": {
+          "tag": "A",
+          "text": "Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        }
+      }
+    },
+    {
+      "id": "keyboard.openInvoiceByEnter",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "badges": [
+          "Belum dibayar",
+          "Tercatat",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Tercatat",
+          "Tercatat",
+          "Tercatat"
+        ]
+      }
+    },
+    {
+      "id": "keyboard.filterByEnter",
+      "pass": true,
+      "detail": {
+        "focusText": "Terapkan",
+        "url": "/payments?status=DETECTED",
+        "rows": 7,
+        "statusValue": "Terdeteksi",
+        "badges": [
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi",
+          "Terdeteksi"
+        ]
+      }
+    },
+    {
+      "id": "reducedMotion.skeleton",
+      "pass": true,
+      "detail": {
+        "found": true,
+        "animation": "none",
+        "opacity": "0.7"
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "payments_filled_1280x800.png",
+    "payments_filled_1024x768.png",
+    "payments_filled_768x1024.png",
+    "payments_filled_360x640.png",
+    "state_row_to_invoice_1280x800.png",
+    "state_filtered_status_1280x800.png",
+    "state_filtered_combined_1280x800.png",
+    "state_filtered_source_1280x800.png",
+    "state_context_invoice_1280x800.png",
+    "state_context_invoice_360x640.png",
+    "state_context_combined_1280x800.png",
+    "state_filtered_empty_1280x800.png",
+    "state_filtered_empty_360x640.png",
+    "state_filtered_empty_context_1280x800.png",
+    "state_page2_1280x800.png",
+    "state_limit_page2_1280x800.png",
+    "state_page_out_of_range_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_network_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_invalid_params_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_loading_1280x800.png",
+    "state_loading_reduced_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Payments",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Pembayaran:page"
+      ],
+      "rows": 20,
+      "rowCols": 2,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 281.6,
+        "height": 124,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 297.6,
+        "bottom": 2087.5,
+        "height": 1789.9,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 362.6,
+        "bottom": 445.4,
+        "height": 82.8,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 2006.5,
+        "bottom": 2067.5,
+        "height": 61,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1280x800.action": {
+      "link": 128,
+      "inner": 904,
+      "h": 44
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Payments",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Pembayaran:page"
+      ],
+      "rows": 20,
+      "rowCols": 2,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 281.6,
+        "height": 124,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 297.6,
+        "bottom": 2238.2,
+        "height": 1940.6,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 362.6,
+        "bottom": 464.3,
+        "height": 101.7,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 2157.2,
+        "bottom": 2218.2,
+        "height": 61,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1024x768.action": {
+      "link": 128,
+      "inner": 648,
+      "h": 44
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Payments",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Pembayaran:page"
+      ],
+      "rows": 20,
+      "rowCols": 1,
+      "filterCols": 2,
+      "headerRect": {
+        "top": 72,
+        "bottom": 133.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 153.6,
+        "bottom": 277.6,
+        "height": 124,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 293.6,
+        "bottom": 3282.8,
+        "height": 2989.3,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 358.6,
+        "bottom": 497.4,
+        "height": 138.8,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3201.8,
+        "bottom": 3262.8,
+        "height": 61,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "768x1024.action": {
+      "link": 648,
+      "inner": 648,
+      "h": 44
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Payments",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Pembayaran:page"
+      ],
+      "rows": 20,
+      "rowCols": 1,
+      "filterCols": 1,
+      "headerRect": {
+        "top": 68,
+        "bottom": 147.1,
+        "height": 79.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 167.1,
+        "bottom": 371.1,
+        "height": 204,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 387.1,
+        "bottom": 4252.5,
+        "height": 3865.4,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "rowRect": {
+        "top": 446.1,
+        "bottom": 648.9,
+        "height": 202.8,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 4149.5,
+        "bottom": 4238.5,
+        "height": 89,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "360x640.action": {
+      "link": 296,
+      "inner": 296,
+      "h": 44
+    }
+  },
+  "states": {
+    "filled": {
+      "title": "Payments Pembayaran terdeteksi dari QRIS uji coba dan transfer manual yang tercatat.",
+      "headerActions": 0,
+      "filterLabels": [
+        "Status",
+        "Sumber"
+      ],
+      "statusValue": "Semua status",
+      "sourceValue": "Semua sumber",
+      "apply": [
+        {
+          "text": "Terapkan",
+          "variant": "soft"
+        }
+      ],
+      "filterReset": 0,
+      "notices": 0,
+      "cardTitle": "Daftar pembayaran 23",
+      "count": "23",
+      "data": [
+        {
+          "source": "Transfer manual",
+          "badge": "Tercatat",
+          "amount": "Rp 1.800.000",
+          "meta": "Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "action": "Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 82.8,
+          "tile": {
+            "w": 38,
+            "h": 38,
+            "bg": "rgb(241, 245, 249)",
+            "color": "rgb(30, 41, 59)"
+          }
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 1.800.000",
+          "meta": "Dibayar 31 Des 2026, 09.14 WIB",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "tile": {
+            "w": 38,
+            "h": 38,
+            "bg": "rgb(241, 245, 249)",
+            "color": "rgb(30, 41, 59)"
+          }
+        },
+        {
+          "source": "Transfer manual",
+          "badge": "Tercatat",
+          "amount": "Rp 2.400.000",
+          "meta": "Transfer 30 Des 2026, 13.20 WIB · Tercatat 30 Des 2026, 13.25 WIB · Referensi TRF-2026-12-30-0007",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+          "action": "Buka invoice untuk pembayaran Transfer manual Rp 2.400.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 82.8,
+          "tile": {
+            "w": 38,
+            "h": 38,
+            "bg": "rgb(241, 245, 249)",
+            "color": "rgb(30, 41, 59)"
+          }
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Tercatat",
+          "amount": "Rp 950.000",
+          "meta": "Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "tile": {
+            "w": 38,
+            "h": 38,
+            "bg": "rgb(241, 245, 249)",
+            "color": "rgb(30, 41, 59)"
+          }
+        }
+      ],
+      "texts": [
+        "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+        "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+        "Transfer manual Tercatat Rp 2.400.000 Transfer 30 Des 2026, 13.20 WIB · Tercatat 30 Des 2026, 13.25 WIB · Referensi TRF-2026-12-30-0007 Buka invoice untuk pembayaran Transfer manual Rp 2.400.000",
+        "QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000"
+      ],
+      "linkCount": 20,
+      "pagination": "Halaman 1 dari 2",
+      "current": "1",
+      "next": "/payments?page=2",
+      "posts": 0,
+      "applyOnlyButton": [],
+      "filterWidths": [
+        470,
+        470
+      ]
+    },
+    "rowToInvoice": {
+      "url": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "h1": "INV-2026-018",
+      "badges": [
+        "Belum dibayar",
+        "Tercatat",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Tercatat",
+        "Tercatat",
+        "Tercatat"
+      ],
+      "hasPaymentsCard": true
+    },
+    "sourceDirect": {
+      "url": "/payments?source=MANUAL_TRANSFER",
+      "rows": 12,
+      "sources": [
+        "Transfer manual"
+      ],
+      "badges": [
+        "Tercatat"
+      ],
+      "amounts": [
+        "Rp 1.800.000",
+        "Rp 2.400.000",
+        "Rp 1.200.000",
+        "Rp 300.000",
+        "Rp 5.000.000",
+        "Rp 125.000.000",
+        "Rp 2.100.000",
+        "Rp 900.000",
+        "Rp 1.600.000",
+        "Rp 450.000",
+        "Rp 1.100.000",
+        "Rp 200.000"
+      ],
+      "count": "12",
+      "typeValue": "Transfer manual",
+      "statusValue": "Semua status",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ]
+    },
+    "sourceXendit": {
+      "rows": 11,
+      "badges": [
+        "Terdeteksi",
+        "Tercatat",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Tercatat",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Tercatat",
+        "Terdeteksi",
+        "Tercatat",
+        "Terdeteksi"
+      ],
+      "count": "11",
+      "sourceValue": "QRIS uji coba",
+      "notice": null,
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ]
+    },
+    "contextInvoice": {
+      "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments",
+        "resetVariant": "soft"
+      },
+      "sources": [
+        "Transfer manual",
+        "QRIS uji coba",
+        "QRIS uji coba",
+        "Transfer manual",
+        "QRIS uji coba",
+        "Transfer manual"
+      ],
+      "badges": [
+        "Tercatat",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Tercatat",
+        "Tercatat",
+        "Tercatat"
+      ],
+      "amounts": [
+        "Rp 1.800.000",
+        "Rp 1.800.000",
+        "Rp 450.000",
+        "Rp 300.000",
+        "Rp 1.800.000",
+        "Rp 200.000"
+      ],
+      "count": "6",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "texts": [
+        "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+        "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+        "QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+        "Transfer manual Tercatat Rp 300.000 Transfer 26 Des 2026, 16.00 WIB · Tercatat 26 Des 2026, 16.03 WIB · Referensi BANK-DEMO-02 Buka invoice untuk pembayaran Transfer manual Rp 300.000",
+        "QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+        "Transfer manual Tercatat Rp 200.000 Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB Buka invoice untuk pembayaran Transfer manual Rp 200.000"
+      ]
+    },
+    "filteredEmpty": {
+      "url": "/payments?status=DETECTED&source=MANUAL_TRANSFER",
+      "listText": "Daftar pembayaran 0 Tidak ada pembayaran yang cocok Coba ubah atau hapus filter untuk melihat pembayaran lain. Hapus filter",
+      "count": "0",
+      "statusValue": "Terdeteksi",
+      "sourceValue": "Transfer manual",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ]
+    },
+    "unownedContext": {
+      "url": "/payments?invoiceId=c9999999-9999-4999-8999-999999999999",
+      "listText": "Daftar pembayaran 0 Tidak ada pembayaran yang cocok Coba ubah atau hapus filter untuk melihat pembayaran lain. Hapus filter",
+      "count": "0",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments",
+        "resetVariant": "soft"
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "context"
+        },
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ],
+      "leaksId": false
+    },
+    "pageOutOfRange": {
+      "url": "/payments?page=9",
+      "listText": "Daftar pembayaran Halaman ini di luar jangkauan Daftar pembayaran tidak punya halaman ini. Kembali ke halaman 1",
+      "count": null,
+      "rows": 0,
+      "pagination": null,
+      "retryHref": "/payments",
+      "retryVariant": "soft",
+      "retryHeight": 44
+    },
+    "pageOutOfRangeFiltered": {
+      "listText": "Daftar pembayaran Halaman ini di luar jangkauan Daftar pembayaran tidak punya halaman ini. Kembali ke halaman 1",
+      "statusValue": "Terdeteksi",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "retryHref": "/payments?status=DETECTED",
+      "retryVariant": "soft"
+    },
+    "readError": {
+      "alerts": [
+        "Daftar pembayaran belum bisa dimuatMuat ulang daftar pembayaran.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Payments"
+    },
+    "readNetwork": {
+      "alerts": [
+        "Daftar pembayaran belum bisa dimuatMuat ulang daftar pembayaran.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Payments"
+    },
+    "read429": {
+      "alerts": [
+        "Daftar pembayaran belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "filter": true,
+      "h1": "Payments"
+    },
+    "api400": {
+      "url": "/payments?status=DETECTED",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "empty"
+        }
+      ],
+      "filterPresent": true,
+      "statusValue": "Terdeteksi"
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke data ini",
+      "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+      "back": "/",
+      "primary": 1,
+      "list": false,
+      "filter": false,
+      "rows": 0,
+      "buttons": 0
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Fpayments%3Fstatus%3DDETECTED&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Fpayments%3Fsource%3DMANUAL_TRANSFER",
+      "email": true
+    },
+    "invalid_status": {
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/payments",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_source": {
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/payments",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_invoiceId": {
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/payments",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_page0": {
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/payments",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "invalid_limit500": {
+      "listText": "Daftar pembayaran Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/payments",
+      "linkVariant": "soft",
+      "rows": 0,
+      "filter": false,
+      "resets": 1
+    },
+    "empty": {
+      "text": "Daftar pembayaran 0 Belum ada pembayaran Pembayaran yang terdeteksi atau tercatat akan muncul di sini. Buka invoice",
+      "count": "0",
+      "ctas": [
+        {
+          "text": "Buka invoice",
+          "href": "/invoices",
+          "variant": "soft",
+          "height": 44
+        }
+      ],
+      "resets": 0,
+      "rows": 0,
+      "pagination": false,
+      "filters": true
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat daftar pembayaran."
+      ],
+      "skeletons": 30,
+      "buttons": 0,
+      "filter": false,
+      "list": false,
+      "h1": "Payments",
+      "description": "Payments Pembayaran terdeteksi dari QRIS uji coba dan transfer manual yang tercatat.",
+      "busy": true
+    }
+  },
+  "interactions": {
+    "filterStatus": {
+      "url": "/payments?status=DETECTED",
+      "rows": 7,
+      "data": [
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 1.800.000",
+          "meta": "Dibayar 31 Des 2026, 09.14 WIB",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 450.000",
+          "meta": "Dibayar 29 Des 2026, 11.40 WIB",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 600.000",
+          "meta": "Dibayar 27 Des 2026, 10.10 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 400.000",
+          "meta": "Dibayar 23 Des 2026, 13.00 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000118",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 850.000",
+          "meta": "Dibayar 21 Des 2026, 11.15 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 700.000",
+          "meta": "Dibayar 17 Des 2026, 13.50 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000114",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Terdeteksi",
+          "amount": "Rp 550.000",
+          "meta": "Dibayar 13 Des 2026, 10.55 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 80.8,
+          "width": 904
+        }
+      ],
+      "texts": [
+        "QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+        "QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000",
+        "QRIS uji coba Terdeteksi Rp 600.000 Dibayar 27 Des 2026, 10.10 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 600.000",
+        "QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+        "QRIS uji coba Terdeteksi Rp 850.000 Dibayar 21 Des 2026, 11.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 850.000",
+        "QRIS uji coba Terdeteksi Rp 700.000 Dibayar 17 Des 2026, 13.50 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 700.000",
+        "QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000"
+      ],
+      "count": "7",
+      "listText": "Daftar pembayaran 7 QRIS uji coba Terdeteksi Rp 1.800.000 Dibayar 31 Des 2026, 09.14 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000 QRIS uji coba Terdeteksi Rp 450.000 Dibayar 29 Des 2026, 11.40 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 450.000 QRIS uji coba Terdeteksi Rp 600.000 Dibayar 27 Des 2026, 10.10 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 600.000 QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000 QRIS uji coba Terdeteksi Rp 850.000 Dibayar 21 Des 2026, 11.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 850.000 QRIS uji coba Terdeteksi Rp 700.000 Dibayar 17 Des 2026, 13.50 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 700.000 QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+      "filterPresent": true,
+      "statusValue": "Terdeteksi",
+      "sourceValue": "Semua sumber",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "notice": null,
+      "current": null,
+      "prev": null,
+      "next": null
+    },
+    "filterClear": {
+      "url": "/payments",
+      "rows": 20,
+      "count": "23",
+      "statusValue": "Semua status",
+      "sourceValue": "Semua sumber",
+      "resets": []
+    },
+    "filterCombined": {
+      "url": "/payments?status=RECORDED&source=XENDIT_TEST",
+      "rows": 4,
+      "data": [
+        {
+          "source": "QRIS uji coba",
+          "badge": "Tercatat",
+          "amount": "Rp 950.000",
+          "meta": "Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000120",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Tercatat",
+          "amount": "Rp 750.000",
+          "meta": "Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000122",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Tercatat",
+          "amount": "Rp 1.800.000",
+          "meta": "Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB",
+          "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 81.8,
+          "width": 904
+        },
+        {
+          "source": "QRIS uji coba",
+          "badge": "Tercatat",
+          "amount": "Rp 1.250.000",
+          "meta": "Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB",
+          "href": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000117",
+          "action": "Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+          "linkHeight": 44,
+          "linkWidth": 128,
+          "height": 80.8,
+          "width": 904
+        }
+      ],
+      "texts": [
+        "QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000",
+        "QRIS uji coba Tercatat Rp 750.000 Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 750.000",
+        "QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000",
+        "QRIS uji coba Tercatat Rp 1.250.000 Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000"
+      ],
+      "count": "4",
+      "listText": "Daftar pembayaran 4 QRIS uji coba Tercatat Rp 950.000 Dibayar 29 Des 2026, 15.10 WIB · Tercatat 29 Des 2026, 15.15 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 950.000 QRIS uji coba Tercatat Rp 750.000 Dibayar 25 Des 2026, 12.20 WIB · Tercatat 25 Des 2026, 12.22 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 750.000 QRIS uji coba Tercatat Rp 1.800.000 Dibayar 19 Des 2026, 10.30 WIB · Tercatat 19 Des 2026, 10.35 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.800.000 QRIS uji coba Tercatat Rp 1.250.000 Dibayar 15 Des 2026, 15.40 WIB · Tercatat 15 Des 2026, 15.42 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 1.250.000",
+      "filterPresent": true,
+      "statusValue": "Tercatat",
+      "sourceValue": "QRIS uji coba",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "notice": null,
+      "current": null,
+      "prev": null,
+      "next": null
+    },
+    "contextCombined": {
+      "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111&status=DETECTED",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments?status=DETECTED",
+        "resetVariant": "soft"
+      },
+      "rows": 2,
+      "amounts": [
+        "Rp 1.800.000",
+        "Rp 450.000"
+      ],
+      "badges": [
+        "Terdeteksi",
+        "Terdeteksi"
+      ],
+      "count": "2",
+      "statusValue": "Terdeteksi",
+      "sourceValue": "Semua sumber",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/payments?status=DETECTED",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ]
+    },
+    "clearContextKeepsFilter": {
+      "url": "/payments?status=DETECTED",
+      "rows": 7,
+      "badges": [
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi"
+      ],
+      "notice": null,
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ],
+      "statusValue": "Terdeteksi"
+    },
+    "clearFilterKeepsContext": {
+      "url": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+      "rows": 6,
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments",
+        "resetVariant": "soft"
+      },
+      "statusValue": "Semua status",
+      "sourceValue": "Semua sumber",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ]
+    },
+    "filterKeepsContext": {
+      "url": "/payments?source=MANUAL_TRANSFER&invoiceId=11111111-1111-4111-8111-111111111111",
+      "rows": 3,
+      "amounts": [
+        "Rp 1.800.000",
+        "Rp 300.000",
+        "Rp 200.000"
+      ],
+      "sourceValue": "Transfer manual",
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments?source=MANUAL_TRANSFER",
+        "resetVariant": "soft"
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/payments?source=MANUAL_TRANSFER",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "text": "Transfer manual Tercatat Rp 1.800.000 Transfer 31 Des 2026, 10.05 WIB · Tercatat 31 Des 2026, 10.06 WIB · Referensi BANK-DEMO-01 Buka invoice untuk pembayaran Transfer manual Rp 1.800.000"
+    },
+    "resetsKeepLimit": {
+      "url": "/payments?limit=10&invoiceId=11111111-1111-4111-8111-111111111111&status=DETECTED",
+      "rows": 2,
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments?invoiceId=11111111-1111-4111-8111-111111111111&limit=10",
+          "variant": "ghost",
+          "scope": "filter"
+        },
+        {
+          "tag": "A",
+          "href": "/payments?status=DETECTED&limit=10",
+          "variant": "soft",
+          "scope": "context"
+        }
+      ],
+      "notice": {
+        "title": "Untuk invoice ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/payments?status=DETECTED&limit=10",
+        "resetVariant": "soft"
+      }
+    },
+    "page2": {
+      "url": "/payments?page=2",
+      "sources": [
+        "QRIS uji coba",
+        "Transfer manual",
+        "Transfer manual"
+      ],
+      "badges": [
+        "Terdeteksi",
+        "Tercatat",
+        "Tercatat"
+      ],
+      "amounts": [
+        "Rp 550.000",
+        "Rp 1.100.000",
+        "Rp 200.000"
+      ],
+      "metas": [
+        "Dibayar 13 Des 2026, 10.55 WIB",
+        "Transfer 12 Des 2026, 14.20 WIB · Tercatat 12 Des 2026, 14.22 WIB · Referensi TRF-2026-12-12-0009",
+        "Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB"
+      ],
+      "texts": [
+        "QRIS uji coba Terdeteksi Rp 550.000 Dibayar 13 Des 2026, 10.55 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 550.000",
+        "Transfer manual Tercatat Rp 1.100.000 Transfer 12 Des 2026, 14.20 WIB · Tercatat 12 Des 2026, 14.22 WIB · Referensi TRF-2026-12-12-0009 Buka invoice untuk pembayaran Transfer manual Rp 1.100.000",
+        "Transfer manual Tercatat Rp 200.000 Transfer 11 Des 2026, 11.00 WIB · Tercatat 11 Des 2026, 11.01 WIB Buka invoice untuk pembayaran Transfer manual Rp 200.000"
+      ],
+      "count": "23",
+      "info": "Halaman 2 dari 2",
+      "current": "2",
+      "prev": "/payments?page=1",
+      "next": null
+    },
+    "limitPage2": {
+      "url": "/payments?limit=10&page=2",
+      "rows": 10,
+      "info": "Halaman 2 dari 3",
+      "first": "QRIS uji coba Terdeteksi Rp 400.000 Dibayar 23 Des 2026, 13.00 WIB Buka invoice untuk pembayaran QRIS uji coba Rp 400.000",
+      "last": "Transfer manual Tercatat Rp 450.000 Transfer 14 Des 2026, 12.05 WIB · Tercatat 14 Des 2026, 12.06 WIB · Referensi BANK-DEMO-04 Buka invoice untuk pembayaran Transfer manual Rp 450.000",
+      "prev": "/payments?limit=10&page=1"
+    },
+    "limitFilter": {
+      "url": "/payments?limit=10&status=DETECTED",
+      "rows": 7,
+      "count": "7",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/payments?limit=10",
+          "variant": "ghost",
+          "scope": "filter"
+        }
+      ]
+    },
+    "filterResetsPage": {
+      "url": "/payments?source=XENDIT_TEST",
+      "rows": 11,
+      "count": "11"
+    }
+  },
+  "keyboard": {
+    "skip": {
+      "skip": {
+        "text": "Lewati ke konten",
+        "visible": true,
+        "h": 44
+      },
+      "target": "workspace-content"
+    },
+    "selectStatus": {
+      "opened": {
+        "open": true,
+        "highlighted": "Semua status"
+      },
+      "moved": "Terdeteksi",
+      "selected": {
+        "text": "Terdeteksi",
+        "focus": "payment-filter-status",
+        "url": "/payments"
+      }
+    },
+    "tabOrder": {
+      "sourceFocus": {
+        "id": "payment-filter-source",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "applyFocus": {
+        "text": "Terapkan",
+        "type": "submit",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "linkFocus": {
+        "tag": "A",
+        "text": "Buka invoice untuk pembayaran Transfer manual Rp 1.800.000",
+        "href": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    "filterByEnter": {
+      "focusText": "Terapkan",
+      "url": "/payments?status=DETECTED",
+      "rows": 7,
+      "statusValue": "Terdeteksi",
+      "badges": [
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi",
+        "Terdeteksi"
+      ]
+    }
+  },
+  "reducedMotion": {
+    "skeleton": {
+      "found": true,
+      "animation": "none",
+      "opacity": "0.7"
+    },
+    "pageAnimation": "none"
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 125,
+  "total": 125
+}

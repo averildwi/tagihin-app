@@ -674,6 +674,59 @@ function resetProposalsScenario() {
   return proposalsListState;
 }
 
+/* ---------- PG-WS-9 payments list ---------- */
+const PAYMENT_INV_B = invoiceId(122);
+const PAYMENT_INV_C = invoiceId(120);
+const PAYMENT_INV_D = invoiceId(118);
+const PAYMENT_INV_E = invoiceId(117);
+const PAYMENT_INV_F = invoiceId(114);
+let paymentsListState = null;
+
+const PAYMENTS_FILLED_SPECS = [
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: INVOICE_ID, amountIdr: '1800000', paidAt: '2026-12-31T03:05:00.000Z', recordedAt: '2026-12-31T03:06:00.000Z', bankReference: 'BANK-DEMO-01' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: INVOICE_ID, amountIdr: '1800000', paidAt: '2026-12-31T02:14:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_B, amountIdr: '2400000', paidAt: '2026-12-30T06:20:00.000Z', recordedAt: '2026-12-30T06:25:00.000Z', bankReference: 'TRF-2026-12-30-0007' },
+  { source: 'XENDIT_TEST', status: 'RECORDED', invoiceId: PAYMENT_INV_C, amountIdr: '950000', paidAt: '2026-12-29T08:10:00.000Z', recordedAt: '2026-12-29T08:15:00.000Z' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: INVOICE_ID, amountIdr: '450000', paidAt: '2026-12-29T04:40:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_D, amountIdr: '1200000', paidAt: '2026-12-28T07:30:00.000Z', recordedAt: '2026-12-28T07:32:00.000Z' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: PAYMENT_INV_E, amountIdr: '600000', paidAt: '2026-12-27T03:10:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: INVOICE_ID, amountIdr: '300000', paidAt: '2026-12-26T09:00:00.000Z', recordedAt: '2026-12-26T09:03:00.000Z', bankReference: 'BANK-DEMO-02' },
+  { source: 'XENDIT_TEST', status: 'RECORDED', invoiceId: PAYMENT_INV_B, amountIdr: '750000', paidAt: '2026-12-25T05:20:00.000Z', recordedAt: '2026-12-25T05:22:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_C, amountIdr: '5000000', paidAt: '2026-12-24T02:45:00.000Z', recordedAt: '2026-12-24T02:50:00.000Z', bankReference: 'TRF-2026-12-24-0011' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: PAYMENT_INV_D, amountIdr: '400000', paidAt: '2026-12-23T06:00:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_E, amountIdr: '125000000', paidAt: '2026-12-22T08:05:00.000Z', recordedAt: '2026-12-22T08:08:00.000Z', bankReference: 'TRF-2026-12-22-0002' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: PAYMENT_INV_F, amountIdr: '850000', paidAt: '2026-12-21T04:15:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_B, amountIdr: '2100000', paidAt: '2026-12-20T07:00:00.000Z', recordedAt: '2026-12-20T07:04:00.000Z', bankReference: 'BANK-DEMO-03' },
+  { source: 'XENDIT_TEST', status: 'RECORDED', invoiceId: INVOICE_ID, amountIdr: '1800000', paidAt: '2026-12-19T03:30:00.000Z', recordedAt: '2026-12-19T03:35:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_C, amountIdr: '900000', paidAt: '2026-12-18T09:10:00.000Z', recordedAt: '2026-12-18T09:11:00.000Z' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: PAYMENT_INV_F, amountIdr: '700000', paidAt: '2026-12-17T06:50:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_D, amountIdr: '1600000', paidAt: '2026-12-16T02:25:00.000Z', recordedAt: '2026-12-16T02:30:00.000Z', bankReference: 'TRF-2026-12-16-0005' },
+  { source: 'XENDIT_TEST', status: 'RECORDED', invoiceId: PAYMENT_INV_E, amountIdr: '1250000', paidAt: '2026-12-15T08:40:00.000Z', recordedAt: '2026-12-15T08:42:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_F, amountIdr: '450000', paidAt: '2026-12-14T05:05:00.000Z', recordedAt: '2026-12-14T05:06:00.000Z', bankReference: 'BANK-DEMO-04' },
+  { source: 'XENDIT_TEST', status: 'DETECTED', invoiceId: PAYMENT_INV_B, amountIdr: '550000', paidAt: '2026-12-13T03:55:00.000Z' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: PAYMENT_INV_C, amountIdr: '1100000', paidAt: '2026-12-12T07:20:00.000Z', recordedAt: '2026-12-12T07:22:00.000Z', bankReference: 'TRF-2026-12-12-0009' },
+  { source: 'MANUAL_TRANSFER', status: 'RECORDED', invoiceId: INVOICE_ID, amountIdr: '200000', paidAt: '2026-12-11T04:00:00.000Z', recordedAt: '2026-12-11T04:01:00.000Z' },
+];
+
+function buildPaymentList() {
+  return PAYMENTS_FILLED_SPECS.map((spec, index) => ({
+    id: `e0e0e0e0-0000-4000-8000-${String(101 + index).padStart(12, '0')}`,
+    invoiceId: spec.invoiceId,
+    source: spec.source,
+    status: spec.status,
+    amountIdr: spec.amountIdr,
+    paidAt: spec.paidAt,
+    recordedAt: spec.recordedAt ?? null,
+    recordedById: spec.recordedAt ? 'user-001' : null,
+    bankReference: spec.bankReference ?? null,
+  }));
+}
+
+function resetPaymentsScenario() {
+  paymentsListState = { rows: scenario === 'payments_empty' ? [] : buildPaymentList() };
+  return paymentsListState;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const p = url.pathname;
@@ -701,6 +754,7 @@ const server = http.createServer(async (req, res) => {
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
     if (scenarioChanged && scenario.startsWith('proposals_')) resetProposalsScenario();
+    if (scenarioChanged && scenario.startsWith('payments_')) resetPaymentsScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
@@ -750,7 +804,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
-    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401' || scenario === 'payments_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -1105,6 +1159,25 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === 'GET' && p === '/api/payments') {
     if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario.startsWith('payments_')) {
+      if (scenario === 'payments_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'payments_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'payments_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'payments_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'payments_filter_400') return send(400, failure(400, ['status: status must be one of the allowed values'], 'Bad Request'));
+      if (!paymentsListState) resetPaymentsScenario();
+      const pInvoice = (url.searchParams.get('invoiceId') ?? '').trim().toLowerCase();
+      const pStatus = (url.searchParams.get('status') ?? '').trim();
+      const pSource = (url.searchParams.get('source') ?? '').trim();
+      const pPage = Number(url.searchParams.get('page') ?? '1');
+      const pLimit = Number(url.searchParams.get('limit') ?? '20');
+      const rows = paymentsListState.rows.filter((item) =>
+        (!pInvoice || item.invoiceId.toLowerCase() === pInvoice)
+        && (!pStatus || item.status === pStatus)
+        && (!pSource || item.source === pSource),
+      );
+      return send(200, envelope(rows.slice((pPage - 1) * pLimit, pPage * pLimit), pageMeta(rows.length, pPage, pLimit)));
+    }
     const invoiceId = url.searchParams.get('invoiceId');
     const page = Number(url.searchParams.get('page') ?? '1');
     const limit = Number(url.searchParams.get('limit') ?? '20');

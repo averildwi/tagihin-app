@@ -194,7 +194,7 @@
 
 | Field | Detail |
 |---|---|
-| Change | `src/app/(workspace)/payments/page.tsx` (server list + filter bar status/sumber/context, `PaymentRow`, empty states including CTA “Buka invoice” → PG-WS-5, pagination). |
+| Change | `src/app/(workspace)/payments/page.tsx`, `src/lib/api/payments.ts` (list parse/query/guard/labels), `src/components/payment-filter.tsx` (SelectApp status/sumber, soft Terapkan, ghost reset, context notice + reset), `payments-list.tsx` (Payment row + “Buka invoice” link, empty/filtered-empty/error/invalid/out-of-range states, `ListPagination`). |
 | Design | UX PG-WS-9 [C]+[D]; DESIGN §8.3 (Payments row), §3 payment status/source; PRIORITAS: Daftar pembayaran; secondary filters/context. F-IDs F-PAY-1/2, F-AGENT-3. |
 | Tests | States: loading; empty “Belum ada pembayaran” + CTA “Buka invoice” → PG-WS-5; filtered-empty; 400 filter; 403; row “Buka invoice” → PG-WS-6; no fabricated invoice labels; 07 + owner approval. |
 | Flow results | `UF-FREELANCER-5`, `UF-FREELANCER-6` — pending. |
@@ -269,7 +269,7 @@ S7 PG-WS-3 Projects (+07) ......... review
 S8 PG-WS-4 Project detail (+07) ... review
 S9 PG-WS-5 Invoices (+07) ......... review
 S10 PG-WS-7 Proposals (+07) ....... review
-S11 PG-WS-9 Payments (+07) ........ todo
+S11 PG-WS-9 Payments (+07) ........ review
 S12 PG-WS-10 Audit (+07) .......... todo
 S13 PG-WS-11 Security (+07) ....... todo
 E1 Playwright smoke (approval) .... todo
