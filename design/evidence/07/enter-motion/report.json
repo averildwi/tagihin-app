@@ -1,6 +1,6 @@
 {
   "suite": "enter-motion",
-  "generatedAt": "2027-01-01T19:22:14.591Z",
+  "generatedAt": "2027-01-01T23:27:29.289Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -13,7 +13,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 31
+          "skeletons": 31,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -35,7 +37,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 18
+          "skeletons": 18,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -57,7 +61,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 22
+          "skeletons": 22,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -79,7 +85,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 21
+          "skeletons": 21,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 1
         },
         "resolved": {
           "count": 1,
@@ -101,7 +109,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 36
+          "skeletons": 36,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -123,7 +133,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 9
+          "skeletons": 9,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -145,7 +157,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 38
+          "skeletons": 38,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -167,7 +181,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 7
+          "skeletons": 7,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -189,7 +205,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 30
+          "skeletons": 30,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -211,7 +229,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 28
+          "skeletons": 28,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -233,7 +253,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 19
+          "skeletons": 19,
+          "skeletonAnimation": "skeleton-pulse",
+          "skeletonOpacity": 1
         },
         "resolved": {
           "count": 1,
@@ -246,6 +268,67 @@
       }
     },
     {
+      "id": "skeleton.pulseStartsFull",
+      "pass": true,
+      "detail": [
+        {
+          "route": "dashboard",
+          "animation": "skeleton-pulse",
+          "opacity": 0.999
+        },
+        {
+          "route": "clients",
+          "animation": "skeleton-pulse",
+          "opacity": 0.999
+        },
+        {
+          "route": "projects",
+          "animation": "skeleton-pulse",
+          "opacity": 0.998
+        },
+        {
+          "route": "project_detail",
+          "animation": "skeleton-pulse",
+          "opacity": 1
+        },
+        {
+          "route": "invoices",
+          "animation": "skeleton-pulse",
+          "opacity": 0.998
+        },
+        {
+          "route": "invoice_manage",
+          "animation": "skeleton-pulse",
+          "opacity": 0.999
+        },
+        {
+          "route": "proposals",
+          "animation": "skeleton-pulse",
+          "opacity": 0.998
+        },
+        {
+          "route": "proposal_review",
+          "animation": "skeleton-pulse",
+          "opacity": 0.998
+        },
+        {
+          "route": "payments",
+          "animation": "skeleton-pulse",
+          "opacity": 0.998
+        },
+        {
+          "route": "audit",
+          "animation": "skeleton-pulse",
+          "opacity": 0.999
+        },
+        {
+          "route": "security",
+          "animation": "skeleton-pulse",
+          "opacity": 1
+        }
+      ]
+    },
+    {
       "id": "reducedMotion.noEntrance",
       "pass": true,
       "detail": {
@@ -255,7 +338,9 @@
           "pageEnterAncestor": false,
           "animationName": "none",
           "animationDuration": "0s",
-          "skeletons": 31
+          "skeletons": 31,
+          "skeletonAnimation": "none",
+          "skeletonOpacity": 0.7
         },
         "resolved": {
           "count": 1,
@@ -277,7 +362,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 31
+        "skeletons": 31,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -299,7 +386,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 18
+        "skeletons": 18,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -321,7 +410,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 22
+        "skeletons": 22,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -343,7 +434,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 21
+        "skeletons": 21,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 1
       },
       "resolved": {
         "count": 1,
@@ -365,7 +458,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 36
+        "skeletons": 36,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -387,7 +482,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 9
+        "skeletons": 9,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -409,7 +506,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 38
+        "skeletons": 38,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -431,7 +530,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 7
+        "skeletons": 7,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -453,7 +554,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 30
+        "skeletons": 30,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -475,7 +578,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 28
+        "skeletons": 28,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -497,7 +602,9 @@
         "pageEnterAncestor": false,
         "animationName": "none",
         "animationDuration": "0s",
-        "skeletons": 19
+        "skeletons": 19,
+        "skeletonAnimation": "skeleton-pulse",
+        "skeletonOpacity": 1
       },
       "resolved": {
         "count": 1,
@@ -516,7 +623,9 @@
       "pageEnterAncestor": false,
       "animationName": "none",
       "animationDuration": "0s",
-      "skeletons": 31
+      "skeletons": 31,
+      "skeletonAnimation": "none",
+      "skeletonOpacity": 0.7
     },
     "resolved": {
       "count": 1,
@@ -525,6 +634,6 @@
   },
   "consoleErrors": [],
   "failuresCount": 0,
-  "passed": 12,
-  "total": 12
+  "passed": 13,
+  "total": 13
 }

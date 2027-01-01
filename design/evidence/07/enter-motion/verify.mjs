@@ -92,6 +92,8 @@ async function readLoading(page) {
     if (!loading) return null;
     loading.setAttribute('data-enter-probe', 'loading');
     const style = getComputedStyle(loading);
+    const skeleton = document.querySelector('main [class*="skeleton-pulse"]');
+    const skeletonStyle = skeleton ? getComputedStyle(skeleton) : null;
     return {
       tag: loading.tagName.toLowerCase(),
       hasPageEnter: loading.classList.contains('page-enter'),
@@ -99,6 +101,8 @@ async function readLoading(page) {
       animationName: style.animationName,
       animationDuration: style.animationDuration,
       skeletons: document.querySelectorAll('main [class*="skeleton-pulse"]').length,
+      skeletonAnimation: skeletonStyle?.animationName ?? null,
+      skeletonOpacity: skeletonStyle ? Number(Number.parseFloat(skeletonStyle.opacity).toFixed(3)) : null,
     };
   });
 }
@@ -162,6 +166,18 @@ try {
     report.routes.push({ route: route.key, path: route.path, scenario: route.scenario, pass, loading, resolved, error });
     check(`route.${route.key}`, pass, { loading, resolved, error });
   }
+
+  // The loading skeleton must not fade in before the content entrance: its pulse starts at full opacity.
+  const pulses = report.routes.map((r) => ({
+    route: r.route,
+    animation: r.loading?.skeletonAnimation ?? null,
+    opacity: r.loading?.skeletonOpacity ?? null,
+  }));
+  check(
+    'skeleton.pulseStartsFull',
+    pulses.every((p) => p.animation === 'skeleton-pulse' && p.opacity !== null && p.opacity >= 0.85),
+    pulses,
+  );
 
   // Reduced motion: the loading fallback and resolved content both skip the entrance.
   const rmContext = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });

@@ -29,6 +29,20 @@ describe('enter motion', () => {
     expect(offenders).toEqual([]);
   });
 
+  it('starts the skeleton pulse at full opacity so loading never fades in before content', () => {
+    const css = readFileSync(path.join(srcRoot, 'app', 'globals.css'), 'utf8');
+    const block = css.match(/@keyframes\s+skeleton-pulse\s*\{([\s\S]*?)\n\}/);
+    expect(block).toBeTruthy();
+    const body = block?.[1] ?? '';
+    const from = body.match(/from\s*\{\s*opacity:\s*([0-9.]+);\s*\}/);
+    const to = body.match(/to\s*\{\s*opacity:\s*([0-9.]+);\s*\}/);
+    expect(from?.[1]).toBe('1');
+    expect(to?.[1]).toBe('0.55');
+
+    const states = readFileSync(path.join(srcRoot, 'components', 'tagihin', 'states.tsx'), 'utf8');
+    expect(states).toMatch(/opacity-70 motion-safe:opacity-100 motion-safe:animate-\[skeleton-pulse_/);
+  });
+
   it('still defines page-enter and applies it to resolved page content', () => {
     const css = readFileSync(path.join(srcRoot, 'app', 'globals.css'), 'utf8');
     expect(css).toMatch(/@keyframes page-enter\s*\{/);

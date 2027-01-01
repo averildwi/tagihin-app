@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-6",
-  "generatedAt": "2027-01-01T19:13:13.901Z",
+  "generatedAt": "2027-01-01T23:18:26.427Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -793,7 +793,7 @@
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 233.4,
+        "top": 233.3,
         "bottom": 420.7,
         "height": 187.4,
         "width": 696,
@@ -803,7 +803,7 @@
       },
       "order": {
         "panel": {
-          "top": 233.4,
+          "top": 233.3,
           "bottom": 420.7,
           "height": 187.4,
           "width": 696,
@@ -865,7 +865,7 @@
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 233.3,
+        "top": 233.4,
         "bottom": 533.8,
         "height": 300.4,
         "width": 696,
@@ -875,7 +875,7 @@
       },
       "order": {
         "panel": {
-          "top": 233.3,
+          "top": 233.4,
           "bottom": 533.8,
           "height": 300.4,
           "width": 696,

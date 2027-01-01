@@ -8,7 +8,7 @@ export function Skeleton({ className }: { className?: string }) {
     <div
       aria-hidden="true"
       className={cn(
-        'rounded-control bg-surface-muted opacity-70 motion-safe:animate-[skeleton-pulse_1200ms_ease-in-out_infinite_alternate]',
+        'rounded-control bg-surface-muted opacity-70 motion-safe:opacity-100 motion-safe:animate-[skeleton-pulse_1200ms_ease-in-out_infinite_alternate]',
         className,
       )}
     />

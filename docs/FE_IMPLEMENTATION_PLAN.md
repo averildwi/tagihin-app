@@ -227,9 +227,9 @@
 
 | Field | Detail |
 |---|---|
-| Change | Remove `page-enter` from the 11 workspace Suspense loading fallback wrappers (`src/app/(workspace)/**/page.tsx`) so only resolved content/error states animate; add `src/app/enter-motion.spec.ts`; update 8 loading-state selectors in 7 PG `verify.mjs`; add `design/evidence/07/enter-motion/**` (cross-route 07 probe). |
+| Change | Remove `page-enter` from the 11 workspace Suspense loading fallback wrappers (`src/app/(workspace)/**/page.tsx`) so only resolved content/error states animate; add `src/app/enter-motion.spec.ts`; update 8 loading-state selectors in 7 PG `verify.mjs`; add `design/evidence/07/enter-motion/**` (cross-route 07 probe). Follow-up FIX-L2 (owner: "animasi double nya masih ada"): `@keyframes skeleton-pulse` starts at `opacity: 1` → `0.55` and `Skeleton` adds `motion-safe:opacity-100` so the loading skeleton no longer fades in before the content entrance. |
 | Design | DESIGN §5/§9 motion: entrance plays once on resolved content; the loading skeleton keeps its `skeleton-pulse` only; reduced motion skips the entrance. No token/scope/flow/endpoint/dependency change, so no 05 re-audit. |
-| Tests | `enter-motion` 07 probe: 11 workspace routes + reduced motion, 12/12 PASS; unit 198 pass; all 13 PG suites re-run; gates eslint/tsc/vitest/build. |
+| Tests | `enter-motion` 07 probe: 11 workspace routes + `skeleton.pulseStartsFull` + reduced motion, 13/13 PASS; unit `enter-motion.spec.ts` 3 tests (vitest 204); all 13 PG suites re-run green; gates eslint/tsc/vitest/build. |
 | Flow results | n/a (presentation fix, no flow change). |
 | Advisors | None. |
 | Open items | Owner review before it folds into S14. |
@@ -295,6 +295,7 @@ S11 PG-WS-9 Payments (+07) ........ review
 S12 PG-WS-10 Audit (+07) .......... review
 S13 PG-WS-11 Security (+07) ....... review
 FIX-L loading entrance motion ....... review
+FIX-L2 skeleton pulse start phase .... review
 FIX-S workspace shell kit .......... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
