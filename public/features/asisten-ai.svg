@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">Layar Asisten AI Tagihin</title>
+  <desc id="desc">Contoh percakapan Asisten AI yang menjawab status invoice INV-E41E07D48263 milik Olike dari data workspace dan hanya membaca data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06145B"/>
+      <stop offset="1" stop-color="#0C2BB0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2454F4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#2454F4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#020617" flood-opacity="0.38"/>
+    </filter>
+    <clipPath id="win">
+      <rect x="220" y="136" width="1160" height="620" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1300" cy="120" r="560" fill="url(#glow)"/>
+  <circle cx="260" cy="900" r="480" fill="url(#glow)" opacity="0.7"/>
+  <circle cx="1400" cy="560" r="240" fill="none" stroke="#93B4FF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="1400" cy="560" r="150" fill="none" stroke="#93B4FF" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <g filter="url(#sh)">
+    <rect x="220" y="136" width="1160" height="620" rx="24" fill="#FFFFFF"/>
+  </g>
+
+  <g clip-path="url(#win)">
+    <!-- App bar -->
+    <rect x="220" y="136" width="1160" height="62" fill="#F8FBFF"/>
+    <line x1="220" y1="198" x2="1380" y2="198" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="248" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#06145B">Tagihin</text>
+    <rect x="356" y="153" width="178" height="30" rx="15" fill="#EEF4FF"/>
+    <circle cx="374" cy="168" r="4" fill="#1237D8"/>
+    <text x="386" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1237D8">Demo Workspace</text>
+    <text x="1296" y="173" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">demo@example.test</text>
+    <circle cx="1326" cy="167" r="16" fill="#1237D8"/>
+    <text x="1326" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">D</text>
+
+    <!-- Sidebar -->
+    <rect x="220" y="198" width="232" height="558" fill="#F8FBFF"/>
+    <line x1="452" y1="198" x2="452" y2="756" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="246" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#64748B">MENU</text>
+
+    <text x="246" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">Ringkasan</text>
+    <text x="246" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">Klien</text>
+    <text x="246" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">Proyek</text>
+    <text x="246" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">Invoice</text>
+    <text x="246" y="458" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">Pembayaran</text>
+
+    <text x="246" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#64748B">ASISTEN</text>
+    <rect x="232" y="526" width="208" height="44" rx="10" fill="#EEF4FF"/>
+    <rect x="232" y="536" width="3" height="24" rx="1.5" fill="#1237D8"/>
+    <text x="256" y="554" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1237D8">Asisten AI</text>
+
+    <!-- Content heading -->
+    <text x="482" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#06145B">Asisten AI</text>
+    <text x="482" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Tanya data workspace, jawaban dari data yang sama.</text>
+
+    <!-- Chat panel -->
+    <rect x="482" y="296" width="870" height="420" rx="14" fill="#FFFFFF" stroke="#DBE4F2" stroke-width="1.5"/>
+    <text x="506" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#06145B">Asisten AI</text>
+    <rect x="1240" y="316" width="88" height="28" rx="7" fill="#EEF4FF"/>
+    <text x="1284" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1237D8">Baca saja</text>
+    <line x1="506" y1="360" x2="1328" y2="360" stroke="#E2EAF7" stroke-width="1.5"/>
+
+    <rect x="1018" y="384" width="310" height="48" rx="14" fill="#06145B"/>
+    <text x="1173" y="414" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Tagihan mana yang belum dibayar?</text>
+
+    <rect x="506" y="456" width="680" height="158" rx="14" fill="#F8FBFF" stroke="#DBE4F2" stroke-width="1.5"/>
+    <text x="526" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#1237D8">ASISTEN AI</text>
+    <text x="526" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1E293B">INV-E41E07D48263 atas nama Olike belum dibayar:</text>
+    <text x="526" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#1E293B">Rp 150.000, jatuh tempo 5 Jan 2027.</text>
+    <text x="526" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#64748B">Sumber: invoice, pembayaran, janji bayar, milestone.</text>
+
+    <text x="506" y="646" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748B">Chat hanya membaca data, tidak mengubah invoice atau pembayaran.</text>
+
+    <rect x="506" y="664" width="822" height="46" rx="23" fill="#F8FBFF" stroke="#DBE4F2" stroke-width="1.5"/>
+    <text x="528" y="692" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Tanya data workspace...</text>
+    <rect x="1254" y="670" width="66" height="34" rx="17" fill="#1237D8"/>
+    <text x="1287" y="691" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Kirim</text>
+  </g>
+</svg>

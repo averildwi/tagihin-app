@@ -1,0 +1,620 @@
+/* Clearday "How It Works" flow, adapted for Tagihin's Cek AI explanation. */
+.aiw {
+  --primary: #1257e3;
+  --on-primary: #ffffff;
+  --surface: #fcfcfe;
+  --surface-card: #ffffff;
+  --surface-tray: #eef2f8;
+  --tint: #dcebfd;
+  --on-surface: #0b1220;
+  --on-surface-variant: #5a6475;
+  --hairline: rgba(11, 18, 32, 0.08);
+  --hairline-strong: rgba(11, 18, 32, 0.16);
+  --shadow: rgba(18, 52, 120, 0.14);
+  --glow: rgba(18, 87, 227, 0.32);
+  --glow-sh: 0 12px 24px -6px var(--glow);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --ff-head: 'Figtree', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ff-text: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fs-headline: clamp(28px, calc(1.143vw + 23.54px), 40px);
+  --fs-title-sm: clamp(18px, calc(0.19vw + 17.3px), 20px);
+  --fs-body-lg: clamp(16px, calc(0.19vw + 15.3px), 18px);
+  --margin: 20px;
+  --pill-h: 28px;
+
+  position: relative;
+  isolation: isolate;
+  margin-top: 32px;
+  color: var(--on-surface);
+  font: 400 16px/1.55 var(--ff-text);
+  font-variant-numeric: tabular-nums lining-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.aiw *,
+.aiw *::before,
+.aiw *::after {
+  box-sizing: border-box;
+}
+
+.aiw h2,
+.aiw h4,
+.aiw p,
+.aiw ol,
+.aiw figure {
+  margin: 0;
+}
+
+.aiw ol {
+  padding: 0;
+  list-style: none;
+}
+
+.aiw svg {
+  display: block;
+}
+
+.aiw .aiw-sprite {
+  position: absolute;
+}
+
+.aiw .aiw-ico {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+.aiw .aiw-sr {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.aiw .aiw-ring {
+  display: inline-block;
+  flex: none;
+  border-radius: 50%;
+  --rw: 4px;
+  background: conic-gradient(from 40deg, var(--tint), var(--primary) 82%, var(--primary));
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - var(--rw)),
+    #000 calc(100% - var(--rw) + 1px)
+  );
+  mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - var(--rw)),
+    #000 calc(100% - var(--rw) + 1px)
+  );
+}
+
+.aiw .aiw-hb {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.aiw .aiw-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--pill-h);
+  padding: 0 14px 0 6px;
+  border-radius: 999px;
+  background: var(--surface-tray);
+  color: var(--on-surface);
+  font: 500 14px/1.3 var(--ff-text);
+  white-space: nowrap;
+}
+
+.aiw .aiw-pill .dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.aiw .aiw-pill .dot .aiw-ico {
+  width: 12px;
+  height: 12px;
+  stroke-width: 2.2;
+}
+
+.aiw .aiw-h {
+  font-family: var(--ff-head);
+  font-weight: 500;
+  font-size: var(--fs-headline);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.aiw .aiw-h em {
+  font-style: normal;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.aiw .aiw-intro {
+  max-width: 560px;
+  font-size: var(--fs-body-lg);
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  color: var(--on-surface-variant);
+  text-wrap: pretty;
+}
+
+.aiw .aiw-t-sm {
+  font-family: var(--ff-head);
+  font-weight: 600;
+  font-size: var(--fs-title-sm);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.aiw p {
+  text-wrap: pretty;
+}
+
+.aiw .aiw-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--surface-tray);
+  color: var(--on-surface-variant);
+  font: 500 13px/1 var(--ff-text);
+  white-space: nowrap;
+  flex: none;
+}
+
+.aiw .aiw-tag .aiw-ico {
+  width: 14px;
+  height: 14px;
+}
+
+/* ---------- Flow diagram ---------- */
+.aiw .aiw-flow {
+  position: relative;
+  margin: 0 auto;
+  max-width: 1200px;
+  --chg: 24px;
+}
+
+.aiw .aiw-grid-patch {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: 200vw;
+  max-width: 1760px;
+  height: calc(100% + 64px);
+  transform: translate(-50%, -50%);
+  background-image:
+    linear-gradient(var(--hairline) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hairline) 1px, transparent 1px);
+  background-size: 160px 160px;
+  background-position: calc(50% + 80px) calc(50% + 80px);
+  -webkit-mask: radial-gradient(closest-side, #000 35%, transparent);
+  mask: radial-gradient(closest-side, #000 35%, transparent);
+  pointer-events: none;
+}
+
+.aiw .aiw-n-glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 340px;
+  height: 340px;
+  margin: -170px 0 0 -170px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--tint), rgba(220, 235, 253, 0.6) 45%, rgba(220, 235, 253, 0));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.aiw .aiw-wires,
+.aiw .aiw-sparks {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.aiw .aiw-wires {
+  overflow: visible;
+}
+
+.aiw .aiw-wires path {
+  fill: none;
+  stroke: var(--hairline-strong);
+  stroke-width: 1px;
+  transition:
+    stroke var(--t-fast) var(--ease),
+    opacity var(--t-fast) var(--ease);
+}
+
+.aiw .aiw-wires.dim .w-in {
+  opacity: 0.45;
+}
+
+.aiw .aiw-wires.dim .w-in.on {
+  opacity: 1;
+  stroke: var(--glow);
+}
+
+.aiw .aiw-dia {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--chg);
+  row-gap: 10px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.aiw .aiw-dia .c1 {
+  grid-area: 1 / 1;
+}
+.aiw .aiw-dia .c2 {
+  grid-area: 1 / 2;
+}
+.aiw .aiw-dia .c3 {
+  grid-area: 2 / 1;
+}
+.aiw .aiw-dia .c4 {
+  grid-area: 2 / 2;
+}
+.aiw .aiw-dia .aiw-node {
+  grid-area: 3 / 1 / 4 / 3;
+  justify-self: center;
+  margin: 56px 0 48px;
+}
+.aiw .aiw-dia .c5 {
+  grid-area: 4 / 1;
+}
+.aiw .aiw-dia .c6 {
+  grid-area: 4 / 2;
+}
+
+.aiw .aiw-chip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  height: 52px;
+  padding: 0 14px 0 8px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--surface-card) 45%, rgba(238, 242, 248, 0.55));
+  box-shadow: inset 0 1px 0 var(--surface-card);
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.aiw .aiw-chip .aiw-sd {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--surface-card) 10%, var(--tint) 95%);
+  box-shadow: inset 0 0 0 1px rgba(18, 87, 227, 0.12);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.aiw .aiw-chip .aiw-sd .aiw-ico {
+  width: 18px;
+  height: 18px;
+}
+
+.aiw .aiw-chip .aiw-slb {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.aiw .aiw-chip .aiw-sn {
+  font: 600 14px/1.2 var(--ff-text);
+  color: var(--on-surface);
+  letter-spacing: -0.005em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.aiw .aiw-chip .aiw-sc {
+  display: none;
+  font: 400 13px/1.35 var(--ff-text);
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.aiw .aiw-chip .aiw-xm {
+  display: none;
+}
+
+.aiw .aiw-chip .aiw-port {
+  position: absolute;
+  top: 50%;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border: 1.5px solid var(--primary);
+  border-radius: 50%;
+  background: var(--surface-card);
+}
+
+.aiw .aiw-dia .c2 .aiw-port,
+.aiw .aiw-dia .c4 .aiw-port,
+.aiw .aiw-dia .c6 .aiw-port {
+  right: auto;
+  left: -4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .aiw .aiw-chip:hover {
+    border-color: var(--hairline-strong);
+  }
+}
+
+@media (max-width: 359px) {
+  .aiw .aiw-flow {
+    --chg: 20px;
+  }
+  .aiw .aiw-chip {
+    gap: 6px;
+    padding: 0 8px 0 5px;
+  }
+  .aiw .aiw-chip .aiw-sd {
+    width: 28px;
+    height: 28px;
+  }
+  .aiw .aiw-chip .aiw-sd .aiw-ico {
+    width: 16px;
+    height: 16px;
+  }
+  .aiw .aiw-chip .aiw-sn {
+    font-weight: 500;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 768px) {
+  .aiw {
+    --margin: 32px;
+    --pill-h: 32px;
+  }
+  .aiw .aiw-chip {
+    height: 60px;
+    gap: 12px;
+    padding: 0 18px 0 8px;
+  }
+  .aiw .aiw-chip .aiw-sd {
+    width: 44px;
+    height: 44px;
+  }
+  .aiw .aiw-chip .aiw-sd .aiw-ico {
+    width: 20px;
+    height: 20px;
+  }
+  .aiw .aiw-chip .aiw-sn {
+    font-size: 15px;
+  }
+  .aiw .aiw-chip .aiw-sc,
+  .aiw .aiw-chip .aiw-xm {
+    display: inline;
+  }
+  .aiw .aiw-dia {
+    row-gap: 12px;
+  }
+  .aiw .aiw-dia .aiw-node {
+    margin: 72px 0 56px;
+  }
+}
+
+.aiw .aiw-node {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  flex: none;
+  box-shadow: var(--glow-sh);
+}
+
+.aiw .aiw-node .aiw-n-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 40deg, var(--tint), var(--primary) 82%, var(--primary));
+  animation: aiw-n-turn 10s linear infinite paused;
+}
+
+.aiw .aiw-flow.run .aiw-node .aiw-n-ring {
+  animation-play-state: running;
+}
+
+.aiw .aiw-node .aiw-n-disc {
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: var(--surface-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font: 600 15px/1 var(--ff-head);
+  letter-spacing: -0.01em;
+}
+
+.aiw .aiw-node .aiw-n-disc .aiw-ring {
+  width: 20px;
+  height: 20px;
+  --rw: 3.5px;
+}
+
+@keyframes aiw-n-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.aiw .aiw-hw-steps {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 40px;
+  margin-top: 56px;
+}
+
+.aiw .aiw-hw-steps li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.aiw .aiw-st-n {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 4px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font: 600 15px/1 var(--ff-text);
+}
+
+.aiw .aiw-hw-steps p {
+  color: var(--on-surface-variant);
+}
+
+.aiw .aiw-hw-steps .aiw-tag {
+  margin-top: 8px;
+}
+
+@media (min-width: 1024px) {
+  .aiw .aiw-dia {
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr) 128px minmax(0, 1fr) minmax(0, 280px);
+    grid-template-rows: repeat(3, auto);
+    column-gap: 0;
+    row-gap: 16px;
+    max-width: none;
+  }
+  .aiw .aiw-dia .c1 {
+    grid-area: 1 / 1;
+  }
+  .aiw .aiw-dia .c2 {
+    grid-area: 2 / 1;
+  }
+  .aiw .aiw-dia .c3 {
+    grid-area: 3 / 1;
+  }
+  .aiw .aiw-dia .c4 {
+    grid-area: 1 / 5;
+  }
+  .aiw .aiw-dia .c5 {
+    grid-area: 2 / 5;
+  }
+  .aiw .aiw-dia .c6 {
+    grid-area: 3 / 5;
+  }
+  .aiw .aiw-dia .aiw-node {
+    grid-area: 1 / 3 / 4 / 4;
+    align-self: center;
+    margin: 0;
+  }
+  .aiw .aiw-dia .c2 .aiw-port {
+    left: auto;
+    right: -4px;
+  }
+  .aiw .aiw-dia .c5 .aiw-port {
+    right: auto;
+    left: -4px;
+  }
+  .aiw .aiw-dia .aiw-chip {
+    width: 248px;
+    max-width: 100%;
+  }
+  .aiw .aiw-dia .c1,
+  .aiw .aiw-dia .c2,
+  .aiw .aiw-dia .c3 {
+    justify-self: end;
+  }
+  .aiw .aiw-dia .c4,
+  .aiw .aiw-dia .c5,
+  .aiw .aiw-dia .c6 {
+    justify-self: start;
+  }
+  .aiw .aiw-node {
+    width: 128px;
+    height: 128px;
+  }
+  .aiw .aiw-node .aiw-n-disc {
+    font-size: 17px;
+    gap: 8px;
+  }
+  .aiw .aiw-node .aiw-n-disc .aiw-ring {
+    width: 22px;
+    height: 22px;
+    --rw: 4px;
+  }
+  .aiw .aiw-hw-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 24px;
+    margin-top: 72px;
+  }
+  .aiw .aiw-hw-steps li {
+    max-width: 340px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aiw .aiw-node .aiw-n-ring {
+    animation: none;
+  }
+  .aiw .aiw-chip,
+  .aiw .aiw-wires path {
+    transition: none;
+  }
+}
