@@ -76,7 +76,7 @@ async function Clients({ query }: { query: ClientsQuery | null }) {
 
 function ClientsLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp
         title="Clients"
         description="Daftar client dalam workspace kamu."

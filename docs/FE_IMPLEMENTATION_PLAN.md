@@ -223,6 +223,17 @@
 | Advisors | None. |
 | Open items | None. |
 
+### FIX-L — Loading entrance motion (post-S13; branch `fix/loading-double-enter`)
+
+| Field | Detail |
+|---|---|
+| Change | Remove `page-enter` from the 11 workspace Suspense loading fallback wrappers (`src/app/(workspace)/**/page.tsx`) so only resolved content/error states animate; add `src/app/enter-motion.spec.ts`; update 8 loading-state selectors in 7 PG `verify.mjs`; add `design/evidence/07/enter-motion/**` (cross-route 07 probe). |
+| Design | DESIGN §5/§9 motion: entrance plays once on resolved content; the loading skeleton keeps its `skeleton-pulse` only; reduced motion skips the entrance. No token/scope/flow/endpoint/dependency change, so no 05 re-audit. |
+| Tests | `enter-motion` 07 probe: 11 workspace routes + reduced motion, 12/12 PASS; unit 198 pass; all 13 PG suites re-run; gates eslint/tsc/vitest/build. |
+| Flow results | n/a (presentation fix, no flow change). |
+| Advisors | None. |
+| Open items | Owner review before it folds into S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -272,6 +283,7 @@ S10 PG-WS-7 Proposals (+07) ....... review
 S11 PG-WS-9 Payments (+07) ........ review
 S12 PG-WS-10 Audit (+07) .......... review
 S13 PG-WS-11 Security (+07) ....... review
+FIX-L loading entrance motion ....... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```

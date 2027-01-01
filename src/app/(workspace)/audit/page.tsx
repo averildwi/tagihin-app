@@ -120,7 +120,7 @@ function AuditLoading({ parsed }: { parsed: AuditParse }) {
   const customLimit = limit === String(AUDIT_DEFAULT_LIMIT) ? undefined : limit;
 
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp title="Audit" description={DESCRIPTION} />
       <p role="status" className="sr-only">
         Sedang memuat riwayat tindakan.

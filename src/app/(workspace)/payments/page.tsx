@@ -127,7 +127,7 @@ async function Payments({ parsed }: { parsed: PaymentsParse }) {
 
 function PaymentsLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp title="Payments" description={DESCRIPTION} />
       <p role="status" className="sr-only">
         Sedang memuat daftar pembayaran.

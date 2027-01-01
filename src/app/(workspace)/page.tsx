@@ -427,7 +427,7 @@ async function Dashboard({ query }: { query: Query }) {
 
 function DashboardLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <DashboardHeading />
       <div className="mt-6">
         <div className="mb-3 flex items-baseline justify-between gap-4">

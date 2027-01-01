@@ -995,7 +995,7 @@ try {
       loadingSeen = true;
       info = await page.evaluate(() => ({
         h1: document.querySelector('h1')?.textContent?.trim(),
-        description: document.querySelector('main .page-enter > header')?.innerText.replace(/\s+/g, ' ').trim(),
+        description: document.querySelector('main [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
         statuses: [...document.querySelectorAll('[role="status"]')].map((el) => el.textContent?.trim()).filter(Boolean),
         skeletons: document.querySelectorAll('[class*="animate-"]').length,
         buttons: document.querySelectorAll('main button').length,

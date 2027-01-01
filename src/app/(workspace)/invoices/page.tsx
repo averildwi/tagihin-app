@@ -136,7 +136,7 @@ async function Invoices({ parsed }: { parsed: InvoicesParse }) {
 
 function InvoicesLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp
         title="Invoices"
         description="One-off invoice dan invoice hasil milestone."

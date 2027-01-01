@@ -98,7 +98,7 @@ async function Projects({ query }: { query: ProjectsQuery | null }) {
 
 function ProjectsLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp
         title="Projects"
         description="Daftar project dan termin dalam workspace kamu."

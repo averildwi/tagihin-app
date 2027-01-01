@@ -134,7 +134,7 @@ async function Proposals({ parsed }: { parsed: ProposalsParse }) {
 
 function ProposalsLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp title="Proposals" description={DESCRIPTION} />
       <p role="status" className="sr-only">
         Sedang memuat daftar proposal.

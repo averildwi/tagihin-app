@@ -1,0 +1,530 @@
+{
+  "suite": "enter-motion",
+  "generatedAt": "2027-01-01T16:30:06.627Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "route.dashboard",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 31
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Dashboard"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.clients",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 18
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Clients"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.projects",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 22
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Projects"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.project_detail",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 21
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Website company profile"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.invoices",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 36
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Invoices"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.invoice_manage",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 9
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "INV-2026-018"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.proposals",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 38
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Proposals"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.proposal_review",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 7
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Tinjau proposal"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.payments",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 30
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Payments"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.audit",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 28
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Audit"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "route.security",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 19
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "page-enter",
+          "loadingGone": true,
+          "busyPageEnter": 0,
+          "h1": "Keamanan akun"
+        },
+        "error": null
+      }
+    },
+    {
+      "id": "reducedMotion.noEntrance",
+      "pass": true,
+      "detail": {
+        "loading": {
+          "tag": "div",
+          "hasPageEnter": false,
+          "pageEnterAncestor": false,
+          "animationName": "none",
+          "animationDuration": "0s",
+          "skeletons": 31
+        },
+        "resolved": {
+          "count": 1,
+          "animationName": "none"
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "routes": [
+    {
+      "route": "dashboard",
+      "path": "/",
+      "scenario": "default",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 31
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Dashboard"
+      },
+      "error": null
+    },
+    {
+      "route": "clients",
+      "path": "/clients",
+      "scenario": "clients_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 18
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Clients"
+      },
+      "error": null
+    },
+    {
+      "route": "projects",
+      "path": "/projects",
+      "scenario": "projects_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 22
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Projects"
+      },
+      "error": null
+    },
+    {
+      "route": "project_detail",
+      "path": "/projects/c0ffee00-0000-4000-8000-000000000201",
+      "scenario": "project_detail",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 21
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Website company profile"
+      },
+      "error": null
+    },
+    {
+      "route": "invoices",
+      "path": "/invoices",
+      "scenario": "invoices_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 36
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Invoices"
+      },
+      "error": null
+    },
+    {
+      "route": "invoice_manage",
+      "path": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+      "scenario": "invoice_open",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 9
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "INV-2026-018"
+      },
+      "error": null
+    },
+    {
+      "route": "proposals",
+      "path": "/proposals",
+      "scenario": "proposals_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 38
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Proposals"
+      },
+      "error": null
+    },
+    {
+      "route": "proposal_review",
+      "path": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "scenario": "proposal_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 7
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Tinjau proposal"
+      },
+      "error": null
+    },
+    {
+      "route": "payments",
+      "path": "/payments",
+      "scenario": "payments_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 30
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Payments"
+      },
+      "error": null
+    },
+    {
+      "route": "audit",
+      "path": "/audit",
+      "scenario": "audit_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 28
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Audit"
+      },
+      "error": null
+    },
+    {
+      "route": "security",
+      "path": "/settings/security",
+      "scenario": "security_filled",
+      "pass": true,
+      "loading": {
+        "tag": "div",
+        "hasPageEnter": false,
+        "pageEnterAncestor": false,
+        "animationName": "none",
+        "animationDuration": "0s",
+        "skeletons": 19
+      },
+      "resolved": {
+        "count": 1,
+        "animationName": "page-enter",
+        "loadingGone": true,
+        "busyPageEnter": 0,
+        "h1": "Keamanan akun"
+      },
+      "error": null
+    }
+  ],
+  "reducedMotion": {
+    "loading": {
+      "tag": "div",
+      "hasPageEnter": false,
+      "pageEnterAncestor": false,
+      "animationName": "none",
+      "animationDuration": "0s",
+      "skeletons": 31
+    },
+    "resolved": {
+      "count": 1,
+      "animationName": "none"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 12,
+  "total": 12
+}

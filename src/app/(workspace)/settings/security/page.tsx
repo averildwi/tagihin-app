@@ -44,7 +44,7 @@ function ForbiddenView() {
 
 function SecurityLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
       <p role="status" className="sr-only">
         Sedang memuat data akun.

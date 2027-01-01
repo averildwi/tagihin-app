@@ -970,7 +970,7 @@ try {
       await page.waitForSelector('[aria-busy="true"]', { timeout: 8000 });
       loadingSeen = true;
       info = await page.evaluate(() => {
-        const toggle = document.querySelector('main .page-enter > header button');
+        const toggle = document.querySelector('main > [aria-busy="true"] > header button');
         return {
           statuses: [...document.querySelectorAll('[role="status"]')].map((el) => el.textContent?.trim()).filter(Boolean),
           skeletons: document.querySelectorAll('[class*="skeleton-pulse"]').length,
@@ -978,7 +978,7 @@ try {
           toggleDisabled: toggle?.disabled,
           search: Boolean(document.querySelector('#client-search')),
           h1: document.querySelector('h1')?.textContent?.trim(),
-          paginationPlaceholder: Boolean(document.querySelector('.page-enter [aria-busy="true"]')),
+          paginationPlaceholder: Boolean(document.querySelector('main > [aria-busy="true"] [aria-busy="true"]')),
         };
       });
       await capture(page, 'state_loading_1280x800');

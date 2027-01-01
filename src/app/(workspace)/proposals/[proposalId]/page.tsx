@@ -116,7 +116,7 @@ function ProposalHistorySkeletonCard() {
 
 function ReviewLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <p role="status" className="sr-only">
         Sedang memuat proposal.
       </p>

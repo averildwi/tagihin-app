@@ -860,7 +860,7 @@ try {
         notice: Boolean(document.querySelector('main [data-tone="info"]')),
         list: Boolean(document.querySelector('#audit-list')),
         h1: document.querySelector('h1')?.textContent?.trim(),
-        description: document.querySelector('main .page-enter > header')?.innerText.replace(/\s+/g, ' ').trim(),
+        description: document.querySelector('main > [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
         busy: Boolean(document.querySelector('main [aria-busy="true"]')),
       }));
       await capture(page, 'state_loading_1280x800');

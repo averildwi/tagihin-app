@@ -461,7 +461,7 @@ async function InvoiceContent({ invoiceId, search }: { invoiceId: string; search
 
 function InvoiceLoading() {
   return (
-    <div className="page-enter" aria-busy="true">
+    <div aria-busy="true">
       <p role="status" className="sr-only">
         Memuat invoice.
       </p>
