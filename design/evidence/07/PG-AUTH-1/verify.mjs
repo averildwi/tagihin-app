@@ -413,6 +413,9 @@ try {
     check('keyboard.order', first.id === 'login-email' && second.id === 'login-password' && third.tag === 'BUTTON' && third.text === 'Masuk', { first, second, third });
     check('keyboard.focusVisible', third.outlineStyle === 'solid' && third.outlineWidth === '2px', third);
     await page.focus('#login-email');
+    // Sample the resting control border (the 140 ms focus border transition must settle first).
+    await page.evaluate(() => (document.activeElement instanceof HTMLElement ? document.activeElement.blur() : null));
+    await page.waitForTimeout(220);
     const inputStyle = await page.evaluate(() => {
       const el = document.querySelector('#login-email');
       const s = getComputedStyle(el);

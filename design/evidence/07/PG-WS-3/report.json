@@ -1,0 +1,2327 @@
+{
+  "pg": "PG-WS-3",
+  "generatedAt": "2027-01-01T05:21:53.872Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Projects"
+      }
+    },
+    {
+      "id": "geometry.1280x800.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:page"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 225.6,
+          "height": 68,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 241.6,
+          "bottom": 2250.3,
+          "height": 2008.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 306.6,
+          "bottom": 399.8,
+          "height": 93.2,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2169.3,
+          "bottom": 2230.3,
+          "height": 61,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 241.6,
+        "bottom": 2250.3,
+        "height": 2008.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Projects"
+      }
+    },
+    {
+      "id": "geometry.1024x768.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:page"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 157.6,
+          "bottom": 225.6,
+          "height": 68,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 241.6,
+          "bottom": 2250.3,
+          "height": 2008.8,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 306.6,
+          "bottom": 399.8,
+          "height": 93.2,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2169.3,
+          "bottom": 2230.3,
+          "height": 61,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Projects"
+      }
+    },
+    {
+      "id": "geometry.768x1024.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:page"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 72,
+          "bottom": 133.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 153.6,
+          "bottom": 221.6,
+          "height": 68,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 237.6,
+          "bottom": 2710.1,
+          "height": 2472.5,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 302.6,
+          "bottom": 419,
+          "height": 116.4,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2629.1,
+          "bottom": 2690.1,
+          "height": 61,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Projects"
+      }
+    },
+    {
+      "id": "geometry.360x640.onePrimary",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Proyek:page"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "cols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 68,
+          "bottom": 207.1,
+          "height": 139.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "filter": {
+          "top": 227.1,
+          "bottom": 349.1,
+          "height": 122,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 365.1,
+          "bottom": 2853.6,
+          "height": 2488.5,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "row": {
+          "top": 424.1,
+          "bottom": 540.5,
+          "height": 116.4,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "14px 0px"
+        },
+        "pagination": {
+          "top": 2750.6,
+          "bottom": 2839.6,
+          "height": 89,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 365.1,
+        "bottom": 2853.6,
+        "height": 2488.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "state.filled.content",
+      "pass": true,
+      "detail": {
+        "title": "Projects Daftar project dan termin dalam workspace kamu. Tambah project",
+        "headerButton": "Tambah project",
+        "expanded": "false",
+        "filterLabel": "Client",
+        "filterValue": "Semua client",
+        "apply": [
+          {
+            "text": "Semua client",
+            "variant": null
+          },
+          {
+            "text": "Terapkan",
+            "variant": "soft"
+          }
+        ],
+        "filterReset": 0,
+        "cardTitle": "Daftar project 23",
+        "count": "23",
+        "first": "Website company profile Studio Averil Dibuat 30 Des 2026",
+        "firstHref": "/projects/c0ffee00-0000-4000-8000-000000000101",
+        "linkHeight": 44,
+        "last": "Kalender konten Kopi Senja Dibuat 24 Nov 2026",
+        "pagination": "Halaman 1 dari 212",
+        "current": "1"
+      }
+    },
+    {
+      "id": "state.formOpen",
+      "pass": true,
+      "detail": {
+        "expanded": "true",
+        "controls": "project-create",
+        "focus": "project-client",
+        "formTitle": "Tambah project",
+        "labels": [
+          "Client",
+          "Judul project",
+          "Termin",
+          "Nominal",
+          "Pemicu",
+          "Tanggal siap",
+          "Jatuh tempo invoice (opsional)"
+        ],
+        "legend": "Termin 1",
+        "removeButtons": 0,
+        "formBeforeFilter": true,
+        "submit": {
+          "text": "Simpan project",
+          "variant": "soft",
+          "bg": "rgb(241, 245, 249)",
+          "h": 44
+        },
+        "cancel": {
+          "variant": "ghost",
+          "h": 44
+        },
+        "add": {
+          "variant": "ghost",
+          "h": 44
+        },
+        "primary": 1,
+        "toggleText": "Pilih client"
+      }
+    },
+    {
+      "id": "geometry.formOpen",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "nested": 0,
+        "form": {
+          "top": 157.6,
+          "bottom": 818.6,
+          "height": 661,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "filter": {
+          "top": 838.6,
+          "bottom": 906.6,
+          "height": 68,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        }
+      }
+    },
+    {
+      "id": "geometry.formOpen360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "form": {
+          "top": 227.1,
+          "bottom": 1228.4,
+          "height": 1001.3,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        }
+      }
+    },
+    {
+      "id": "state.formClosed",
+      "pass": true,
+      "detail": {
+        "form": false,
+        "expanded": "false",
+        "focus": "Tambah project"
+      }
+    },
+    {
+      "id": "state.formReopenedCleared",
+      "pass": true,
+      "detail": {
+        "title": "",
+        "label": "",
+        "groups": 1,
+        "focus": "project-client"
+      }
+    },
+    {
+      "id": "state.formToggleCloses",
+      "pass": true,
+      "detail": "closed by header toggle"
+    },
+    {
+      "id": "builder.twoRows",
+      "pass": true,
+      "detail": {
+        "legends": [
+          "Termin 1",
+          "Termin 2"
+        ],
+        "remove": [
+          "Hapus termin 1",
+          "Hapus termin 2"
+        ],
+        "ready": 2,
+        "condition": 0
+      }
+    },
+    {
+      "id": "builder.conditionalFields",
+      "pass": true,
+      "detail": {
+        "trigger0": "Tanggal",
+        "trigger1": "Progres",
+        "ready0": true,
+        "condition0": false,
+        "ready1": false,
+        "condition1": true,
+        "conditionTag": "TEXTAREA"
+      }
+    },
+    {
+      "id": "geometry.milestones",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "builder.removeKeepsValues",
+      "pass": true,
+      "detail": {
+        "legends": [
+          "Termin 1"
+        ],
+        "label": "Pelunasan",
+        "amount": "1800000",
+        "condition": "Revisi disetujui",
+        "trigger": "Progres",
+        "ready": false,
+        "title": "Draf",
+        "remove": 0
+      }
+    },
+    {
+      "id": "builder.max50",
+      "pass": true,
+      "detail": {
+        "groups": 50,
+        "disabled": true,
+        "helper": true
+      }
+    },
+    {
+      "id": "geometry.form50",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "builder.removeBelow50",
+      "pass": true,
+      "detail": {
+        "groups": 49,
+        "disabled": false
+      }
+    },
+    {
+      "id": "state.createSubmitting",
+      "pass": true,
+      "detail": {
+        "text": "Menyimpan project…",
+        "disabled": true,
+        "ariaBusy": "true",
+        "spinner": "spin",
+        "titleDisabled": true,
+        "labelDisabled": true,
+        "clientDisabled": true,
+        "addDisabled": true,
+        "removeDisabled": true,
+        "cancelDisabled": true,
+        "live": [
+          "Menyimpan project."
+        ]
+      }
+    },
+    {
+      "id": "state.createNavigatesToProject",
+      "pass": true,
+      "detail": {
+        "url": "/projects/c0ffee00-0000-4000-8000-000000000901",
+        "h1": "Aplikasi kasir",
+        "back": "/projects",
+        "hasMilestones": true
+      }
+    },
+    {
+      "id": "state.createSingleFlight",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "id": "state.createPayload",
+      "pass": true,
+      "detail": {
+        "title": "Aplikasi kasir",
+        "milestones": [
+          {
+            "label": "DP 50%",
+            "amountIdr": "1200000",
+            "trigger": "DATE",
+            "readyOn": "2027-01-10",
+            "agreedDueOn": "2027-01-15"
+          },
+          {
+            "label": "Pelunasan",
+            "amountIdr": "1800000",
+            "trigger": "PROGRESS",
+            "progressCondition": "Revisi disetujui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "state.afterCreateListReread",
+      "pass": true,
+      "detail": {
+        "first": "Aplikasi kasir Studio Averil Dibuat 1 Jan 2027",
+        "count": "24",
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.create400Required",
+      "pass": true,
+      "detail": {
+        "title": "Judul wajib diisi.",
+        "label": "Termin wajib diisi.",
+        "amount": "Nominal harus berupa angka rupiah bulat lebih dari 0.",
+        "ready": "Tanggal siap wajib diisi.",
+        "titleInvalid": "true",
+        "labelInvalid": "true",
+        "amountInvalid": "true",
+        "readyInvalid": "true",
+        "titleDescribed": "project-title-error",
+        "focus": "project-title",
+        "role": "alert",
+        "alerts": 4
+      }
+    },
+    {
+      "id": "geometry.create400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.createErrorClearsOnType",
+      "pass": true,
+      "detail": {
+        "title": false,
+        "label": false,
+        "amount": false,
+        "ready": false,
+        "focus": "milestone-0-ready"
+      }
+    },
+    {
+      "id": "state.create400Amount",
+      "pass": true,
+      "detail": {
+        "errors": [
+          "Nominal harus berupa angka rupiah bulat lebih dari 0."
+        ],
+        "title": "Proyek Valid",
+        "label": "Termin Valid",
+        "amountValue": "abc",
+        "ready": "2027-01-12",
+        "focus": "milestone-0-amount"
+      }
+    },
+    {
+      "id": "state.create400AmountFraction",
+      "pass": true,
+      "detail": {
+        "error": "Nominal harus berupa angka rupiah bulat lebih dari 0.",
+        "value": "12.5"
+      }
+    },
+    {
+      "id": "state.create400Lengths",
+      "pass": true,
+      "detail": {
+        "title": "Judul maksimal 120 karakter.",
+        "label": "Termin maksimal 120 karakter.",
+        "amount": null,
+        "titleValue": 121,
+        "labelValue": 121,
+        "focus": "project-title"
+      }
+    },
+    {
+      "id": "state.create400Client",
+      "pass": true,
+      "detail": {
+        "error": "Client wajib dipilih.",
+        "invalid": "true",
+        "described": "project-client-error",
+        "focus": "project-client",
+        "posts": 0
+      }
+    },
+    {
+      "id": "state.create400ProgressRequired",
+      "pass": true,
+      "detail": {
+        "error": "Syarat progres wajib diisi.",
+        "ready": false,
+        "focus": "milestone-0-condition",
+        "invalid": "true",
+        "alerts": [
+          "Syarat progres wajib diisi."
+        ]
+      }
+    },
+    {
+      "id": "state.create400ProgressLength",
+      "pass": true,
+      "detail": {
+        "error": "Syarat progres maksimal 500 karakter.",
+        "value": 501,
+        "focus": "milestone-0-condition"
+      }
+    },
+    {
+      "id": "state.triggerErrorCleared",
+      "pass": true,
+      "detail": {
+        "conditionError": false,
+        "ready": true,
+        "condition": false
+      }
+    },
+    {
+      "id": "state.create400DateInvalid",
+      "pass": true,
+      "detail": {
+        "ready": "Tanggal siap tidak valid.",
+        "due": "Jatuh tempo invoice tidak valid.",
+        "focus": "milestone-0-ready",
+        "readyValue": "2027-01-10",
+        "dueValue": "2027-01-15",
+        "alerts": [
+          "Tanggal siap tidak valid.",
+          "Jatuh tempo invoice tidak valid."
+        ]
+      }
+    },
+    {
+      "id": "state.create429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Terlalu banyak percobaan. Coba lagi nanti."
+        ],
+        "title": "Aplikasi kasir",
+        "label": "DP 50%",
+        "amount": "1200000",
+        "disabled": false,
+        "text": "Simpan project"
+      }
+    },
+    {
+      "id": "state.create404",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Client tidak ditemukan."
+        ],
+        "title": "Aplikasi kasir",
+        "disabled": false,
+        "formOpen": true,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.create403",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Anda tidak memiliki akses ke client ini."
+        ],
+        "title": "Aplikasi kasir",
+        "listStillVisible": true,
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.create500During",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Project belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+        ],
+        "button": "Memuat daftar…",
+        "disabled": true,
+        "spinner": "spin",
+        "title": "Aplikasi kasir",
+        "label": "DP 50%",
+        "formOpen": true
+      }
+    },
+    {
+      "id": "state.create500Reread",
+      "pass": true,
+      "detail": {
+        "button": "Simpan project",
+        "disabled": false,
+        "rows": 20,
+        "count": "23",
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.createNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Project belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+        ],
+        "title": "Aplikasi kasir"
+      }
+    },
+    {
+      "id": "state.createNetworkReread",
+      "pass": true,
+      "detail": {
+        "rsc": 1
+      }
+    },
+    {
+      "id": "state.create401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%3FclientId%3Da1111111-1111-4111-8111-111111111111&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp",
+        "email": ""
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah project",
+        "headerDisabled": false,
+        "retry": true,
+        "filter": true,
+        "h1": "Projects"
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": "retry recovered"
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah project",
+        "headerDisabled": false,
+        "retry": true,
+        "filter": true,
+        "h1": "Projects"
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar project belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "rows": 0,
+        "header": "Tambah project",
+        "headerDisabled": false,
+        "retry": true,
+        "filter": true,
+        "h1": "Projects"
+      }
+    },
+    {
+      "id": "state.clientsError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+        ],
+        "rows": 0,
+        "headerDisabled": true,
+        "retry": true,
+        "filterOptions": "Semua client"
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke data ini",
+        "text": "Anda tidak memiliki akses ke data iniAkunmu tidak punya izin untuk membuka data ini.Kembali ke dashboard",
+        "back": "/",
+        "list": false,
+        "filter": false,
+        "addButtons": 0,
+        "rows": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke data ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects%3Flimit%3D10&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk "
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Fprojects",
+        "email": true
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project 0 Belum ada project Buat project pertama untuk mulai menyusun termin penagihan. Tambah project",
+        "count": "0",
+        "cta": [
+          {
+            "text": "Tambah project",
+            "variant": "soft"
+          }
+        ],
+        "primary": 1
+      }
+    },
+    {
+      "id": "geometry.empty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "geometry.empty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29
+      }
+    },
+    {
+      "id": "state.emptyFormOpen",
+      "pass": true,
+      "detail": {
+        "focus": "project-client",
+        "emptyCta": 0,
+        "formBeforeFilter": true
+      }
+    },
+    {
+      "id": "state.emptyCreateNavigates",
+      "pass": true,
+      "detail": "created from empty state"
+    },
+    {
+      "id": "state.noClients.list",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project 0 Belum ada project Buat project pertama untuk mulai menyusun termin penagihan. Tambah project",
+        "options": [
+          "Semua client"
+        ]
+      }
+    },
+    {
+      "id": "state.noClients.form",
+      "pass": true,
+      "detail": {
+        "select": false,
+        "notice": "Belum ada client",
+        "link": "/clients",
+        "linkHeight": 44,
+        "submitDisabled": true,
+        "titleField": true,
+        "focus": "project-title"
+      }
+    },
+    {
+      "id": "geometry.noClientsForm",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.74,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.noClientsForm360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": []
+      }
+    },
+    {
+      "id": "state.noClients.linkToClients",
+      "pass": true,
+      "detail": "navigated to PG-WS-2"
+    },
+    {
+      "id": "filter.apply",
+      "pass": true,
+      "detail": {
+        "url": "/projects?clientId=a2222222-2222-4222-8222-222222222222",
+        "titles": [
+          "Rebranding Kopi Senja",
+          "Foto produk musiman",
+          "Video profil singkat",
+          "Paket foto katalog",
+          "Konten sosial bulanan",
+          "Sesi foto tim",
+          "Kalender konten",
+          "Optimasi halaman produk"
+        ],
+        "count": "8",
+        "filterValue": "Kopi Senja",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/projects"
+          }
+        ],
+        "pagination": false
+      }
+    },
+    {
+      "id": "geometry.filtered",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.01
+      }
+    },
+    {
+      "id": "filter.clear",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "count": "23",
+        "filterValue": "Semua client"
+      }
+    },
+    {
+      "id": "pagination.page2",
+      "pass": true,
+      "detail": {
+        "titles": [
+          "Microsite event",
+          "Eksplorasi warna kemasan",
+          "Optimasi halaman produk"
+        ],
+        "info": "Halaman 2 dari 2",
+        "current": "2",
+        "prev": "/projects?page=1"
+      }
+    },
+    {
+      "id": "filter.resetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/projects?clientId=a2222222-2222-4222-8222-222222222222",
+        "rows": 8
+      }
+    },
+    {
+      "id": "pagination.nextLink",
+      "pass": true,
+      "detail": {
+        "url": "/projects?page=2",
+        "info": "Halaman 2 dari 2",
+        "current": "2"
+      }
+    },
+    {
+      "id": "pagination.backRestores",
+      "pass": true,
+      "detail": "back to page 1"
+    },
+    {
+      "id": "pagination.limit",
+      "pass": true,
+      "detail": {
+        "rows": 10,
+        "info": "Halaman 1 dari 3",
+        "next": "/projects?limit=10&page=2"
+      }
+    },
+    {
+      "id": "pagination.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/projects?limit=10&page=2",
+        "rows": 10,
+        "info": "Halaman 2 dari 3"
+      }
+    },
+    {
+      "id": "filter.keepsLimitResetsPage",
+      "pass": true,
+      "detail": {
+        "url": "/projects?limit=10&clientId=a2222222-2222-4222-8222-222222222222",
+        "rows": 8,
+        "count": "8"
+      }
+    },
+    {
+      "id": "state.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "url": "/projects?clientId=a4444444-4444-4444-8444-444444444444",
+        "text": "Daftar project 0 Belum ada project untuk client ini Tidak ada project yang tercatat untuk client ini. Hapus filter",
+        "count": "0",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/projects"
+          }
+        ],
+        "filterValue": "Rumah Anyam"
+      }
+    },
+    {
+      "id": "geometry.filteredEmpty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.filteredEmptyReset",
+      "pass": true,
+      "detail": "reset to full list"
+    },
+    {
+      "id": "state.unownedFilter",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project 0 Belum ada project untuk client ini Tidak ada project yang tercatat untuk client ini. Hapus filter",
+        "filterValue": "Semua client",
+        "resets": [
+          "/projects"
+        ],
+        "leaksId": false
+      }
+    },
+    {
+      "id": "state.invalidFilter.clientId",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "link": "/projects",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "filter": false
+      }
+    },
+    {
+      "id": "geometry.invalidFilter",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.invalidFilterReset",
+      "pass": true,
+      "detail": "reset to full list"
+    },
+    {
+      "id": "state.invalidFilter.page0",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "link": "/projects",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "filter": false
+      }
+    },
+    {
+      "id": "state.invalidFilter.limit500",
+      "pass": true,
+      "detail": {
+        "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "link": "/projects",
+        "rows": 0,
+        "alerts": [
+          "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "filter": false
+      }
+    },
+    {
+      "id": "state.manyClientsLookup",
+      "pass": true,
+      "detail": {
+        "rows": [
+          "Audit konten Client 105 Dibuat 29 Des 2026",
+          "Peta situs lama Rumah Anyam Dibuat 21 Des 2026"
+        ],
+        "optionCount": 106,
+        "has105": true,
+        "has005": true,
+        "hasSemua": true
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Projects",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat daftar project."
+        ],
+        "skeletons": 22,
+        "toggle": "Tambah project",
+        "toggleDisabled": true,
+        "filter": false,
+        "h1": "Projects"
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.openForm",
+      "pass": true,
+      "detail": {
+        "toggleStyle": {
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "expanded": "false"
+        },
+        "opened": {
+          "focus": "project-client",
+          "tag": "BUTTON"
+        }
+      }
+    },
+    {
+      "id": "keyboard.selectClient",
+      "pass": true,
+      "detail": {
+        "listboxOpen": {
+          "open": true,
+          "highlighted": "Studio Averil"
+        },
+        "selected": {
+          "text": "Studio Averil",
+          "focus": "project-client"
+        }
+      }
+    },
+    {
+      "id": "keyboard.tabToTitle",
+      "pass": true,
+      "detail": {
+        "id": "project-title",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.tabMilestoneFields",
+      "pass": true,
+      "detail": {
+        "triggerFocus": "milestone-0-trigger",
+        "readyFocus": "milestone-0-ready"
+      }
+    },
+    {
+      "id": "keyboard.tabOrder",
+      "pass": true,
+      "detail": {
+        "fromReady": {
+          "presses": 4,
+          "id": "milestone-0-due",
+          "text": ""
+        },
+        "fromDue": {
+          "presses": 4,
+          "id": "",
+          "text": "Tambah termin"
+        },
+        "cancelFocus": "Batal",
+        "submitFocus": {
+          "text": "Simpan project",
+          "type": "submit"
+        }
+      }
+    },
+    {
+      "id": "keyboard.createByEnter",
+      "pass": true,
+      "detail": "Proyek Keyboard"
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    },
+    {
+      "id": "reducedMotion.spinner",
+      "pass": true,
+      "detail": {
+        "text": "Menyimpan project…",
+        "animation": "spin",
+        "duration": "0.7s",
+        "iteration": "infinite"
+      }
+    },
+    {
+      "id": "reducedMotion.createCompletes",
+      "pass": true,
+      "detail": "created under reduced motion"
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "projects_filled_1280x800.png",
+    "projects_filled_1024x768.png",
+    "projects_filled_768x1024.png",
+    "projects_filled_360x640.png",
+    "state_form_open_1280x800.png",
+    "state_form_open_360x640.png",
+    "state_form_milestones_1280x800.png",
+    "state_form_after_remove_1280x800.png",
+    "state_form_50_1280x800.png",
+    "state_create_submitting_1280x800.png",
+    "state_created_detail_1280x800.png",
+    "state_after_create_list_1280x800.png",
+    "state_create_400_required_1280x800.png",
+    "state_create_400_amount_1280x800.png",
+    "state_create_400_lengths_1280x800.png",
+    "state_create_400_client_1280x800.png",
+    "state_create_400_progress_1280x800.png",
+    "state_create_400_date_invalid_1280x800.png",
+    "state_create_429_1280x800.png",
+    "state_create_404_1280x800.png",
+    "state_create_403_1280x800.png",
+    "state_create_ambiguous_1280x800.png",
+    "state_create_401_login_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_clients_error_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_empty_form_1280x800.png",
+    "state_no_clients_form_1280x800.png",
+    "state_no_clients_form_360x640.png",
+    "state_filtered_1280x800.png",
+    "state_page2_1280x800.png",
+    "state_filtered_empty_1280x800.png",
+    "state_filtered_empty_360x640.png",
+    "state_unowned_filter_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_many_clients_1280x800.png",
+    "state_loading_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Projects",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 225.6,
+        "height": 68,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 241.6,
+        "bottom": 2250.3,
+        "height": 2008.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "rowRect": {
+        "top": 306.6,
+        "bottom": 399.8,
+        "height": 93.2,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2169.3,
+        "bottom": 2230.3,
+        "height": 61,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Projects",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.15,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 2,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 157.6,
+        "bottom": 225.6,
+        "height": 68,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 241.6,
+        "bottom": 2250.3,
+        "height": 2008.8,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "rowRect": {
+        "top": 306.6,
+        "bottom": 399.8,
+        "height": 93.2,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2169.3,
+        "bottom": 2230.3,
+        "height": 61,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Projects",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 1,
+      "headerRect": {
+        "top": 72,
+        "bottom": 133.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 153.6,
+        "bottom": 221.6,
+        "height": 68,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 237.6,
+        "bottom": 2710.1,
+        "height": 2472.5,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "formRect": null,
+      "rowRect": {
+        "top": 302.6,
+        "bottom": 419,
+        "height": 116.4,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2629.1,
+        "bottom": 2690.1,
+        "height": 61,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Projects",
+      "filledPrimary": 1,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 6.29,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Proyek:page"
+      ],
+      "rows": 20,
+      "firstRowCols": 1,
+      "headerRect": {
+        "top": 68,
+        "bottom": 207.1,
+        "height": 139.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "filterRect": {
+        "top": 227.1,
+        "bottom": 349.1,
+        "height": 122,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "listRect": {
+        "top": 365.1,
+        "bottom": 2853.6,
+        "height": 2488.5,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "formRect": null,
+      "rowRect": {
+        "top": 424.1,
+        "bottom": 540.5,
+        "height": 116.4,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "14px 0px"
+      },
+      "paginationRect": {
+        "top": 2750.6,
+        "bottom": 2839.6,
+        "height": 89,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    }
+  },
+  "states": {
+    "filled": {
+      "title": "Projects Daftar project dan termin dalam workspace kamu. Tambah project",
+      "headerButton": "Tambah project",
+      "expanded": "false",
+      "filterLabel": "Client",
+      "filterValue": "Semua client",
+      "apply": [
+        {
+          "text": "Semua client",
+          "variant": null
+        },
+        {
+          "text": "Terapkan",
+          "variant": "soft"
+        }
+      ],
+      "filterReset": 0,
+      "cardTitle": "Daftar project 23",
+      "count": "23",
+      "first": "Website company profile Studio Averil Dibuat 30 Des 2026",
+      "firstHref": "/projects/c0ffee00-0000-4000-8000-000000000101",
+      "linkHeight": 44,
+      "last": "Kalender konten Kopi Senja Dibuat 24 Nov 2026",
+      "pagination": "Halaman 1 dari 212",
+      "current": "1"
+    },
+    "formOpen": {
+      "expanded": "true",
+      "controls": "project-create",
+      "focus": "project-client",
+      "formTitle": "Tambah project",
+      "labels": [
+        "Client",
+        "Judul project",
+        "Termin",
+        "Nominal",
+        "Pemicu",
+        "Tanggal siap",
+        "Jatuh tempo invoice (opsional)"
+      ],
+      "legend": "Termin 1",
+      "removeButtons": 0,
+      "formBeforeFilter": true,
+      "submit": {
+        "text": "Simpan project",
+        "variant": "soft",
+        "bg": "rgb(241, 245, 249)",
+        "h": 44
+      },
+      "cancel": {
+        "variant": "ghost",
+        "h": 44
+      },
+      "add": {
+        "variant": "ghost",
+        "h": 44
+      },
+      "primary": 1,
+      "toggleText": "Pilih client"
+    },
+    "formClosed": {
+      "form": false,
+      "expanded": "false",
+      "focus": "Tambah project"
+    },
+    "twoMilestones": {
+      "legends": [
+        "Termin 1",
+        "Termin 2"
+      ],
+      "remove": [
+        "Hapus termin 1",
+        "Hapus termin 2"
+      ],
+      "ready": 2,
+      "condition": 0
+    },
+    "triggerSwitch": {
+      "trigger0": "Tanggal",
+      "trigger1": "Progres",
+      "ready0": true,
+      "condition0": false,
+      "ready1": false,
+      "condition1": true,
+      "conditionTag": "TEXTAREA"
+    },
+    "afterRemove": {
+      "legends": [
+        "Termin 1"
+      ],
+      "label": "Pelunasan",
+      "amount": "1800000",
+      "condition": "Revisi disetujui",
+      "trigger": "Progres",
+      "ready": false,
+      "title": "Draf",
+      "remove": 0
+    },
+    "fifty": {
+      "groups": 50,
+      "disabled": true,
+      "helper": true
+    },
+    "createSubmitting": {
+      "text": "Menyimpan project…",
+      "disabled": true,
+      "ariaBusy": "true",
+      "spinner": "spin",
+      "titleDisabled": true,
+      "labelDisabled": true,
+      "clientDisabled": true,
+      "addDisabled": true,
+      "removeDisabled": true,
+      "cancelDisabled": true,
+      "live": [
+        "Menyimpan project."
+      ]
+    },
+    "createdDetail": {
+      "url": "/projects/c0ffee00-0000-4000-8000-000000000901",
+      "h1": "Aplikasi kasir",
+      "back": "/projects",
+      "hasMilestones": true
+    },
+    "createPayload": {
+      "title": "Aplikasi kasir",
+      "milestones": [
+        {
+          "label": "DP 50%",
+          "amountIdr": "1200000",
+          "trigger": "DATE",
+          "readyOn": "2027-01-10",
+          "agreedDueOn": "2027-01-15"
+        },
+        {
+          "label": "Pelunasan",
+          "amountIdr": "1800000",
+          "trigger": "PROGRESS",
+          "progressCondition": "Revisi disetujui"
+        }
+      ]
+    },
+    "afterCreateList": {
+      "first": "Aplikasi kasir Studio Averil Dibuat 1 Jan 2027",
+      "count": "24",
+      "rows": 20
+    },
+    "create400Required": {
+      "title": "Judul wajib diisi.",
+      "label": "Termin wajib diisi.",
+      "amount": "Nominal harus berupa angka rupiah bulat lebih dari 0.",
+      "ready": "Tanggal siap wajib diisi.",
+      "titleInvalid": "true",
+      "labelInvalid": "true",
+      "amountInvalid": "true",
+      "readyInvalid": "true",
+      "titleDescribed": "project-title-error",
+      "focus": "project-title",
+      "role": "alert",
+      "alerts": 4
+    },
+    "create400Amount": {
+      "errors": [
+        "Nominal harus berupa angka rupiah bulat lebih dari 0."
+      ],
+      "title": "Proyek Valid",
+      "label": "Termin Valid",
+      "amountValue": "abc",
+      "ready": "2027-01-12",
+      "focus": "milestone-0-amount"
+    },
+    "create400Lengths": {
+      "title": "Judul maksimal 120 karakter.",
+      "label": "Termin maksimal 120 karakter.",
+      "amount": null,
+      "titleValue": 121,
+      "labelValue": 121,
+      "focus": "project-title"
+    },
+    "create400Client": {
+      "error": "Client wajib dipilih.",
+      "invalid": "true",
+      "described": "project-client-error",
+      "focus": "project-client",
+      "posts": 0
+    },
+    "create400ProgressRequired": {
+      "error": "Syarat progres wajib diisi.",
+      "ready": false,
+      "focus": "milestone-0-condition",
+      "invalid": "true",
+      "alerts": [
+        "Syarat progres wajib diisi."
+      ]
+    },
+    "create400DateInvalid": {
+      "ready": "Tanggal siap tidak valid.",
+      "due": "Jatuh tempo invoice tidak valid.",
+      "focus": "milestone-0-ready",
+      "readyValue": "2027-01-10",
+      "dueValue": "2027-01-15",
+      "alerts": [
+        "Tanggal siap tidak valid.",
+        "Jatuh tempo invoice tidak valid."
+      ]
+    },
+    "create429": {
+      "alerts": [
+        "Terlalu banyak percobaan. Coba lagi nanti."
+      ],
+      "title": "Aplikasi kasir",
+      "label": "DP 50%",
+      "amount": "1200000",
+      "disabled": false,
+      "text": "Simpan project"
+    },
+    "create404": {
+      "alerts": [
+        "Client tidak ditemukan."
+      ],
+      "title": "Aplikasi kasir",
+      "disabled": false,
+      "formOpen": true,
+      "rsc": 1
+    },
+    "create403": {
+      "alerts": [
+        "Anda tidak memiliki akses ke client ini."
+      ],
+      "title": "Aplikasi kasir",
+      "listStillVisible": true,
+      "rsc": 1
+    },
+    "create500During": {
+      "alerts": [
+        "Project belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+      ],
+      "button": "Memuat daftar…",
+      "disabled": true,
+      "spinner": "spin",
+      "title": "Aplikasi kasir",
+      "label": "DP 50%",
+      "formOpen": true,
+      "rsc": 1
+    },
+    "create500After": {
+      "button": "Simpan project",
+      "disabled": false,
+      "rows": 20,
+      "count": "23",
+      "rsc": 1
+    },
+    "createNetwork": {
+      "alerts": [
+        "Project belum bisa dipastikan tersimpan. Periksa daftar sebelum mencoba lagi."
+      ],
+      "title": "Aplikasi kasir"
+    },
+    "create401": {
+      "url": "/login?returnTo=%2Fprojects%3FclientId%3Da1111111-1111-4111-8111-111111111111&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Worksp",
+      "email": ""
+    },
+    "readError": {
+      "alerts": [
+        "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah project",
+      "headerDisabled": false,
+      "retry": true,
+      "filter": true,
+      "h1": "Projects"
+    },
+    "readNetwork": {
+      "alerts": [
+        "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah project",
+      "headerDisabled": false,
+      "retry": true,
+      "filter": true,
+      "h1": "Projects"
+    },
+    "read429": {
+      "alerts": [
+        "Daftar project belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "rows": 0,
+      "header": "Tambah project",
+      "headerDisabled": false,
+      "retry": true,
+      "filter": true,
+      "h1": "Projects"
+    },
+    "clientsError": {
+      "alerts": [
+        "Daftar project belum bisa dimuatMuat ulang daftar project.Coba lagi"
+      ],
+      "rows": 0,
+      "headerDisabled": true,
+      "retry": true,
+      "filterOptions": "Semua client"
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke data ini",
+      "text": "Anda tidak memiliki akses ke data iniAkunmu tidak punya izin untuk membuka data ini.Kembali ke dashboard",
+      "back": "/",
+      "list": false,
+      "filter": false,
+      "addButtons": 0,
+      "rows": 0
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Fprojects%3Flimit%3D10&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk "
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Fprojects",
+      "email": true
+    },
+    "empty": {
+      "text": "Daftar project 0 Belum ada project Buat project pertama untuk mulai menyusun termin penagihan. Tambah project",
+      "count": "0",
+      "cta": [
+        {
+          "text": "Tambah project",
+          "variant": "soft"
+        }
+      ],
+      "primary": 1
+    },
+    "emptyFormOpen": {
+      "focus": "project-client",
+      "emptyCta": 0,
+      "formBeforeFilter": true
+    },
+    "noClients": {
+      "text": "Daftar project 0 Belum ada project Buat project pertama untuk mulai menyusun termin penagihan. Tambah project",
+      "options": [
+        "Semua client"
+      ]
+    },
+    "noClientsForm": {
+      "select": false,
+      "notice": "Belum ada client",
+      "link": "/clients",
+      "linkHeight": 44,
+      "submitDisabled": true,
+      "titleField": true,
+      "focus": "project-title"
+    },
+    "filteredEmpty": {
+      "url": "/projects?clientId=a4444444-4444-4444-8444-444444444444",
+      "text": "Daftar project 0 Belum ada project untuk client ini Tidak ada project yang tercatat untuk client ini. Hapus filter",
+      "count": "0",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/projects"
+        }
+      ],
+      "filterValue": "Rumah Anyam"
+    },
+    "unownedFilter": {
+      "text": "Daftar project 0 Belum ada project untuk client ini Tidak ada project yang tercatat untuk client ini. Hapus filter",
+      "filterValue": "Semua client",
+      "resets": [
+        "/projects"
+      ],
+      "leaksId": false
+    },
+    "invalid_clientId": {
+      "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "link": "/projects",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "filter": false
+    },
+    "invalid_page0": {
+      "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "link": "/projects",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "filter": false
+    },
+    "invalid_limit500": {
+      "text": "Daftar project Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "link": "/projects",
+      "rows": 0,
+      "alerts": [
+        "Filter tidak valid. Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "filter": false
+    },
+    "manyClients": {
+      "rows": [
+        "Audit konten Client 105 Dibuat 29 Des 2026",
+        "Peta situs lama Rumah Anyam Dibuat 21 Des 2026"
+      ],
+      "optionCount": 106,
+      "has105": true,
+      "has005": true,
+      "hasSemua": true
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat daftar project."
+      ],
+      "skeletons": 22,
+      "toggle": "Tambah project",
+      "toggleDisabled": true,
+      "filter": false,
+      "h1": "Projects"
+    }
+  },
+  "interactions": {
+    "filter": {
+      "url": "/projects?clientId=a2222222-2222-4222-8222-222222222222",
+      "titles": [
+        "Rebranding Kopi Senja",
+        "Foto produk musiman",
+        "Video profil singkat",
+        "Paket foto katalog",
+        "Konten sosial bulanan",
+        "Sesi foto tim",
+        "Kalender konten",
+        "Optimasi halaman produk"
+      ],
+      "count": "8",
+      "filterValue": "Kopi Senja",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/projects"
+        }
+      ],
+      "pagination": false
+    },
+    "page2": {
+      "titles": [
+        "Microsite event",
+        "Eksplorasi warna kemasan",
+        "Optimasi halaman produk"
+      ],
+      "info": "Halaman 2 dari 2",
+      "current": "2",
+      "prev": "/projects?page=1"
+    },
+    "filterResetsPage": {
+      "url": "/projects?clientId=a2222222-2222-4222-8222-222222222222",
+      "rows": 8
+    },
+    "limitFilter": {
+      "url": "/projects?limit=10&clientId=a2222222-2222-4222-8222-222222222222",
+      "rows": 8,
+      "count": "8"
+    }
+  },
+  "keyboard": {},
+  "reducedMotion": {
+    "pageAnimation": "none",
+    "spinner": {
+      "text": "Menyimpan project…",
+      "animation": "spin",
+      "duration": "0.7s",
+      "iteration": "infinite"
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 132,
+  "total": 132
+}

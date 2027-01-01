@@ -49,6 +49,57 @@ let invoiceState = null;
 let clientsState = null;
 let clientsDelayMs = 0;
 let clientsCreatedSeq = 0;
+const PC1 = 'a1111111-1111-4111-8111-111111111111';
+const PC2 = 'a2222222-2222-4222-8222-222222222222';
+const PC3 = 'a3333333-3333-4333-8333-333333333333';
+const PC4 = 'a4444444-4444-4444-8444-444444444444';
+const PROJECT_CLIENTS = [
+  { id: PC1, displayName: 'Studio Averil', email: 'halo@studioaveril.test', createdAt: '2026-12-30T04:10:00.000Z' },
+  { id: PC2, displayName: 'Kopi Senja', email: 'tagihan@kopisenja.test', createdAt: '2026-12-28T02:30:00.000Z' },
+  { id: PC3, displayName: 'Bintang Kreasi', email: 'keuangan@bintangkreas.test', createdAt: '2026-12-27T06:15:00.000Z' },
+  { id: PC4, displayName: 'Rumah Anyam', email: 'admin@rumahanyam.test', createdAt: '2026-12-26T03:45:00.000Z' },
+];
+const projectClientId = (n) => `b${String(n).padStart(7, '0')}-0000-4000-8000-${String(n).padStart(12, '0')}`;
+const PROJECT_CLIENTS_MANY = [
+  ...PROJECT_CLIENTS,
+  ...Array.from({ length: 101 }, (_, i) => {
+    const n = i + 5;
+    return {
+      id: projectClientId(n),
+      displayName: `Client ${String(n).padStart(3, '0')}`,
+      email: `client${n}@contoh.test`,
+      createdAt: '2026-11-01T02:00:00.000Z',
+    };
+  }),
+];
+const projectId = (n) => `c0ffee00-0000-4000-8000-${String(n).padStart(12, '0')}`;
+const PROJECTS_FILLED = [
+  { id: projectId(101), clientId: PC1, title: 'Website company profile', createdAt: '2026-12-30T04:10:00.000Z' },
+  { id: projectId(102), clientId: PC2, title: 'Rebranding Kopi Senja', createdAt: '2026-12-28T02:30:00.000Z' },
+  { id: projectId(103), clientId: PC1, title: 'Katalog produk digital', createdAt: '2026-12-27T06:15:00.000Z' },
+  { id: projectId(104), clientId: PC3, title: 'Desain kemasan', createdAt: '2026-12-26T03:45:00.000Z' },
+  { id: projectId(105), clientId: PC2, title: 'Foto produk musiman', createdAt: '2026-12-24T07:20:00.000Z' },
+  { id: projectId(106), clientId: PC1, title: 'Landing page promo', createdAt: '2026-12-22T01:05:00.000Z' },
+  { id: projectId(107), clientId: PC3, title: 'Identitas visual', createdAt: '2026-12-20T08:40:00.000Z' },
+  { id: projectId(108), clientId: PC2, title: 'Video profil singkat', createdAt: '2026-12-18T05:55:00.000Z' },
+  { id: projectId(109), clientId: PC1, title: 'Sistem reservasi', createdAt: '2026-12-16T02:10:00.000Z' },
+  { id: projectId(110), clientId: PC3, title: 'Ilustrasi menu', createdAt: '2026-12-14T09:25:00.000Z' },
+  { id: projectId(111), clientId: PC2, title: 'Paket foto katalog', createdAt: '2026-12-12T04:35:00.000Z' },
+  { id: projectId(112), clientId: PC1, title: 'Audit UX toko online', createdAt: '2026-12-10T06:50:00.000Z' },
+  { id: projectId(113), clientId: PC3, title: 'Banner kampanye akhir tahun', createdAt: '2026-12-08T03:15:00.000Z' },
+  { id: projectId(114), clientId: PC2, title: 'Konten sosial bulanan', createdAt: '2026-12-06T07:05:00.000Z' },
+  { id: projectId(115), clientId: PC1, title: 'Template notifikasi email', createdAt: '2026-12-04T02:45:00.000Z' },
+  { id: projectId(116), clientId: PC3, title: 'Redesain label produk', createdAt: '2026-12-02T08:30:00.000Z' },
+  { id: projectId(117), clientId: PC2, title: 'Sesi foto tim', createdAt: '2026-11-30T05:20:00.000Z' },
+  { id: projectId(118), clientId: PC1, title: 'Halaman karier', createdAt: '2026-11-28T01:55:00.000Z' },
+  { id: projectId(119), clientId: PC3, title: 'Panduan merek', createdAt: '2026-11-26T09:10:00.000Z' },
+  { id: projectId(120), clientId: PC2, title: 'Kalender konten', createdAt: '2026-11-24T03:40:00.000Z' },
+  { id: projectId(121), clientId: PC1, title: 'Microsite event', createdAt: '2026-11-22T06:05:00.000Z' },
+  { id: projectId(122), clientId: PC3, title: 'Eksplorasi warna kemasan', createdAt: '2026-11-20T04:25:00.000Z' },
+  { id: projectId(123), clientId: PC2, title: 'Optimasi halaman produk', createdAt: '2026-11-18T02:00:00.000Z' },
+];
+let projectState = null;
+let projectsDelayMs = 0;
 
 function resetInvoiceScenario() {
   const base = {
@@ -124,7 +175,27 @@ function resetClientsScenario() {
   clientsCreatedSeq = 0;
   return clientsState;
 }
+function resetProjectsScenario() {
+  const empty = scenario === 'projects_empty' || scenario === 'projects_no_clients' || scenario === 'projects_many_clients';
+  const projects = empty ? [] : PROJECTS_FILLED.map((project) => ({ ...project }));
+  if (scenario === 'projects_many_clients') {
+    projects.push({ id: projectId(901), clientId: projectClientId(105), title: 'Audit konten', createdAt: '2026-12-29T04:10:00.000Z' });
+    projects.push({ id: projectId(902), clientId: PC4, title: 'Peta situs lama', createdAt: '2026-12-21T04:10:00.000Z' });
+  }
+  projectState = { projects, details: {}, seq: 0 };
+  return projectState;
+}
+function activeProjects() {
+  if (scenario.startsWith('projects_')) {
+    if (!projectState) resetProjectsScenario();
+    return projectState.projects;
+  }
+  return [];
+}
 function activeClients() {
+  if (scenario === 'projects_no_clients') return [];
+  if (scenario === 'projects_many_clients') return PROJECT_CLIENTS_MANY;
+  if (scenario.startsWith('projects_')) return PROJECT_CLIENTS;
   if (scenario.startsWith('clients_')) {
     if (!clientsState) resetClientsScenario();
     return clientsState;
@@ -499,11 +570,13 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.publicDelayMs === 'number') publicDelayMs = body.publicDelayMs;
     if (typeof body.publicQrTtlMs === 'number') publicQrTtlMs = body.publicQrTtlMs;
     if (typeof body.clientsDelayMs === 'number') clientsDelayMs = body.clientsDelayMs;
+    if (typeof body.projectsDelayMs === 'number') projectsDelayMs = body.projectsDelayMs;
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs });
+    if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
+    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs, projectsDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -631,6 +704,111 @@ const server = http.createServer(async (req, res) => {
     const total = rows.length;
     return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
   }
+  if (p === '/api/projects') {
+    if (req.method === 'GET') {
+      if (readsDelayMs > 0) await sleep(readsDelayMs);
+      if (scenario === 'projects_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'projects_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'projects_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'projects_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      const clientId = (url.searchParams.get('clientId') ?? '').trim();
+      const page = Number(url.searchParams.get('page') ?? '1');
+      const limit = Number(url.searchParams.get('limit') ?? '20');
+      const all = activeProjects();
+      const rows = clientId ? all.filter((project) => project.clientId === clientId) : all;
+      return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(rows.length, page, limit)));
+    }
+    return send(405, failure(405, 'Method not allowed', 'Method Not Allowed'));
+  }
+  const projectDetailMatch = /^\/api\/projects\/([^/]+)$/.exec(p);
+  if (projectDetailMatch && req.method === 'GET') {
+    const id = decodeURIComponent(projectDetailMatch[1]);
+    if (scenario.startsWith('projects_')) {
+      if (!projectState) resetProjectsScenario();
+      const detail = projectState.details[id];
+      if (detail) return send(200, envelope(detail));
+    }
+    return send(404, failure(404, 'Project not found', 'Not Found'));
+  }
+  const clientProjectsMatch = /^\/api\/clients\/([^/]+)\/projects$/.exec(p);
+  if (clientProjectsMatch && req.method === 'POST') {
+    const targetClientId = decodeURIComponent(clientProjectsMatch[1]);
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = raw ? JSON.parse(raw) : {}; } catch { return send(400, failure(400, 'Bad Request', 'Bad Request')); }
+    if (projectsDelayMs > 0) await sleep(projectsDelayMs);
+    if (scenario === 'projects_create_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'projects_create_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'projects_create_404') return send(404, failure(404, 'Client not found', 'Not Found'));
+    if (scenario === 'projects_create_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'projects_create_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'projects_create_network') { req.socket.destroy(); return; }
+    if (!activeClients().some((client) => client.id === targetClientId)) {
+      return send(404, failure(404, 'Client not found', 'Not Found'));
+    }
+    const title = typeof body.title === 'string' ? body.title : '';
+    const items = Array.isArray(body.milestones) ? body.milestones : [];
+    const isDate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+      && !Number.isNaN(Date.parse(`${value}T00:00:00Z`))
+      && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
+    const errors = [];
+    if (!title.trim()) errors.push('title: should not be empty');
+    else if (title.length > 120) errors.push('title: must be shorter than or equal to 120 characters');
+    if (items.length < 1) errors.push('milestones: must contain at least 1 elements');
+    if (items.length > 50) errors.push('milestones: must contain no more than 50 elements');
+    items.slice(0, 50).forEach((item, index) => {
+      const label = typeof item?.label === 'string' ? item.label : '';
+      if (!label.trim()) errors.push(`milestones.${index}.label: should not be empty`);
+      else if (label.length > 120) errors.push(`milestones.${index}.label: must be shorter than or equal to 120 characters`);
+      const amount = typeof item?.amountIdr === 'string' ? item.amountIdr : '';
+      if (!/^[1-9]\d*$/.test(amount)) errors.push(`milestones.${index}.amountIdr: amountIdr must be a positive whole-rupiah digit string`);
+      if (item?.trigger === 'DATE') {
+        if (typeof item.readyOn !== 'string' || !item.readyOn) errors.push(`milestones.${index}.readyOn: should not be empty`);
+        else if (!isDate(item.readyOn)) errors.push(`milestones.${index}.readyOn: readyOn must be a valid date`);
+      } else if (item?.trigger === 'PROGRESS') {
+        const condition = typeof item.progressCondition === 'string' ? item.progressCondition : '';
+        if (!condition.trim()) errors.push(`milestones.${index}.progressCondition: should not be empty`);
+        else if (condition.length > 500) errors.push(`milestones.${index}.progressCondition: must be shorter than or equal to 500 characters`);
+      } else {
+        errors.push(`milestones.${index}.trigger: trigger must be one of DATE or PROGRESS`);
+      }
+      if (item?.agreedDueOn !== undefined && item?.agreedDueOn !== null && item?.agreedDueOn !== '' && !isDate(item.agreedDueOn)) {
+        errors.push(`milestones.${index}.agreedDueOn: agreedDueOn must be a valid date`);
+      }
+    });
+    if (errors.length) return send(400, failure(400, errors, 'Bad Request'));
+    if (scenario === 'projects_create_date_invalid') {
+      return send(400, failure(400, [
+        'milestones.0.readyOn: readyOn must be a valid date',
+        'milestones.0.agreedDueOn: agreedDueOn must be a valid date',
+      ], 'Bad Request'));
+    }
+    if (scenario.startsWith('projects_')) {
+      if (!projectState) resetProjectsScenario();
+    } else {
+      projectState = { projects: [], details: {}, seq: 0 };
+    }
+    projectState.seq += 1;
+    const id = projectId(900 + projectState.seq);
+    const createdAt = new Date().toISOString();
+    const milestones = items.map((item, index) => ({
+      id: `ms-new-${projectState.seq}-${index + 1}`,
+      label: item.label,
+      amountIdr: item.amountIdr,
+      trigger: item.trigger,
+      readyOn: item.trigger === 'DATE' ? item.readyOn : null,
+      progressCondition: item.trigger === 'PROGRESS' ? item.progressCondition : null,
+      progressConfirmedAt: null,
+      agreedDueOn: item.agreedDueOn ?? null,
+      status: 'BLOCKED',
+      invoiceId: null,
+    }));
+    const project = { id, clientId: targetClientId, title, createdAt, milestones };
+    projectState.projects.unshift({ id, clientId: targetClientId, title, createdAt });
+    projectState.details[id] = project;
+    return send(201, envelope(project, undefined, 201));
+  }
   if (p === '/api/clients') {
     if (req.method === 'GET') {
       if (readsDelayMs > 0) await sleep(readsDelayMs);
@@ -639,6 +817,7 @@ const server = http.createServer(async (req, res) => {
       if (scenario === 'clients_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
       if (scenario === 'clients_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
       if (scenario === 'clients_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+      if (scenario === 'projects_clients_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
       const page = Number(url.searchParams.get('page') ?? '1');
       const limit = Number(url.searchParams.get('limit') ?? '20');
       const term = (url.searchParams.get('search') ?? '').trim().toLowerCase();
