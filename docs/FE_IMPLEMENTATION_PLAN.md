@@ -172,7 +172,7 @@
 
 | Field | Detail |
 |---|---|
-| Change | `src/app/(workspace)/invoices/page.tsx`, rewrite `src/components/InvoiceCreateForm.tsx` (client form: SelectApp client, Rp nominal, date, soft submit) + server list with filter bar (client, status, due from/to, soft Terapkan, ghost reset), invoice rows + StatusBadge, pagination. |
+| Change | `src/app/(workspace)/invoices/page.tsx`, `src/lib/api/invoices.ts`, `src/components/invoices-screen.tsx` (header toggle + inline form context), `invoice-create-form.tsx` (client form: SelectApp client, Rp nominal, date, soft submit), `invoice-filter.tsx` (client, status, due from/to, soft Terapkan, ghost reset), `invoices-list.tsx` (rows + StatusBadge + ListPagination); old `InvoiceCreateForm.tsx` retired. |
 | Design | UX PG-WS-5 [C]+[D]; DESIGN §8.3 (Invoices row), §3 invoice badges; PRIORITAS: Daftar invoice; secondary form + filters. F-ID F-INV-1. |
 | Tests | States: loading; empty / filtered-empty / no clients; invalid date range copy; create 400 field copy; ambiguous create copy; 404/403 client; filters URL + page reset; row → PG-WS-6; 07 + owner approval. |
 | Flow results | `UF-FREELANCER-3` — pending. |
@@ -267,7 +267,7 @@ S5 PG-PUB-1 Invoice publik (+07) ... review
 S6 PG-WS-2 Clients (+07) .......... review
 S7 PG-WS-3 Projects (+07) ......... review
 S8 PG-WS-4 Project detail (+07) ... review
-S9 PG-WS-5 Invoices (+07) ......... todo
+S9 PG-WS-5 Invoices (+07) ......... review
 S10 PG-WS-7 Proposals (+07) ....... todo
 S11 PG-WS-9 Payments (+07) ........ todo
 S12 PG-WS-10 Audit (+07) .......... todo

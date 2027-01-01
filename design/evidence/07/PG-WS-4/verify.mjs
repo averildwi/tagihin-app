@@ -233,6 +233,22 @@ async function waitEnabled(page, locator) {
   await page.waitForFunction((el) => el && !el.disabled, await locator.elementHandle(), { timeout: 15000 });
 }
 
+// After a successful confirm the row re-renders from the confirm fragment to the READY
+// trigger, so a handle taken before the reread can be detached; query the DOM fresh instead.
+async function waitRowAction(page, label, text) {
+  await page.waitForFunction(
+    ({ label, text }) => {
+      const li = [...document.querySelectorAll('#project-milestones ul[role="list"] > li')].find((el) =>
+        el.textContent?.includes(label),
+      );
+      const btn = [...(li?.querySelectorAll('button') ?? [])].find((b) => b.textContent?.includes(text));
+      return Boolean(btn && !btn.disabled);
+    },
+    { label, text },
+    { timeout: 15000 },
+  );
+}
+
 try {
   /* ---------- Filled detail at four viewports ---------- */
   for (const [name, width, height] of [
@@ -1020,7 +1036,7 @@ try {
     });
     await page.keyboard.press('Enter');
     await rowFor(page, 'Revisi desain').getByText('Progres dikonfirmasi.').waitFor({ timeout: 15000 });
-    await waitEnabled(page, rowFor(page, 'Revisi desain').getByRole('button'));
+    await waitRowAction(page, 'Revisi desain', 'Terbitkan invoice');
     check('keyboard.confirmEnter', confirmStyle.h === 44 && confirmStyle.outlineStyle === 'solid' && confirmStyle.outlineWidth === '2px' && (await rowFor(page, 'Revisi desain').getByRole('button').textContent())?.trim() === 'Terbitkan invoice', confirmStyle);
 
     const trigger = rowFor(page, 'Pemeliharaan').getByRole('button', { name: 'Terbitkan invoice' });

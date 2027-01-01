@@ -127,6 +127,42 @@ function resetProjectDetailScenario() {
   projectDetailState = { project, issued: {}, seq: 0 };
   return projectDetailState;
 }
+const invoiceId = (n) => `1a2b3c4d-0000-4000-8000-${String(n).padStart(12, '0')}`;
+const invoiceItem = (n, clientId, status, dueOn, amountIdr, createdAt) => ({
+  id: invoiceId(n), reference: `INV-2026-${n}`, clientId, milestoneId: null, amountIdr, dueOn, status, createdAt,
+});
+const INVOICES_FILLED = [
+  invoiceItem(123, PC1, 'OPEN', '2027-01-05', '1800000', '2026-12-30T04:10:00.000Z'),
+  invoiceItem(122, PC2, 'PAID', '2026-12-28', '2400000', '2026-12-28T02:30:00.000Z'),
+  invoiceItem(121, PC1, 'OPEN', '2027-01-20', '1200000', '2026-12-27T06:15:00.000Z'),
+  invoiceItem(120, PC3, 'PAYMENT_REVIEW', '2027-01-10', '950000', '2026-12-26T03:45:00.000Z'),
+  invoiceItem(119, PC2, 'OPEN', '2027-01-15', '1800000', '2026-12-24T07:20:00.000Z'),
+  invoiceItem(118, PC1, 'PAID', '2026-12-20', '3000000', '2026-12-22T01:05:00.000Z'),
+  invoiceItem(117, PC3, 'OPEN', '2027-01-25', '750000', '2026-12-20T08:40:00.000Z'),
+  invoiceItem(116, PC2, 'PAYMENT_REVIEW', '2027-01-08', '600000', '2026-12-18T05:55:00.000Z'),
+  invoiceItem(115, PC1, 'OPEN', '2027-02-05', '1500000', '2026-12-16T02:10:00.000Z'),
+  invoiceItem(114, PC3, 'PAID', '2026-12-15', '450000', '2026-12-14T09:25:00.000Z'),
+  invoiceItem(113, PC2, 'OPEN', '2027-01-05', '2100000', '2026-12-12T04:35:00.000Z'),
+  invoiceItem(112, PC1, 'PAYMENT_REVIEW', '2027-01-12', '850000', '2026-12-10T06:50:00.000Z'),
+  invoiceItem(111, PC3, 'OPEN', '2027-01-30', '1250000', '2026-12-08T03:15:00.000Z'),
+  invoiceItem(110, PC2, 'PAID', '2026-12-10', '900000', '2026-12-06T07:05:00.000Z'),
+  invoiceItem(109, PC1, 'OPEN', '2027-02-10', '2400000', '2026-12-04T02:45:00.000Z'),
+  invoiceItem(108, PC3, 'OPEN', '2027-02-02', '550000', '2026-12-02T08:30:00.000Z'),
+  invoiceItem(107, PC2, 'OPEN', '2027-01-18', '1300000', '2026-11-30T05:20:00.000Z'),
+  invoiceItem(106, PC1, 'PAID', '2026-12-05', '1750000', '2026-11-28T01:55:00.000Z'),
+  invoiceItem(105, PC3, 'PAYMENT_REVIEW', '2027-01-14', '700000', '2026-11-26T09:10:00.000Z'),
+  invoiceItem(104, PC2, 'OPEN', '2027-01-22', '1600000', '2026-11-24T03:40:00.000Z'),
+  invoiceItem(103, PC1, 'OPEN', '2027-01-28', '1100000', '2026-11-22T06:05:00.000Z'),
+  invoiceItem(102, PC3, 'PAID', '2026-11-30', '800000', '2026-11-20T04:25:00.000Z'),
+  invoiceItem(101, PC2, 'PAYMENT_REVIEW', '2027-01-03', '400000', '2026-11-18T02:00:00.000Z'),
+];
+let invoicesState = null;
+let invoicesDelayMs = 0;
+function resetInvoicesScenario() {
+  const empty = scenario === 'invoices_empty' || scenario === 'invoices_no_clients';
+  invoicesState = { invoices: empty ? [] : INVOICES_FILLED.map((item) => ({ ...item })), issued: {}, seq: 0 };
+  return invoicesState;
+}
 
 function resetInvoiceScenario() {
   const base = {
@@ -222,7 +258,8 @@ function activeProjects() {
 function activeClients() {
   if (scenario === 'projects_no_clients') return [];
   if (scenario === 'projects_many_clients') return PROJECT_CLIENTS_MANY;
-  if (scenario.startsWith('projects_') || scenario.startsWith('project_')) return PROJECT_CLIENTS;
+  if (scenario === 'invoices_no_clients') return [];
+  if (scenario.startsWith('projects_') || scenario.startsWith('project_') || scenario.startsWith('invoices_')) return PROJECT_CLIENTS;
   if (scenario.startsWith('clients_')) {
     if (!clientsState) resetClientsScenario();
     return clientsState;
@@ -598,12 +635,14 @@ const server = http.createServer(async (req, res) => {
     if (typeof body.publicQrTtlMs === 'number') publicQrTtlMs = body.publicQrTtlMs;
     if (typeof body.clientsDelayMs === 'number') clientsDelayMs = body.clientsDelayMs;
     if (typeof body.projectsDelayMs === 'number') projectsDelayMs = body.projectsDelayMs;
+    if (typeof body.invoicesDelayMs === 'number') invoicesDelayMs = body.invoicesDelayMs;
     if (scenarioChanged && scenario.startsWith('invoice_')) resetInvoiceScenario();
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
     if (scenarioChanged && scenario.startsWith('project_')) resetProjectDetailScenario();
+    if (scenarioChanged && scenario.startsWith('invoices_')) resetInvoicesScenario();
     return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs, projectsDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
@@ -648,7 +687,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
-    if (scenario === 'clients_read_401' || scenario === 'project_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -934,7 +973,7 @@ const server = http.createServer(async (req, res) => {
       if (scenario === 'clients_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
       if (scenario === 'clients_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
       if (scenario === 'clients_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
-      if (scenario === 'projects_clients_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'projects_clients_error' || scenario === 'invoices_clients_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
       const page = Number(url.searchParams.get('page') ?? '1');
       const limit = Number(url.searchParams.get('limit') ?? '20');
       const term = (url.searchParams.get('search') ?? '').trim().toLowerCase();
@@ -992,10 +1031,87 @@ const server = http.createServer(async (req, res) => {
     const total = rows.length;
     return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(total, page, limit)));
   }
+  if (p === '/api/invoices' && req.method === 'GET') {
+    if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario === 'invoices_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'invoices_read_network') { req.socket.destroy(); return; }
+    if (scenario === 'invoices_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'invoices_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (!invoicesState) resetInvoicesScenario();
+    const clientId = (url.searchParams.get('clientId') ?? '').trim();
+    const status = (url.searchParams.get('status') ?? '').trim();
+    const dueFrom = (url.searchParams.get('dueFrom') ?? '').trim();
+    const dueTo = (url.searchParams.get('dueTo') ?? '').trim();
+    const page = Number(url.searchParams.get('page') ?? '1');
+    const limit = Number(url.searchParams.get('limit') ?? '20');
+    if (dueFrom && dueTo && dueFrom > dueTo) {
+      return send(400, failure(400, ['dueTo: Rentang jatuh tempo tidak valid'], 'Bad Request'));
+    }
+    let rows = invoicesState.invoices;
+    if (clientId) rows = rows.filter((item) => item.clientId === clientId);
+    if (status) rows = rows.filter((item) => item.status === status);
+    if (dueFrom) rows = rows.filter((item) => item.dueOn >= dueFrom);
+    if (dueTo) rows = rows.filter((item) => item.dueOn <= dueTo);
+    return send(200, envelope(rows.slice((page - 1) * limit, page * limit), pageMeta(rows.length, page, limit)));
+  }
+  if (p === '/api/invoices' && req.method === 'POST') {
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let body = {};
+    try { body = raw ? JSON.parse(raw) : {}; } catch { return send(400, failure(400, 'Bad Request', 'Bad Request')); }
+    if (invoicesDelayMs > 0) await sleep(invoicesDelayMs);
+    if (scenario === 'invoices_create_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'invoices_create_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'invoices_create_404') return send(404, failure(404, 'Client not found', 'Not Found'));
+    if (scenario === 'invoices_create_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'invoices_create_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'invoices_create_network') { req.socket.destroy(); return; }
+    if (scenario === 'invoices_create_client_missing') {
+      return send(400, failure(400, ['clientId: clientId must refer to an existing client'], 'Bad Request'));
+    }
+    if (!invoicesState) resetInvoicesScenario();
+    const clientId = typeof body.clientId === 'string' ? body.clientId.trim() : '';
+    const amountIdr = typeof body.amountIdr === 'string' ? body.amountIdr.trim() : '';
+    const dueOn = typeof body.dueOn === 'string' ? body.dueOn.trim() : '';
+    const errors = [];
+    if (!clientId) errors.push('clientId: should not be empty');
+    if (!/^[1-9]\d*$/.test(amountIdr)) errors.push('amountIdr: amountIdr must be a positive whole-rupiah digit string');
+    if (!dueOn) errors.push('dueOn: should not be empty');
+    else if (!/^\d{4}-\d{2}-\d{2}$/.test(dueOn) || Number.isNaN(Date.parse(`${dueOn}T00:00:00Z`)) || new Date(`${dueOn}T00:00:00Z`).toISOString().slice(0, 10) !== dueOn) {
+      errors.push('dueOn: dueOn must be a valid date');
+    }
+    if (errors.length) return send(400, failure(400, errors, 'Bad Request'));
+    if (scenario === 'invoices_create_due_invalid') {
+      return send(400, failure(400, ['dueOn: dueOn must be a valid date'], 'Bad Request'));
+    }
+    if (!activeClients().some((client) => client.id === clientId)) {
+      return send(404, failure(404, 'Client not found', 'Not Found'));
+    }
+    invoicesState.seq += 1;
+    const id = invoiceId(900 + invoicesState.seq);
+    const invoice = {
+      id,
+      reference: `INV-2027-${100 + invoicesState.seq}`,
+      clientId,
+      milestoneId: null,
+      amountIdr,
+      dueOn,
+      status: 'OPEN',
+      createdAt: new Date().toISOString(),
+      shareUrl: SHARE_URL,
+      reconciliation: null,
+    };
+    invoicesState.invoices.unshift({ id, reference: invoice.reference, clientId, milestoneId: null, amountIdr, dueOn, status: 'OPEN', createdAt: invoice.createdAt });
+    invoicesState.issued[id] = invoice;
+    return send(201, envelope(invoice, undefined, 201));
+  }
   const issuedInvoiceMatch = /^\/api\/invoices\/([^/]+)$/.exec(p);
-  if (issuedInvoiceMatch && req.method === 'GET' && projectDetailState) {
-    const issued = projectDetailState.issued[decodeURIComponent(issuedInvoiceMatch[1])];
+  if (issuedInvoiceMatch && req.method === 'GET') {
+    const invoiceKey = decodeURIComponent(issuedInvoiceMatch[1]);
+    const issued = projectDetailState?.issued?.[invoiceKey] ?? invoicesState?.issued?.[invoiceKey];
     if (issued) return send(200, envelope(issued));
+    const listed = invoicesState?.invoices?.find((item) => item.id === invoiceKey);
+    if (listed) return send(200, envelope({ ...listed, shareUrl: SHARE_URL, reconciliation: null }));
   }
   if (req.method === 'GET' && p === `/api/invoices/${INVOICE_ID}`) {
     if (readsDelayMs > 0) await sleep(readsDelayMs);
