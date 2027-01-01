@@ -727,6 +727,56 @@ function resetPaymentsScenario() {
   return paymentsListState;
 }
 
+/* ---------- PG-WS-10 audit list ---------- */
+const AUDIT_OTHER_A = 'f0f0f0f0-0000-4000-8000-000000000301';
+const AUDIT_OTHER_B = 'f0f0f0f0-0000-4000-8000-000000000302';
+const AUDIT_OTHER_C = 'f0f0f0f0-0000-4000-8000-000000000303';
+let auditListState = null;
+
+const AUDIT_FILLED_SPECS = [
+  { action: 'EMAIL_DISPATCHED', actorKind: 'SYSTEM', actorUserId: null, version: 2, outcome: 'EXECUTED', proposalId: PROPOSAL_ID, createdAt: '2026-12-31T03:30:00.000Z' },
+  { action: 'PROPOSAL_APPROVED', actorKind: 'OWNER', actorUserId: 'user-001', version: 2, outcome: null, proposalId: PROPOSAL_ID, createdAt: '2026-12-31T03:20:00.000Z' },
+  { action: 'PROPOSAL_REVISED', actorKind: 'OWNER', actorUserId: 'user-001', version: 2, outcome: null, proposalId: PROPOSAL_ID, createdAt: '2026-12-31T02:10:00.000Z' },
+  { action: 'PAYMENT_PROMISE_RECORDED', actorKind: 'OWNER', actorUserId: 'user-001', version: null, outcome: null, proposalId: null, createdAt: '2026-12-30T08:15:00.000Z' },
+  { action: 'EMAIL_DISPATCHED', actorKind: 'SYSTEM', actorUserId: null, version: 2, outcome: 'UNCONFIRMED', proposalId: AUDIT_OTHER_A, createdAt: '2026-12-30T06:40:00.000Z' },
+  { action: 'PROPOSAL_CREATED', actorKind: 'AGENT', actorUserId: null, version: 1, outcome: null, proposalId: PROPOSAL_ID, createdAt: '2026-12-30T01:42:00.000Z' },
+  { action: 'EMAIL_DISPATCHED', actorKind: 'SYSTEM', actorUserId: null, version: 1, outcome: 'FAILED', proposalId: AUDIT_OTHER_A, createdAt: '2026-12-29T09:05:00.000Z' },
+  { action: 'PROPOSAL_SKIPPED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_B, createdAt: '2026-12-29T04:30:00.000Z' },
+  { action: 'PROPOSAL_APPROVED', actorKind: 'OWNER', actorUserId: 'user-999', version: 1, outcome: null, proposalId: AUDIT_OTHER_B, createdAt: '2026-12-28T07:20:00.000Z' },
+  { action: 'PROPOSAL_EXECUTED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: 'EXECUTED', proposalId: AUDIT_OTHER_B, createdAt: '2026-12-28T03:15:00.000Z' },
+  { action: 'PROPOSAL_CANCELLED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_C, createdAt: '2026-12-27T08:50:00.000Z' },
+  { action: 'PAYMENT_PROMISE_RECORDED', actorKind: 'OWNER', actorUserId: 'user-001', version: null, outcome: null, proposalId: null, createdAt: '2026-12-27T02:05:00.000Z' },
+  { action: 'PROPOSAL_REVISED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: PROPOSAL_ID, createdAt: '2026-12-26T06:35:00.000Z' },
+  { action: 'PROPOSAL_CREATED', actorKind: 'AGENT', actorUserId: null, version: 1, outcome: null, proposalId: AUDIT_OTHER_A, createdAt: '2026-12-26T01:10:00.000Z' },
+  { action: 'PROPOSAL_APPROVED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_B, createdAt: '2026-12-25T07:45:00.000Z' },
+  { action: 'PROPOSAL_SKIPPED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_C, createdAt: '2026-12-25T02:30:00.000Z' },
+  { action: 'PAYMENT_PROMISE_RECORDED', actorKind: 'OWNER', actorUserId: 'user-001', version: null, outcome: null, proposalId: null, createdAt: '2026-12-24T08:00:00.000Z' },
+  { action: 'PAYMENT_PROMISE_RECORDED', actorKind: 'OWNER', actorUserId: 'user-001', version: null, outcome: null, proposalId: null, createdAt: '2026-12-24T03:25:00.000Z' },
+  { action: 'EMAIL_DISPATCHED', actorKind: 'SYSTEM', actorUserId: null, version: 2, outcome: 'EXECUTED', proposalId: AUDIT_OTHER_A, createdAt: '2026-12-23T06:40:00.000Z' },
+  { action: 'PROPOSAL_CANCELLED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_C, createdAt: '2026-12-23T01:55:00.000Z' },
+  { action: 'PROPOSAL_CREATED', actorKind: 'AGENT', actorUserId: null, version: 1, outcome: null, proposalId: PROPOSAL_ID, createdAt: '2026-12-22T07:15:00.000Z' },
+  { action: 'PROPOSAL_EXECUTED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: 'EXECUTED', proposalId: AUDIT_OTHER_B, createdAt: '2026-12-22T02:20:00.000Z' },
+  { action: 'PROPOSAL_APPROVED', actorKind: 'OWNER', actorUserId: 'user-001', version: 1, outcome: null, proposalId: AUDIT_OTHER_C, createdAt: '2026-12-21T05:00:00.000Z' },
+];
+
+function buildAuditList() {
+  return AUDIT_FILLED_SPECS.map((spec, index) => ({
+    id: `a1a1a1a1-0000-4000-8000-${String(101 + index).padStart(12, '0')}`,
+    proposalId: spec.proposalId,
+    actorKind: spec.actorKind,
+    actorUserId: spec.actorUserId,
+    action: spec.action,
+    version: spec.version,
+    outcome: spec.outcome,
+    createdAt: spec.createdAt,
+  }));
+}
+
+function resetAuditScenario() {
+  auditListState = { rows: scenario === 'audit_empty' ? [] : buildAuditList() };
+  return auditListState;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const p = url.pathname;
@@ -755,6 +805,7 @@ const server = http.createServer(async (req, res) => {
     if (scenarioChanged && scenario.startsWith('proposal_')) resetProposalScenario();
     if (scenarioChanged && scenario.startsWith('proposals_')) resetProposalsScenario();
     if (scenarioChanged && scenario.startsWith('payments_')) resetPaymentsScenario();
+    if (scenarioChanged && scenario.startsWith('audit_')) resetAuditScenario();
     if (scenarioChanged && scenario.startsWith('public_')) publicInvalidated = false;
     if (scenarioChanged && scenario.startsWith('clients_')) resetClientsScenario();
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
@@ -804,7 +855,7 @@ const server = http.createServer(async (req, res) => {
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
   if (req.method === 'GET' && p === '/api/auth/me') {
-    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401' || scenario === 'payments_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401' || scenario === 'payments_read_401' || scenario === 'audit_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,
       envelope({
@@ -1343,6 +1394,19 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === 'GET' && p === '/api/audit-events') {
     if (readsDelayMs > 0) await sleep(readsDelayMs);
+    if (scenario.startsWith('audit_')) {
+      if (scenario === 'audit_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+      if (scenario === 'audit_read_network') { req.socket.destroy(); return; }
+      if (scenario === 'audit_read_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+      if (scenario === 'audit_forbidden') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+      if (scenario === 'audit_filter_400') return send(400, failure(400, ['proposalId: proposalId must be a UUID'], 'Bad Request'));
+      if (!auditListState) resetAuditScenario();
+      const aProposal = (url.searchParams.get('proposalId') ?? '').trim().toLowerCase();
+      const aPage = Number(url.searchParams.get('page') ?? '1');
+      const aLimit = Number(url.searchParams.get('limit') ?? '20');
+      const aRows = auditListState.rows.filter((item) => !aProposal || (item.proposalId ?? '').toLowerCase() === aProposal);
+      return send(200, envelope(aRows.slice((aPage - 1) * aLimit, aPage * aLimit), pageMeta(aRows.length, aPage, aLimit)));
+    }
     const proposalId = url.searchParams.get('proposalId');
     const page = Number(url.searchParams.get('page') ?? '1');
     const limit = Number(url.searchParams.get('limit') ?? '20');

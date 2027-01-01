@@ -205,7 +205,7 @@
 
 | Field | Detail |
 |---|---|
-| Change | `src/app/(workspace)/audit/page.tsx` (server list + context notice “Untuk proposal ini” + reset, `HistoryRow`, empty states incl. CTA “Buka Dashboard” → PG-WS-1, pagination). |
+| Change | `src/app/(workspace)/audit/page.tsx`, `src/lib/api/audit-events{,.spec}.ts` (audit list parse/query/guard/labels), `src/components/audit-list.tsx` (History rows + “Buka proposal” link only when `proposalId` exists, context-empty / empty + CTA “Buka Dashboard” → PG-WS-1, out-of-range/error/invalid states, `ListPagination`), `src/components/proposal-history.tsx` (reuses shared `auditActorLabel`). |
 | Design | UX PG-WS-10 [C]+[D]; DESIGN §8.3 (Audit row); PRIORITAS: Daftar riwayat tindakan; secondary “Buka proposal”/context; tertiary actor/version. F-ID F-AGENT-4. |
 | Tests | States: loading; empty “Belum ada riwayat tindakan.” + CTA “Buka Dashboard” → PG-WS-1; context-empty + “Hapus filter”; 400 filter; 403; “Buka proposal” → PG-WS-8 only when proposalId exists; outcome labels accepted vs failed vs unconfirmed; 07 + owner approval. |
 | Flow results | `UF-FREELANCER-6` — pending. |
@@ -270,7 +270,7 @@ S8 PG-WS-4 Project detail (+07) ... review
 S9 PG-WS-5 Invoices (+07) ......... review
 S10 PG-WS-7 Proposals (+07) ....... review
 S11 PG-WS-9 Payments (+07) ........ review
-S12 PG-WS-10 Audit (+07) .......... todo
+S12 PG-WS-10 Audit (+07) .......... review
 S13 PG-WS-11 Security (+07) ....... todo
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo

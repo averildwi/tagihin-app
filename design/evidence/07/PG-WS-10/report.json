@@ -1,0 +1,2711 @@
+{
+  "pg": "PG-WS-10",
+  "generatedAt": "2027-01-01T14:03:20.466Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "geometry.1280x800.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1280x800.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1280x800.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Audit"
+      }
+    },
+    {
+      "id": "geometry.1280x800.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1280x800.activeNav",
+      "pass": true,
+      "detail": [
+        "Riwayat tindakan:page"
+      ]
+    },
+    {
+      "id": "geometry.1280x800.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1280x800.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 2
+      }
+    },
+    {
+      "id": "geometry.1280x800.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 952,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 157.6,
+          "bottom": 2179.5,
+          "height": 2021.9,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 222.6,
+          "bottom": 321.7,
+          "height": 99.1,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 2098.5,
+          "bottom": 2159.5,
+          "height": 61,
+          "width": 904,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1280.card",
+      "pass": true,
+      "detail": {
+        "top": 157.6,
+        "bottom": 2179.5,
+        "height": 2021.9,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.1280x800.linkAndTime",
+      "pass": true,
+      "detail": {
+        "linkWidth": 140,
+        "inner": 904,
+        "timeAlign": "right"
+      }
+    },
+    {
+      "id": "geometry.1024x768.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.1024x768.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.1024x768.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Audit"
+      }
+    },
+    {
+      "id": "geometry.1024x768.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.1024x768.activeNav",
+      "pass": true,
+      "detail": [
+        "Riwayat tindakan:page"
+      ]
+    },
+    {
+      "id": "geometry.1024x768.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.1024x768.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 2
+      }
+    },
+    {
+      "id": "geometry.1024x768.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 76,
+          "bottom": 137.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 292,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 157.6,
+          "bottom": 2200.6,
+          "height": 2043,
+          "width": 696,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 222.6,
+          "bottom": 330.4,
+          "height": 107.8,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 2119.6,
+          "bottom": 2180.6,
+          "height": 61,
+          "width": 648,
+          "left": 316,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.1024x768.card",
+      "pass": true,
+      "detail": {
+        "top": 157.6,
+        "bottom": 2200.6,
+        "height": 2043,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.1024x768.linkAndTime",
+      "pass": true,
+      "detail": {
+        "linkWidth": 140,
+        "inner": 648,
+        "timeAlign": "right"
+      }
+    },
+    {
+      "id": "geometry.768x1024.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.768x1024.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.768x1024.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Audit"
+      }
+    },
+    {
+      "id": "geometry.768x1024.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.768x1024.activeNav",
+      "pass": true,
+      "detail": [
+        "Riwayat tindakan:page"
+      ]
+    },
+    {
+      "id": "geometry.768x1024.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.768x1024.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 1
+      }
+    },
+    {
+      "id": "geometry.768x1024.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 72,
+          "bottom": 133.6,
+          "height": 61.6,
+          "width": 696,
+          "left": 36,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 153.6,
+          "bottom": 3125.5,
+          "height": 2971.9,
+          "width": 696,
+          "left": 36,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        },
+        "row": {
+          "top": 218.6,
+          "bottom": 370.6,
+          "height": 152,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3044.5,
+          "bottom": 3105.5,
+          "height": 61,
+          "width": 648,
+          "left": 60,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.768x1024.card",
+      "pass": true,
+      "detail": {
+        "top": 153.6,
+        "bottom": 3125.5,
+        "height": 2971.9,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      }
+    },
+    {
+      "id": "layout.768x1024.linkAndTime",
+      "pass": true,
+      "detail": {
+        "linkWidth": 648,
+        "inner": 648,
+        "timeAlign": "start"
+      }
+    },
+    {
+      "id": "geometry.360x640.overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.targets",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "id": "geometry.360x640.minFont",
+      "pass": true,
+      "detail": {
+        "min": 12,
+        "tiny": []
+      }
+    },
+    {
+      "id": "geometry.360x640.contrast",
+      "pass": true,
+      "detail": {
+        "min": 5.99,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.360x640.nestedCards",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.oneH1",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "text": "Audit"
+      }
+    },
+    {
+      "id": "geometry.360x640.noPrimary",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "id": "geometry.360x640.activeNav",
+      "pass": true,
+      "detail": [
+        "Riwayat tindakan:page"
+      ]
+    },
+    {
+      "id": "geometry.360x640.rows",
+      "pass": true,
+      "detail": 20
+    },
+    {
+      "id": "geometry.360x640.rowCols",
+      "pass": true,
+      "detail": {
+        "rowCols": 1
+      }
+    },
+    {
+      "id": "geometry.360x640.order",
+      "pass": true,
+      "detail": {
+        "header": {
+          "top": 68,
+          "bottom": 147.1,
+          "height": 79.1,
+          "width": 328,
+          "left": 16,
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "list": {
+          "top": 167.1,
+          "bottom": 3405.5,
+          "height": 3238.4,
+          "width": 328,
+          "left": 16,
+          "radius": "18px",
+          "padding": "18px 16px 14px"
+        },
+        "row": {
+          "top": 226.1,
+          "bottom": 445,
+          "height": 218.9,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px"
+        },
+        "pagination": {
+          "top": 3302.5,
+          "bottom": 3391.5,
+          "height": 89,
+          "width": 296,
+          "left": 32,
+          "radius": "0px",
+          "padding": "16px 0px 0px"
+        }
+      }
+    },
+    {
+      "id": "layout.360.card",
+      "pass": true,
+      "detail": {
+        "top": 167.1,
+        "bottom": 3405.5,
+        "height": 3238.4,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      }
+    },
+    {
+      "id": "layout.360x640.linkAndTime",
+      "pass": true,
+      "detail": {
+        "linkWidth": 296,
+        "inner": 296,
+        "timeAlign": "start"
+      }
+    },
+    {
+      "id": "state.filled.content",
+      "pass": true,
+      "detail": {
+        "title": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email.",
+        "headerActions": 0,
+        "notices": 0,
+        "cardTitle": "Riwayat tindakan 23",
+        "count": "23",
+        "data": [
+          {
+            "action": "Hasil pengajuan email",
+            "badge": "Email diterima penyedia untuk dikirim",
+            "version": "v2",
+            "sub": "oleh Sistem · Versi 2",
+            "time": "31 Des 2026, 10.30 WIB",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "actionText": "Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal disetujui",
+            "badge": null,
+            "version": "v2",
+            "sub": "oleh Anda · Versi 2",
+            "time": "31 Des 2026, 10.20 WIB",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "actionText": "Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Revisi disimpan",
+            "badge": null,
+            "version": "v2",
+            "sub": "oleh Anda · Versi 2",
+            "time": "31 Des 2026, 09.10 WIB",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "actionText": "Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Janji pembayaran dicatat",
+            "badge": null,
+            "version": null,
+            "sub": "oleh Anda",
+            "time": "30 Des 2026, 15.15 WIB",
+            "href": null,
+            "actionText": null,
+            "linkHeight": 0
+          },
+          {
+            "action": "Hasil pengajuan email",
+            "badge": "Hasil pengiriman email belum terkonfirmasi",
+            "version": "v2",
+            "sub": "oleh Sistem · Versi 2",
+            "time": "30 Des 2026, 13.40 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+            "actionText": "Buka proposal untuk Hasil pengajuan email 30 Des 2026, 13.40 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dibuat",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Agent · Versi 1",
+            "time": "30 Des 2026, 08.42 WIB",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "actionText": "Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Hasil pengajuan email",
+            "badge": "Email gagal dikirim",
+            "version": "v1",
+            "sub": "oleh Sistem · Versi 1",
+            "time": "29 Des 2026, 16.05 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+            "actionText": "Buka proposal untuk Hasil pengajuan email 29 Des 2026, 16.05 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dilewati",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "29 Des 2026, 11.30 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+            "actionText": "Buka proposal untuk Proposal dilewati 29 Des 2026, 11.30 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal disetujui",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Pemilik workspace · Versi 1",
+            "time": "28 Des 2026, 14.20 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+            "actionText": "Buka proposal untuk Proposal disetujui 28 Des 2026, 14.20 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Tindakan dijalankan",
+            "badge": "Tindakan selesai",
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "28 Des 2026, 10.15 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+            "actionText": "Buka proposal untuk Tindakan dijalankan 28 Des 2026, 10.15 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dibatalkan",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "27 Des 2026, 15.50 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+            "actionText": "Buka proposal untuk Proposal dibatalkan 27 Des 2026, 15.50 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Janji pembayaran dicatat",
+            "badge": null,
+            "version": null,
+            "sub": "oleh Anda",
+            "time": "27 Des 2026, 09.05 WIB",
+            "href": null,
+            "actionText": null,
+            "linkHeight": 0
+          },
+          {
+            "action": "Revisi disimpan",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "26 Des 2026, 13.35 WIB",
+            "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+            "actionText": "Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dibuat",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Agent · Versi 1",
+            "time": "26 Des 2026, 08.10 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+            "actionText": "Buka proposal untuk Proposal dibuat 26 Des 2026, 08.10 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal disetujui",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "25 Des 2026, 14.45 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+            "actionText": "Buka proposal untuk Proposal disetujui 25 Des 2026, 14.45 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dilewati",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "25 Des 2026, 09.30 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+            "actionText": "Buka proposal untuk Proposal dilewati 25 Des 2026, 09.30 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Janji pembayaran dicatat",
+            "badge": null,
+            "version": null,
+            "sub": "oleh Anda",
+            "time": "24 Des 2026, 15.00 WIB",
+            "href": null,
+            "actionText": null,
+            "linkHeight": 0
+          },
+          {
+            "action": "Janji pembayaran dicatat",
+            "badge": null,
+            "version": null,
+            "sub": "oleh Anda",
+            "time": "24 Des 2026, 10.25 WIB",
+            "href": null,
+            "actionText": null,
+            "linkHeight": 0
+          },
+          {
+            "action": "Hasil pengajuan email",
+            "badge": "Email diterima penyedia untuk dikirim",
+            "version": "v2",
+            "sub": "oleh Sistem · Versi 2",
+            "time": "23 Des 2026, 13.40 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+            "actionText": "Buka proposal untuk Hasil pengajuan email 23 Des 2026, 13.40 WIB",
+            "linkHeight": 44
+          },
+          {
+            "action": "Proposal dibatalkan",
+            "badge": null,
+            "version": "v1",
+            "sub": "oleh Anda · Versi 1",
+            "time": "23 Des 2026, 08.55 WIB",
+            "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+            "actionText": "Buka proposal untuk Proposal dibatalkan 23 Des 2026, 08.55 WIB",
+            "linkHeight": 44
+          }
+        ],
+        "texts": [
+          "Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+          "Proposal disetujui v2 oleh Anda · Versi 2 31 Des 2026, 10.20 WIB Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+          "Revisi disimpan v2 oleh Anda · Versi 2 31 Des 2026, 09.10 WIB Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+          "Janji pembayaran dicatat oleh Anda 30 Des 2026, 15.15 WIB",
+          "Hasil pengajuan email Hasil pengiriman email belum terkonfirmasi v2 oleh Sistem · Versi 2 30 Des 2026, 13.40 WIB Buka proposal untuk Hasil pengajuan email 30 Des 2026, 13.40 WIB",
+          "Proposal dibuat v1 oleh Agent · Versi 1 30 Des 2026, 08.42 WIB Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB",
+          "Hasil pengajuan email Email gagal dikirim v1 oleh Sistem · Versi 1 29 Des 2026, 16.05 WIB Buka proposal untuk Hasil pengajuan email 29 Des 2026, 16.05 WIB",
+          "Proposal dilewati v1 oleh Anda · Versi 1 29 Des 2026, 11.30 WIB Buka proposal untuk Proposal dilewati 29 Des 2026, 11.30 WIB",
+          "Proposal disetujui v1 oleh Pemilik workspace · Versi 1 28 Des 2026, 14.20 WIB Buka proposal untuk Proposal disetujui 28 Des 2026, 14.20 WIB",
+          "Tindakan dijalankan Tindakan selesai v1 oleh Anda · Versi 1 28 Des 2026, 10.15 WIB Buka proposal untuk Tindakan dijalankan 28 Des 2026, 10.15 WIB",
+          "Proposal dibatalkan v1 oleh Anda · Versi 1 27 Des 2026, 15.50 WIB Buka proposal untuk Proposal dibatalkan 27 Des 2026, 15.50 WIB",
+          "Janji pembayaran dicatat oleh Anda 27 Des 2026, 09.05 WIB",
+          "Revisi disimpan v1 oleh Anda · Versi 1 26 Des 2026, 13.35 WIB Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB",
+          "Proposal dibuat v1 oleh Agent · Versi 1 26 Des 2026, 08.10 WIB Buka proposal untuk Proposal dibuat 26 Des 2026, 08.10 WIB",
+          "Proposal disetujui v1 oleh Anda · Versi 1 25 Des 2026, 14.45 WIB Buka proposal untuk Proposal disetujui 25 Des 2026, 14.45 WIB",
+          "Proposal dilewati v1 oleh Anda · Versi 1 25 Des 2026, 09.30 WIB Buka proposal untuk Proposal dilewati 25 Des 2026, 09.30 WIB",
+          "Janji pembayaran dicatat oleh Anda 24 Des 2026, 15.00 WIB",
+          "Janji pembayaran dicatat oleh Anda 24 Des 2026, 10.25 WIB",
+          "Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 23 Des 2026, 13.40 WIB Buka proposal untuk Hasil pengajuan email 23 Des 2026, 13.40 WIB",
+          "Proposal dibatalkan v1 oleh Anda · Versi 1 23 Des 2026, 08.55 WIB Buka proposal untuk Proposal dibatalkan 23 Des 2026, 08.55 WIB"
+        ],
+        "linkCount": 16,
+        "pagination": "Halaman 1 dari 2",
+        "current": "1",
+        "next": "/audit?page=2",
+        "prev": null,
+        "buttons": 0,
+        "forms": 0
+      }
+    },
+    {
+      "id": "state.rowToProposal",
+      "pass": true,
+      "detail": {
+        "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h1": "Tinjau proposal",
+        "hasHistory": true
+      }
+    },
+    {
+      "id": "context.noticeAndList",
+      "pass": true,
+      "detail": {
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "rows": 6,
+        "count": "6",
+        "actions": [
+          "Hasil pengajuan email",
+          "Proposal disetujui",
+          "Revisi disimpan",
+          "Proposal dibuat",
+          "Revisi disimpan",
+          "Proposal dibuat"
+        ],
+        "times": [
+          "31 Des 2026, 10.30 WIB",
+          "31 Des 2026, 10.20 WIB",
+          "31 Des 2026, 09.10 WIB",
+          "30 Des 2026, 08.42 WIB",
+          "26 Des 2026, 13.35 WIB",
+          "22 Des 2026, 14.15 WIB"
+        ],
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/audit",
+            "variant": "soft",
+            "scope": "context",
+            "height": 44
+          }
+        ]
+      }
+    },
+    {
+      "id": "geometry.context1280",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "notice": {
+          "top": 157.6,
+          "bottom": 253.9,
+          "height": 96.3,
+          "width": 952,
+          "left": 292,
+          "radius": "14px",
+          "padding": "12px 14px"
+        },
+        "list": {
+          "top": 269.9,
+          "bottom": 948.6,
+          "height": 678.8,
+          "width": 952,
+          "left": 292,
+          "radius": "18px",
+          "padding": "24px 24px 20px"
+        }
+      }
+    },
+    {
+      "id": "geometry.context360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": [],
+        "cols": 1,
+        "linkWidth": 296,
+        "inner": 296
+      }
+    },
+    {
+      "id": "context.clear",
+      "pass": true,
+      "detail": {
+        "url": "/audit",
+        "rows": 20,
+        "count": "23",
+        "notice": null,
+        "resets": []
+      }
+    },
+    {
+      "id": "context.keepsLimitPagination",
+      "pass": true,
+      "detail": {
+        "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2",
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit?limit=2",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "count": "6",
+        "rows": 2,
+        "actions": [
+          "Hasil pengajuan email",
+          "Proposal disetujui"
+        ],
+        "pagination": "Halaman 1 dari 3",
+        "next": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=2",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/audit?limit=2",
+            "variant": "soft",
+            "scope": "context",
+            "height": 44
+          }
+        ]
+      }
+    },
+    {
+      "id": "context.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=2",
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit?limit=2",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "rows": 2,
+        "actions": [
+          "Revisi disimpan",
+          "Proposal dibuat"
+        ],
+        "times": [
+          "31 Des 2026, 09.10 WIB",
+          "30 Des 2026, 08.42 WIB"
+        ],
+        "pagination": "Halaman 2 dari 3",
+        "prev": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=1",
+        "next": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=3"
+      }
+    },
+    {
+      "id": "context.clearKeepsLimit",
+      "pass": true,
+      "detail": {
+        "url": "/audit?limit=2",
+        "notice": null,
+        "rows": 2,
+        "count": "23",
+        "pagination": "Halaman 1 dari 12",
+        "resets": []
+      }
+    },
+    {
+      "id": "context.empty",
+      "pass": true,
+      "detail": {
+        "url": "/audit?proposalId=c9999999-9999-4999-8999-999999999999&limit=10",
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit?limit=10",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "count": "0",
+        "rows": 0,
+        "listText": "Riwayat tindakan 0 Belum ada riwayat untuk proposal ini. Hapus filter untuk melihat riwayat tindakan lainnya. Hapus filter",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/audit?limit=10",
+            "variant": "soft",
+            "scope": "context",
+            "height": 44
+          },
+          {
+            "tag": "A",
+            "href": "/audit?limit=10",
+            "variant": "soft",
+            "scope": "empty",
+            "height": 44
+          }
+        ],
+        "hasRawId": false,
+        "pagination": null
+      }
+    },
+    {
+      "id": "geometry.contextEmpty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.contextEmpty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "context.emptyClearKeepsLimit",
+      "pass": true,
+      "detail": {
+        "url": "/audit?limit=10",
+        "notice": null,
+        "rows": 10,
+        "count": "23",
+        "pagination": "Halaman 1 dari 3",
+        "resets": []
+      }
+    },
+    {
+      "id": "pagination.page2",
+      "pass": true,
+      "detail": {
+        "url": "/audit?page=2",
+        "count": "23",
+        "rows": 3,
+        "pagination": "Halaman 2 dari 2",
+        "current": "2",
+        "prev": "/audit?page=1",
+        "next": null,
+        "actions": [
+          "Proposal dibuat",
+          "Tindakan dijalankan",
+          "Proposal disetujui"
+        ],
+        "times": [
+          "22 Des 2026, 14.15 WIB",
+          "22 Des 2026, 09.20 WIB",
+          "21 Des 2026, 12.00 WIB"
+        ],
+        "hrefs": [
+          "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+          "/proposals/f0f0f0f0-0000-4000-8000-000000000303"
+        ],
+        "texts": [
+          "Proposal dibuat v1 oleh Agent · Versi 1 22 Des 2026, 14.15 WIB Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB",
+          "Tindakan dijalankan Tindakan selesai v1 oleh Anda · Versi 1 22 Des 2026, 09.20 WIB Buka proposal untuk Tindakan dijalankan 22 Des 2026, 09.20 WIB",
+          "Proposal disetujui v1 oleh Anda · Versi 1 21 Des 2026, 12.00 WIB Buka proposal untuk Proposal disetujui 21 Des 2026, 12.00 WIB"
+        ]
+      }
+    },
+    {
+      "id": "pagination.back",
+      "pass": true,
+      "detail": {
+        "url": "/audit?page=1",
+        "rows": 20,
+        "current": "1"
+      }
+    },
+    {
+      "id": "pagination.limit",
+      "pass": true,
+      "detail": {
+        "url": "/audit?limit=10",
+        "rows": 10,
+        "pagination": "Halaman 1 dari 3",
+        "next": "/audit?limit=10&page=2",
+        "last": {
+          "action": "Tindakan dijalankan",
+          "badge": "Tindakan selesai",
+          "version": "v1",
+          "sub": "oleh Anda · Versi 1",
+          "time": "28 Des 2026, 10.15 WIB",
+          "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+          "actionText": "Buka proposal untuk Tindakan dijalankan 28 Des 2026, 10.15 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 98.1,
+          "width": 904
+        }
+      }
+    },
+    {
+      "id": "pagination.limitPage2",
+      "pass": true,
+      "detail": {
+        "url": "/audit?limit=10&page=2",
+        "rows": 10,
+        "pagination": "Halaman 2 dari 3",
+        "prev": "/audit?limit=10&page=1",
+        "next": "/audit?limit=10&page=3",
+        "first": {
+          "action": "Proposal dibatalkan",
+          "badge": null,
+          "version": "v1",
+          "sub": "oleh Anda · Versi 1",
+          "time": "27 Des 2026, 15.50 WIB",
+          "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+          "actionText": "Buka proposal untuk Proposal dibatalkan 27 Des 2026, 15.50 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        "last": {
+          "action": "Proposal dibatalkan",
+          "badge": null,
+          "version": "v1",
+          "sub": "oleh Anda · Versi 1",
+          "time": "23 Des 2026, 08.55 WIB",
+          "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+          "actionText": "Buka proposal untuk Proposal dibatalkan 23 Des 2026, 08.55 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 98.1,
+          "width": 904
+        }
+      }
+    },
+    {
+      "id": "pagination.limitPage3",
+      "pass": true,
+      "detail": {
+        "url": "/audit?limit=10&page=3",
+        "rows": 3,
+        "pagination": "Halaman 3 dari 3",
+        "prev": "/audit?limit=10&page=2",
+        "next": null
+      }
+    },
+    {
+      "id": "state.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "url": "/audit?page=9",
+        "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1",
+        "count": null,
+        "rows": 0,
+        "pagination": null,
+        "retryHref": "/audit",
+        "retryVariant": "soft",
+        "retryHeight": 44
+      }
+    },
+    {
+      "id": "geometry.pageOutOfRange",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeReset",
+      "pass": true,
+      "detail": {
+        "rows": 20
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeContext",
+      "pass": true,
+      "detail": {
+        "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1",
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/audit",
+            "variant": "soft",
+            "scope": "context",
+            "height": 44
+          }
+        ],
+        "retryHref": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "retryVariant": "soft",
+        "retryHeight": 44
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeContextReset",
+      "pass": true,
+      "detail": {
+        "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "rows": 6
+      }
+    },
+    {
+      "id": "state.pageOutOfRangeKeepsContextAndLimit",
+      "pass": true,
+      "detail": {
+        "retryHref": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2",
+        "retryVariant": "soft",
+        "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1"
+      }
+    },
+    {
+      "id": "state.readError",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Riwayat tindakan belum bisa dimuatMuat ulang riwayat tindakan.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "notice": false,
+        "h1": "Audit",
+        "count": null
+      }
+    },
+    {
+      "id": "geometry.readError",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.readRetry",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "first": "Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB"
+      }
+    },
+    {
+      "id": "state.readNetwork",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Riwayat tindakan belum bisa dimuatMuat ulang riwayat tindakan.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "notice": false,
+        "h1": "Audit",
+        "count": null
+      }
+    },
+    {
+      "id": "state.read429",
+      "pass": true,
+      "detail": {
+        "alerts": [
+          "Riwayat tindakan belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+        ],
+        "rows": 0,
+        "retry": "soft",
+        "notice": false,
+        "h1": "Audit",
+        "count": null
+      }
+    },
+    {
+      "id": "state.api400",
+      "pass": true,
+      "detail": {
+        "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "notice": {
+          "title": "Untuk proposal ini",
+          "role": "status",
+          "tone": "info",
+          "resetHref": "/audit",
+          "resetVariant": "soft",
+          "resetHeight": 44
+        },
+        "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "resets": [
+          {
+            "tag": "A",
+            "href": "/audit",
+            "variant": "soft",
+            "scope": "context",
+            "height": 44
+          },
+          {
+            "tag": "A",
+            "href": "/audit",
+            "variant": "soft",
+            "scope": "empty",
+            "height": 44
+          }
+        ],
+        "rows": 0,
+        "count": null,
+        "hasRawId": false
+      }
+    },
+    {
+      "id": "geometry.api400",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.api400Reset",
+      "pass": true,
+      "detail": {
+        "url": "/audit",
+        "rows": 20,
+        "notice": null
+      }
+    },
+    {
+      "id": "state.forbidden",
+      "pass": true,
+      "detail": {
+        "h1": "Anda tidak memiliki akses ke data ini",
+        "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+        "back": "/",
+        "primary": 1,
+        "list": false,
+        "notice": false,
+        "rows": 0,
+        "buttons": 0
+      }
+    },
+    {
+      "id": "geometry.forbidden",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "h1": 1,
+        "text": "Anda tidak memiliki akses ke data ini",
+        "primary": 1
+      }
+    },
+    {
+      "id": "state.read401",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Faudit%3FproposalId%3Daaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&expired=1",
+        "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+      }
+    },
+    {
+      "id": "state.unauthenticatedRedirect",
+      "pass": true,
+      "detail": {
+        "url": "/login?returnTo=%2Faudit%3FproposalId%3Daaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "email": true
+      }
+    },
+    {
+      "id": "state.invalidParams.proposalId",
+      "pass": true,
+      "detail": {
+        "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/audit",
+        "linkVariant": "soft",
+        "linkHeight": 44,
+        "rows": 0,
+        "notice": false,
+        "resets": 1,
+        "count": null,
+        "mainText": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email. Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter"
+      }
+    },
+    {
+      "id": "geometry.invalidParams",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.invalidParamsReset",
+      "pass": true,
+      "detail": {
+        "rows": 20,
+        "count": "23"
+      }
+    },
+    {
+      "id": "state.invalidParams.page0",
+      "pass": true,
+      "detail": {
+        "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/audit",
+        "linkVariant": "soft",
+        "linkHeight": 44,
+        "rows": 0,
+        "notice": false,
+        "resets": 1,
+        "count": null,
+        "mainText": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email. Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter"
+      }
+    },
+    {
+      "id": "state.invalidParams.limit500",
+      "pass": true,
+      "detail": {
+        "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/audit",
+        "linkVariant": "soft",
+        "linkHeight": 44,
+        "rows": 0,
+        "notice": false,
+        "resets": 1,
+        "count": null,
+        "mainText": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email. Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter"
+      }
+    },
+    {
+      "id": "state.invalidParams.pageArray",
+      "pass": true,
+      "detail": {
+        "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+        "alerts": [
+          "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+        ],
+        "link": "/audit",
+        "linkVariant": "soft",
+        "linkHeight": 44,
+        "rows": 0,
+        "notice": false,
+        "resets": 1,
+        "count": null,
+        "mainText": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email. Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter"
+      }
+    },
+    {
+      "id": "state.empty",
+      "pass": true,
+      "detail": {
+        "text": "Riwayat tindakan 0 Belum ada riwayat tindakan. Tindakan agent, persetujuan, dan pengiriman akan tercatat di sini. Buka Dashboard",
+        "count": "0",
+        "ctas": [
+          {
+            "text": "Buka Dashboard",
+            "href": "/",
+            "variant": "soft",
+            "height": 44
+          }
+        ],
+        "resets": 0,
+        "rows": 0,
+        "pagination": false,
+        "notice": false,
+        "buttons": 0,
+        "forms": 0
+      }
+    },
+    {
+      "id": "geometry.empty",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": []
+      }
+    },
+    {
+      "id": "geometry.empty360",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.29,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.emptyToDashboard",
+      "pass": true,
+      "detail": {
+        "path": "/",
+        "h1": "Dashboard"
+      }
+    },
+    {
+      "id": "geometry.loading",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 6.15,
+        "failures": [],
+        "h1": 1,
+        "text": "Audit",
+        "primary": 0
+      }
+    },
+    {
+      "id": "state.loading",
+      "pass": true,
+      "detail": {
+        "loadingSeen": true,
+        "statuses": [
+          "Sedang memuat riwayat tindakan."
+        ],
+        "skeletons": 28,
+        "buttons": 0,
+        "notice": false,
+        "list": false,
+        "h1": "Audit",
+        "description": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email.",
+        "busy": true
+      }
+    },
+    {
+      "id": "geometry.loadingContext",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "targets": [],
+        "contrast": 5.67,
+        "failures": []
+      }
+    },
+    {
+      "id": "state.loadingContext",
+      "pass": true,
+      "detail": {
+        "noticeTitle": "Untuk proposal ini",
+        "resetHref": "/audit",
+        "resetVariant": "soft",
+        "resetHeight": 44,
+        "statuses": [
+          "Sedang memuat riwayat tindakan.",
+          "Untuk proposal iniHapus filter"
+        ],
+        "skeletons": 28,
+        "buttons": 0,
+        "list": false,
+        "busy": true,
+        "h1": "Audit"
+      }
+    },
+    {
+      "id": "state.loadingContextCompletes",
+      "pass": true,
+      "detail": {
+        "rows": 6,
+        "notice": "Untuk proposal ini"
+      }
+    },
+    {
+      "id": "keyboard.skip",
+      "pass": true,
+      "detail": {
+        "skip": {
+          "text": "Lewati ke konten",
+          "visible": true,
+          "h": 44
+        },
+        "target": "workspace-content"
+      }
+    },
+    {
+      "id": "keyboard.firstLinkFocus",
+      "pass": true,
+      "detail": {
+        "tag": "A",
+        "text": "Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+        "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    {
+      "id": "keyboard.tabOrder",
+      "pass": true,
+      "detail": {
+        "secondLink": {
+          "tag": "A",
+          "text": "Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "thirdLink": {
+          "tag": "A",
+          "text": "Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "fifthRowLink": {
+          "tag": "A",
+          "text": "Buka proposal untuk Hasil pengajuan email 30 Des 2026, 13.40 WIB",
+          "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        }
+      }
+    },
+    {
+      "id": "keyboard.openProposalByEnter",
+      "pass": true,
+      "detail": {
+        "h1": "Tinjau proposal",
+        "hasHistory": true
+      }
+    },
+    {
+      "id": "keyboard.contextReset",
+      "pass": true,
+      "detail": {
+        "focus": {
+          "tag": "A",
+          "text": "Hapus filter",
+          "href": "/audit",
+          "variant": "soft",
+          "h": 44,
+          "outlineStyle": "solid",
+          "outlineWidth": "2px"
+        },
+        "url": "/audit",
+        "rows": 20,
+        "notice": null
+      }
+    },
+    {
+      "id": "reducedMotion.skeleton",
+      "pass": true,
+      "detail": {
+        "found": true,
+        "animation": "none",
+        "opacity": "0.7"
+      }
+    },
+    {
+      "id": "reducedMotion.pageEnter",
+      "pass": true,
+      "detail": {
+        "pageAnimation": "none"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "audit_filled_1280x800.png",
+    "audit_filled_1024x768.png",
+    "audit_filled_768x1024.png",
+    "audit_filled_360x640.png",
+    "state_row_to_proposal_1280x800.png",
+    "state_context_proposal_1280x800.png",
+    "state_context_proposal_360x640.png",
+    "state_context_limit_1280x800.png",
+    "state_context_limit_page2_1280x800.png",
+    "state_context_empty_1280x800.png",
+    "state_context_empty_360x640.png",
+    "state_page2_1280x800.png",
+    "state_limit_page2_1280x800.png",
+    "state_page_out_of_range_1280x800.png",
+    "state_page_out_of_range_context_1280x800.png",
+    "state_read_error_1280x800.png",
+    "state_read_network_1280x800.png",
+    "state_read_429_1280x800.png",
+    "state_invalid_filter_1280x800.png",
+    "state_forbidden_1280x800.png",
+    "state_session_expired_login_1280x800.png",
+    "state_invalid_params_1280x800.png",
+    "state_empty_1280x800.png",
+    "state_empty_360x640.png",
+    "state_loading_1280x800.png",
+    "state_loading_context_1280x800.png",
+    "state_loading_reduced_1280x800.png"
+  ],
+  "metrics": {
+    "1280x800": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 20,
+      "rowCols": 2,
+      "rowTimeAlign": "right",
+      "rowLinkWidth": 140,
+      "rowInnerWidth": 904,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 157.6,
+        "bottom": 2179.5,
+        "height": 2021.9,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 222.6,
+        "bottom": 321.7,
+        "height": 99.1,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 2098.5,
+        "bottom": 2159.5,
+        "height": 61,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1280x800.row": {
+      "linkWidth": 140,
+      "inner": 904,
+      "timeAlign": "right",
+      "h": 99.1
+    },
+    "1024x768": {
+      "viewport": {
+        "w": 1024,
+        "h": 768
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 20,
+      "rowCols": 2,
+      "rowTimeAlign": "right",
+      "rowLinkWidth": 140,
+      "rowInnerWidth": 648,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 157.6,
+        "bottom": 2200.6,
+        "height": 2043,
+        "width": 696,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 222.6,
+        "bottom": 330.4,
+        "height": 107.8,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 2119.6,
+        "bottom": 2180.6,
+        "height": 61,
+        "width": 648,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "1024x768.row": {
+      "linkWidth": 140,
+      "inner": 648,
+      "timeAlign": "right",
+      "h": 107.8
+    },
+    "768x1024": {
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 20,
+      "rowCols": 1,
+      "rowTimeAlign": "start",
+      "rowLinkWidth": 648,
+      "rowInnerWidth": 648,
+      "headerRect": {
+        "top": 72,
+        "bottom": 133.6,
+        "height": 61.6,
+        "width": 696,
+        "left": 36,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 153.6,
+        "bottom": 3125.5,
+        "height": 2971.9,
+        "width": 696,
+        "left": 36,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 218.6,
+        "bottom": 370.6,
+        "height": 152,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3044.5,
+        "bottom": 3105.5,
+        "height": 61,
+        "width": 648,
+        "left": 60,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "768x1024.row": {
+      "linkWidth": 648,
+      "inner": 648,
+      "timeAlign": "start",
+      "h": 152
+    },
+    "360x640": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.99,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 20,
+      "rowCols": 1,
+      "rowTimeAlign": "start",
+      "rowLinkWidth": 296,
+      "rowInnerWidth": 296,
+      "headerRect": {
+        "top": 68,
+        "bottom": 147.1,
+        "height": 79.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": null,
+      "listRect": {
+        "top": 167.1,
+        "bottom": 3405.5,
+        "height": 3238.4,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "rowRect": {
+        "top": 226.1,
+        "bottom": 445,
+        "height": 218.9,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": {
+        "top": 3302.5,
+        "bottom": 3391.5,
+        "height": 89,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px 0px"
+      }
+    },
+    "360x640.row": {
+      "linkWidth": 296,
+      "inner": 296,
+      "timeAlign": "start",
+      "h": 218.9
+    },
+    "context1280": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 6,
+      "rowCols": 2,
+      "rowTimeAlign": "right",
+      "rowLinkWidth": 140,
+      "rowInnerWidth": 904,
+      "headerRect": {
+        "top": 76,
+        "bottom": 137.6,
+        "height": 61.6,
+        "width": 952,
+        "left": 292,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": {
+        "top": 157.6,
+        "bottom": 253.9,
+        "height": 96.3,
+        "width": 952,
+        "left": 292,
+        "radius": "14px",
+        "padding": "12px 14px"
+      },
+      "listRect": {
+        "top": 269.9,
+        "bottom": 948.6,
+        "height": 678.8,
+        "width": 952,
+        "left": 292,
+        "radius": "18px",
+        "padding": "24px 24px 20px"
+      },
+      "rowRect": {
+        "top": 334.9,
+        "bottom": 434,
+        "height": 99.1,
+        "width": 904,
+        "left": 316,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": null
+    },
+    "context360": {
+      "viewport": {
+        "w": 360,
+        "h": 640
+      },
+      "overflowX": 0,
+      "h1": 1,
+      "h1Text": "Audit",
+      "filledPrimary": 0,
+      "smallTargets": [],
+      "minFont": 12,
+      "tinyTexts": [],
+      "contrastMin": 5.67,
+      "contrastFailures": [],
+      "nestedCards": 0,
+      "activeNav": [
+        "Riwayat tindakan:page"
+      ],
+      "rows": 6,
+      "rowCols": 1,
+      "rowTimeAlign": "start",
+      "rowLinkWidth": 296,
+      "rowInnerWidth": 296,
+      "headerRect": {
+        "top": 68,
+        "bottom": 147.1,
+        "height": 79.1,
+        "width": 328,
+        "left": 16,
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "noticeRect": {
+        "top": 167.1,
+        "bottom": 263.4,
+        "height": 96.3,
+        "width": 328,
+        "left": 16,
+        "radius": "14px",
+        "padding": "12px 14px"
+      },
+      "listRect": {
+        "top": 279.4,
+        "bottom": 1330.1,
+        "height": 1050.7,
+        "width": 328,
+        "left": 16,
+        "radius": "18px",
+        "padding": "18px 16px 14px"
+      },
+      "rowRect": {
+        "top": 338.4,
+        "bottom": 557.3,
+        "height": 218.9,
+        "width": 296,
+        "left": 32,
+        "radius": "0px",
+        "padding": "16px 0px"
+      },
+      "paginationRect": null
+    }
+  },
+  "states": {
+    "filled": {
+      "title": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email.",
+      "headerActions": 0,
+      "notices": 0,
+      "cardTitle": "Riwayat tindakan 23",
+      "count": "23",
+      "data": [
+        {
+          "action": "Hasil pengajuan email",
+          "badge": "Email diterima penyedia untuk dikirim",
+          "version": "v2",
+          "sub": "oleh Sistem · Versi 2",
+          "time": "31 Des 2026, 10.30 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+          "linkHeight": 44
+        },
+        {
+          "action": "Proposal disetujui",
+          "badge": null,
+          "version": "v2",
+          "sub": "oleh Anda · Versi 2",
+          "time": "31 Des 2026, 10.20 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+          "linkHeight": 44
+        },
+        {
+          "action": "Revisi disimpan",
+          "badge": null,
+          "version": "v2",
+          "sub": "oleh Anda · Versi 2",
+          "time": "31 Des 2026, 09.10 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+          "linkHeight": 44
+        },
+        {
+          "action": "Janji pembayaran dicatat",
+          "badge": null,
+          "version": null,
+          "sub": "oleh Anda",
+          "time": "30 Des 2026, 15.15 WIB",
+          "href": null,
+          "actionText": null,
+          "linkHeight": 0
+        },
+        {
+          "action": "Hasil pengajuan email",
+          "badge": "Hasil pengiriman email belum terkonfirmasi",
+          "version": "v2",
+          "sub": "oleh Sistem · Versi 2",
+          "time": "30 Des 2026, 13.40 WIB",
+          "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+          "actionText": "Buka proposal untuk Hasil pengajuan email 30 Des 2026, 13.40 WIB",
+          "linkHeight": 44
+        }
+      ],
+      "texts": [
+        "Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+        "Proposal disetujui v2 oleh Anda · Versi 2 31 Des 2026, 10.20 WIB Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+        "Revisi disimpan v2 oleh Anda · Versi 2 31 Des 2026, 09.10 WIB Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+        "Janji pembayaran dicatat oleh Anda 30 Des 2026, 15.15 WIB"
+      ],
+      "linkCount": 16,
+      "pagination": "Halaman 1 dari 2",
+      "current": "1",
+      "next": "/audit?page=2",
+      "prev": null,
+      "buttons": 0,
+      "forms": 0
+    },
+    "rowToProposal": {
+      "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "h1": "Tinjau proposal",
+      "hasHistory": true
+    },
+    "contextEmpty": {
+      "url": "/audit?proposalId=c9999999-9999-4999-8999-999999999999&limit=10",
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit?limit=10",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "count": "0",
+      "rows": 0,
+      "listText": "Riwayat tindakan 0 Belum ada riwayat untuk proposal ini. Hapus filter untuk melihat riwayat tindakan lainnya. Hapus filter",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/audit?limit=10",
+          "variant": "soft",
+          "scope": "context",
+          "height": 44
+        },
+        {
+          "tag": "A",
+          "href": "/audit?limit=10",
+          "variant": "soft",
+          "scope": "empty",
+          "height": 44
+        }
+      ],
+      "hasRawId": false,
+      "pagination": null
+    },
+    "contextEmptyClear": {
+      "url": "/audit?limit=10",
+      "notice": null,
+      "rows": 10,
+      "count": "23",
+      "pagination": "Halaman 1 dari 3",
+      "resets": []
+    },
+    "pageOutOfRange": {
+      "url": "/audit?page=9",
+      "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1",
+      "count": null,
+      "rows": 0,
+      "pagination": null,
+      "retryHref": "/audit",
+      "retryVariant": "soft",
+      "retryHeight": 44
+    },
+    "pageOutOfRangeContext": {
+      "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1",
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/audit",
+          "variant": "soft",
+          "scope": "context",
+          "height": 44
+        }
+      ],
+      "retryHref": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "retryVariant": "soft",
+      "retryHeight": 44
+    },
+    "pageOutOfRangeLimitContext": {
+      "retryHref": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2",
+      "retryVariant": "soft",
+      "listText": "Riwayat tindakan Halaman ini di luar jangkauan Riwayat tindakan tidak punya halaman ini. Kembali ke halaman 1"
+    },
+    "readError": {
+      "alerts": [
+        "Riwayat tindakan belum bisa dimuatMuat ulang riwayat tindakan.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "notice": false,
+      "h1": "Audit",
+      "count": null
+    },
+    "readNetwork": {
+      "alerts": [
+        "Riwayat tindakan belum bisa dimuatMuat ulang riwayat tindakan.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "notice": false,
+      "h1": "Audit",
+      "count": null
+    },
+    "read429": {
+      "alerts": [
+        "Riwayat tindakan belum bisa dimuatTerlalu banyak percobaan. Coba lagi nanti.Coba lagi"
+      ],
+      "rows": 0,
+      "retry": "soft",
+      "notice": false,
+      "h1": "Audit",
+      "count": null
+    },
+    "api400": {
+      "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/audit",
+          "variant": "soft",
+          "scope": "context",
+          "height": 44
+        },
+        {
+          "tag": "A",
+          "href": "/audit",
+          "variant": "soft",
+          "scope": "empty",
+          "height": 44
+        }
+      ],
+      "rows": 0,
+      "count": null,
+      "hasRawId": false
+    },
+    "forbidden": {
+      "h1": "Anda tidak memiliki akses ke data ini",
+      "text": "Anda tidak memiliki akses ke data ini Akunmu tidak punya izin untuk membuka data ini. Kembali ke dashboard",
+      "back": "/",
+      "primary": 1,
+      "list": false,
+      "notice": false,
+      "rows": 0,
+      "buttons": 0
+    },
+    "read401": {
+      "url": "/login?returnTo=%2Faudit%3FproposalId%3Daaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&expired=1",
+      "text": "Tagihin Masuk ke Tagihin Gunakan email dan kata sandi akun yang diberikan untuk workspace kamu. Sesi berakhir. Masuk lagi untuk melanjutkan. Email Kata sandi Masuk Tagihin · Workspace penagihan untuk freelancer Indonesia."
+    },
+    "unauthenticated": {
+      "url": "/login?returnTo=%2Faudit%3FproposalId%3Daaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "email": true
+    },
+    "invalid_proposalId": {
+      "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/audit",
+      "linkVariant": "soft",
+      "linkHeight": 44,
+      "rows": 0,
+      "notice": false,
+      "resets": 1,
+      "count": null
+    },
+    "invalid_page0": {
+      "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/audit",
+      "linkVariant": "soft",
+      "linkHeight": 44,
+      "rows": 0,
+      "notice": false,
+      "resets": 1,
+      "count": null
+    },
+    "invalid_limit500": {
+      "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/audit",
+      "linkVariant": "soft",
+      "linkHeight": 44,
+      "rows": 0,
+      "notice": false,
+      "resets": 1,
+      "count": null
+    },
+    "invalid_pageArray": {
+      "listText": "Riwayat tindakan Filter tidak valid. Hapus filter untuk melanjutkan. Hapus filter",
+      "alerts": [
+        "Filter tidak valid.Hapus filter untuk melanjutkan.Hapus filter"
+      ],
+      "link": "/audit",
+      "linkVariant": "soft",
+      "linkHeight": 44,
+      "rows": 0,
+      "notice": false,
+      "resets": 1,
+      "count": null
+    },
+    "empty": {
+      "text": "Riwayat tindakan 0 Belum ada riwayat tindakan. Tindakan agent, persetujuan, dan pengiriman akan tercatat di sini. Buka Dashboard",
+      "count": "0",
+      "ctas": [
+        {
+          "text": "Buka Dashboard",
+          "href": "/",
+          "variant": "soft",
+          "height": 44
+        }
+      ],
+      "resets": 0,
+      "rows": 0,
+      "pagination": false,
+      "notice": false,
+      "buttons": 0,
+      "forms": 0
+    },
+    "loading": {
+      "loadingSeen": true,
+      "statuses": [
+        "Sedang memuat riwayat tindakan."
+      ],
+      "skeletons": 28,
+      "buttons": 0,
+      "notice": false,
+      "list": false,
+      "h1": "Audit",
+      "description": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email.",
+      "busy": true
+    },
+    "loadingContext": {
+      "noticeTitle": "Untuk proposal ini",
+      "resetHref": "/audit",
+      "resetVariant": "soft",
+      "resetHeight": 44,
+      "statuses": [
+        "Sedang memuat riwayat tindakan.",
+        "Untuk proposal iniHapus filter"
+      ],
+      "skeletons": 28,
+      "buttons": 0,
+      "list": false,
+      "busy": true,
+      "h1": "Audit"
+    }
+  },
+  "interactions": {
+    "context": {
+      "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+      "rows": 6,
+      "data": [
+        {
+          "action": "Hasil pengajuan email",
+          "badge": "Email diterima penyedia untuk dikirim",
+          "version": "v2",
+          "sub": "oleh Sistem · Versi 2",
+          "time": "31 Des 2026, 10.30 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        {
+          "action": "Proposal disetujui",
+          "badge": null,
+          "version": "v2",
+          "sub": "oleh Anda · Versi 2",
+          "time": "31 Des 2026, 10.20 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        {
+          "action": "Revisi disimpan",
+          "badge": null,
+          "version": "v2",
+          "sub": "oleh Anda · Versi 2",
+          "time": "31 Des 2026, 09.10 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        {
+          "action": "Proposal dibuat",
+          "badge": null,
+          "version": "v1",
+          "sub": "oleh Agent · Versi 1",
+          "time": "30 Des 2026, 08.42 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        {
+          "action": "Revisi disimpan",
+          "badge": null,
+          "version": "v1",
+          "sub": "oleh Anda · Versi 1",
+          "time": "26 Des 2026, 13.35 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 99.1,
+          "width": 904
+        },
+        {
+          "action": "Proposal dibuat",
+          "badge": null,
+          "version": "v1",
+          "sub": "oleh Agent · Versi 1",
+          "time": "22 Des 2026, 14.15 WIB",
+          "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+          "actionText": "Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB",
+          "linkHeight": 44,
+          "linkWidth": 140,
+          "height": 98.1,
+          "width": 904
+        }
+      ],
+      "texts": [
+        "Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB",
+        "Proposal disetujui v2 oleh Anda · Versi 2 31 Des 2026, 10.20 WIB Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+        "Revisi disimpan v2 oleh Anda · Versi 2 31 Des 2026, 09.10 WIB Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+        "Proposal dibuat v1 oleh Agent · Versi 1 30 Des 2026, 08.42 WIB Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB",
+        "Revisi disimpan v1 oleh Anda · Versi 1 26 Des 2026, 13.35 WIB Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB",
+        "Proposal dibuat v1 oleh Agent · Versi 1 22 Des 2026, 14.15 WIB Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB"
+      ],
+      "count": "6",
+      "listText": "Riwayat tindakan 6 Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB Proposal disetujui v2 oleh Anda · Versi 2 31 Des 2026, 10.20 WIB Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB Revisi disimpan v2 oleh Anda · Versi 2 31 Des 2026, 09.10 WIB Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB Proposal dibuat v1 oleh Agent · Versi 1 30 Des 2026, 08.42 WIB Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB Revisi disimpan v1 oleh Anda · Versi 1 26 Des 2026, 13.35 WIB Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB Proposal dibuat v1 oleh Agent · Versi 1 22 Des 2026, 14.15 WIB Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB",
+      "mainText": "Audit Jejak proposal, persetujuan, pembatalan, dan hasil pengiriman email. Untuk proposal ini Hapus filter Riwayat tindakan 6 Hasil pengajuan email Email diterima penyedia untuk dikirim v2 oleh Sistem · Versi 2 31 Des 2026, 10.30 WIB Buka proposal untuk Hasil pengajuan email 31 Des 2026, 10.30 WIB Proposal disetujui v2 oleh Anda · Versi 2 31 Des 2026, 10.20 WIB Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB Revisi disimpan v2 oleh Anda · Versi 2 31 Des 2026, 09.10 WIB Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB Proposal dibuat v1 oleh Agent · Versi 1 30 Des 2026, 08.42 WIB Buka proposal untuk Proposal dibuat 30 Des 2026, 08.42 WIB Revisi disimpan v1 oleh Anda · Versi 1 26 Des 2026, 13.35 WIB Buka proposal untuk Revisi disimpan 26 Des 2026, 13.35 WIB Proposal dibuat v1 oleh Agent · Versi 1 22 Des 2026, 14.15 WIB Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB",
+      "filterPresent": false,
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/audit",
+          "variant": "soft",
+          "scope": "context",
+          "height": 44
+        }
+      ],
+      "pagination": null,
+      "current": null,
+      "prev": null,
+      "next": null,
+      "buttons": 0,
+      "forms": 0
+    },
+    "contextClear": {
+      "url": "/audit",
+      "rows": 20,
+      "count": "23",
+      "notice": null,
+      "resets": []
+    },
+    "contextLimit": {
+      "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2",
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit?limit=2",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "count": "6",
+      "rows": 2,
+      "actions": [
+        "Hasil pengajuan email",
+        "Proposal disetujui"
+      ],
+      "pagination": "Halaman 1 dari 3",
+      "next": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=2",
+      "resets": [
+        {
+          "tag": "A",
+          "href": "/audit?limit=2",
+          "variant": "soft",
+          "scope": "context",
+          "height": 44
+        }
+      ]
+    },
+    "contextLimitPage2": {
+      "url": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=2",
+      "notice": {
+        "title": "Untuk proposal ini",
+        "role": "status",
+        "tone": "info",
+        "resetHref": "/audit?limit=2",
+        "resetVariant": "soft",
+        "resetHeight": 44
+      },
+      "rows": 2,
+      "actions": [
+        "Revisi disimpan",
+        "Proposal dibuat"
+      ],
+      "times": [
+        "31 Des 2026, 09.10 WIB",
+        "30 Des 2026, 08.42 WIB"
+      ],
+      "pagination": "Halaman 2 dari 3",
+      "prev": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=1",
+      "next": "/audit?proposalId=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa&limit=2&page=3"
+    },
+    "contextClearKeepsLimit": {
+      "url": "/audit?limit=2",
+      "notice": null,
+      "rows": 2,
+      "count": "23",
+      "pagination": "Halaman 1 dari 12",
+      "resets": []
+    },
+    "page2": {
+      "url": "/audit?page=2",
+      "count": "23",
+      "rows": 3,
+      "pagination": "Halaman 2 dari 2",
+      "current": "2",
+      "prev": "/audit?page=1",
+      "next": null,
+      "actions": [
+        "Proposal dibuat",
+        "Tindakan dijalankan",
+        "Proposal disetujui"
+      ],
+      "times": [
+        "22 Des 2026, 14.15 WIB",
+        "22 Des 2026, 09.20 WIB",
+        "21 Des 2026, 12.00 WIB"
+      ],
+      "hrefs": [
+        "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "/proposals/f0f0f0f0-0000-4000-8000-000000000302",
+        "/proposals/f0f0f0f0-0000-4000-8000-000000000303"
+      ],
+      "texts": [
+        "Proposal dibuat v1 oleh Agent · Versi 1 22 Des 2026, 14.15 WIB Buka proposal untuk Proposal dibuat 22 Des 2026, 14.15 WIB",
+        "Tindakan dijalankan Tindakan selesai v1 oleh Anda · Versi 1 22 Des 2026, 09.20 WIB Buka proposal untuk Tindakan dijalankan 22 Des 2026, 09.20 WIB",
+        "Proposal disetujui v1 oleh Anda · Versi 1 21 Des 2026, 12.00 WIB Buka proposal untuk Proposal disetujui 21 Des 2026, 12.00 WIB"
+      ]
+    },
+    "limitPage2": {
+      "url": "/audit?limit=10&page=2",
+      "rows": 10,
+      "pagination": "Halaman 2 dari 3",
+      "prev": "/audit?limit=10&page=1",
+      "next": "/audit?limit=10&page=3",
+      "first": {
+        "action": "Proposal dibatalkan",
+        "badge": null,
+        "version": "v1",
+        "sub": "oleh Anda · Versi 1",
+        "time": "27 Des 2026, 15.50 WIB",
+        "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+        "actionText": "Buka proposal untuk Proposal dibatalkan 27 Des 2026, 15.50 WIB",
+        "linkHeight": 44,
+        "linkWidth": 140,
+        "height": 99.1,
+        "width": 904
+      },
+      "last": {
+        "action": "Proposal dibatalkan",
+        "badge": null,
+        "version": "v1",
+        "sub": "oleh Anda · Versi 1",
+        "time": "23 Des 2026, 08.55 WIB",
+        "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000303",
+        "actionText": "Buka proposal untuk Proposal dibatalkan 23 Des 2026, 08.55 WIB",
+        "linkHeight": 44,
+        "linkWidth": 140,
+        "height": 98.1,
+        "width": 904
+      }
+    }
+  },
+  "keyboard": {
+    "skip": {
+      "skip": {
+        "text": "Lewati ke konten",
+        "visible": true,
+        "h": 44
+      },
+      "target": "workspace-content"
+    },
+    "tabOrder": {
+      "secondLink": {
+        "tag": "A",
+        "text": "Buka proposal untuk Proposal disetujui 31 Des 2026, 10.20 WIB",
+        "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "thirdLink": {
+        "tag": "A",
+        "text": "Buka proposal untuk Revisi disimpan 31 Des 2026, 09.10 WIB",
+        "href": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "fifthRowLink": {
+        "tag": "A",
+        "text": "Buka proposal untuk Hasil pengajuan email 30 Des 2026, 13.40 WIB",
+        "href": "/proposals/f0f0f0f0-0000-4000-8000-000000000301",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      }
+    },
+    "contextReset": {
+      "focus": {
+        "tag": "A",
+        "text": "Hapus filter",
+        "href": "/audit",
+        "variant": "soft",
+        "h": 44,
+        "outlineStyle": "solid",
+        "outlineWidth": "2px"
+      },
+      "url": "/audit",
+      "rows": 20,
+      "notice": null
+    }
+  },
+  "reducedMotion": {
+    "skeleton": {
+      "found": true,
+      "animation": "none",
+      "opacity": "0.7"
+    },
+    "pageAnimation": "none"
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 110,
+  "total": 110
+}

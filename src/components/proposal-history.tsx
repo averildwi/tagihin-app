@@ -3,7 +3,7 @@ import { ListPagination } from '@/components/tagihin/list-pagination';
 import { StatusBadge } from '@/components/tagihin/status-badge';
 import { TextActionLink } from '@/components/tagihin/action-link';
 import { RetryWorkspaceRead } from '@/components/workspace-navigation';
-import { auditActionLabel, historyPath } from '@/lib/api/audit-events';
+import { auditActionLabel, auditActorLabel, historyPath } from '@/lib/api/audit-events';
 import { NetworkError, ProtocolError } from '@/lib/api/errors';
 import { formatDate, formatDateTime } from '@/lib/format';
 import { nestRequest } from '@/lib/server/nest';
@@ -19,14 +19,6 @@ async function readResult<T>(path: string) {
     if (error instanceof NetworkError || error instanceof ProtocolError) return null;
     throw error;
   }
-}
-
-function actorLabel(event: AuditEvent, userId?: string) {
-  if (userId && event.actorUserId === userId) return 'Anda';
-  if (event.actorKind === 'OWNER') return 'Pemilik workspace';
-  if (event.actorKind === 'AGENT') return 'Agent';
-  if (event.actorKind === 'SYSTEM') return 'Sistem';
-  return 'Pelaku tidak diketahui';
 }
 
 export function ProposalHistorySkeleton() {
@@ -145,7 +137,7 @@ export async function ProposalHistory({
                     ) : null}
                   </div>
                   <p className="mt-0.5 text-small leading-[1.45] text-ink-muted wrap-anywhere">
-                    oleh {actorLabel(event, userId)}
+                    oleh {auditActorLabel(event, userId)}
                     {event.version != null ? ` · Versi ${event.version}` : ''}
                   </p>
                   {event.revision ? (
