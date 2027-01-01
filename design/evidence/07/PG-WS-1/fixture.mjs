@@ -7,6 +7,7 @@ const now = () => new Date().toISOString();
 let scenario = 'default';
 let delayMs = 0;
 let readsDelayMs = 0;
+let securityDelayMs = 0;
 let agentDelayMs = 0;
 let authDelayMs = 0;
 let proposalDelayMs = 0;
@@ -793,6 +794,7 @@ const server = http.createServer(async (req, res) => {
     if (scenarioChanged) scenario = body.name;
     if (typeof body.delayMs === 'number') delayMs = body.delayMs;
     if (typeof body.readsDelayMs === 'number') readsDelayMs = body.readsDelayMs;
+    if (typeof body.securityDelayMs === 'number') securityDelayMs = body.securityDelayMs;
     if (typeof body.agentDelayMs === 'number') agentDelayMs = body.agentDelayMs;
     if (typeof body.authDelayMs === 'number') authDelayMs = body.authDelayMs;
     if (typeof body.proposalDelayMs === 'number') proposalDelayMs = body.proposalDelayMs;
@@ -811,7 +813,7 @@ const server = http.createServer(async (req, res) => {
     if (scenarioChanged && scenario.startsWith('projects_')) resetProjectsScenario();
     if (scenarioChanged && scenario.startsWith('project_')) resetProjectDetailScenario();
     if (scenarioChanged && scenario.startsWith('invoices_')) resetInvoicesScenario();
-    return send(200, { scenario, delayMs, readsDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs, projectsDelayMs });
+    return send(200, { scenario, delayMs, readsDelayMs, securityDelayMs, agentDelayMs, authDelayMs, proposalDelayMs, publicDelayMs, clientsDelayMs, projectsDelayMs });
   }
   if (req.method === 'GET' && p === '/__health') {
     return send(200, { ok: true, scenario });
@@ -854,7 +856,41 @@ const server = http.createServer(async (req, res) => {
     }
     return send(200, envelope({ accessToken: 'fixture-token-abc' }));
   }
+  if (req.method === 'POST' && p === '/api/auth/change-password') {
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    if (securityDelayMs > 0 && scenario.startsWith('security_')) await sleep(securityDelayMs);
+    let body = {};
+    try { body = JSON.parse(raw); } catch { /* ignore malformed body */ }
+    if (scenario === 'security_change_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'security_change_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'security_change_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'security_change_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'security_change_network') { req.socket.destroy(); return; }
+    if (scenario === 'security_change_protocol') return send(200, envelope({ token: 'not-an-access-token' }));
+    if (scenario === 'security_change_400_fields') return send(400, failure(400, ['currentPassword: must be shorter than or equal to 128 characters', 'newPassword: must be longer than or equal to 8 characters'], 'Bad Request'));
+    if (scenario === 'security_change_400_generic') return send(400, failure(400, 'Invalid state', 'Bad Request'));
+    if (body.currentPassword !== 'rahasia123') return send(400, failure(400, 'Incorrect current password', 'Bad Request'));
+    if (typeof body.newPassword !== 'string' || body.newPassword.length < 8) {
+      return send(400, failure(400, ['newPassword: must be longer than or equal to 8 characters'], 'Bad Request'));
+    }
+    return send(200, envelope({ accessToken: 'fixture-token-def' }));
+  }
+  if (req.method === 'POST' && p === '/api/auth/logout-all') {
+    if (securityDelayMs > 0 && scenario.startsWith('security_')) await sleep(securityDelayMs);
+    if (scenario === 'security_logout_all_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
+    if (scenario === 'security_logout_all_403') return send(403, failure(403, 'Forbidden', 'Forbidden'));
+    if (scenario === 'security_logout_all_429') return send(429, failure(429, 'ThrottlerException: Too Many Requests', 'Too Many Requests'));
+    if (scenario === 'security_logout_all_500') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'security_logout_all_network') { req.socket.destroy(); return; }
+    if (scenario === 'security_logout_all_protocol') return send(200, envelope({ revoked: true }));
+    return send(200, envelope(null));
+  }
   if (req.method === 'GET' && p === '/api/auth/me') {
+    if (securityDelayMs > 0 && scenario.startsWith('security_')) await sleep(securityDelayMs);
+    if (scenario === 'security_read_error') return send(500, failure(500, 'Internal error', 'Internal Server Error'));
+    if (scenario === 'security_read_network') { req.socket.destroy(); return; }
+    if (scenario === 'security_read_401' || scenario === 'security_change_401' || scenario === 'security_logout_all_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     if (scenario === 'clients_read_401' || scenario === 'project_read_401' || scenario === 'invoices_read_401' || scenario === 'proposals_read_401' || scenario === 'payments_read_401' || scenario === 'audit_read_401') return send(401, failure(401, 'Unauthorized', 'Unauthorized'));
     return send(
       200,

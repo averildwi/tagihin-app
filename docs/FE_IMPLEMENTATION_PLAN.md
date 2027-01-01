@@ -216,7 +216,7 @@
 
 | Field | Detail |
 |---|---|
-| Change | `src/app/(workspace)/settings/security/page.tsx`, rewrite `src/components/security-form.tsx` (client leaves: password form with `Field`s + AlertApp success/danger, logout-all block + DS danger Dialog, local logout block) using `CardApp`, `DialogApp`, `AlertApp`. |
+| Change | `src/app/(workspace)/settings/security/page.tsx`, `src/components/security-form.tsx` (identity / password / session `CardApp`s, `Field`+`InputApp`, `AlertApp`, `ButtonApp`, shared `ConfirmDialog` destructive dialog, local logout ghost block) on the r2 DS; no legacy `ui.tsx`/`data-state.tsx` on the route. |
 | Design | UX PG-WS-11 [C]+[D]; DESIGN §8.2 (Dialog/confirm copy, Alert, Field), §10; PRIORITAS: Ganti kata sandi; secondary identity + logout-all; tertiary local sign-out. F-ID F-AUTH-1. |
 | Tests | States: loading; error + retry; password 400 field errors / “Kata sandi saat ini tidak sesuai.”; success clears inputs + message; logout-all dialog focus trap/Esc/return focus; unknown outcome → Alert “Belum bisa memastikan semua sesi berakhir.” stay on page + local sign-out separate; local logout clears cookie; 429; 07 + owner approval. |
 | Flow results | `UF-FREELANCER-1` — pending. |
@@ -271,7 +271,7 @@ S9 PG-WS-5 Invoices (+07) ......... review
 S10 PG-WS-7 Proposals (+07) ....... review
 S11 PG-WS-9 Payments (+07) ........ review
 S12 PG-WS-10 Audit (+07) .......... review
-S13 PG-WS-11 Security (+07) ....... todo
+S13 PG-WS-11 Security (+07) ....... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```

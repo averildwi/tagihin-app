@@ -1,9 +1,15 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { buttonClass, dangerButtonClass, inputClass, secondaryButtonClass } from './ui';
+import { LogOut, ShieldAlert } from 'lucide-react';
+import { AlertApp } from './tagihin/alert-app';
+import { ButtonApp } from './tagihin/button-app';
+import { CardApp } from './tagihin/card-app';
+import { ConfirmDialog } from './confirm-dialog';
+import { Field, fieldDescribedBy } from './tagihin/field';
+import { InputApp } from './tagihin/input-app';
 import {
   AUTH_COPY,
   AUTH_LIMITS,
@@ -22,7 +28,7 @@ interface PasswordOutcome {
 }
 
 interface LogoutAllOutcome {
-  kind: 'success' | 'error';
+  kind: 'success' | 'uncertain' | 'error';
   message: string;
 }
 
@@ -31,15 +37,8 @@ interface ApiBody {
   issues?: unknown;
 }
 
-const primaryButtonClasses = `${buttonClass} w-full tablet:w-auto`;
-const neutralButtonClasses = `${secondaryButtonClass} w-full tablet:w-auto`;
-const dangerButtonClasses = `${dangerButtonClass} w-full tablet:w-auto`;
-const errorClasses =
-  'rounded-control border border-danger bg-surface px-row py-compact text-small leading-5 text-danger';
-const successClasses =
-  'rounded-control border border-success bg-surface px-row py-compact text-small leading-5 text-success';
-const warningClasses =
-  'rounded-control border border-warning bg-surface px-row py-compact text-small leading-5 text-warning';
+const SECURITY_PATH = '/settings/security';
+const NEW_PASSWORD_HELPER = 'Minimal 8 karakter.';
 
 async function readBody(response: Response): Promise<ApiBody | null> {
   try {
@@ -72,14 +71,6 @@ function firstField(errors: AuthFieldErrors): PasswordField | null {
   return null;
 }
 
-export function RetryReadButton({ className }: { className: string }) {
-  return (
-    <button type="button" onClick={() => window.location.reload()} className={className}>
-      Coba lagi
-    </button>
-  );
-}
-
 export function SecurityForm({ profile }: { profile: Profile }) {
   const router = useRouter();
   const [currentPassword, setCurrentPassword] = useState('');
@@ -90,77 +81,41 @@ export function SecurityForm({ profile }: { profile: Profile }) {
   const [localOutcome, setLocalOutcome] = useState<string | null>(null);
   const [busyAction, setBusyAction] = useState<BusyAction>(null);
   const [forbidden, setForbidden] = useState(false);
-  const [dialogOpen, setDialogOpen] = useState(false);
 
+  const busyRef = useRef(false);
+  const leavingRef = useRef(false);
   const pendingFocusRef = useRef<PasswordField | null>(null);
   const currentRef = useRef<HTMLInputElement>(null);
   const newRef = useRef<HTMLInputElement>(null);
-  const logoutAllButtonRef = useRef<HTMLButtonElement>(null);
-  const cancelButtonRef = useRef<HTMLButtonElement>(null);
-  const dialogPanelRef = useRef<HTMLDivElement>(null);
-  const dialogWasOpenRef = useRef(false);
   const redirectTimerRef = useRef<number | null>(null);
+
+  function lock(action: Exclude<BusyAction, null>) {
+    if (busyRef.current) return false;
+    busyRef.current = true;
+    setBusyAction(action);
+    return true;
+  }
+
+  function unlock() {
+    busyRef.current = false;
+    setBusyAction(null);
+  }
 
   useEffect(() => {
     if (!pendingFocusRef.current || busyAction !== null) return;
     const field = pendingFocusRef.current;
     pendingFocusRef.current = null;
-    if (field === 'currentPassword') currentRef.current?.focus();
-    else newRef.current?.focus();
+    (field === 'currentPassword' ? currentRef : newRef).current?.focus();
   }, [busyAction, fieldErrors]);
 
-  useEffect(() => () => {
-    if (redirectTimerRef.current !== null) {
-      window.clearTimeout(redirectTimerRef.current);
-    }
-  }, []);
-
-  useEffect(() => {
-    if (!dialogOpen) {
-      if (dialogWasOpenRef.current) {
-        dialogWasOpenRef.current = false;
-        logoutAllButtonRef.current?.focus();
+  useEffect(
+    () => () => {
+      if (redirectTimerRef.current !== null) {
+        window.clearTimeout(redirectTimerRef.current);
       }
-      return;
-    }
-    const justOpened = !dialogWasOpenRef.current;
-    dialogWasOpenRef.current = true;
-    if (justOpened) cancelButtonRef.current?.focus();
-
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
-        if (busyAction === 'logout-all') return;
-        event.preventDefault();
-        setDialogOpen(false);
-        return;
-      }
-      if (event.key !== 'Tab') return;
-      const panel = dialogPanelRef.current;
-      if (!panel) return;
-      const focusable = Array.from(
-        panel.querySelectorAll<HTMLElement>(
-          'button:not(:disabled), [href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
-        ),
-      );
-      if (focusable.length === 0) {
-        event.preventDefault();
-        return;
-      }
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      const active = document.activeElement;
-      if (event.shiftKey && (active === first || !panel.contains(active))) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && (active === last || !panel.contains(active))) {
-        event.preventDefault();
-        first.focus();
-      }
-    }
-
-    document.addEventListener('keydown', onKeyDown);
-    return () => document.removeEventListener('keydown', onKeyDown);
-  }, [dialogOpen, busyAction]);
+    },
+    [],
+  );
 
   function updatePasswordField(field: PasswordField, value: string) {
     if (field === 'currentPassword') setCurrentPassword(value);
@@ -169,19 +124,18 @@ export function SecurityForm({ profile }: { profile: Profile }) {
     if (passwordOutcome && passwordOutcome.kind !== 'uncertain') setPasswordOutcome(null);
   }
 
-  async function submitPassword(event: React.FormEvent<HTMLFormElement>) {
+  async function submitPassword(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (busyAction !== null || passwordOutcome?.kind === 'uncertain') return;
+    if (busyRef.current || passwordOutcome?.kind === 'uncertain') return;
 
     const validation = validateChangePasswordInput({ currentPassword, newPassword });
     if (!validation.ok) {
       setFieldErrors(validation.errors);
-      setPasswordOutcome(null);
       pendingFocusRef.current = firstField(validation.errors);
       return;
     }
 
-    setBusyAction('password');
+    if (!lock('password')) return;
     setFieldErrors({});
     setPasswordOutcome(null);
     try {
@@ -194,8 +148,8 @@ export function SecurityForm({ profile }: { profile: Profile }) {
       const body = await readBody(response);
 
       if (response.status === 401) {
-        router.push(loginHref('/settings/security', true));
-        router.refresh();
+        leavingRef.current = true;
+        window.location.replace(loginHref(SECURITY_PATH, true));
         return;
       }
       if (response.status === 403) {
@@ -206,8 +160,8 @@ export function SecurityForm({ profile }: { profile: Profile }) {
         if (response.status === 400) {
           const nextFieldErrors = serverFieldErrors(body);
           if (Object.keys(nextFieldErrors).length > 0) {
-            setFieldErrors(nextFieldErrors);
             pendingFocusRef.current = firstField(nextFieldErrors);
+            setFieldErrors(nextFieldErrors);
             return;
           }
           setPasswordOutcome({
@@ -234,18 +188,12 @@ export function SecurityForm({ profile }: { profile: Profile }) {
     } catch {
       setPasswordOutcome({ kind: 'uncertain', message: AUTH_COPY.actionUncertain });
     } finally {
-      setBusyAction(null);
+      if (!leavingRef.current) unlock();
     }
   }
 
-  function openLogoutAllDialog() {
-    if (busyAction !== null) return;
-    setDialogOpen(true);
-  }
-
   async function confirmLogoutAll() {
-    if (busyAction !== null) return;
-    setBusyAction('logout-all');
+    if (!lock('logout-all')) return;
     setLogoutAllOutcome(null);
     let succeeded = false;
     try {
@@ -255,44 +203,38 @@ export function SecurityForm({ profile }: { profile: Profile }) {
         headers: { Accept: 'application/json' },
       });
       if (response.status === 401) {
-        setDialogOpen(false);
-        router.push(loginHref('/settings/security', true));
-        router.refresh();
+        leavingRef.current = true;
+        window.location.replace(loginHref(SECURITY_PATH, true));
         return;
       }
       if (response.status === 403) {
-        setDialogOpen(false);
         setForbidden(true);
         return;
       }
       if (!response.ok) {
-        setDialogOpen(false);
-        setLogoutAllOutcome({
-          kind: 'error',
-          message:
-            response.status === 429 ? AUTH_COPY.tooManyAttempts : AUTH_COPY.logoutAllUncertain,
-        });
+        setLogoutAllOutcome(
+          response.status === 429
+            ? { kind: 'error', message: AUTH_COPY.tooManyAttempts }
+            : { kind: 'uncertain', message: AUTH_COPY.logoutAllUncertain },
+        );
         return;
       }
 
       succeeded = true;
-      setDialogOpen(false);
       setLogoutAllOutcome({ kind: 'success', message: AUTH_COPY.allSessionsEnded });
       redirectTimerRef.current = window.setTimeout(() => {
         router.push('/login');
         router.refresh();
       }, 900);
     } catch {
-      setDialogOpen(false);
-      setLogoutAllOutcome({ kind: 'error', message: AUTH_COPY.logoutAllUncertain });
+      setLogoutAllOutcome({ kind: 'uncertain', message: AUTH_COPY.logoutAllUncertain });
     } finally {
-      if (!succeeded) setBusyAction(null);
+      if (!succeeded && !leavingRef.current) unlock();
     }
   }
 
   async function localLogout() {
-    if (busyAction !== null) return;
-    setBusyAction('local');
+    if (!lock('local')) return;
     setLocalOutcome(null);
     try {
       const response = await fetch('/api/auth/logout', {
@@ -309,25 +251,41 @@ export function SecurityForm({ profile }: { profile: Profile }) {
         );
         return;
       }
+      leavingRef.current = true;
       router.push('/login');
       router.refresh();
     } catch {
       setLocalOutcome(AUTH_COPY.localLogoutFailed);
     } finally {
-      setBusyAction(null);
+      if (!leavingRef.current) unlock();
     }
   }
 
   if (forbidden) {
     return (
-      <section className="rounded-panel border border-divider bg-surface p-gutter tablet:p-section" role="alert">
-        <h2 className="text-h2 text-ink">{AUTH_COPY.forbidden}</h2>
-        <Link
-          href="/"
-          className="mt-gutter inline-flex min-h-target items-center text-small font-control text-primary underline underline-offset-4 hover:decoration-2"
+      <section
+        role="alert"
+        className="w-full max-w-[480px] rounded-card bg-surface p-6 shadow-panel tablet:p-9"
+      >
+        <span
+          aria-hidden="true"
+          className="grid size-11 place-items-center rounded-control bg-accent-soft text-accent-ink"
         >
-          Kembali ke dashboard
-        </Link>
+          <ShieldAlert className="size-5" strokeWidth={1.8} />
+        </span>
+        <h2 className="mt-5 text-[1.5rem] leading-8 font-[650] tracking-[-0.02em] text-ink wrap-anywhere">
+          {AUTH_COPY.forbidden}
+        </h2>
+        <p className="mt-2 max-w-[42ch] text-[0.875rem] leading-[1.45] text-ink-muted wrap-anywhere">
+          Akunmu tidak punya izin untuk membuka data ini.
+        </p>
+        <div className="mt-5">
+          <ButtonApp asChild>
+            <Link href="/" prefetch={false}>
+              Kembali ke dashboard
+            </Link>
+          </ButtonApp>
+        </div>
       </section>
     );
   }
@@ -336,268 +294,220 @@ export function SecurityForm({ profile }: { profile: Profile }) {
 
   return (
     <>
-      <div className="rounded-panel border border-divider bg-surface">
-        <section aria-labelledby="account-heading" className="p-gutter tablet:p-section">
-          <h2 id="account-heading" className="text-h3 text-ink">Akun</h2>
-          <dl className="mt-row grid gap-row border-t border-divider pt-row tablet:grid-cols-2">
-            <div>
-              <dt className="text-caption text-ink-muted">Email</dt>
-              <dd className="mt-unit wrap-anywhere text-small text-ink">{profile.email}</dd>
-            </div>
-            <div>
-              <dt className="text-caption text-ink-muted">Peran</dt>
-              <dd className="mt-unit text-small text-ink">Freelancer</dd>
-            </div>
-          </dl>
-        </section>
+      <CardApp id="account-card" title="Akun" className="min-w-0">
+        <dl className="grid grid-cols-1 gap-x-6 gap-y-3 border-t border-divider pt-4 tablet:grid-cols-2">
+          <div className="min-w-0">
+            <dt className="text-[0.8125rem] leading-[1.125rem] font-[550] text-ink-secondary">
+              Email
+            </dt>
+            <dd className="mt-1 text-[0.875rem] leading-[1.45] text-ink wrap-anywhere">
+              {profile.email}
+            </dd>
+          </div>
+          <div className="min-w-0">
+            <dt className="text-[0.8125rem] leading-[1.125rem] font-[550] text-ink-secondary">
+              Peran
+            </dt>
+            <dd className="mt-1 text-[0.875rem] leading-[1.45] text-ink">Freelancer</dd>
+          </div>
+        </dl>
+      </CardApp>
 
-        <section
-          aria-labelledby="password-heading"
-          className="border-t border-divider p-gutter tablet:p-section"
+      <CardApp id="password-card" title="Ganti kata sandi" className="min-w-0">
+        <form
+          onSubmit={submitPassword}
+          noValidate
+          aria-label="Ganti kata sandi"
+          aria-busy={busyAction === 'password' || undefined}
+          className="border-t border-divider pt-4"
         >
-          <h2 id="password-heading" className="text-h3 text-ink">Ganti kata sandi</h2>
-          <form
-            onSubmit={submitPassword}
-            noValidate
-            aria-busy={busyAction === 'password'}
-            className="mt-gutter space-y-section"
-          >
-            <div>
-              <label
-                htmlFor="security-current-password"
-                className="mb-unit block text-small font-control text-ink"
-              >
-                Kata sandi saat ini
-              </label>
-              <input
-                id="security-current-password"
+          <div className="flex flex-col gap-4">
+            <Field
+              id="security-current-password"
+              label="Kata sandi saat ini"
+              error={fieldErrors.currentPassword}
+            >
+              <InputApp
                 ref={currentRef}
+                id="security-current-password"
+                name="currentPassword"
                 type="password"
                 autoComplete="current-password"
                 required
                 aria-required="true"
-                aria-invalid={fieldErrors.currentPassword ? 'true' : undefined}
-                aria-describedby={
-                  fieldErrors.currentPassword ? 'security-current-password-error' : undefined
-                }
+                aria-invalid={Boolean(fieldErrors.currentPassword)}
+                aria-describedby={fieldDescribedBy('security-current-password', {
+                  error: fieldErrors.currentPassword,
+                })}
                 value={currentPassword}
                 onChange={(event) => updatePasswordField('currentPassword', event.target.value)}
                 disabled={passwordLocked}
                 maxLength={AUTH_LIMITS.passwordMax}
-                className={inputClass}
               />
-              {fieldErrors.currentPassword ? (
-                <p
-                  id="security-current-password-error"
-                  className="mt-unit text-small text-danger"
-                >
-                  {fieldErrors.currentPassword}
-                </p>
-              ) : null}
-            </div>
+            </Field>
 
-            <div>
-              <label
-                htmlFor="security-new-password"
-                className="mb-unit block text-small font-control text-ink"
-              >
-                Kata sandi baru
-              </label>
-              <input
-                id="security-new-password"
+            <Field
+              id="security-new-password"
+              label="Kata sandi baru"
+              helper={NEW_PASSWORD_HELPER}
+              error={fieldErrors.newPassword}
+            >
+              <InputApp
                 ref={newRef}
+                id="security-new-password"
+                name="newPassword"
                 type="password"
                 autoComplete="new-password"
                 required
                 aria-required="true"
-                aria-invalid={fieldErrors.newPassword ? 'true' : undefined}
-                aria-describedby={fieldErrors.newPassword ? 'security-new-password-error' : undefined}
+                aria-invalid={Boolean(fieldErrors.newPassword)}
+                aria-describedby={fieldDescribedBy('security-new-password', {
+                  error: fieldErrors.newPassword,
+                  helper: NEW_PASSWORD_HELPER,
+                })}
                 value={newPassword}
                 onChange={(event) => updatePasswordField('newPassword', event.target.value)}
                 disabled={passwordLocked}
                 minLength={AUTH_LIMITS.newPasswordMin}
                 maxLength={AUTH_LIMITS.passwordMax}
-                className={inputClass}
               />
-              {fieldErrors.newPassword ? (
-                <p
-                  id="security-new-password-error"
-                  className="mt-unit text-small text-danger"
-                >
-                  {fieldErrors.newPassword}
-                </p>
-              ) : null}
-            </div>
+            </Field>
+          </div>
 
-            <p
-              id="password-consequence"
-              className="max-w-reading text-small text-ink-muted"
+          <p
+            id="password-consequence"
+            className="mt-4 max-w-[58ch] text-[0.875rem] leading-[1.45] text-ink-muted wrap-anywhere"
+          >
+            {AUTH_COPY.passwordConsequence}
+          </p>
+
+          <div className="mt-4">
+            <ButtonApp
+              type="submit"
+              variant="soft"
+              disabled={passwordLocked}
+              isLoading={busyAction === 'password'}
+              aria-busy={busyAction === 'password' || undefined}
+              aria-describedby="password-consequence"
+              className="w-full tablet:w-auto tablet:min-w-[11rem]"
             >
-              {AUTH_COPY.passwordConsequence}
+              Simpan kata sandi
+            </ButtonApp>
+            <p role="status" aria-live="polite" className="sr-only">
+              {busyAction === 'password' ? 'Sedang menyimpan kata sandi.' : ''}
             </p>
+          </div>
 
-            <div className="space-y-compact">
-              <button
-                type="submit"
-                disabled={passwordLocked}
-                aria-busy={busyAction === 'password'}
-                aria-describedby="password-consequence"
-                className={primaryButtonClasses}
-              >
-                Simpan kata sandi
-              </button>
-              <p role="status" aria-live="polite" className="sr-only">
-                {busyAction === 'password' ? 'Sedang menyimpan kata sandi.' : ''}
-              </p>
-              {passwordOutcome ? (
-                <div className="space-y-compact">
-                  <p
-                    role={passwordOutcome.kind === 'success' ? 'status' : 'alert'}
-                    className={
-                      passwordOutcome.kind === 'success'
-                        ? successClasses
-                        : passwordOutcome.kind === 'uncertain'
-                          ? warningClasses
-                          : errorClasses
-                    }
-                  >
-                    {passwordOutcome.message}
-                  </p>
-                  {passwordOutcome.kind === 'uncertain' ? (
-                    <button
-                      type="button"
-                      onClick={() => window.location.reload()}
-                      className="inline-flex min-h-target items-center text-small font-control text-primary underline underline-offset-4 hover:decoration-2"
-                    >
-                      Muat ulang status
-                    </button>
-                  ) : null}
-                </div>
-              ) : null}
-            </div>
-          </form>
-        </section>
+          {passwordOutcome ? (
+            <AlertApp
+              className="mt-3"
+              tone={
+                passwordOutcome.kind === 'success'
+                  ? 'success'
+                  : passwordOutcome.kind === 'uncertain'
+                    ? 'warning'
+                    : 'danger'
+              }
+              title={passwordOutcome.message}
+              action={
+                passwordOutcome.kind === 'uncertain' ? (
+                  <ButtonApp type="button" variant="soft" onClick={() => window.location.reload()}>
+                    Muat ulang status
+                  </ButtonApp>
+                ) : undefined
+              }
+            />
+          ) : null}
+        </form>
+      </CardApp>
 
-        <section
-          aria-labelledby="logout-all-heading"
-          className="border-t border-divider p-gutter tablet:p-section"
-        >
-          <h2 id="logout-all-heading" className="text-h3 text-ink">
+      <CardApp id="session-card" title="Sesi" className="min-w-0">
+        <section aria-labelledby="logout-all-heading" className="border-t border-divider pt-4">
+          <h3
+            id="logout-all-heading"
+            className="text-[1.03125rem] leading-6 font-[640] tracking-[-0.015em] text-ink"
+          >
             Keluar dari semua perangkat
-          </h2>
+          </h3>
           <p
             id="logout-all-consequence"
-            className="mt-compact max-w-reading text-small text-ink-muted"
+            className="mt-1.5 max-w-[58ch] text-[0.875rem] leading-[1.45] text-ink-muted wrap-anywhere"
           >
             {AUTH_COPY.logoutAllConsequence}
           </p>
-          <div className="mt-gutter space-y-compact">
-            <button
-              ref={logoutAllButtonRef}
-              type="button"
-              onClick={openLogoutAllDialog}
+          <div className="mt-4">
+            <ConfirmDialog
+              title={AUTH_COPY.logoutAllDialogTitle}
+              description={AUTH_COPY.logoutAllDialogConsequence}
+              triggerLabel="Keluar dari semua perangkat"
+              confirmLabel="Keluar dari semua perangkat"
+              destructive
+              triggerVariant="soft"
               disabled={busyAction !== null}
-              aria-busy={busyAction === 'logout-all'}
-              aria-describedby="logout-all-consequence"
-              className={dangerButtonClasses}
-            >
-              Keluar dari semua perangkat
-            </button>
+              triggerDescribedBy="logout-all-consequence"
+              triggerClassName="w-full tablet:w-auto"
+              onConfirm={confirmLogoutAll}
+            />
             <p role="status" aria-live="polite" className="sr-only">
               {busyAction === 'logout-all' ? 'Sedang mengakhiri semua sesi.' : ''}
             </p>
-            {logoutAllOutcome ? (
-              <p
-                role={logoutAllOutcome.kind === 'success' ? 'status' : 'alert'}
-                className={logoutAllOutcome.kind === 'success' ? successClasses : errorClasses}
-              >
-                {logoutAllOutcome.message}
-              </p>
-            ) : null}
           </div>
+          {logoutAllOutcome ? (
+            <AlertApp
+              className="mt-3"
+              tone={
+                logoutAllOutcome.kind === 'success'
+                  ? 'success'
+                  : logoutAllOutcome.kind === 'uncertain'
+                    ? 'warning'
+                    : 'danger'
+              }
+              title={logoutAllOutcome.message}
+            />
+          ) : null}
         </section>
 
         <section
           aria-labelledby="local-logout-heading"
-          className="border-t border-divider p-gutter tablet:p-section"
+          className="mt-5 border-t border-divider pt-4"
         >
-          <h2 id="local-logout-heading" className="text-h3 text-ink">
+          <h3
+            id="local-logout-heading"
+            className="text-[1.03125rem] leading-6 font-[640] tracking-[-0.015em] text-ink"
+          >
             Keluar dari perangkat ini
-          </h2>
+          </h3>
           <p
             id="local-logout-consequence"
-            className="mt-compact max-w-reading text-small text-ink-muted"
+            className="mt-1.5 max-w-[58ch] text-[0.875rem] leading-[1.45] text-ink-muted wrap-anywhere"
           >
             {AUTH_COPY.localLogoutConsequence}
           </p>
-          <div className="mt-gutter space-y-compact">
-            <button
+          <div className="mt-4">
+            <ButtonApp
               type="button"
-              onClick={localLogout}
+              variant="ghost"
+              onClick={() => void localLogout()}
               disabled={busyAction !== null}
-              aria-busy={busyAction === 'local'}
+              isLoading={busyAction === 'local'}
+              aria-busy={busyAction === 'local' || undefined}
               aria-describedby="local-logout-consequence"
-              className={neutralButtonClasses}
+              leftIcon={
+                <LogOut className="size-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />
+              }
+              className="w-full justify-center tablet:w-auto"
             >
               Keluar dari perangkat ini
-            </button>
+            </ButtonApp>
             <p role="status" aria-live="polite" className="sr-only">
               {busyAction === 'local' ? 'Sedang keluar dari perangkat ini.' : ''}
             </p>
             {localOutcome ? (
-              <p role="alert" className={errorClasses}>
-                {localOutcome}
-              </p>
+              <AlertApp className="mt-3" tone="danger" title={localOutcome} />
             ) : null}
           </div>
         </section>
-      </div>
-
-      {dialogOpen ? (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-gutter">
-          <div
-            ref={dialogPanelRef}
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="logout-all-dialog-title"
-            aria-describedby="logout-all-dialog-description"
-            className="max-h-[calc(100dvh-2rem)] w-full max-w-md overflow-y-auto rounded-panel border border-divider bg-surface p-gutter shadow-overlay tablet:p-section"
-          >
-            <h2 id="logout-all-dialog-title" className="text-h2 text-ink">
-              {AUTH_COPY.logoutAllDialogTitle}
-            </h2>
-            <p
-              id="logout-all-dialog-description"
-              className="mt-compact max-w-reading text-small text-ink-muted"
-            >
-              {AUTH_COPY.logoutAllDialogConsequence}
-            </p>
-            <div className="mt-gutter flex flex-col-reverse gap-compact tablet:flex-row tablet:justify-end">
-              <button
-                ref={cancelButtonRef}
-                type="button"
-                onClick={() => setDialogOpen(false)}
-                disabled={busyAction === 'logout-all'}
-                className={neutralButtonClasses}
-              >
-                Batal
-              </button>
-              <button
-                type="button"
-                onClick={confirmLogoutAll}
-                disabled={busyAction !== null}
-                aria-busy={busyAction === 'logout-all'}
-                className={dangerButtonClasses}
-              >
-                Keluar dari semua perangkat
-              </button>
-            </div>
-            <p role="status" aria-live="polite" className="sr-only">
-              {busyAction === 'logout-all' ? 'Sedang mengakhiri semua sesi.' : ''}
-            </p>
-          </div>
-        </div>
-      ) : null}
+      </CardApp>
     </>
   );
 }

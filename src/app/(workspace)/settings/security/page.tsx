@@ -1,98 +1,135 @@
 import { Suspense } from 'react';
 import Link from 'next/link';
-import { unstable_rethrow } from 'next/navigation';
-import { ForbiddenState, RetryState } from '@/components/data-state';
-import { RetryReadButton, SecurityForm } from '@/components/security-form';
-import { PageHeader, secondaryButtonClass } from '@/components/ui';
+import { SecurityForm } from '@/components/security-form';
+import { ButtonApp } from '@/components/tagihin/button-app';
+import { CardApp } from '@/components/tagihin/card-app';
+import { PageHeaderApp } from '@/components/tagihin/page-header-app';
+import { ErrorState, ForbiddenState, Skeleton } from '@/components/tagihin/states';
+import { RetryWorkspaceRead } from '@/components/workspace-navigation';
 import { AUTH_COPY, isProfile, type Profile } from '@/lib/api/auth';
+import { NetworkError, ProtocolError } from '@/lib/api/errors';
 import { nestRequest, type NestResult } from '@/lib/server/nest';
 
-export const metadata = {
-  title: 'Keamanan akun - Tagihin',
-};
+export const metadata = { title: 'Keamanan akun | Tagihin' };
 
-const stateActionClass = `${secondaryButtonClass} w-full tablet:w-auto`;
+const DESCRIPTION = 'Kelola kata sandi dan sesi akun kamu.';
 
-function SecuritySkeleton() {
+async function readBlock<T>(request: Promise<NestResult<T>>): Promise<NestResult<T>> {
+  try {
+    return await request;
+  } catch (error) {
+    if (error instanceof NetworkError || error instanceof ProtocolError) {
+      return { ok: false, status: 502, body: null };
+    }
+    throw error;
+  }
+}
+
+function ForbiddenView() {
   return (
-    <div aria-busy="true" className="rounded-panel border border-divider bg-surface">
-      <span role="status" className="sr-only">Memuat data akun.</span>
-      <div aria-hidden="true">
-        <div className="space-y-row p-gutter tablet:p-section">
-          <div className="h-6 w-24 rounded-control bg-divider" />
-          <div className="h-4 w-48 max-w-full rounded-control bg-divider" />
-          <div className="h-4 w-32 rounded-control bg-divider" />
-        </div>
-        <div className="space-y-gutter border-t border-divider p-gutter tablet:p-section">
-          <div className="h-6 w-40 max-w-full rounded-control bg-divider" />
-          <div className="space-y-unit">
-            <div className="h-4 w-32 rounded-control bg-divider" />
-            <div className="h-11 w-full rounded-control bg-divider" />
+    <div className="grid place-items-center py-8">
+      <ForbiddenState
+        title="Anda tidak memiliki akses ke data ini"
+        action={
+          <ButtonApp asChild>
+            <Link href="/" prefetch={false}>
+              Kembali ke dashboard
+            </Link>
+          </ButtonApp>
+        }
+      />
+    </div>
+  );
+}
+
+function SecurityLoading() {
+  return (
+    <div className="page-enter" aria-busy="true">
+      <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
+      <p role="status" className="sr-only">
+        Sedang memuat data akun.
+      </p>
+      <div className="mt-5 flex flex-col gap-4">
+        <CardApp aria-busy="true" className="min-w-0">
+          <div aria-hidden="true">
+            <Skeleton className="h-6 w-24" />
+            <div className="mt-4 grid grid-cols-1 gap-x-6 gap-y-3 border-t border-divider pt-4 tablet:grid-cols-2">
+              <div>
+                <Skeleton className="h-3.5 w-16" />
+                <Skeleton className="mt-2 h-4 w-44 max-w-full" />
+              </div>
+              <div>
+                <Skeleton className="h-3.5 w-16" />
+                <Skeleton className="mt-2 h-4 w-24" />
+              </div>
+            </div>
           </div>
-          <div className="space-y-unit">
-            <div className="h-4 w-28 rounded-control bg-divider" />
-            <div className="h-11 w-full rounded-control bg-divider" />
+        </CardApp>
+        <CardApp aria-busy="true" className="min-w-0">
+          <div aria-hidden="true">
+            <Skeleton className="h-6 w-40" />
+            <div className="mt-4 border-t border-divider pt-4">
+              <Skeleton className="h-3.5 w-32" />
+              <Skeleton className="mt-2 h-11 w-full" />
+              <Skeleton className="mt-4 h-3.5 w-28" />
+              <Skeleton className="mt-2 h-11 w-full" />
+              <Skeleton className="mt-4 h-3.5 w-3/4 max-w-[360px]" />
+              <Skeleton className="mt-4 h-11 w-40 max-w-full" />
+            </div>
           </div>
-          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
-          <div className="h-11 w-full rounded-control bg-divider tablet:w-48" />
-        </div>
-        <div className="space-y-row border-t border-divider p-gutter tablet:p-section">
-          <div className="h-6 w-56 max-w-full rounded-control bg-divider" />
-          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
-          <div className="h-11 w-full rounded-control bg-divider tablet:w-64" />
-        </div>
-        <div className="space-y-row border-t border-divider p-gutter tablet:p-section">
-          <div className="h-6 w-48 max-w-full rounded-control bg-divider" />
-          <div className="h-4 w-3/4 max-w-reading rounded-control bg-divider" />
-          <div className="h-11 w-full rounded-control bg-divider tablet:w-56" />
-        </div>
+        </CardApp>
+        <CardApp aria-busy="true" className="min-w-0">
+          <div aria-hidden="true">
+            <Skeleton className="h-6 w-16" />
+            <div className="mt-4 border-t border-divider pt-4">
+              <Skeleton className="h-5 w-56 max-w-full" />
+              <Skeleton className="mt-2 h-3.5 w-3/4 max-w-[320px]" />
+              <Skeleton className="mt-4 h-11 w-64 max-w-full" />
+              <div className="mt-6 border-t border-divider pt-4">
+                <Skeleton className="h-5 w-48 max-w-full" />
+                <Skeleton className="mt-2 h-3.5 w-1/2 max-w-[260px]" />
+                <Skeleton className="mt-4 h-11 w-56 max-w-full" />
+              </div>
+            </div>
+          </div>
+        </CardApp>
       </div>
     </div>
   );
 }
 
-function AccountUnavailable() {
-  return (
-    <RetryState title={AUTH_COPY.dataUnavailable} action={<RetryReadButton className={stateActionClass} />} />
-  );
-}
-
-function AccountForbidden() {
-  return (
-    <ForbiddenState title="" action={<Link href="/" className={stateActionClass}>Kembali ke dashboard</Link>}>
-      {AUTH_COPY.forbidden}
-    </ForbiddenState>
-  );
-}
-
 async function SecurityContent() {
-  let result: NestResult<Profile>;
-  try {
-    result = await nestRequest<Profile>('/auth/me');
-  } catch (error) {
-    unstable_rethrow(error);
-    return <AccountUnavailable />;
+  const result = await readBlock(nestRequest<Profile>('/auth/me'));
+  if (result.status === 403) return <ForbiddenView />;
+
+  const profile = result.ok ? result.body?.data : null;
+  if (!result.ok || !profile || !isProfile(profile)) {
+    return (
+      <div className="page-enter">
+        <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
+        <div className="mt-5">
+          <CardApp id="security-error" className="min-w-0">
+            <ErrorState title={AUTH_COPY.dataUnavailable} action={<RetryWorkspaceRead />} />
+          </CardApp>
+        </div>
+      </div>
+    );
   }
 
-  if (!result.ok || result.body === null) {
-    if (result.status === 403) return <AccountForbidden />;
-    return <AccountUnavailable />;
-  }
-
-  const profile = result.body.data;
-  if (!isProfile(profile)) return <AccountUnavailable />;
-
-  return <SecurityForm profile={profile} />;
+  return (
+    <div className="page-enter">
+      <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
+      <div className="mt-5 flex flex-col gap-4">
+        <SecurityForm profile={profile} />
+      </div>
+    </div>
+  );
 }
 
 export default function SecurityPage() {
   return (
     <div className="mx-auto w-full max-w-3xl">
-      <PageHeader
-        title="Keamanan akun"
-        description="Kelola kata sandi dan sesi akun kamu."
-      />
-      <Suspense fallback={<SecuritySkeleton />}>
+      <Suspense fallback={<SecurityLoading />}>
         <SecurityContent />
       </Suspense>
     </div>
