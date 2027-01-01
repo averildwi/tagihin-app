@@ -1,6 +1,6 @@
 {
   "pg": "PG-PUB-1",
-  "generatedAt": "2026-12-31T22:22:55.629Z",
+  "generatedAt": "2027-01-01T19:14:31.925Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -283,7 +283,7 @@
         "path": 14638,
         "viewBox": "0 0 53 53",
         "note": [
-          "QRIS uji coba · Berlaku sampai 1 Jan 2027, 05.37 WIB",
+          "QRIS uji coba · Berlaku sampai 2 Jan 2027, 02.29 WIB",
           "Pindai kode untuk simulasi pembayaran uji coba."
         ],
         "sandbox": true,
@@ -803,7 +803,7 @@
       "path": 14638,
       "viewBox": "0 0 53 53",
       "note": [
-        "QRIS uji coba · Berlaku sampai 1 Jan 2027, 05.37 WIB",
+        "QRIS uji coba · Berlaku sampai 2 Jan 2027, 02.29 WIB",
         "Pindai kode untuk simulasi pembayaran uji coba."
       ],
       "sandbox": true,

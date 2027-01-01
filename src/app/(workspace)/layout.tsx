@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
+import { cookies } from 'next/headers';
 import { Building2, CloudOff, ShieldAlert, type LucideIcon } from 'lucide-react';
 import { LogoutButton } from '@/components/LogoutButton';
+import { SIDEBAR_COOKIE_NAME, sidebarDefaultOpen } from '@/components/tagihin/shell';
 import { StateCard } from '@/components/tagihin/states';
 import { RetryWorkspaceRead, WorkspaceChrome } from '@/components/workspace-navigation';
 import { AUTH_COPY } from '@/lib/api/auth';
@@ -74,8 +76,14 @@ export default async function WorkspaceLayout({ children }: { children: ReactNod
   const workspace = workspaceResult.body?.data;
   if (!profile || !workspace) return <WorkspaceUnavailable />;
 
+  const sidebarCookie = (await cookies()).get(SIDEBAR_COOKIE_NAME)?.value;
+
   return (
-    <WorkspaceChrome displayName={workspace.displayName} email={profile.email}>
+    <WorkspaceChrome
+      displayName={workspace.displayName}
+      email={profile.email}
+      defaultSidebarOpen={sidebarDefaultOpen(sidebarCookie)}
+    >
       {children}
     </WorkspaceChrome>
   );

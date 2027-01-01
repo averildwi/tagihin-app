@@ -33,7 +33,7 @@ Each route is opened cold with delayed reads (`readsDelayMs: 1600`). `/settings/
 
 ## Regression
 
-All 13 PG suites were re-run against the same fixture and build: WS-1 75/75, AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors; rerun artifacts were not committed, results recorded in `docs/STATUS.md` `06 FIX-L` and `docs/FE_NOTES.md` 6r).
+All 13 PG suites were re-run against the same fixture and build (final run after the workspace shell update, `feat/app-shell-navigation`): WS-1 81/81, AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors; rerun artifacts were not committed, results recorded in `docs/STATUS.md` `06 FIX-L` and `docs/FE_NOTES.md` 6r).
 
 ## Owner review
 

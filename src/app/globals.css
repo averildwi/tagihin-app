@@ -277,6 +277,25 @@ dialog::backdrop {
   }
 }
 
+@keyframes sheet-left-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes sheet-left-out {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes tooltip-in {
+  from {
+    opacity: 0;
+    transform: translateX(-4px);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .agent-feedback[data-result] {
     animation: agent-result-in var(--default-transition-duration) var(--ease-ui);

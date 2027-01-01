@@ -326,7 +326,7 @@ try {
     check(`geometry.${name}.oneH1`, g.h1 === 1 && g.h1Text === 'Keamanan akun', { h1: g.h1, text: g.h1Text });
     check(`geometry.${name}.noPrimary`, g.filledPrimary === 0, g.filledPrimary);
     check(`geometry.${name}.noSolidDanger`, g.filledDanger === 0, g.filledDanger);
-    check(`geometry.${name}.activeNav`, g.activeNav.length === 1 && g.activeNav[0] === 'Keamanan akun:page', g.activeNav);
+    check(`geometry.${name}.activeNav`, width >= 1024 ? g.activeNav.length === 1 && g.activeNav[0] === 'Keamanan akun:page' : g.activeNav.length === 0, g.activeNav);
     check(`geometry.${name}.order`, Boolean(g.headerRect && g.accountRect && g.passwordRect && g.sessionRect && g.headerRect.bottom <= g.accountRect.top + 1 && g.accountRect.bottom <= g.passwordRect.top + 1 && g.passwordRect.bottom <= g.sessionRect.top + 1), { header: g.headerRect, account: g.accountRect, password: g.passwordRect, session: g.sessionRect });
     const expectWidth = width >= 1080 ? 768 : width >= 740 ? 696 : 328;
     const expectLeft = width >= 1080 ? 384 : width >= 740 ? (width >= 1024 ? 292 : 36) : 16;

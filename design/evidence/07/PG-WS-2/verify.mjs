@@ -14,6 +14,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = __dirname;
 const APP = process.env.APP_URL ?? 'http://127.0.0.1:3002';
 const FX = process.env.FIXTURE_URL ?? 'http://127.0.0.1:3998';
+const TODAY_WIB = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(new Date());
 const PATHNAME = '/clients';
 
 const report = {
@@ -229,7 +230,7 @@ try {
     check(`geometry.${name}.nestedCards`, g.nestedCards === 0, g.nestedCards);
     check(`geometry.${name}.oneH1`, g.h1 === 1 && g.h1Text === 'Clients', { h1: g.h1, text: g.h1Text });
     check(`geometry.${name}.onePrimary`, g.filledPrimary === 1, g.filledPrimary);
-    check(`geometry.${name}.activeNav`, g.activeNav.length === 1 && g.activeNav[0] === 'Klien:page', g.activeNav);
+    check(`geometry.${name}.activeNav`, width >= 1024 ? g.activeNav.length === 1 && g.activeNav[0] === 'Klien:page' : g.activeNav.length === 0, g.activeNav);
     check(`geometry.${name}.rows`, g.rows === 20 && g.firstRowCols === (width >= 1024 ? 2 : 1), { rows: g.rows, cols: g.firstRowCols });
     check(`geometry.${name}.order`, Boolean(g.headerRect && g.listRect && g.searchRect && g.rowRect && g.paginationRect && g.headerRect.bottom <= g.listRect.top + 1 && g.searchRect.bottom <= g.rowRect.top + 1 && g.rowRect.bottom <= g.paginationRect.top + 1), { header: g.headerRect, list: g.listRect, search: g.searchRect, row: g.rowRect, pagination: g.paginationRect });
     if (name === '1280x800') {
@@ -657,7 +658,7 @@ try {
       nameDisabled: document.querySelector('#client-name')?.disabled,
     }));
     report.states.createSuccess = { ...done, posts: log.posts.length, rsc: log.rsc };
-    check('state.createSuccess', done.url === '/clients' && done.notice === 'Client ditambahkan.' && done.noticeTone === 'success' && done.name === '' && done.email === '' && done.first === 'Studio Baru baru@contoh.test Dibuat 1 Jan 2027' && done.count === '24' && done.rows === 20 && done.button === 'Simpan client' && done.disabled === false && done.nameDisabled === false, done);
+    check('state.createSuccess', done.url === '/clients' && done.notice === 'Client ditambahkan.' && done.noticeTone === 'success' && done.name === '' && done.email === '' && done.first === `Studio Baru baru@contoh.test Dibuat ${TODAY_WIB}` && done.count === '24' && done.rows === 20 && done.button === 'Simpan client' && done.disabled === false && done.nameDisabled === false, done);
     check('state.createSingleFlight', log.posts.length === 1, log.posts);
     check('state.createRefreshRead', log.rsc.length >= 1, log.rsc);
     await capture(page, 'state_create_success_1280x800');

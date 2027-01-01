@@ -240,7 +240,7 @@
 |---|---|
 | Change | Apply the DS kit shell to the workspace: vendor/adapt `AppShellApp`, `SidebarApp`, `HeaderApp`, `BreadcrumbApp` (+ `SeparatorApp`, app-owned sidebar/sheet/tooltip primitives) under `src/components/tagihin/`; wire `(workspace)/layout.tsx` + `workspace-navigation.tsx`: sticky 56 px header with breadcrumb, 256 px sidebar collapsible to a 48 px rail (tooltips, `Ctrl/Cmd+B`, cookie `sidebar_state`), 288 px mobile sheet below 1024 px; keep skip link, focus trap, 44 px targets and `LogoutButton`. |
 | Design | Owner request approved 2027-01-02 ("lanjut shell"); DESIGN r3 §5/§7/§8 + UX shell note. No token/scope/flow/endpoint/dependency change; affected 05 re-audit r8 required before coding. |
-| Tests | Update PG-WS-1 shell/geometry/mobile/keyboard checks and shell-dependent selectors across the 13 suites; unit tests for breadcrumb mapping, sidebar cookie default and shell markup; re-run all 13 suites + `enter-motion`; 07 captures for the default 4 viewports, collapsed rail, mobile sheet and sticky scrolled header; gates. |
+| Tests | Done: PG-WS-1 shell/geometry/mobile/keyboard checks updated (81/81, 26 captures incl. collapsed rail, rail tooltip, sticky scrolled header, mobile sheet); pattern PGs activeNav check desktop-only + empty at 768/360 (closed sheet); WS-2/WS-4 date checks use today's WIB date; unit `shell.spec.ts` (5 tests); all 13 suites + `enter-motion` (12/12) green; gates green. |
 | Flow results | n/a (presentation/navigation shell; flows unchanged). |
 | Advisors | None. |
 | Open items | Owner review before S14. |

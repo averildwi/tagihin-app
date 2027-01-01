@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-3",
-  "generatedAt": "2027-01-01T05:21:53.872Z",
+  "generatedAt": "2027-01-01T19:15:51.529Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -67,8 +67,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 952,
           "left": 292,
@@ -76,8 +76,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 225.6,
+          "top": 149.6,
+          "bottom": 217.6,
           "height": 68,
           "width": 952,
           "left": 292,
@@ -85,8 +85,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 241.6,
-          "bottom": 2250.3,
+          "top": 233.6,
+          "bottom": 2242.3,
           "height": 2008.8,
           "width": 952,
           "left": 292,
@@ -94,8 +94,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 306.6,
-          "bottom": 399.8,
+          "top": 298.6,
+          "bottom": 391.8,
           "height": 93.2,
           "width": 904,
           "left": 316,
@@ -103,8 +103,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2169.3,
-          "bottom": 2230.3,
+          "top": 2161.3,
+          "bottom": 2222.3,
           "height": 61,
           "width": 904,
           "left": 316,
@@ -117,8 +117,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 241.6,
-        "bottom": 2250.3,
+        "top": 233.6,
+        "bottom": 2242.3,
         "height": 2008.8,
         "width": 952,
         "left": 292,
@@ -190,8 +190,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 292,
@@ -199,8 +199,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 225.6,
+          "top": 149.6,
+          "bottom": 217.6,
           "height": 68,
           "width": 696,
           "left": 292,
@@ -208,8 +208,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 241.6,
-          "bottom": 2250.3,
+          "top": 233.6,
+          "bottom": 2242.3,
           "height": 2008.8,
           "width": 696,
           "left": 292,
@@ -217,8 +217,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 306.6,
-          "bottom": 399.8,
+          "top": 298.6,
+          "bottom": 391.8,
           "height": 93.2,
           "width": 648,
           "left": 316,
@@ -226,8 +226,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2169.3,
-          "bottom": 2230.3,
+          "top": 2161.3,
+          "bottom": 2222.3,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -258,7 +258,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -283,9 +283,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Proyek:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -300,8 +298,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 72,
-          "bottom": 133.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 36,
@@ -309,8 +307,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 153.6,
-          "bottom": 221.6,
+          "top": 149.6,
+          "bottom": 217.6,
           "height": 68,
           "width": 696,
           "left": 36,
@@ -318,8 +316,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 237.6,
-          "bottom": 2710.1,
+          "top": 233.6,
+          "bottom": 2706.1,
           "height": 2472.5,
           "width": 696,
           "left": 36,
@@ -327,8 +325,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 302.6,
-          "bottom": 419,
+          "top": 298.6,
+          "bottom": 415,
           "height": 116.4,
           "width": 648,
           "left": 60,
@@ -336,8 +334,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2629.1,
-          "bottom": 2690.1,
+          "top": 2625.1,
+          "bottom": 2686.1,
           "height": 61,
           "width": 648,
           "left": 60,
@@ -368,7 +366,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -393,9 +391,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Proyek:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -410,8 +406,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 68,
-          "bottom": 207.1,
+          "top": 64,
+          "bottom": 203.1,
           "height": 139.1,
           "width": 328,
           "left": 16,
@@ -419,8 +415,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 227.1,
-          "bottom": 349.1,
+          "top": 223.1,
+          "bottom": 345.1,
           "height": 122,
           "width": 328,
           "left": 16,
@@ -428,8 +424,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 365.1,
-          "bottom": 2853.6,
+          "top": 361.1,
+          "bottom": 2849.6,
           "height": 2488.5,
           "width": 328,
           "left": 16,
@@ -437,8 +433,8 @@
           "padding": "18px 16px 14px"
         },
         "row": {
-          "top": 424.1,
-          "bottom": 540.5,
+          "top": 420.1,
+          "bottom": 536.5,
           "height": 116.4,
           "width": 296,
           "left": 32,
@@ -446,8 +442,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2750.6,
-          "bottom": 2839.6,
+          "top": 2746.6,
+          "bottom": 2835.6,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -460,8 +456,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 365.1,
-        "bottom": 2853.6,
+        "top": 361.1,
+        "bottom": 2849.6,
         "height": 2488.5,
         "width": 328,
         "left": 16,
@@ -546,8 +542,8 @@
         "contrast": 6.15,
         "nested": 0,
         "form": {
-          "top": 157.6,
-          "bottom": 818.6,
+          "top": 149.6,
+          "bottom": 810.6,
           "height": 661,
           "width": 952,
           "left": 292,
@@ -555,8 +551,8 @@
           "padding": "24px 24px 20px"
         },
         "filter": {
-          "top": 838.6,
-          "bottom": 906.6,
+          "top": 830.6,
+          "bottom": 898.6,
           "height": 68,
           "width": 952,
           "left": 292,
@@ -572,8 +568,8 @@
         "overflow": 0,
         "targets": [],
         "form": {
-          "top": 227.1,
-          "bottom": 1228.4,
+          "top": 223.1,
+          "bottom": 1224.4,
           "height": 1001.3,
           "width": 328,
           "left": 16,
@@ -746,7 +742,7 @@
       "id": "state.afterCreateListReread",
       "pass": true,
       "detail": {
-        "first": "Aplikasi kasir Studio Averil Dibuat 1 Jan 2027",
+        "first": "Aplikasi kasir Studio Averil Dibuat 2 Jan 2027",
         "count": "24",
         "rows": 20
       }
@@ -1115,7 +1111,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29
+        "contrast": 6.15
       }
     },
     {
@@ -1596,8 +1592,8 @@
       "rows": 20,
       "firstRowCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -1605,8 +1601,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 225.6,
+        "top": 149.6,
+        "bottom": 217.6,
         "height": 68,
         "width": 952,
         "left": 292,
@@ -1614,8 +1610,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 241.6,
-        "bottom": 2250.3,
+        "top": 233.6,
+        "bottom": 2242.3,
         "height": 2008.8,
         "width": 952,
         "left": 292,
@@ -1624,8 +1620,8 @@
       },
       "formRect": null,
       "rowRect": {
-        "top": 306.6,
-        "bottom": 399.8,
+        "top": 298.6,
+        "bottom": 391.8,
         "height": 93.2,
         "width": 904,
         "left": 316,
@@ -1633,8 +1629,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2169.3,
-        "bottom": 2230.3,
+        "top": 2161.3,
+        "bottom": 2222.3,
         "height": 61,
         "width": 904,
         "left": 316,
@@ -1663,8 +1659,8 @@
       "rows": 20,
       "firstRowCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 292,
@@ -1672,8 +1668,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 225.6,
+        "top": 149.6,
+        "bottom": 217.6,
         "height": 68,
         "width": 696,
         "left": 292,
@@ -1681,8 +1677,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 241.6,
-        "bottom": 2250.3,
+        "top": 233.6,
+        "bottom": 2242.3,
         "height": 2008.8,
         "width": 696,
         "left": 292,
@@ -1691,8 +1687,8 @@
       },
       "formRect": null,
       "rowRect": {
-        "top": 306.6,
-        "bottom": 399.8,
+        "top": 298.6,
+        "bottom": 391.8,
         "height": 93.2,
         "width": 648,
         "left": 316,
@@ -1700,8 +1696,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2169.3,
-        "bottom": 2230.3,
+        "top": 2161.3,
+        "bottom": 2222.3,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -1721,17 +1717,15 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proyek:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "firstRowCols": 1,
       "headerRect": {
-        "top": 72,
-        "bottom": 133.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 36,
@@ -1739,8 +1733,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 153.6,
-        "bottom": 221.6,
+        "top": 149.6,
+        "bottom": 217.6,
         "height": 68,
         "width": 696,
         "left": 36,
@@ -1748,8 +1742,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 237.6,
-        "bottom": 2710.1,
+        "top": 233.6,
+        "bottom": 2706.1,
         "height": 2472.5,
         "width": 696,
         "left": 36,
@@ -1758,8 +1752,8 @@
       },
       "formRect": null,
       "rowRect": {
-        "top": 302.6,
-        "bottom": 419,
+        "top": 298.6,
+        "bottom": 415,
         "height": 116.4,
         "width": 648,
         "left": 60,
@@ -1767,8 +1761,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2629.1,
-        "bottom": 2690.1,
+        "top": 2625.1,
+        "bottom": 2686.1,
         "height": 61,
         "width": 648,
         "left": 60,
@@ -1788,17 +1782,15 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proyek:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "firstRowCols": 1,
       "headerRect": {
-        "top": 68,
-        "bottom": 207.1,
+        "top": 64,
+        "bottom": 203.1,
         "height": 139.1,
         "width": 328,
         "left": 16,
@@ -1806,8 +1798,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 227.1,
-        "bottom": 349.1,
+        "top": 223.1,
+        "bottom": 345.1,
         "height": 122,
         "width": 328,
         "left": 16,
@@ -1815,8 +1807,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 365.1,
-        "bottom": 2853.6,
+        "top": 361.1,
+        "bottom": 2849.6,
         "height": 2488.5,
         "width": 328,
         "left": 16,
@@ -1825,8 +1817,8 @@
       },
       "formRect": null,
       "rowRect": {
-        "top": 424.1,
-        "bottom": 540.5,
+        "top": 420.1,
+        "bottom": 536.5,
         "height": 116.4,
         "width": 296,
         "left": 32,
@@ -1834,8 +1826,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2750.6,
-        "bottom": 2839.6,
+        "top": 2746.6,
+        "bottom": 2835.6,
         "height": 89,
         "width": 296,
         "left": 32,
@@ -1988,7 +1980,7 @@
       ]
     },
     "afterCreateList": {
-      "first": "Aplikasi kasir Studio Averil Dibuat 1 Jan 2027",
+      "first": "Aplikasi kasir Studio Averil Dibuat 2 Jan 2027",
       "count": "24",
       "rows": 20
     },

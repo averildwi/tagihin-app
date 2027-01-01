@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-6",
-  "generatedAt": "2026-12-31T21:34:16.252Z",
+  "generatedAt": "2027-01-01T19:13:13.901Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -51,8 +51,8 @@
       "id": "invoice.panel",
       "pass": true,
       "detail": {
-        "top": 241.3,
-        "bottom": 406.4,
+        "top": 233.3,
+        "bottom": 398.4,
         "height": 165,
         "width": 952,
         "left": 292,
@@ -126,7 +126,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -170,7 +170,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -196,8 +196,8 @@
       "id": "invoice.panel.mobile",
       "pass": true,
       "detail": {
-        "top": 226.9,
-        "bottom": 574.9,
+        "top": 222.9,
+        "bottom": 570.9,
         "height": 348,
         "width": 328,
         "left": 16,
@@ -210,8 +210,8 @@
       "pass": true,
       "detail": {
         "panel": {
-          "top": 226.9,
-          "bottom": 574.9,
+          "top": 222.9,
+          "bottom": 570.9,
           "height": 348,
           "width": 328,
           "left": 16,
@@ -219,8 +219,8 @@
           "padding": "20px"
         },
         "payments": {
-          "top": 594.9,
-          "bottom": 869.3,
+          "top": 590.9,
+          "bottom": 865.3,
           "height": 274.4,
           "width": 328,
           "left": 16,
@@ -228,8 +228,8 @@
           "padding": "18px 16px 14px"
         },
         "promise": {
-          "top": 889.3,
-          "bottom": 1225.6,
+          "top": 885.3,
+          "bottom": 1221.5,
           "height": 336.3,
           "width": 328,
           "left": 16,
@@ -237,8 +237,8 @@
           "padding": "18px 16px 14px"
         },
         "transfer": {
-          "top": 1245.6,
-          "bottom": 1703.8,
+          "top": 1241.5,
+          "bottom": 1699.8,
           "height": 458.3,
           "width": 328,
           "left": 16,
@@ -246,8 +246,8 @@
           "padding": "18px 16px 14px"
         },
         "status": {
-          "top": 1723.8,
-          "bottom": 1866.1,
+          "top": 1719.8,
+          "bottom": 1862,
           "height": 142.3,
           "width": 328,
           "left": 16,
@@ -721,8 +721,8 @@
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 241.3,
-        "bottom": 406.4,
+        "top": 233.3,
+        "bottom": 398.4,
         "height": 165,
         "width": 952,
         "left": 292,
@@ -731,8 +731,8 @@
       },
       "order": {
         "panel": {
-          "top": 241.3,
-          "bottom": 406.4,
+          "top": 233.3,
+          "bottom": 398.4,
           "height": 165,
           "width": 952,
           "left": 292,
@@ -740,8 +740,8 @@
           "padding": "24px 28px"
         },
         "payments": {
-          "top": 426.4,
-          "bottom": 693.6,
+          "top": 418.4,
+          "bottom": 685.6,
           "height": 267.2,
           "width": 566.5,
           "left": 292,
@@ -749,8 +749,8 @@
           "padding": "24px 24px 20px"
         },
         "promise": {
-          "top": 713.6,
-          "bottom": 929.6,
+          "top": 705.6,
+          "bottom": 921.6,
           "height": 216,
           "width": 566.5,
           "left": 292,
@@ -758,8 +758,8 @@
           "padding": "24px 24px 20px"
         },
         "transfer": {
-          "top": 949.6,
-          "bottom": 1287.6,
+          "top": 941.6,
+          "bottom": 1279.6,
           "height": 338,
           "width": 566.5,
           "left": 292,
@@ -767,8 +767,8 @@
           "padding": "24px 24px 20px"
         },
         "status": {
-          "top": 426.4,
-          "bottom": 580.6,
+          "top": 418.4,
+          "bottom": 572.6,
           "height": 154.3,
           "width": 365.5,
           "left": 878.5,
@@ -793,8 +793,8 @@
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 241.3,
-        "bottom": 428.7,
+        "top": 233.4,
+        "bottom": 420.7,
         "height": 187.4,
         "width": 696,
         "left": 292,
@@ -803,8 +803,8 @@
       },
       "order": {
         "panel": {
-          "top": 241.3,
-          "bottom": 428.7,
+          "top": 233.4,
+          "bottom": 420.7,
           "height": 187.4,
           "width": 696,
           "left": 292,
@@ -812,8 +812,8 @@
           "padding": "24px 28px"
         },
         "payments": {
-          "top": 448.7,
-          "bottom": 715.9,
+          "top": 440.7,
+          "bottom": 707.9,
           "height": 267.2,
           "width": 696,
           "left": 292,
@@ -821,8 +821,8 @@
           "padding": "24px 24px 20px"
         },
         "promise": {
-          "top": 735.9,
-          "bottom": 951.9,
+          "top": 727.9,
+          "bottom": 943.9,
           "height": 216,
           "width": 696,
           "left": 292,
@@ -830,8 +830,8 @@
           "padding": "24px 24px 20px"
         },
         "transfer": {
-          "top": 971.9,
-          "bottom": 1293.9,
+          "top": 963.9,
+          "bottom": 1285.9,
           "height": 322,
           "width": 696,
           "left": 292,
@@ -839,8 +839,8 @@
           "padding": "24px 24px 20px"
         },
         "status": {
-          "top": 1313.9,
-          "bottom": 1447.9,
+          "top": 1305.9,
+          "bottom": 1439.9,
           "height": 134,
           "width": 696,
           "left": 292,
@@ -861,12 +861,12 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 237.4,
-        "bottom": 537.8,
+        "top": 233.3,
+        "bottom": 533.8,
         "height": 300.4,
         "width": 696,
         "left": 36,
@@ -875,8 +875,8 @@
       },
       "order": {
         "panel": {
-          "top": 237.4,
-          "bottom": 537.8,
+          "top": 233.3,
+          "bottom": 533.8,
           "height": 300.4,
           "width": 696,
           "left": 36,
@@ -884,8 +884,8 @@
           "padding": "24px 28px"
         },
         "payments": {
-          "top": 557.8,
-          "bottom": 825,
+          "top": 553.8,
+          "bottom": 821,
           "height": 267.2,
           "width": 696,
           "left": 36,
@@ -893,8 +893,8 @@
           "padding": "24px 24px 20px"
         },
         "promise": {
-          "top": 845,
-          "bottom": 1061,
+          "top": 841,
+          "bottom": 1057,
           "height": 216,
           "width": 696,
           "left": 36,
@@ -902,8 +902,8 @@
           "padding": "24px 24px 20px"
         },
         "transfer": {
-          "top": 1081,
-          "bottom": 1403,
+          "top": 1077,
+          "bottom": 1399,
           "height": 322,
           "width": 696,
           "left": 36,
@@ -911,8 +911,8 @@
           "padding": "24px 24px 20px"
         },
         "status": {
-          "top": 1423,
-          "bottom": 1557,
+          "top": 1419,
+          "bottom": 1553,
           "height": 134,
           "width": 696,
           "left": 36,
@@ -933,12 +933,12 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
-        "top": 226.9,
-        "bottom": 574.9,
+        "top": 222.9,
+        "bottom": 570.9,
         "height": 348,
         "width": 328,
         "left": 16,
@@ -947,8 +947,8 @@
       },
       "order": {
         "panel": {
-          "top": 226.9,
-          "bottom": 574.9,
+          "top": 222.9,
+          "bottom": 570.9,
           "height": 348,
           "width": 328,
           "left": 16,
@@ -956,8 +956,8 @@
           "padding": "20px"
         },
         "payments": {
-          "top": 594.9,
-          "bottom": 869.3,
+          "top": 590.9,
+          "bottom": 865.3,
           "height": 274.4,
           "width": 328,
           "left": 16,
@@ -965,8 +965,8 @@
           "padding": "18px 16px 14px"
         },
         "promise": {
-          "top": 889.3,
-          "bottom": 1225.6,
+          "top": 885.3,
+          "bottom": 1221.5,
           "height": 336.3,
           "width": 328,
           "left": 16,
@@ -974,8 +974,8 @@
           "padding": "18px 16px 14px"
         },
         "transfer": {
-          "top": 1245.6,
-          "bottom": 1703.8,
+          "top": 1241.5,
+          "bottom": 1699.8,
           "height": 458.3,
           "width": 328,
           "left": 16,
@@ -983,8 +983,8 @@
           "padding": "18px 16px 14px"
         },
         "status": {
-          "top": 1723.8,
-          "bottom": 1866.1,
+          "top": 1719.8,
+          "bottom": 1862,
           "height": 142.3,
           "width": 328,
           "left": 16,

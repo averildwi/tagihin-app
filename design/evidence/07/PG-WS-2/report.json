@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-2",
-  "generatedAt": "2026-12-31T23:36:31.715Z",
+  "generatedAt": "2027-01-01T19:14:58.256Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -67,8 +67,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 952,
           "left": 292,
@@ -76,8 +76,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 157.6,
-          "bottom": 1791.3,
+          "top": 149.6,
+          "bottom": 1783.3,
           "height": 1633.8,
           "width": 952,
           "left": 292,
@@ -85,8 +85,8 @@
           "padding": "24px 24px 20px"
         },
         "search": {
-          "top": 245.6,
-          "bottom": 289.6,
+          "top": 237.6,
+          "bottom": 281.6,
           "height": 44,
           "width": 448,
           "left": 316,
@@ -94,8 +94,8 @@
           "padding": "10px 14px 10px 40px"
         },
         "row": {
-          "top": 306.6,
-          "bottom": 376,
+          "top": 298.6,
+          "bottom": 368,
           "height": 69.4,
           "width": 904,
           "left": 316,
@@ -103,8 +103,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 1710.3,
-          "bottom": 1771.3,
+          "top": 1702.3,
+          "bottom": 1763.3,
           "height": 61,
           "width": 904,
           "left": 316,
@@ -117,8 +117,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 157.6,
-        "bottom": 1791.3,
+        "top": 149.6,
+        "bottom": 1783.3,
         "height": 1633.8,
         "width": 952,
         "left": 292,
@@ -190,8 +190,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 292,
@@ -199,8 +199,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 157.6,
-          "bottom": 1791.3,
+          "top": 149.6,
+          "bottom": 1783.3,
           "height": 1633.8,
           "width": 696,
           "left": 292,
@@ -208,8 +208,8 @@
           "padding": "24px 24px 20px"
         },
         "search": {
-          "top": 245.6,
-          "bottom": 289.6,
+          "top": 237.6,
+          "bottom": 281.6,
           "height": 44,
           "width": 448,
           "left": 316,
@@ -217,8 +217,8 @@
           "padding": "10px 14px 10px 40px"
         },
         "row": {
-          "top": 306.6,
-          "bottom": 376,
+          "top": 298.6,
+          "bottom": 368,
           "height": 69.4,
           "width": 648,
           "left": 316,
@@ -226,8 +226,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 1710.3,
-          "bottom": 1771.3,
+          "top": 1702.3,
+          "bottom": 1763.3,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -258,7 +258,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -283,9 +283,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Klien:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -300,8 +298,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 72,
-          "bottom": 133.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 36,
@@ -309,8 +307,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 153.6,
-          "bottom": 2251.1,
+          "top": 149.6,
+          "bottom": 2247.1,
           "height": 2097.5,
           "width": 696,
           "left": 36,
@@ -318,8 +316,8 @@
           "padding": "24px 24px 20px"
         },
         "search": {
-          "top": 241.6,
-          "bottom": 285.6,
+          "top": 237.6,
+          "bottom": 281.6,
           "height": 44,
           "width": 448,
           "left": 60,
@@ -327,8 +325,8 @@
           "padding": "10px 14px 10px 40px"
         },
         "row": {
-          "top": 302.6,
-          "bottom": 395.2,
+          "top": 298.6,
+          "bottom": 391.2,
           "height": 92.6,
           "width": 648,
           "left": 60,
@@ -336,8 +334,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2170.1,
-          "bottom": 2231.1,
+          "top": 2166.1,
+          "bottom": 2227.1,
           "height": 61,
           "width": 648,
           "left": 60,
@@ -368,7 +366,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -393,9 +391,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Klien:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -410,8 +406,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 68,
-          "bottom": 185.1,
+          "top": 64,
+          "bottom": 181.1,
           "height": 117.1,
           "width": 328,
           "left": 16,
@@ -419,8 +415,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 205.1,
-          "bottom": 2318.6,
+          "top": 201.1,
+          "bottom": 2314.6,
           "height": 2113.5,
           "width": 328,
           "left": 16,
@@ -428,8 +424,8 @@
           "padding": "18px 16px 14px"
         },
         "search": {
-          "top": 287.1,
-          "bottom": 331.1,
+          "top": 283.1,
+          "bottom": 327.1,
           "height": 44,
           "width": 296,
           "left": 32,
@@ -437,8 +433,8 @@
           "padding": "10px 14px 10px 40px"
         },
         "row": {
-          "top": 348.1,
-          "bottom": 440.7,
+          "top": 344.1,
+          "bottom": 436.7,
           "height": 92.6,
           "width": 296,
           "left": 32,
@@ -446,8 +442,8 @@
           "padding": "14px 0px"
         },
         "pagination": {
-          "top": 2215.6,
-          "bottom": 2304.6,
+          "top": 2211.6,
+          "bottom": 2300.6,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -460,8 +456,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 205.1,
-        "bottom": 2318.6,
+        "top": 201.1,
+        "bottom": 2314.6,
         "height": 2113.5,
         "width": 328,
         "left": 16,
@@ -522,8 +518,8 @@
         "contrast": 6.15,
         "nested": 0,
         "form": {
-          "top": 63.6,
-          "bottom": 279.6,
+          "top": 149.6,
+          "bottom": 365.6,
           "height": 216,
           "width": 952,
           "left": 292,
@@ -531,8 +527,8 @@
           "padding": "24px 24px 20px"
         },
         "list": {
-          "top": 299.6,
-          "bottom": 1933.3,
+          "top": 385.6,
+          "bottom": 2019.3,
           "height": 1633.8,
           "width": 952,
           "left": 292,
@@ -548,8 +544,8 @@
         "overflow": 0,
         "targets": [],
         "form": {
-          "top": 111.1,
-          "bottom": 451.1,
+          "top": 201.1,
+          "bottom": 541.1,
           "height": 340,
           "width": 328,
           "left": 16,
@@ -662,7 +658,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29
+        "contrast": 6.15
       }
     },
     {
@@ -809,7 +805,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29
+        "contrast": 6.15
       }
     },
     {
@@ -825,7 +821,7 @@
       "id": "state.createdFirst",
       "pass": true,
       "detail": {
-        "row": "Klien Pertamapertama@contoh.testDibuat 1 Jan 2027",
+        "row": "Klien Pertamapertama@contoh.testDibuat 2 Jan 2027",
         "count": "1",
         "empty": false,
         "notice": "Client ditambahkan.",
@@ -923,7 +919,7 @@
         "noticeTone": "success",
         "name": "",
         "email": "",
-        "first": "Studio Baru baru@contoh.test Dibuat 1 Jan 2027",
+        "first": "Studio Baru baru@contoh.test Dibuat 2 Jan 2027",
         "count": "24",
         "rows": 20,
         "button": "Simpan client",
@@ -1349,8 +1345,8 @@
       "rows": 20,
       "firstRowCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -1358,8 +1354,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 157.6,
-        "bottom": 1791.3,
+        "top": 149.6,
+        "bottom": 1783.3,
         "height": 1633.8,
         "width": 952,
         "left": 292,
@@ -1368,8 +1364,8 @@
       },
       "formRect": null,
       "searchRect": {
-        "top": 245.6,
-        "bottom": 289.6,
+        "top": 237.6,
+        "bottom": 281.6,
         "height": 44,
         "width": 448,
         "left": 316,
@@ -1377,8 +1373,8 @@
         "padding": "10px 14px 10px 40px"
       },
       "rowRect": {
-        "top": 306.6,
-        "bottom": 376,
+        "top": 298.6,
+        "bottom": 368,
         "height": 69.4,
         "width": 904,
         "left": 316,
@@ -1386,8 +1382,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 1710.3,
-        "bottom": 1771.3,
+        "top": 1702.3,
+        "bottom": 1763.3,
         "height": 61,
         "width": 904,
         "left": 316,
@@ -1416,8 +1412,8 @@
       "rows": 20,
       "firstRowCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 292,
@@ -1425,8 +1421,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 157.6,
-        "bottom": 1791.3,
+        "top": 149.6,
+        "bottom": 1783.3,
         "height": 1633.8,
         "width": 696,
         "left": 292,
@@ -1435,8 +1431,8 @@
       },
       "formRect": null,
       "searchRect": {
-        "top": 245.6,
-        "bottom": 289.6,
+        "top": 237.6,
+        "bottom": 281.6,
         "height": 44,
         "width": 448,
         "left": 316,
@@ -1444,8 +1440,8 @@
         "padding": "10px 14px 10px 40px"
       },
       "rowRect": {
-        "top": 306.6,
-        "bottom": 376,
+        "top": 298.6,
+        "bottom": 368,
         "height": 69.4,
         "width": 648,
         "left": 316,
@@ -1453,8 +1449,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 1710.3,
-        "bottom": 1771.3,
+        "top": 1702.3,
+        "bottom": 1763.3,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -1474,17 +1470,15 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Klien:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "firstRowCols": 1,
       "headerRect": {
-        "top": 72,
-        "bottom": 133.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 36,
@@ -1492,8 +1486,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 153.6,
-        "bottom": 2251.1,
+        "top": 149.6,
+        "bottom": 2247.1,
         "height": 2097.5,
         "width": 696,
         "left": 36,
@@ -1502,8 +1496,8 @@
       },
       "formRect": null,
       "searchRect": {
-        "top": 241.6,
-        "bottom": 285.6,
+        "top": 237.6,
+        "bottom": 281.6,
         "height": 44,
         "width": 448,
         "left": 60,
@@ -1511,8 +1505,8 @@
         "padding": "10px 14px 10px 40px"
       },
       "rowRect": {
-        "top": 302.6,
-        "bottom": 395.2,
+        "top": 298.6,
+        "bottom": 391.2,
         "height": 92.6,
         "width": 648,
         "left": 60,
@@ -1520,8 +1514,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2170.1,
-        "bottom": 2231.1,
+        "top": 2166.1,
+        "bottom": 2227.1,
         "height": 61,
         "width": 648,
         "left": 60,
@@ -1541,17 +1535,15 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Klien:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "firstRowCols": 1,
       "headerRect": {
-        "top": 68,
-        "bottom": 185.1,
+        "top": 64,
+        "bottom": 181.1,
         "height": 117.1,
         "width": 328,
         "left": 16,
@@ -1559,8 +1551,8 @@
         "padding": "0px"
       },
       "listRect": {
-        "top": 205.1,
-        "bottom": 2318.6,
+        "top": 201.1,
+        "bottom": 2314.6,
         "height": 2113.5,
         "width": 328,
         "left": 16,
@@ -1569,8 +1561,8 @@
       },
       "formRect": null,
       "searchRect": {
-        "top": 287.1,
-        "bottom": 331.1,
+        "top": 283.1,
+        "bottom": 327.1,
         "height": 44,
         "width": 296,
         "left": 32,
@@ -1578,8 +1570,8 @@
         "padding": "10px 14px 10px 40px"
       },
       "rowRect": {
-        "top": 348.1,
-        "bottom": 440.7,
+        "top": 344.1,
+        "bottom": 436.7,
         "height": 92.6,
         "width": 296,
         "left": 32,
@@ -1587,8 +1579,8 @@
         "padding": "14px 0px"
       },
       "paginationRect": {
-        "top": 2215.6,
-        "bottom": 2304.6,
+        "top": 2211.6,
+        "bottom": 2300.6,
         "height": 89,
         "width": 296,
         "left": 32,
@@ -1681,7 +1673,7 @@
       "formBeforeList": true
     },
     "createdFirst": {
-      "row": "Klien Pertamapertama@contoh.testDibuat 1 Jan 2027",
+      "row": "Klien Pertamapertama@contoh.testDibuat 2 Jan 2027",
       "count": "1",
       "empty": false,
       "notice": "Client ditambahkan.",
@@ -1736,7 +1728,7 @@
       "noticeTone": "success",
       "name": "",
       "email": "",
-      "first": "Studio Baru baru@contoh.test Dibuat 1 Jan 2027",
+      "first": "Studio Baru baru@contoh.test Dibuat 2 Jan 2027",
       "count": "24",
       "rows": 20,
       "button": "Simpan client",

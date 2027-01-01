@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-7",
-  "generatedAt": "2027-01-01T12:11:51.851Z",
+  "generatedAt": "2027-01-01T19:19:12.303Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -71,8 +71,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 952,
           "left": 292,
@@ -80,8 +80,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 281.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 952,
           "left": 292,
@@ -89,8 +89,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 297.6,
-          "bottom": 3208.8,
+          "top": 289.6,
+          "bottom": 3200.8,
           "height": 2911.2,
           "width": 952,
           "left": 292,
@@ -98,8 +98,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 362.6,
-          "bottom": 499.9,
+          "top": 354.6,
+          "bottom": 491.9,
           "height": 137.3,
           "width": 904,
           "left": 316,
@@ -107,8 +107,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3127.8,
-          "bottom": 3188.8,
+          "top": 3119.8,
+          "bottom": 3180.8,
           "height": 61,
           "width": 904,
           "left": 316,
@@ -121,8 +121,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 297.6,
-        "bottom": 3208.8,
+        "top": 289.6,
+        "bottom": 3200.8,
         "height": 2911.2,
         "width": 952,
         "left": 292,
@@ -198,8 +198,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 292,
@@ -207,8 +207,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 281.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 696,
           "left": 292,
@@ -216,8 +216,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 297.6,
-          "bottom": 3229.1,
+          "top": 289.6,
+          "bottom": 3221.1,
           "height": 2931.5,
           "width": 696,
           "left": 292,
@@ -225,8 +225,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 362.6,
-          "bottom": 520.2,
+          "top": 354.6,
+          "bottom": 512.2,
           "height": 157.6,
           "width": 648,
           "left": 316,
@@ -234,8 +234,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3148.1,
-          "bottom": 3209.1,
+          "top": 3140.1,
+          "bottom": 3201.1,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -248,8 +248,8 @@
       "id": "layout.1024x768.card",
       "pass": true,
       "detail": {
-        "top": 297.6,
-        "bottom": 3229.1,
+        "top": 289.6,
+        "bottom": 3221.1,
         "height": 2931.5,
         "width": 696,
         "left": 292,
@@ -304,9 +304,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Proposal:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -325,8 +323,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 72,
-          "bottom": 133.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 36,
@@ -334,8 +332,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 153.6,
-          "bottom": 277.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 696,
           "left": 36,
@@ -343,8 +341,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 293.6,
-          "bottom": 3225.1,
+          "top": 289.6,
+          "bottom": 3221.1,
           "height": 2931.5,
           "width": 696,
           "left": 36,
@@ -352,8 +350,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 358.6,
-          "bottom": 516.2,
+          "top": 354.6,
+          "bottom": 512.2,
           "height": 157.6,
           "width": 648,
           "left": 60,
@@ -361,8 +359,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3144.1,
-          "bottom": 3205.1,
+          "top": 3140.1,
+          "bottom": 3201.1,
           "height": 61,
           "width": 648,
           "left": 60,
@@ -375,8 +373,8 @@
       "id": "layout.768x1024.card",
       "pass": true,
       "detail": {
-        "top": 293.6,
-        "bottom": 3225.1,
+        "top": 289.6,
+        "bottom": 3221.1,
         "height": 2931.5,
         "width": 696,
         "left": 36,
@@ -431,9 +429,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Proposal:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -452,8 +448,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 68,
-          "bottom": 147.1,
+          "top": 64,
+          "bottom": 143.1,
           "height": 79.1,
           "width": 328,
           "left": 16,
@@ -461,8 +457,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 167.1,
-          "bottom": 371.1,
+          "top": 163.1,
+          "bottom": 367.1,
           "height": 204,
           "width": 328,
           "left": 16,
@@ -470,8 +466,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 387.1,
-          "bottom": 4395.7,
+          "top": 383.1,
+          "bottom": 4391.7,
           "height": 4008.6,
           "width": 328,
           "left": 16,
@@ -479,8 +475,8 @@
           "padding": "18px 16px 14px"
         },
         "row": {
-          "top": 446.1,
-          "bottom": 633.7,
+          "top": 442.1,
+          "bottom": 629.7,
           "height": 187.6,
           "width": 296,
           "left": 32,
@@ -488,8 +484,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 4292.7,
-          "bottom": 4381.7,
+          "top": 4288.7,
+          "bottom": 4377.7,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -502,8 +498,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 387.1,
-        "bottom": 4395.7,
+        "top": 383.1,
+        "bottom": 4391.7,
         "height": 4008.6,
         "width": 328,
         "left": 16,
@@ -1090,8 +1086,8 @@
         "contrast": 5.67,
         "failures": [],
         "filter": {
-          "top": 157.6,
-          "bottom": 389.9,
+          "top": 149.6,
+          "bottom": 381.9,
           "height": 232.3,
           "width": 952,
           "left": 292,
@@ -1099,8 +1095,8 @@
           "padding": "0px"
         },
         "notice": {
-          "top": 293.6,
-          "bottom": 389.9,
+          "top": 285.6,
+          "bottom": 381.9,
           "height": 96.3,
           "width": 952,
           "left": 292,
@@ -1119,8 +1115,8 @@
         "failures": [],
         "cols": 1,
         "notice": {
-          "top": 383.1,
-          "bottom": 479.4,
+          "top": 379.1,
+          "bottom": 475.4,
           "height": 96.3,
           "width": 328,
           "left": 16,
@@ -1361,7 +1357,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "failures": []
       }
     },
@@ -1846,7 +1842,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "failures": [],
         "cols": 1
       }
@@ -2064,8 +2060,8 @@
       "rows": 20,
       "filterCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -2073,8 +2069,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 281.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 952,
         "left": 292,
@@ -2083,8 +2079,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 297.6,
-        "bottom": 3208.8,
+        "top": 289.6,
+        "bottom": 3200.8,
         "height": 2911.2,
         "width": 952,
         "left": 292,
@@ -2092,8 +2088,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 362.6,
-        "bottom": 499.9,
+        "top": 354.6,
+        "bottom": 491.9,
         "height": 137.3,
         "width": 904,
         "left": 316,
@@ -2101,8 +2097,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3127.8,
-        "bottom": 3188.8,
+        "top": 3119.8,
+        "bottom": 3180.8,
         "height": 61,
         "width": 904,
         "left": 316,
@@ -2131,8 +2127,8 @@
       "rows": 20,
       "filterCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 292,
@@ -2140,8 +2136,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 281.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 696,
         "left": 292,
@@ -2150,8 +2146,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 297.6,
-        "bottom": 3229.1,
+        "top": 289.6,
+        "bottom": 3221.1,
         "height": 2931.5,
         "width": 696,
         "left": 292,
@@ -2159,8 +2155,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 362.6,
-        "bottom": 520.2,
+        "top": 354.6,
+        "bottom": 512.2,
         "height": 157.6,
         "width": 648,
         "left": 316,
@@ -2168,8 +2164,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3148.1,
-        "bottom": 3209.1,
+        "top": 3140.1,
+        "bottom": 3201.1,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -2192,14 +2188,12 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proposal:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "filterCols": 2,
       "headerRect": {
-        "top": 72,
-        "bottom": 133.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 36,
@@ -2207,8 +2201,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 153.6,
-        "bottom": 277.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 696,
         "left": 36,
@@ -2217,8 +2211,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 293.6,
-        "bottom": 3225.1,
+        "top": 289.6,
+        "bottom": 3221.1,
         "height": 2931.5,
         "width": 696,
         "left": 36,
@@ -2226,8 +2220,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 358.6,
-        "bottom": 516.2,
+        "top": 354.6,
+        "bottom": 512.2,
         "height": 157.6,
         "width": 648,
         "left": 60,
@@ -2235,8 +2229,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3144.1,
-        "bottom": 3205.1,
+        "top": 3140.1,
+        "bottom": 3201.1,
         "height": 61,
         "width": 648,
         "left": 60,
@@ -2259,14 +2253,12 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proposal:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "filterCols": 1,
       "headerRect": {
-        "top": 68,
-        "bottom": 147.1,
+        "top": 64,
+        "bottom": 143.1,
         "height": 79.1,
         "width": 328,
         "left": 16,
@@ -2274,8 +2266,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 167.1,
-        "bottom": 371.1,
+        "top": 163.1,
+        "bottom": 367.1,
         "height": 204,
         "width": 328,
         "left": 16,
@@ -2284,8 +2276,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 387.1,
-        "bottom": 4395.7,
+        "top": 383.1,
+        "bottom": 4391.7,
         "height": 4008.6,
         "width": 328,
         "left": 16,
@@ -2293,8 +2285,8 @@
         "padding": "18px 16px 14px"
       },
       "rowRect": {
-        "top": 446.1,
-        "bottom": 633.7,
+        "top": 442.1,
+        "bottom": 629.7,
         "height": 187.6,
         "width": 296,
         "left": 32,
@@ -2302,8 +2294,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 4292.7,
-        "bottom": 4381.7,
+        "top": 4288.7,
+        "bottom": 4377.7,
         "height": 89,
         "width": 296,
         "left": 32,

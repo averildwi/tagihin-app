@@ -306,7 +306,7 @@ try {
     check(`geometry.${name}.nestedCards`, g.nestedCards === 0, g.nestedCards);
     check(`geometry.${name}.oneH1`, g.h1 === 1 && g.h1Text === 'Payments', { h1: g.h1, text: g.h1Text });
     check(`geometry.${name}.noPrimary`, g.filledPrimary === 0, g.filledPrimary);
-    check(`geometry.${name}.activeNav`, g.activeNav.length === 1 && g.activeNav[0] === 'Pembayaran:page', g.activeNav);
+    check(`geometry.${name}.activeNav`, width >= 1024 ? g.activeNav.length === 1 && g.activeNav[0] === 'Pembayaran:page' : g.activeNav.length === 0, g.activeNav);
     check(`geometry.${name}.rows`, g.rows === 20, g.rows);
     check(`geometry.${name}.filterCols`, g.filterCols === (width >= 768 ? 2 : 1), { filterCols: g.filterCols });
     check(`geometry.${name}.rowCols`, g.rowCols === (width >= 1024 ? 2 : 1), { rowCols: g.rowCols });

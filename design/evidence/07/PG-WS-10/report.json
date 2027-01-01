@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-10",
-  "generatedAt": "2027-01-01T14:03:20.466Z",
+  "generatedAt": "2027-01-01T19:20:47.896Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -71,8 +71,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 952,
           "left": 292,
@@ -80,8 +80,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 157.6,
-          "bottom": 2179.5,
+          "top": 149.6,
+          "bottom": 2171.5,
           "height": 2021.9,
           "width": 952,
           "left": 292,
@@ -89,8 +89,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 222.6,
-          "bottom": 321.7,
+          "top": 214.6,
+          "bottom": 313.7,
           "height": 99.1,
           "width": 904,
           "left": 316,
@@ -98,8 +98,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 2098.5,
-          "bottom": 2159.5,
+          "top": 2090.5,
+          "bottom": 2151.5,
           "height": 61,
           "width": 904,
           "left": 316,
@@ -112,8 +112,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 157.6,
-        "bottom": 2179.5,
+        "top": 149.6,
+        "bottom": 2171.5,
         "height": 2021.9,
         "width": 952,
         "left": 292,
@@ -198,8 +198,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 292,
@@ -207,8 +207,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 157.6,
-          "bottom": 2200.6,
+          "top": 149.6,
+          "bottom": 2192.6,
           "height": 2043,
           "width": 696,
           "left": 292,
@@ -216,8 +216,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 222.6,
-          "bottom": 330.4,
+          "top": 214.6,
+          "bottom": 322.4,
           "height": 107.8,
           "width": 648,
           "left": 316,
@@ -225,8 +225,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 2119.6,
-          "bottom": 2180.6,
+          "top": 2111.6,
+          "bottom": 2172.6,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -239,8 +239,8 @@
       "id": "layout.1024x768.card",
       "pass": true,
       "detail": {
-        "top": 157.6,
-        "bottom": 2200.6,
+        "top": 149.6,
+        "bottom": 2192.6,
         "height": 2043,
         "width": 696,
         "left": 292,
@@ -304,9 +304,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Riwayat tindakan:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -325,8 +323,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 72,
-          "bottom": 133.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 36,
@@ -334,8 +332,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 153.6,
-          "bottom": 3125.5,
+          "top": 149.6,
+          "bottom": 3121.5,
           "height": 2971.9,
           "width": 696,
           "left": 36,
@@ -343,8 +341,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 218.6,
-          "bottom": 370.6,
+          "top": 214.6,
+          "bottom": 366.6,
           "height": 152,
           "width": 648,
           "left": 60,
@@ -352,8 +350,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3044.5,
-          "bottom": 3105.5,
+          "top": 3040.5,
+          "bottom": 3101.5,
           "height": 61,
           "width": 648,
           "left": 60,
@@ -366,8 +364,8 @@
       "id": "layout.768x1024.card",
       "pass": true,
       "detail": {
-        "top": 153.6,
-        "bottom": 3125.5,
+        "top": 149.6,
+        "bottom": 3121.5,
         "height": 2971.9,
         "width": 696,
         "left": 36,
@@ -431,9 +429,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Riwayat tindakan:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -452,8 +448,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 68,
-          "bottom": 147.1,
+          "top": 64,
+          "bottom": 143.1,
           "height": 79.1,
           "width": 328,
           "left": 16,
@@ -461,8 +457,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 167.1,
-          "bottom": 3405.5,
+          "top": 163.1,
+          "bottom": 3401.5,
           "height": 3238.4,
           "width": 328,
           "left": 16,
@@ -470,8 +466,8 @@
           "padding": "18px 16px 14px"
         },
         "row": {
-          "top": 226.1,
-          "bottom": 445,
+          "top": 222.1,
+          "bottom": 441,
           "height": 218.9,
           "width": 296,
           "left": 32,
@@ -479,8 +475,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3302.5,
-          "bottom": 3391.5,
+          "top": 3298.5,
+          "bottom": 3387.5,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -493,8 +489,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 167.1,
-        "bottom": 3405.5,
+        "top": 163.1,
+        "bottom": 3401.5,
         "height": 3238.4,
         "width": 328,
         "left": 16,
@@ -812,8 +808,8 @@
         "contrast": 5.67,
         "failures": [],
         "notice": {
-          "top": 157.6,
-          "bottom": 253.9,
+          "top": 149.6,
+          "bottom": 245.9,
           "height": 96.3,
           "width": 952,
           "left": 292,
@@ -821,8 +817,8 @@
           "padding": "12px 14px"
         },
         "list": {
-          "top": 269.9,
-          "bottom": 948.6,
+          "top": 261.9,
+          "bottom": 940.6,
           "height": 678.8,
           "width": 952,
           "left": 292,
@@ -1465,7 +1461,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "failures": []
       }
     },
@@ -1696,8 +1692,8 @@
       "rowLinkWidth": 140,
       "rowInnerWidth": 904,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -1706,8 +1702,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 157.6,
-        "bottom": 2179.5,
+        "top": 149.6,
+        "bottom": 2171.5,
         "height": 2021.9,
         "width": 952,
         "left": 292,
@@ -1715,8 +1711,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 222.6,
-        "bottom": 321.7,
+        "top": 214.6,
+        "bottom": 313.7,
         "height": 99.1,
         "width": 904,
         "left": 316,
@@ -1724,8 +1720,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 2098.5,
-        "bottom": 2159.5,
+        "top": 2090.5,
+        "bottom": 2151.5,
         "height": 61,
         "width": 904,
         "left": 316,
@@ -1763,8 +1759,8 @@
       "rowLinkWidth": 140,
       "rowInnerWidth": 648,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 292,
@@ -1773,8 +1769,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 157.6,
-        "bottom": 2200.6,
+        "top": 149.6,
+        "bottom": 2192.6,
         "height": 2043,
         "width": 696,
         "left": 292,
@@ -1782,8 +1778,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 222.6,
-        "bottom": 330.4,
+        "top": 214.6,
+        "bottom": 322.4,
         "height": 107.8,
         "width": 648,
         "left": 316,
@@ -1791,8 +1787,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 2119.6,
-        "bottom": 2180.6,
+        "top": 2111.6,
+        "bottom": 2172.6,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -1821,17 +1817,15 @@
       "contrastMin": 5.99,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Riwayat tindakan:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "rowCols": 1,
       "rowTimeAlign": "start",
       "rowLinkWidth": 648,
       "rowInnerWidth": 648,
       "headerRect": {
-        "top": 72,
-        "bottom": 133.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 36,
@@ -1840,8 +1834,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 153.6,
-        "bottom": 3125.5,
+        "top": 149.6,
+        "bottom": 3121.5,
         "height": 2971.9,
         "width": 696,
         "left": 36,
@@ -1849,8 +1843,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 218.6,
-        "bottom": 370.6,
+        "top": 214.6,
+        "bottom": 366.6,
         "height": 152,
         "width": 648,
         "left": 60,
@@ -1858,8 +1852,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3044.5,
-        "bottom": 3105.5,
+        "top": 3040.5,
+        "bottom": 3101.5,
         "height": 61,
         "width": 648,
         "left": 60,
@@ -1888,17 +1882,15 @@
       "contrastMin": 5.99,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Riwayat tindakan:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "rowCols": 1,
       "rowTimeAlign": "start",
       "rowLinkWidth": 296,
       "rowInnerWidth": 296,
       "headerRect": {
-        "top": 68,
-        "bottom": 147.1,
+        "top": 64,
+        "bottom": 143.1,
         "height": 79.1,
         "width": 328,
         "left": 16,
@@ -1907,8 +1899,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 167.1,
-        "bottom": 3405.5,
+        "top": 163.1,
+        "bottom": 3401.5,
         "height": 3238.4,
         "width": 328,
         "left": 16,
@@ -1916,8 +1908,8 @@
         "padding": "18px 16px 14px"
       },
       "rowRect": {
-        "top": 226.1,
-        "bottom": 445,
+        "top": 222.1,
+        "bottom": 441,
         "height": 218.9,
         "width": 296,
         "left": 32,
@@ -1925,8 +1917,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3302.5,
-        "bottom": 3391.5,
+        "top": 3298.5,
+        "bottom": 3387.5,
         "height": 89,
         "width": 296,
         "left": 32,
@@ -1964,8 +1956,8 @@
       "rowLinkWidth": 140,
       "rowInnerWidth": 904,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -1973,8 +1965,8 @@
         "padding": "0px"
       },
       "noticeRect": {
-        "top": 157.6,
-        "bottom": 253.9,
+        "top": 149.6,
+        "bottom": 245.9,
         "height": 96.3,
         "width": 952,
         "left": 292,
@@ -1982,8 +1974,8 @@
         "padding": "12px 14px"
       },
       "listRect": {
-        "top": 269.9,
-        "bottom": 948.6,
+        "top": 261.9,
+        "bottom": 940.6,
         "height": 678.8,
         "width": 952,
         "left": 292,
@@ -1991,8 +1983,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 334.9,
-        "bottom": 434,
+        "top": 326.9,
+        "bottom": 426,
         "height": 99.1,
         "width": 904,
         "left": 316,
@@ -2016,17 +2008,15 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Riwayat tindakan:page"
-      ],
+      "activeNav": [],
       "rows": 6,
       "rowCols": 1,
       "rowTimeAlign": "start",
       "rowLinkWidth": 296,
       "rowInnerWidth": 296,
       "headerRect": {
-        "top": 68,
-        "bottom": 147.1,
+        "top": 64,
+        "bottom": 143.1,
         "height": 79.1,
         "width": 328,
         "left": 16,
@@ -2034,8 +2024,8 @@
         "padding": "0px"
       },
       "noticeRect": {
-        "top": 167.1,
-        "bottom": 263.4,
+        "top": 163.1,
+        "bottom": 259.4,
         "height": 96.3,
         "width": 328,
         "left": 16,
@@ -2043,8 +2033,8 @@
         "padding": "12px 14px"
       },
       "listRect": {
-        "top": 279.4,
-        "bottom": 1330.1,
+        "top": 275.4,
+        "bottom": 1326.1,
         "height": 1050.7,
         "width": 328,
         "left": 16,
@@ -2052,8 +2042,8 @@
         "padding": "18px 16px 14px"
       },
       "rowRect": {
-        "top": 338.4,
-        "bottom": 557.3,
+        "top": 334.4,
+        "bottom": 553.3,
         "height": 218.9,
         "width": 296,
         "left": 32,

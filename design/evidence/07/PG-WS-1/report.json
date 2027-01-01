@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2026-12-31T17:11:32.572Z",
+  "generatedAt": "2027-01-01T19:12:16.616Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -123,7 +123,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -172,7 +172,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.29,
+        "min": 6.15,
         "failures": []
       }
     },
@@ -203,8 +203,8 @@
       "id": "fold.360.summary",
       "pass": true,
       "detail": {
-        "top": 267.1,
-        "bottom": 564.8,
+        "top": 263.1,
+        "bottom": 560.8,
         "height": 297.7,
         "width": 328
       }
@@ -212,18 +212,158 @@
     {
       "id": "shell.1024.sidebar",
       "pass": true,
-      "detail": "sidebar visible 256 wide, no menu button"
+      "detail": {
+        "aside": true,
+        "trigger": true,
+        "header": true,
+        "crumb": "WorkspaceDashboard",
+        "oldMenu": false
+      }
     },
     {
-      "id": "shell.768.drawer",
+      "id": "shell.breadcrumb.detail",
       "pass": true,
-      "detail": "sidebar hidden, menu button visible"
+      "detail": {
+        "items": [
+          "Workspace",
+          "Proposal",
+          "Tinjau proposal"
+        ],
+        "links": [
+          {
+            "text": "Workspace",
+            "href": "/"
+          },
+          {
+            "text": "Proposal",
+            "href": "/proposals"
+          }
+        ],
+        "current": "Tinjau proposal",
+        "chip": "Studio Averil"
+      }
+    },
+    {
+      "id": "shell.sticky",
+      "pass": true,
+      "detail": {
+        "scrollY": 420,
+        "top": 0,
+        "height": 56,
+        "position": "sticky",
+        "crumbVisible": true,
+        "crumbLinksVisible": 0,
+        "current": "Dashboard",
+        "overflowX": 0
+      }
+    },
+    {
+      "id": "shell.768.sheetMode",
+      "pass": true,
+      "detail": {
+        "asides": 0,
+        "triggerLabel": "Buka menu navigasi",
+        "triggerBox": [
+          44,
+          44
+        ],
+        "breadcrumbLinksVisible": 1,
+        "current": "Dashboard",
+        "chipVisible": 0,
+        "overflowX": 0
+      }
+    },
+    {
+      "id": "shell.collapse.rail",
+      "pass": true,
+      "detail": {
+        "width": 48,
+        "state": "collapsed",
+        "cookie": "sidebar_state=false",
+        "triggerLabel": "Lebarkan sidebar",
+        "triggerExpanded": "false",
+        "railLinks": [
+          {
+            "text": "Dashboard",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Klien",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Proyek",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Invoice",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Proposal",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Pembayaran",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Riwayat tindakan",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Keamanan akun",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "labelsHidden": true,
+        "brandMark": 2,
+        "logoutIcon": true
+      }
+    },
+    {
+      "id": "shell.collapse.tooltip",
+      "pass": true,
+      "detail": {
+        "text": "Klien",
+        "hidden": false,
+        "state": "delayed-open",
+        "display": "block",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(15, 23, 42)"
+      }
+    },
+    {
+      "id": "shell.collapse.cookie",
+      "pass": true,
+      "detail": {
+        "width": 48,
+        "state": "collapsed"
+      }
+    },
+    {
+      "id": "shell.collapse.shortcut",
+      "pass": true,
+      "detail": {
+        "width": 256,
+        "state": "expanded",
+        "cookie": "sidebar_state=true",
+        "triggerExpanded": "true"
+      }
     },
     {
       "id": "brand.mark",
       "pass": true,
       "detail": {
-        "asideMark": 1,
+        "asideMark": 2,
         "asideText": "Tagihin",
         "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
         "jakartaFaces": [
@@ -242,7 +382,7 @@
       "id": "brand.font",
       "pass": true,
       "detail": {
-        "asideMark": 1,
+        "asideMark": 2,
         "asideText": "Tagihin",
         "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
         "jakartaFaces": [
@@ -261,7 +401,7 @@
       "id": "brand.theme",
       "pass": true,
       "detail": {
-        "asideMark": 1,
+        "asideMark": 2,
         "asideText": "Tagihin",
         "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
         "jakartaFaces": [
@@ -530,14 +670,24 @@
       "id": "keyboard.mobileOpen",
       "pass": true,
       "detail": {
-        "expanded": "true",
+        "initial": {
+          "asides": 0,
+          "label": "Buka menu navigasi"
+        },
+        "asides": 1,
         "visibility": "visible",
+        "display": "flex",
         "x": 0,
-        "w": 308,
-        "scrim": true,
-        "bodyOverflow": "hidden",
+        "w": 288,
+        "h": 640,
+        "overlay": true,
+        "dialog": true,
+        "expanded": "true",
+        "locked": "1",
         "focusInAside": true,
-        "active": "Tagihin"
+        "active": "Dashboard",
+        "title": "Navigasi workspace",
+        "logout": true
       }
     },
     {
@@ -552,25 +702,27 @@
       "id": "keyboard.mobileEscape",
       "pass": true,
       "detail": {
+        "asides": 0,
         "expanded": "false",
-        "visibility": "hidden",
-        "bodyOverflow": "",
-        "focusOnMenu": true
+        "label": "Buka menu navigasi",
+        "locked": null,
+        "focusOnTrigger": true
       }
     },
     {
       "id": "keyboard.mobileScrim",
       "pass": true,
       "detail": {
-        "visibility": "hidden",
-        "focusOnMenu": true
+        "asides": 0,
+        "expanded": "false",
+        "focusOnTrigger": true
       }
     },
     {
       "id": "keyboard.mobileLinkClose",
       "pass": true,
       "detail": {
-        "visibility": "hidden",
+        "asides": 0,
         "expanded": "false"
       }
     },
@@ -598,6 +750,9 @@
     "dashboard_default_1024x768.png",
     "dashboard_default_768x1024.png",
     "dashboard_default_360x640.png",
+    "state_header_sticky_scrolled_360x640.png",
+    "state_sidebar_collapsed_1280x800.png",
+    "state_sidebar_collapsed_tooltip_1280x800.png",
     "state_filtered_1280x800.png",
     "state_pagination_page3_1280x800.png",
     "state_submitting_1280x800.png",
@@ -635,26 +790,26 @@
       "nestedCards": 0,
       "folds": {
         "h1": {
-          "top": 76,
-          "bottom": 109.6,
+          "top": 68,
+          "bottom": 101.6,
           "height": 33.6,
           "width": 394.3
         },
         "moneyPanel": {
-          "top": 197.6,
-          "bottom": 357.3,
+          "top": 189.6,
+          "bottom": 349.3,
           "height": 159.8,
           "width": 952
         },
         "firstQueueRow": {
-          "top": 458.3,
-          "bottom": 561.1,
+          "top": 450.3,
+          "bottom": 553.1,
           "height": 102.8,
           "width": 566.5
         },
         "previewCard": {
-          "top": 381.3,
-          "bottom": 988.1,
+          "top": 373.3,
+          "bottom": 980.1,
           "height": 606.8,
           "width": 365.5
         }
@@ -678,26 +833,26 @@
       "nestedCards": 0,
       "folds": {
         "h1": {
-          "top": 76,
-          "bottom": 109.6,
+          "top": 68,
+          "bottom": 101.6,
           "height": 33.6,
           "width": 394.3
         },
         "moneyPanel": {
-          "top": 197.6,
-          "bottom": 486,
+          "top": 189.6,
+          "bottom": 478,
           "height": 288.4,
           "width": 696
         },
         "firstQueueRow": {
-          "top": 587,
-          "bottom": 689.8,
+          "top": 579,
+          "bottom": 681.8,
           "height": 102.8,
           "width": 696
         },
         "previewCard": {
-          "top": 1181,
-          "bottom": 1690.8,
+          "top": 1173,
+          "bottom": 1682.8,
           "height": 509.9,
           "width": 696
         }
@@ -716,31 +871,31 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
         "h1": {
-          "top": 72,
-          "bottom": 105.6,
+          "top": 68,
+          "bottom": 101.6,
           "height": 33.6,
           "width": 394.3
         },
         "moneyPanel": {
-          "top": 193.6,
-          "bottom": 482,
+          "top": 189.6,
+          "bottom": 478,
           "height": 288.4,
           "width": 696
         },
         "firstQueueRow": {
-          "top": 583,
-          "bottom": 685.8,
+          "top": 579,
+          "bottom": 681.8,
           "height": 102.8,
           "width": 696
         },
         "previewCard": {
-          "top": 1177,
-          "bottom": 1686.8,
+          "top": 1173,
+          "bottom": 1682.8,
           "height": 509.9,
           "width": 696
         }
@@ -759,31 +914,31 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.29,
+      "contrastMin": 6.15,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
         "h1": {
-          "top": 68,
-          "bottom": 97.1,
+          "top": 64,
+          "bottom": 93.1,
           "height": 29.1,
           "width": 328
         },
         "moneyPanel": {
-          "top": 267.1,
-          "bottom": 564.8,
+          "top": 263.1,
+          "bottom": 560.8,
           "height": 297.7,
           "width": 328
         },
         "firstQueueRow": {
-          "top": 697.8,
-          "bottom": 842.6,
+          "top": 693.8,
+          "bottom": 838.6,
           "height": 144.8,
           "width": 328
         },
         "previewCard": {
-          "top": 1539.6,
-          "bottom": 2134.4,
+          "top": 1535.6,
+          "bottom": 2130.4,
           "height": 594.8,
           "width": 328
         }
@@ -959,27 +1114,39 @@
     },
     "pagination": "http://127.0.0.1:3002/?limit=2&page=2",
     "mobileOpen": {
-      "expanded": "true",
+      "initial": {
+        "asides": 0,
+        "label": "Buka menu navigasi"
+      },
+      "asides": 1,
       "visibility": "visible",
+      "display": "flex",
       "x": 0,
-      "w": 308,
-      "scrim": true,
-      "bodyOverflow": "hidden",
+      "w": 288,
+      "h": 640,
+      "overlay": true,
+      "dialog": true,
+      "expanded": "true",
+      "locked": "1",
       "focusInAside": true,
-      "active": "Tagihin"
+      "active": "Dashboard",
+      "title": "Navigasi workspace",
+      "logout": true
     },
     "mobileEscape": {
+      "asides": 0,
       "expanded": "false",
-      "visibility": "hidden",
-      "bodyOverflow": "",
-      "focusOnMenu": true
+      "label": "Buka menu navigasi",
+      "locked": null,
+      "focusOnTrigger": true
     },
     "mobileScrim": {
-      "visibility": "hidden",
-      "focusOnMenu": true
+      "asides": 0,
+      "expanded": "false",
+      "focusOnTrigger": true
     },
     "mobileLinkClose": {
-      "visibility": "hidden",
+      "asides": 0,
       "expanded": "false"
     }
   },
@@ -993,8 +1160,130 @@
     }
   },
   "consoleErrors": [],
+  "shell": {
+    "desktop1024": {
+      "aside": true,
+      "trigger": true,
+      "header": true,
+      "crumb": "WorkspaceDashboard",
+      "oldMenu": false
+    },
+    "breadcrumbDetail": {
+      "items": [
+        "Workspace",
+        "Proposal",
+        "Tinjau proposal"
+      ],
+      "links": [
+        {
+          "text": "Workspace",
+          "href": "/"
+        },
+        {
+          "text": "Proposal",
+          "href": "/proposals"
+        }
+      ],
+      "current": "Tinjau proposal",
+      "chip": "Studio Averil"
+    },
+    "sticky": {
+      "scrollY": 420,
+      "top": 0,
+      "height": 56,
+      "position": "sticky",
+      "crumbVisible": true,
+      "crumbLinksVisible": 0,
+      "current": "Dashboard",
+      "overflowX": 0
+    },
+    "tablet": {
+      "asides": 0,
+      "triggerLabel": "Buka menu navigasi",
+      "triggerBox": [
+        44,
+        44
+      ],
+      "breadcrumbLinksVisible": 1,
+      "current": "Dashboard",
+      "chipVisible": 0,
+      "overflowX": 0
+    },
+    "collapse": {
+      "collapsed": {
+        "width": 48,
+        "state": "collapsed",
+        "cookie": "sidebar_state=false",
+        "triggerLabel": "Lebarkan sidebar",
+        "triggerExpanded": "false",
+        "railLinks": [
+          {
+            "text": "Dashboard",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Klien",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Proyek",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Invoice",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Proposal",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Pembayaran",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Riwayat tindakan",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "text": "Keamanan akun",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "labelsHidden": true,
+        "brandMark": 2,
+        "logoutIcon": true
+      },
+      "tooltip": {
+        "text": "Klien",
+        "hidden": false,
+        "state": "delayed-open",
+        "display": "block",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(15, 23, 42)"
+      },
+      "reload": {
+        "width": 48,
+        "state": "collapsed"
+      },
+      "expanded": {
+        "width": 256,
+        "state": "expanded",
+        "cookie": "sidebar_state=true",
+        "triggerExpanded": "true"
+      }
+    }
+  },
   "brand": {
-    "asideMark": 1,
+    "asideMark": 2,
     "asideText": "Tagihin",
     "bodyFont": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\", \"Segoe UI\", system-ui, sans-serif",
     "jakartaFaces": [
@@ -1009,6 +1298,6 @@
     "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
   },
   "failuresCount": 0,
-  "passed": 75,
-  "total": 75
+  "passed": 81,
+  "total": 81
 }

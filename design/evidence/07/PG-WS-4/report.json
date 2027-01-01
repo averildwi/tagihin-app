@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-4",
-  "generatedAt": "2027-01-01T07:29:54.538Z",
+  "generatedAt": "2027-01-01T19:17:07.509Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -67,8 +67,8 @@
       "pass": true,
       "detail": {
         "back": {
-          "top": 76,
-          "bottom": 120,
+          "top": 68,
+          "bottom": 112,
           "height": 44,
           "width": 172.4,
           "left": 280,
@@ -76,8 +76,8 @@
           "padding": "0px 10px"
         },
         "header": {
-          "top": 134,
-          "bottom": 221.6,
+          "top": 126,
+          "bottom": 213.6,
           "height": 87.6,
           "width": 952,
           "left": 292,
@@ -85,8 +85,8 @@
           "padding": "0px"
         },
         "card": {
-          "top": 241.6,
-          "bottom": 934.3,
+          "top": 233.6,
+          "bottom": 926.3,
           "height": 692.8,
           "width": 952,
           "left": 292,
@@ -99,8 +99,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 241.6,
-        "bottom": 934.3,
+        "top": 233.6,
+        "bottom": 926.3,
         "height": 692.8,
         "width": 952,
         "left": 292,
@@ -172,8 +172,8 @@
       "pass": true,
       "detail": {
         "back": {
-          "top": 76,
-          "bottom": 120,
+          "top": 68,
+          "bottom": 112,
           "height": 44,
           "width": 172.4,
           "left": 280,
@@ -181,8 +181,8 @@
           "padding": "0px 10px"
         },
         "header": {
-          "top": 134,
-          "bottom": 221.6,
+          "top": 126,
+          "bottom": 213.6,
           "height": 87.6,
           "width": 696,
           "left": 292,
@@ -190,8 +190,8 @@
           "padding": "0px"
         },
         "card": {
-          "top": 241.6,
-          "bottom": 953.2,
+          "top": 233.6,
+          "bottom": 945.2,
           "height": 711.6,
           "width": 696,
           "left": 292,
@@ -247,9 +247,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Proyek:location"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -264,8 +262,8 @@
       "pass": true,
       "detail": {
         "back": {
-          "top": 72,
-          "bottom": 116,
+          "top": 68,
+          "bottom": 112,
           "height": 44,
           "width": 172.4,
           "left": 24,
@@ -273,8 +271,8 @@
           "padding": "0px 10px"
         },
         "header": {
-          "top": 130,
-          "bottom": 217.6,
+          "top": 126,
+          "bottom": 213.6,
           "height": 87.6,
           "width": 696,
           "left": 36,
@@ -282,8 +280,8 @@
           "padding": "0px"
         },
         "card": {
-          "top": 237.6,
-          "bottom": 1219.4,
+          "top": 233.6,
+          "bottom": 1215.4,
           "height": 981.8,
           "width": 696,
           "left": 36,
@@ -339,9 +337,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Proyek:location"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -356,8 +352,8 @@
       "pass": true,
       "detail": {
         "back": {
-          "top": 68,
-          "bottom": 112,
+          "top": 64,
+          "bottom": 108,
           "height": 44,
           "width": 172.4,
           "left": 4,
@@ -365,8 +361,8 @@
           "padding": "0px 10px"
         },
         "header": {
-          "top": 126,
-          "bottom": 209.1,
+          "top": 122,
+          "bottom": 205.1,
           "height": 83.1,
           "width": 328,
           "left": 16,
@@ -374,8 +370,8 @@
           "padding": "0px"
         },
         "card": {
-          "top": 227.1,
-          "bottom": 1234.6,
+          "top": 223.1,
+          "bottom": 1230.6,
           "height": 1007.5,
           "width": 328,
           "left": 16,
@@ -388,8 +384,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 227.1,
-        "bottom": 1234.6,
+        "top": 223.1,
+        "bottom": 1230.6,
         "height": 1007.5,
         "width": 328,
         "left": 16,
@@ -491,7 +487,7 @@
       "id": "state.confirmSuccess",
       "pass": true,
       "detail": {
-        "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 1 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
+        "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 2 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
         "badge": "Siap ditagih",
         "alert": "Progres dikonfirmasi.",
         "alertTone": "success",
@@ -539,7 +535,7 @@
         "secondCode": 200,
         "id": "d00d0000-0000-4000-8000-000000000202",
         "sameConfirmedAt": true,
-        "confirmedAt": "2027-01-01T07:30:00.857Z"
+        "confirmedAt": "2027-01-01T19:17:13.026Z"
       }
     },
     {
@@ -683,8 +679,8 @@
         "targets": [],
         "contrast": 5.67,
         "panel": {
-          "top": 617.8,
-          "bottom": 909.5,
+          "top": 621.8,
+          "bottom": 913.5,
           "height": 291.7,
           "width": 296,
           "left": 32,
@@ -1119,7 +1115,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "h1": 1,
         "text": "Audit merek"
       }
@@ -1287,8 +1283,8 @@
       "rows": 5,
       "firstRowCols": 2,
       "backRect": {
-        "top": 76,
-        "bottom": 120,
+        "top": 68,
+        "bottom": 112,
         "height": 44,
         "width": 172.4,
         "left": 280,
@@ -1296,8 +1292,8 @@
         "padding": "0px 10px"
       },
       "headerRect": {
-        "top": 134,
-        "bottom": 221.6,
+        "top": 126,
+        "bottom": 213.6,
         "height": 87.6,
         "width": 952,
         "left": 292,
@@ -1305,8 +1301,8 @@
         "padding": "0px"
       },
       "cardRect": {
-        "top": 241.6,
-        "bottom": 934.3,
+        "top": 233.6,
+        "bottom": 926.3,
         "height": 692.8,
         "width": 952,
         "left": 292,
@@ -1336,8 +1332,8 @@
       "rows": 5,
       "firstRowCols": 2,
       "backRect": {
-        "top": 76,
-        "bottom": 120,
+        "top": 68,
+        "bottom": 112,
         "height": 44,
         "width": 172.4,
         "left": 280,
@@ -1345,8 +1341,8 @@
         "padding": "0px 10px"
       },
       "headerRect": {
-        "top": 134,
-        "bottom": 221.6,
+        "top": 126,
+        "bottom": 213.6,
         "height": 87.6,
         "width": 696,
         "left": 292,
@@ -1354,8 +1350,8 @@
         "padding": "0px"
       },
       "cardRect": {
-        "top": 241.6,
-        "bottom": 953.2,
+        "top": 233.6,
+        "bottom": 945.2,
         "height": 711.6,
         "width": 696,
         "left": 292,
@@ -1379,14 +1375,12 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proyek:location"
-      ],
+      "activeNav": [],
       "rows": 5,
       "firstRowCols": 1,
       "backRect": {
-        "top": 72,
-        "bottom": 116,
+        "top": 68,
+        "bottom": 112,
         "height": 44,
         "width": 172.4,
         "left": 24,
@@ -1394,8 +1388,8 @@
         "padding": "0px 10px"
       },
       "headerRect": {
-        "top": 130,
-        "bottom": 217.6,
+        "top": 126,
+        "bottom": 213.6,
         "height": 87.6,
         "width": 696,
         "left": 36,
@@ -1403,8 +1397,8 @@
         "padding": "0px"
       },
       "cardRect": {
-        "top": 237.6,
-        "bottom": 1219.4,
+        "top": 233.6,
+        "bottom": 1215.4,
         "height": 981.8,
         "width": 696,
         "left": 36,
@@ -1428,14 +1422,12 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Proyek:location"
-      ],
+      "activeNav": [],
       "rows": 5,
       "firstRowCols": 1,
       "backRect": {
-        "top": 68,
-        "bottom": 112,
+        "top": 64,
+        "bottom": 108,
         "height": 44,
         "width": 172.4,
         "left": 4,
@@ -1443,8 +1435,8 @@
         "padding": "0px 10px"
       },
       "headerRect": {
-        "top": 126,
-        "bottom": 209.1,
+        "top": 122,
+        "bottom": 205.1,
         "height": 83.1,
         "width": 328,
         "left": 16,
@@ -1452,8 +1444,8 @@
         "padding": "0px"
       },
       "cardRect": {
-        "top": 227.1,
-        "bottom": 1234.6,
+        "top": 223.1,
+        "bottom": 1230.6,
         "height": 1007.5,
         "width": 328,
         "left": 16,
@@ -1529,7 +1521,7 @@
       "id": "d00d0000-0000-4000-8000-000000000202"
     },
     "confirmSuccess": {
-      "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 1 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
+      "text": "Revisi desain Siap ditagih Rp 800.000 Syarat progres: Revisi desain disetujui Progres dikonfirmasi 2 Jan 2027 Progres dikonfirmasi. Terbitkan invoice",
       "badge": "Siap ditagih",
       "alert": "Progres dikonfirmasi.",
       "alertTone": "success",
@@ -1836,7 +1828,7 @@
       "secondCode": 200,
       "id": "d00d0000-0000-4000-8000-000000000202",
       "sameConfirmedAt": true,
-      "confirmedAt": "2027-01-01T07:30:00.857Z"
+      "confirmedAt": "2027-01-01T19:17:13.026Z"
     }
   },
   "keyboard": {},

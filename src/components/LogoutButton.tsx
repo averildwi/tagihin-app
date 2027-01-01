@@ -6,14 +6,20 @@ import { LogOut } from 'lucide-react';
 import { AUTH_COPY } from '@/lib/api/auth';
 import { ButtonApp } from './tagihin/button-app';
 import { InlineNotice } from './tagihin/inline-notice';
+import { Tooltip, TooltipContent, TooltipTrigger } from './tagihin/tooltip';
 import { cn } from './tagihin/cn';
 
 export function LogoutButton({
   variant = 'ghost',
   className,
+  iconOnly = false,
+  tooltip,
 }: {
   variant?: 'ghost' | 'soft';
   className?: string;
+  /** 44x44 icon-only trigger used on the collapsed sidebar rail. */
+  iconOnly?: boolean;
+  tooltip?: string;
 }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
@@ -47,25 +53,52 @@ export function LogoutButton({
     }
   }
 
+  const button = (
+    <ButtonApp
+      type="button"
+      variant={variant}
+      size={iconOnly ? 'icon' : 'default'}
+      onClick={() => void logout()}
+      disabled={busy}
+      aria-busy={busy || undefined}
+      aria-disabled={busy || undefined}
+      aria-label={iconOnly ? (busy ? 'Sedang keluar dari perangkat ini.' : 'Keluar dari perangkat ini') : undefined}
+      isLoading={busy}
+      leftIcon={
+        <LogOut
+          className={iconOnly ? 'size-[18px] shrink-0' : 'size-4 shrink-0'}
+          strokeWidth={1.8}
+          aria-hidden="true"
+        />
+      }
+      className={iconOnly ? undefined : 'justify-start'}
+    >
+      {iconOnly ? null : busy ? 'Sedang keluar.' : 'Keluar dari perangkat ini'}
+    </ButtonApp>
+  );
+
   return (
-    <div className={cn('min-w-0', className)}>
-      <ButtonApp
-        type="button"
-        variant={variant}
-        onClick={() => void logout()}
-        disabled={busy}
-        aria-busy={busy || undefined}
-        isLoading={busy}
-        leftIcon={<LogOut className="size-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />}
-        className="justify-start"
-      >
-        {busy ? 'Sedang keluar.' : 'Keluar dari perangkat ini'}
-      </ButtonApp>
+    <div className={cn('min-w-0', iconOnly && 'relative inline-flex', className)}>
+      {iconOnly && tooltip ? (
+        <Tooltip>
+          <TooltipTrigger asChild>{button}</TooltipTrigger>
+          <TooltipContent side="right">{tooltip}</TooltipContent>
+        </Tooltip>
+      ) : (
+        button
+      )}
       <p role="status" aria-live="polite" className="sr-only">
         {busy ? 'Sedang keluar dari perangkat ini.' : ''}
       </p>
       {error ? (
-        <InlineNotice tone="danger" className="mt-1.5">
+        <InlineNotice
+          tone="danger"
+          className={
+            iconOnly
+              ? 'absolute bottom-full left-0 z-40 mb-2 w-60 rounded-control bg-surface p-2 shadow-card'
+              : 'mt-1.5'
+          }
+        >
           {error}
         </InlineNotice>
       ) : null}

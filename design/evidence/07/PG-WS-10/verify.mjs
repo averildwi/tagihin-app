@@ -313,7 +313,7 @@ try {
     check(`geometry.${name}.nestedCards`, g.nestedCards === 0, g.nestedCards);
     check(`geometry.${name}.oneH1`, g.h1 === 1 && g.h1Text === 'Audit', { h1: g.h1, text: g.h1Text });
     check(`geometry.${name}.noPrimary`, g.filledPrimary === 0, g.filledPrimary);
-    check(`geometry.${name}.activeNav`, g.activeNav.length === 1 && g.activeNav[0] === 'Riwayat tindakan:page', g.activeNav);
+    check(`geometry.${name}.activeNav`, width >= 1024 ? g.activeNav.length === 1 && g.activeNav[0] === 'Riwayat tindakan:page' : g.activeNav.length === 0, g.activeNav);
     check(`geometry.${name}.rows`, g.rows === 20, g.rows);
     check(`geometry.${name}.rowCols`, g.rowCols === (width >= 1024 ? 2 : 1), { rowCols: g.rowCols });
     check(`geometry.${name}.order`, Boolean(g.headerRect && g.listRect && g.rowRect && g.paginationRect && g.headerRect.bottom <= g.listRect.top + 1 && g.listRect.top <= g.rowRect.top + 1 && g.rowRect.bottom <= g.paginationRect.top + 1), { header: g.headerRect, list: g.listRect, row: g.rowRect, pagination: g.paginationRect });

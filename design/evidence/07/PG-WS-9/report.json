@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-9",
-  "generatedAt": "2027-01-01T13:08:31.271Z",
+  "generatedAt": "2027-01-01T19:20:01.226Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -78,8 +78,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 952,
           "left": 292,
@@ -87,8 +87,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 281.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 952,
           "left": 292,
@@ -96,8 +96,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 297.6,
-          "bottom": 2087.5,
+          "top": 289.6,
+          "bottom": 2079.5,
           "height": 1789.9,
           "width": 952,
           "left": 292,
@@ -105,8 +105,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 362.6,
-          "bottom": 445.4,
+          "top": 354.6,
+          "bottom": 437.4,
           "height": 82.8,
           "width": 904,
           "left": 316,
@@ -114,8 +114,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 2006.5,
-          "bottom": 2067.5,
+          "top": 1998.5,
+          "bottom": 2059.5,
           "height": 61,
           "width": 904,
           "left": 316,
@@ -128,8 +128,8 @@
       "id": "layout.1280.card",
       "pass": true,
       "detail": {
-        "top": 297.6,
-        "bottom": 2087.5,
+        "top": 289.6,
+        "bottom": 2079.5,
         "height": 1789.9,
         "width": 952,
         "left": 292,
@@ -221,8 +221,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 76,
-          "bottom": 137.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 292,
@@ -230,8 +230,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 157.6,
-          "bottom": 281.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 696,
           "left": 292,
@@ -239,8 +239,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 297.6,
-          "bottom": 2238.2,
+          "top": 289.6,
+          "bottom": 2230.2,
           "height": 1940.6,
           "width": 696,
           "left": 292,
@@ -248,8 +248,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 362.6,
-          "bottom": 464.3,
+          "top": 354.6,
+          "bottom": 456.3,
           "height": 101.7,
           "width": 648,
           "left": 316,
@@ -257,8 +257,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 2157.2,
-          "bottom": 2218.2,
+          "top": 2149.2,
+          "bottom": 2210.2,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -271,8 +271,8 @@
       "id": "layout.1024x768.card",
       "pass": true,
       "detail": {
-        "top": 297.6,
-        "bottom": 2238.2,
+        "top": 289.6,
+        "bottom": 2230.2,
         "height": 1940.6,
         "width": 696,
         "left": 292,
@@ -336,9 +336,7 @@
     {
       "id": "geometry.768x1024.activeNav",
       "pass": true,
-      "detail": [
-        "Pembayaran:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.768x1024.rows",
@@ -364,8 +362,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 72,
-          "bottom": 133.6,
+          "top": 68,
+          "bottom": 129.6,
           "height": 61.6,
           "width": 696,
           "left": 36,
@@ -373,8 +371,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 153.6,
-          "bottom": 277.6,
+          "top": 149.6,
+          "bottom": 273.6,
           "height": 124,
           "width": 696,
           "left": 36,
@@ -382,8 +380,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 293.6,
-          "bottom": 3282.8,
+          "top": 289.6,
+          "bottom": 3278.8,
           "height": 2989.3,
           "width": 696,
           "left": 36,
@@ -391,8 +389,8 @@
           "padding": "24px 24px 20px"
         },
         "row": {
-          "top": 358.6,
-          "bottom": 497.4,
+          "top": 354.6,
+          "bottom": 493.4,
           "height": 138.8,
           "width": 648,
           "left": 60,
@@ -400,8 +398,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3201.8,
-          "bottom": 3262.8,
+          "top": 3197.8,
+          "bottom": 3258.8,
           "height": 61,
           "width": 648,
           "left": 60,
@@ -414,8 +412,8 @@
       "id": "layout.768x1024.card",
       "pass": true,
       "detail": {
-        "top": 293.6,
-        "bottom": 3282.8,
+        "top": 289.6,
+        "bottom": 3278.8,
         "height": 2989.3,
         "width": 696,
         "left": 36,
@@ -479,9 +477,7 @@
     {
       "id": "geometry.360x640.activeNav",
       "pass": true,
-      "detail": [
-        "Pembayaran:page"
-      ]
+      "detail": []
     },
     {
       "id": "geometry.360x640.rows",
@@ -507,8 +503,8 @@
       "pass": true,
       "detail": {
         "header": {
-          "top": 68,
-          "bottom": 147.1,
+          "top": 64,
+          "bottom": 143.1,
           "height": 79.1,
           "width": 328,
           "left": 16,
@@ -516,8 +512,8 @@
           "padding": "0px"
         },
         "filter": {
-          "top": 167.1,
-          "bottom": 371.1,
+          "top": 163.1,
+          "bottom": 367.1,
           "height": 204,
           "width": 328,
           "left": 16,
@@ -525,8 +521,8 @@
           "padding": "0px"
         },
         "list": {
-          "top": 387.1,
-          "bottom": 4252.5,
+          "top": 383.1,
+          "bottom": 4248.5,
           "height": 3865.4,
           "width": 328,
           "left": 16,
@@ -534,8 +530,8 @@
           "padding": "18px 16px 14px"
         },
         "row": {
-          "top": 446.1,
-          "bottom": 648.9,
+          "top": 442.1,
+          "bottom": 644.9,
           "height": 202.8,
           "width": 296,
           "left": 32,
@@ -543,8 +539,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 4149.5,
-          "bottom": 4238.5,
+          "top": 4145.5,
+          "bottom": 4234.5,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -557,8 +553,8 @@
       "id": "layout.360.card",
       "pass": true,
       "detail": {
-        "top": 387.1,
-        "bottom": 4252.5,
+        "top": 383.1,
+        "bottom": 4248.5,
         "height": 3865.4,
         "width": 328,
         "left": 16,
@@ -1357,8 +1353,8 @@
         "contrast": 5.67,
         "failures": [],
         "filter": {
-          "top": 157.6,
-          "bottom": 389.9,
+          "top": 149.6,
+          "bottom": 381.9,
           "height": 232.3,
           "width": 952,
           "left": 292,
@@ -1366,8 +1362,8 @@
           "padding": "0px"
         },
         "notice": {
-          "top": 293.6,
-          "bottom": 389.9,
+          "top": 285.6,
+          "bottom": 381.9,
           "height": 96.3,
           "width": 952,
           "left": 292,
@@ -1386,8 +1382,8 @@
         "failures": [],
         "cols": 1,
         "notice": {
-          "top": 383.1,
-          "bottom": 479.4,
+          "top": 379.1,
+          "bottom": 475.4,
           "height": 96.3,
           "width": 328,
           "left": 16,
@@ -1597,7 +1593,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "failures": []
       }
     },
@@ -2080,7 +2076,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.29,
+        "contrast": 6.15,
         "failures": [],
         "cols": 1
       }
@@ -2305,8 +2301,8 @@
       "rowCols": 2,
       "filterCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 952,
         "left": 292,
@@ -2314,8 +2310,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 281.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 952,
         "left": 292,
@@ -2324,8 +2320,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 297.6,
-        "bottom": 2087.5,
+        "top": 289.6,
+        "bottom": 2079.5,
         "height": 1789.9,
         "width": 952,
         "left": 292,
@@ -2333,8 +2329,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 362.6,
-        "bottom": 445.4,
+        "top": 354.6,
+        "bottom": 437.4,
         "height": 82.8,
         "width": 904,
         "left": 316,
@@ -2342,8 +2338,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 2006.5,
-        "bottom": 2067.5,
+        "top": 1998.5,
+        "bottom": 2059.5,
         "height": 61,
         "width": 904,
         "left": 316,
@@ -2378,8 +2374,8 @@
       "rowCols": 2,
       "filterCols": 2,
       "headerRect": {
-        "top": 76,
-        "bottom": 137.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 292,
@@ -2387,8 +2383,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 157.6,
-        "bottom": 281.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 696,
         "left": 292,
@@ -2397,8 +2393,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 297.6,
-        "bottom": 2238.2,
+        "top": 289.6,
+        "bottom": 2230.2,
         "height": 1940.6,
         "width": 696,
         "left": 292,
@@ -2406,8 +2402,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 362.6,
-        "bottom": 464.3,
+        "top": 354.6,
+        "bottom": 456.3,
         "height": 101.7,
         "width": 648,
         "left": 316,
@@ -2415,8 +2411,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 2157.2,
-        "bottom": 2218.2,
+        "top": 2149.2,
+        "bottom": 2210.2,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -2444,15 +2440,13 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Pembayaran:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "rowCols": 1,
       "filterCols": 2,
       "headerRect": {
-        "top": 72,
-        "bottom": 133.6,
+        "top": 68,
+        "bottom": 129.6,
         "height": 61.6,
         "width": 696,
         "left": 36,
@@ -2460,8 +2454,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 153.6,
-        "bottom": 277.6,
+        "top": 149.6,
+        "bottom": 273.6,
         "height": 124,
         "width": 696,
         "left": 36,
@@ -2470,8 +2464,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 293.6,
-        "bottom": 3282.8,
+        "top": 289.6,
+        "bottom": 3278.8,
         "height": 2989.3,
         "width": 696,
         "left": 36,
@@ -2479,8 +2473,8 @@
         "padding": "24px 24px 20px"
       },
       "rowRect": {
-        "top": 358.6,
-        "bottom": 497.4,
+        "top": 354.6,
+        "bottom": 493.4,
         "height": 138.8,
         "width": 648,
         "left": 60,
@@ -2488,8 +2482,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3201.8,
-        "bottom": 3262.8,
+        "top": 3197.8,
+        "bottom": 3258.8,
         "height": 61,
         "width": 648,
         "left": 60,
@@ -2517,15 +2511,13 @@
       "contrastMin": 5.67,
       "contrastFailures": [],
       "nestedCards": 0,
-      "activeNav": [
-        "Pembayaran:page"
-      ],
+      "activeNav": [],
       "rows": 20,
       "rowCols": 1,
       "filterCols": 1,
       "headerRect": {
-        "top": 68,
-        "bottom": 147.1,
+        "top": 64,
+        "bottom": 143.1,
         "height": 79.1,
         "width": 328,
         "left": 16,
@@ -2533,8 +2525,8 @@
         "padding": "0px"
       },
       "filterRect": {
-        "top": 167.1,
-        "bottom": 371.1,
+        "top": 163.1,
+        "bottom": 367.1,
         "height": 204,
         "width": 328,
         "left": 16,
@@ -2543,8 +2535,8 @@
       },
       "noticeRect": null,
       "listRect": {
-        "top": 387.1,
-        "bottom": 4252.5,
+        "top": 383.1,
+        "bottom": 4248.5,
         "height": 3865.4,
         "width": 328,
         "left": 16,
@@ -2552,8 +2544,8 @@
         "padding": "18px 16px 14px"
       },
       "rowRect": {
-        "top": 446.1,
-        "bottom": 648.9,
+        "top": 442.1,
+        "bottom": 644.9,
         "height": 202.8,
         "width": 296,
         "left": 32,
@@ -2561,8 +2553,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 4149.5,
-        "bottom": 4238.5,
+        "top": 4145.5,
+        "bottom": 4234.5,
         "height": 89,
         "width": 296,
         "left": 32,

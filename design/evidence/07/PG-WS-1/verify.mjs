@@ -219,25 +219,153 @@ try {
   }
   const fold360 = report.metrics['360x640'].folds;
   check('fold.360.summary', fold360.moneyPanel && fold360.moneyPanel.bottom <= 640, fold360.moneyPanel);
-  check('shell.1024.sidebar', await (async () => {
+  const shell1024 = await (async () => {
     await page.setViewportSize({ width: 1024, height: 768 });
     await goto(page, '/');
     return page.evaluate(() => {
-      const aside = document.querySelector('aside');
-      const menu = [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Menu');
-      const r = aside.getBoundingClientRect();
-      return getComputedStyle(aside).visibility === 'visible' && Math.round(r.width) === 256 && r.height === 768 && !menu.getClientRects().length;
+      const aside = document.querySelector('aside[aria-label="Sidebar workspace"]');
+      const trigger = document.querySelector('[data-sidebar="trigger"]');
+      const header = document.querySelector('header#workspace-header');
+      const r = aside?.getBoundingClientRect();
+      const tr = trigger?.getBoundingClientRect();
+      const hr = header?.getBoundingClientRect();
+      const crumb = document.querySelector('#workspace-breadcrumb');
+      return {
+        aside: Boolean(aside) && getComputedStyle(aside).visibility === 'visible' && Math.round(r.width) === 256 && Math.round(r.height) === 768 && Math.round(r.x) === 0,
+        trigger: Boolean(trigger) && trigger.getAttribute('aria-label') === 'Ciutkan sidebar' && Math.round(tr.width) === 44 && Math.round(tr.height) === 44,
+        header: Boolean(header) && Math.round(hr.height) === 56 && Math.round(hr.top) === 0 && getComputedStyle(header).position === 'sticky',
+        crumb: crumb?.textContent?.replace(/\s+/g, ' ').trim(),
+        oldMenu: [...document.querySelectorAll('button')].some((b) => b.textContent?.trim() === 'Menu'),
+      };
     });
-  })(), 'sidebar visible 256 wide, no menu button');
-  check('shell.768.drawer', await (async () => {
+  })();
+  report.shell = { desktop1024: shell1024 };
+  check('shell.1024.sidebar', shell1024.aside && shell1024.trigger && shell1024.header && shell1024.crumb === 'WorkspaceDashboard' && !shell1024.oldMenu, shell1024);
+
+  const crumbDetail = await (async () => {
+    await setFixture('proposal_filled');
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await goto(page, '/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa');
+    const detail = await page.evaluate(() => ({
+      items: [...document.querySelectorAll('#workspace-breadcrumb li')].map((li) => li.textContent?.replace(/\s+/g, ' ').trim()).filter(Boolean),
+      links: [...document.querySelectorAll('#workspace-breadcrumb a')].map((a) => ({ text: a.textContent?.trim(), href: a.getAttribute('href') })),
+      current: document.querySelector('#workspace-breadcrumb [aria-current="page"]')?.textContent?.trim(),
+      chip: [...document.querySelectorAll('header#workspace-header span')].map((s) => s.textContent?.trim()).find((t) => t === 'Studio Averil') ?? null,
+    }));
+    await setFixture('default');
+    await goto(page, '/');
+    return detail;
+  })();
+  report.shell.breadcrumbDetail = crumbDetail;
+  check('shell.breadcrumb.detail', JSON.stringify(crumbDetail.items) === JSON.stringify(['Workspace', 'Proposal', 'Tinjau proposal']) && JSON.stringify(crumbDetail.links) === JSON.stringify([{ text: 'Workspace', href: '/' }, { text: 'Proposal', href: '/proposals' }]) && crumbDetail.current === 'Tinjau proposal' && crumbDetail.chip === 'Studio Averil', crumbDetail);
+
+  const sticky = await (async () => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await goto(page, '/');
+    await page.evaluate(() => window.scrollTo(0, 420));
+    await page.waitForTimeout(180);
+    const info = await page.evaluate(() => {
+      const header = document.querySelector('header#workspace-header');
+      const r = header.getBoundingClientRect();
+      const crumb = document.querySelector('#workspace-breadcrumb')?.getBoundingClientRect();
+      return {
+        scrollY: Math.round(window.scrollY),
+        top: Math.round(r.top),
+        height: Math.round(r.height),
+        position: getComputedStyle(header).position,
+        crumbVisible: Boolean(crumb && crumb.top >= 0 && crumb.bottom <= window.innerHeight),
+        crumbLinksVisible: [...document.querySelectorAll('#workspace-breadcrumb a')].filter((a) => a.getClientRects().length > 0).length,
+        current: document.querySelector('#workspace-breadcrumb [aria-current="page"]')?.textContent?.trim(),
+        overflowX: document.documentElement.scrollWidth - window.innerWidth,
+      };
+    });
+    await capture(page, 'state_header_sticky_scrolled_360x640', { fullPage: false });
+    return info;
+  })();
+  report.shell.sticky = sticky;
+  check('shell.sticky', sticky.scrollY > 100 && sticky.top === 0 && sticky.height === 56 && sticky.position === 'sticky' && sticky.crumbVisible && sticky.crumbLinksVisible === 0 && sticky.current === 'Dashboard' && sticky.overflowX <= 0, sticky);
+
+  const tablet = await (async () => {
     await page.setViewportSize({ width: 768, height: 1024 });
     await goto(page, '/');
+    await page.waitForTimeout(150);
     return page.evaluate(() => {
-      const aside = document.querySelector('aside');
-      const menu = [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Menu');
-      return getComputedStyle(aside).visibility === 'hidden' && menu.getClientRects().length > 0;
+      const trigger = document.querySelector('[data-sidebar="trigger"]');
+      const crumb = document.querySelector('#workspace-breadcrumb');
+      const visibleLinks = [...crumb.querySelectorAll('a')].filter((a) => a.getClientRects().length > 0).length;
+      const chip = [...document.querySelectorAll('header#workspace-header span')].filter((s) => s.textContent?.trim() === 'Studio Averil' && s.getClientRects().length > 0).length;
+      const tr = trigger?.getBoundingClientRect();
+      return {
+        asides: document.querySelectorAll('aside').length,
+        triggerLabel: trigger?.getAttribute('aria-label'),
+        triggerBox: trigger ? [Math.round(tr.width), Math.round(tr.height)] : null,
+        breadcrumbLinksVisible: visibleLinks,
+        current: crumb?.querySelector('[aria-current="page"]')?.textContent?.trim(),
+        chipVisible: chip,
+        overflowX: document.documentElement.scrollWidth - window.innerWidth,
+      };
     });
-  })(), 'sidebar hidden, menu button visible');
+  })();
+  report.shell.tablet = tablet;
+  check('shell.768.sheetMode', tablet.asides === 0 && tablet.triggerLabel === 'Buka menu navigasi' && JSON.stringify(tablet.triggerBox) === JSON.stringify([44, 44]) && tablet.breadcrumbLinksVisible === 1 && tablet.current === 'Dashboard' && tablet.chipVisible === 0 && tablet.overflowX <= 0, tablet);
+
+  const collapse = await (async () => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await goto(page, '/');
+    await page.locator('[data-sidebar="trigger"]').click();
+    await page.waitForTimeout(250);
+    const collapsed = await page.evaluate(() => {
+      const aside = document.querySelector('aside[aria-label="Sidebar workspace"]');
+      const trigger = document.querySelector('[data-sidebar="trigger"]');
+      const links = [...aside.querySelectorAll('nav a[href]')].filter((a) => a.getClientRects().length > 0);
+      return {
+        width: Math.round(aside.getBoundingClientRect().width),
+        state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
+        cookie: document.cookie,
+        triggerLabel: trigger?.getAttribute('aria-label'),
+        triggerExpanded: trigger?.getAttribute('aria-expanded'),
+        railLinks: links.map((a) => {
+          const r = a.getBoundingClientRect();
+          return { text: a.textContent?.trim(), w: Math.round(r.width), h: Math.round(r.height) };
+        }),
+        labelsHidden: links.every((a) => getComputedStyle(a.querySelector('span')).display === 'none'),
+        brandMark: aside.querySelectorAll('svg[viewBox="0 0 40 40"]').length,
+        logoutIcon: Boolean(aside.querySelector('button[aria-label="Keluar dari perangkat ini"]')),
+      };
+    });
+    await capture(page, 'state_sidebar_collapsed_1280x800');
+    await page.locator('aside nav a[href="/clients"]').hover();
+    await page.waitForTimeout(350);
+    const tooltip = await page.evaluate(() => {
+      const tip = document.querySelector('[data-slot="tooltip-content"]');
+      const s = tip ? getComputedStyle(tip) : null;
+      return tip ? { text: tip.textContent?.trim(), hidden: tip.hasAttribute('hidden'), state: tip.getAttribute('data-state'), display: s.display, color: s.color, background: s.backgroundColor } : null;
+    });
+    await capture(page, 'state_sidebar_collapsed_tooltip_1280x800', { fullPage: false });
+    await page.mouse.move(900, 600);
+    await page.waitForTimeout(250);
+    await page.reload({ waitUntil: 'networkidle' });
+    await page.waitForSelector('main h1');
+    await page.waitForTimeout(150);
+    const reload = await page.evaluate(() => ({
+      width: Math.round(document.querySelector('aside[aria-label="Sidebar workspace"]')?.getBoundingClientRect().width ?? 0),
+      state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
+    }));
+    await page.keyboard.press('Control+b');
+    await page.waitForTimeout(200);
+    const expanded = await page.evaluate(() => ({
+      width: Math.round(document.querySelector('aside[aria-label="Sidebar workspace"]')?.getBoundingClientRect().width ?? 0),
+      state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
+      cookie: document.cookie,
+      triggerExpanded: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-expanded'),
+    }));
+    return { collapsed, tooltip, reload, expanded };
+  })();
+  report.shell.collapse = collapse;
+  check('shell.collapse.rail', collapse.collapsed.width === 48 && collapse.collapsed.state === 'collapsed' && collapse.collapsed.cookie.includes('sidebar_state=false') && collapse.collapsed.triggerLabel === 'Lebarkan sidebar' && collapse.collapsed.triggerExpanded === 'false' && collapse.collapsed.labelsHidden && collapse.collapsed.railLinks.length === 8 && collapse.collapsed.railLinks.every((l) => l.w === 44 && l.h === 44) && collapse.collapsed.brandMark >= 1 && collapse.collapsed.logoutIcon, collapse.collapsed);
+  check('shell.collapse.tooltip', Boolean(collapse.tooltip) && collapse.tooltip.text === 'Klien' && !collapse.tooltip.hidden && collapse.tooltip.state === 'delayed-open' && collapse.tooltip.display !== 'none', collapse.tooltip);
+  check('shell.collapse.cookie', collapse.reload.width === 48 && collapse.reload.state === 'collapsed', collapse.reload);
+  check('shell.collapse.shortcut', collapse.expanded.width === 256 && collapse.expanded.state === 'expanded' && collapse.expanded.cookie.includes('sidebar_state=true') && collapse.expanded.triggerExpanded === 'true', collapse.expanded);
 
   await page.setViewportSize({ width: 1280, height: 800 });
   await goto(page, '/');
@@ -580,30 +708,42 @@ try {
   report.keyboard.pagination = page.url();
   check('keyboard.pagination', (await page.locator('main ol > li').count()) === 2, page.url());
 
-  /* ---------- Mobile drawer ---------- */
+  /* ---------- Mobile sheet ---------- */
   const mobileCtx = await browser.newContext({ viewport: { width: 360, height: 640 } });
   const mobile = await login(mobileCtx);
   await goto(mobile, '/');
-  const menuBtn = mobile.getByRole('button', { name: 'Menu' });
-  await menuBtn.click();
+  const mobileTrigger = mobile.locator('[data-sidebar="trigger"]');
+  const initialMobile = await mobile.evaluate(() => ({
+    asides: document.querySelectorAll('aside').length,
+    label: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-label'),
+  }));
+  await mobileTrigger.click();
   await mobile.waitForTimeout(320);
   const openState = await mobile.evaluate(() => {
-    const aside = document.querySelector('aside');
-    const s = getComputedStyle(aside);
-    const r = aside.getBoundingClientRect();
+    const aside = document.querySelector('aside[aria-label="Sidebar workspace"]');
+    const s = aside ? getComputedStyle(aside) : null;
+    const r = aside?.getBoundingClientRect();
+    const overlay = document.querySelector('[data-slot="sheet-overlay"]');
+    const dialog = document.querySelector('[role="dialog"]');
     return {
-      expanded: [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Menu')?.getAttribute('aria-expanded'),
-      visibility: s.visibility,
-      x: Math.round(r.x),
-      w: Math.round(r.width),
-      scrim: Boolean(document.querySelector('button[aria-label="Tutup menu"]')),
-      bodyOverflow: document.body.style.overflow,
-      focusInAside: aside.contains(document.activeElement),
+      asides: document.querySelectorAll('aside').length,
+      visibility: s?.visibility,
+      display: s?.display,
+      x: r ? Math.round(r.x) : null,
+      w: r ? Math.round(r.width) : null,
+      h: r ? Math.round(r.height) : null,
+      overlay: Boolean(overlay) && getComputedStyle(overlay).backgroundColor === 'rgba(15, 23, 42, 0.45)',
+      dialog: Boolean(dialog),
+      expanded: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-expanded'),
+      locked: document.body.getAttribute('data-scroll-locked'),
+      focusInAside: Boolean(aside?.contains(document.activeElement)),
       active: document.activeElement?.textContent?.trim().slice(0, 20),
+      title: document.querySelector('[data-slot="sheet-title"]')?.textContent,
+      logout: [...(aside?.querySelectorAll('button') ?? [])].some((b) => b.textContent?.includes('Keluar dari perangkat ini')),
     };
   });
-  report.keyboard.mobileOpen = openState;
-  check('keyboard.mobileOpen', openState.expanded === 'true' && openState.visibility === 'visible' && openState.x === 0 && openState.w === 308 && openState.scrim && openState.bodyOverflow === 'hidden' && openState.focusInAside, openState);
+  report.keyboard.mobileOpen = { initial: initialMobile, ...openState };
+  check('keyboard.mobileOpen', initialMobile.asides === 0 && initialMobile.label === 'Buka menu navigasi' && openState.asides === 1 && openState.visibility === 'visible' && openState.x === 0 && openState.w === 288 && openState.h === 640 && openState.overlay && openState.dialog && openState.expanded === 'true' && openState.locked === '1' && openState.focusInAside && openState.active === 'Dashboard' && openState.title === 'Navigasi workspace' && openState.logout, report.keyboard.mobileOpen);
   await capture(mobile, 'state_mobile_menu_360x640', { fullPage: false });
 
   const trap = await mobile.evaluate(() => {
@@ -621,37 +761,39 @@ try {
   check('keyboard.mobileFocusTrap', trap > 2 && trapped, { focusables: trap, trapped });
 
   await mobile.keyboard.press('Escape');
-  await mobile.waitForTimeout(350);
+  await mobile.waitForTimeout(420);
   const closed = await mobile.evaluate(() => ({
-    expanded: [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Menu')?.getAttribute('aria-expanded'),
-    visibility: getComputedStyle(document.querySelector('aside')).visibility,
-    bodyOverflow: document.body.style.overflow,
-    focusOnMenu: document.activeElement?.textContent?.trim() === 'Menu',
+    asides: document.querySelectorAll('aside').length,
+    expanded: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-expanded'),
+    label: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-label'),
+    locked: document.body.getAttribute('data-scroll-locked'),
+    focusOnTrigger: document.activeElement === document.querySelector('[data-sidebar="trigger"]'),
   }));
   report.keyboard.mobileEscape = closed;
-  check('keyboard.mobileEscape', closed.expanded === 'false' && closed.visibility === 'hidden' && closed.bodyOverflow === '' && closed.focusOnMenu, closed);
+  check('keyboard.mobileEscape', closed.asides === 0 && closed.expanded === 'false' && closed.locked === null && closed.focusOnTrigger && closed.label === 'Buka menu navigasi', closed);
 
-  await menuBtn.click();
+  await mobileTrigger.click();
   await mobile.waitForTimeout(320);
   await mobile.mouse.click(345, 300);
-  await mobile.waitForTimeout(350);
+  await mobile.waitForTimeout(420);
   const scrimClosed = await mobile.evaluate(() => ({
-    visibility: getComputedStyle(document.querySelector('aside')).visibility,
-    focusOnMenu: document.activeElement?.textContent?.trim() === 'Menu',
+    asides: document.querySelectorAll('aside').length,
+    expanded: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-expanded'),
+    focusOnTrigger: document.activeElement === document.querySelector('[data-sidebar="trigger"]'),
   }));
   report.keyboard.mobileScrim = scrimClosed;
-  check('keyboard.mobileScrim', scrimClosed.visibility === 'hidden' && scrimClosed.focusOnMenu, scrimClosed);
+  check('keyboard.mobileScrim', scrimClosed.asides === 0 && scrimClosed.expanded === 'false' && scrimClosed.focusOnTrigger, scrimClosed);
 
-  await menuBtn.click();
+  await mobileTrigger.click();
   await mobile.waitForTimeout(320);
   await mobile.locator('aside').getByRole('link', { name: 'Dashboard' }).click();
-  await mobile.waitForTimeout(350);
+  await mobile.waitForTimeout(420);
   const linkClosed = await mobile.evaluate(() => ({
-    visibility: getComputedStyle(document.querySelector('aside')).visibility,
-    expanded: [...document.querySelectorAll('button')].find((b) => b.textContent?.trim() === 'Menu')?.getAttribute('aria-expanded'),
+    asides: document.querySelectorAll('aside').length,
+    expanded: document.querySelector('[data-sidebar="trigger"]')?.getAttribute('aria-expanded'),
   }));
   report.keyboard.mobileLinkClose = linkClosed;
-  check('keyboard.mobileLinkClose', linkClosed.visibility === 'hidden' && linkClosed.expanded === 'false', linkClosed);
+  check('keyboard.mobileLinkClose', linkClosed.asides === 0 && linkClosed.expanded === 'false', linkClosed);
   await mobileCtx.close();
 
   /* ---------- Reduced motion ---------- */

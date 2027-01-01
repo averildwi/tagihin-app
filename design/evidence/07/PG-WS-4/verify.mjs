@@ -14,6 +14,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = __dirname;
 const APP = process.env.APP_URL ?? 'http://127.0.0.1:3002';
 const FX = process.env.FIXTURE_URL ?? 'http://127.0.0.1:3998';
+const TODAY_WIB = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(new Date());
 const PID = 'c0ffee00-0000-4000-8000-000000000201';
 const PATHNAME = `/projects/${PID}`;
 const MS = (n) => `d00d0000-0000-4000-8000-${String(n).padStart(12, '0')}`;
@@ -269,7 +270,7 @@ try {
     check(`geometry.${name}.nestedCards`, g.nestedCards === 0, g.nestedCards);
     check(`geometry.${name}.oneH1`, g.h1 === 1 && g.h1Text === 'Website company profile', { h1: g.h1, text: g.h1Text });
     check(`geometry.${name}.noPrimary`, g.filledPrimary === 0, g.filledPrimary);
-    check(`geometry.${name}.activeNav`, g.activeNav.length === 1 && g.activeNav[0] === 'Proyek:location', g.activeNav);
+    check(`geometry.${name}.activeNav`, width >= 1024 ? g.activeNav.length === 1 && g.activeNav[0] === 'Proyek:location' : g.activeNav.length === 0, g.activeNav);
     check(`geometry.${name}.rows`, g.rows === 5 && g.firstRowCols === (width >= 1024 ? 2 : 1), { rows: g.rows, cols: g.firstRowCols });
     check(`geometry.${name}.order`, Boolean(g.backRect && g.headerRect && g.cardRect && g.backRect.bottom <= g.headerRect.top + 1 && g.headerRect.bottom <= g.cardRect.top + 1 && g.backRect.height === 44), { back: g.backRect, header: g.headerRect, card: g.cardRect });
     if (name === '1280x800') {
@@ -362,7 +363,7 @@ try {
       };
     });
     report.states.confirmSuccess = { ...done, posts: log.posts };
-    check('state.confirmSuccess', done.badge === 'Siap ditagih' && done.alert === 'Progres dikonfirmasi.' && done.alertTone === 'success' && done.buttons.length === 1 && done.buttons[0] === 'Terbitkan invoice' && done.text?.includes('Progres dikonfirmasi 1 Jan 2027') && done.live.length === 0, done);
+    check('state.confirmSuccess', done.badge === 'Siap ditagih' && done.alert === 'Progres dikonfirmasi.' && done.alertTone === 'success' && done.buttons.length === 1 && done.buttons[0] === 'Terbitkan invoice' && done.text?.includes(`Progres dikonfirmasi ${TODAY_WIB}`) && done.live.length === 0, done);
     check('state.confirmNeverIssues', log.posts.length === 1 && log.posts[0].url === `/milestones/${MS202}/confirm-progress` && !log.posts.some((p) => /issue-invoice|invoices|payments|proposals|agent-checks/.test(p.url)), log.posts);
     await capture(page, 'state_confirm_success_1280x800');
     const g = await page.evaluate(geometry);
