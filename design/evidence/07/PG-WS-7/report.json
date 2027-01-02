@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-7",
-  "generatedAt": "2027-01-02T02:53:07.222Z",
+  "generatedAt": "2027-01-02T03:10:37.859Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -467,8 +467,8 @@
         },
         "list": {
           "top": 383.1,
-          "bottom": 4391.7,
-          "height": 4008.6,
+          "bottom": 4295.7,
+          "height": 3912.6,
           "width": 328,
           "left": 16,
           "radius": "18px",
@@ -484,8 +484,8 @@
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 4288.7,
-          "bottom": 4377.7,
+          "top": 4192.7,
+          "bottom": 4281.7,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -499,8 +499,8 @@
       "pass": true,
       "detail": {
         "top": 383.1,
-        "bottom": 4391.7,
-        "height": 4008.6,
+        "bottom": 4295.7,
+        "height": 3912.6,
         "width": 328,
         "left": 16,
         "radius": "18px",
@@ -2277,8 +2277,8 @@
       "noticeRect": null,
       "listRect": {
         "top": 383.1,
-        "bottom": 4391.7,
-        "height": 4008.6,
+        "bottom": 4295.7,
+        "height": 3912.6,
         "width": 328,
         "left": 16,
         "radius": "18px",
@@ -2294,8 +2294,8 @@
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 4288.7,
-        "bottom": 4377.7,
+        "top": 4192.7,
+        "bottom": 4281.7,
         "height": 89,
         "width": 296,
         "left": 32,

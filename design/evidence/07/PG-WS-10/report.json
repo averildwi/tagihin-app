@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-10",
-  "generatedAt": "2027-01-02T02:54:44.074Z",
+  "generatedAt": "2027-01-02T03:12:14.970Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -208,8 +208,8 @@
         },
         "list": {
           "top": 149.6,
-          "bottom": 2192.6,
-          "height": 2043,
+          "bottom": 2171.5,
+          "height": 2021.9,
           "width": 696,
           "left": 292,
           "radius": "18px",
@@ -217,16 +217,16 @@
         },
         "row": {
           "top": 214.6,
-          "bottom": 322.4,
-          "height": 107.8,
+          "bottom": 313.7,
+          "height": 99.1,
           "width": 648,
           "left": 316,
           "radius": "0px",
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 2111.6,
-          "bottom": 2172.6,
+          "top": 2090.5,
+          "bottom": 2151.5,
           "height": 61,
           "width": 648,
           "left": 316,
@@ -240,8 +240,8 @@
       "pass": true,
       "detail": {
         "top": 149.6,
-        "bottom": 2192.6,
-        "height": 2043,
+        "bottom": 2171.5,
+        "height": 2021.9,
         "width": 696,
         "left": 292,
         "radius": "18px",
@@ -458,8 +458,8 @@
         },
         "list": {
           "top": 163.1,
-          "bottom": 3401.5,
-          "height": 3238.4,
+          "bottom": 3310.6,
+          "height": 3147.5,
           "width": 328,
           "left": 16,
           "radius": "18px",
@@ -467,16 +467,16 @@
         },
         "row": {
           "top": 222.1,
-          "bottom": 441,
-          "height": 218.9,
+          "bottom": 399,
+          "height": 176.9,
           "width": 296,
           "left": 32,
           "radius": "0px",
           "padding": "16px 0px"
         },
         "pagination": {
-          "top": 3298.5,
-          "bottom": 3387.5,
+          "top": 3207.6,
+          "bottom": 3296.6,
           "height": 89,
           "width": 296,
           "left": 32,
@@ -490,8 +490,8 @@
       "pass": true,
       "detail": {
         "top": 163.1,
-        "bottom": 3401.5,
-        "height": 3238.4,
+        "bottom": 3310.6,
+        "height": 3147.5,
         "width": 328,
         "left": 16,
         "radius": "18px",
@@ -1770,8 +1770,8 @@
       "noticeRect": null,
       "listRect": {
         "top": 149.6,
-        "bottom": 2192.6,
-        "height": 2043,
+        "bottom": 2171.5,
+        "height": 2021.9,
         "width": 696,
         "left": 292,
         "radius": "18px",
@@ -1779,16 +1779,16 @@
       },
       "rowRect": {
         "top": 214.6,
-        "bottom": 322.4,
-        "height": 107.8,
+        "bottom": 313.7,
+        "height": 99.1,
         "width": 648,
         "left": 316,
         "radius": "0px",
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 2111.6,
-        "bottom": 2172.6,
+        "top": 2090.5,
+        "bottom": 2151.5,
         "height": 61,
         "width": 648,
         "left": 316,
@@ -1800,7 +1800,7 @@
       "linkWidth": 140,
       "inner": 648,
       "timeAlign": "right",
-      "h": 107.8
+      "h": 99.1
     },
     "768x1024": {
       "viewport": {
@@ -1900,8 +1900,8 @@
       "noticeRect": null,
       "listRect": {
         "top": 163.1,
-        "bottom": 3401.5,
-        "height": 3238.4,
+        "bottom": 3310.6,
+        "height": 3147.5,
         "width": 328,
         "left": 16,
         "radius": "18px",
@@ -1909,16 +1909,16 @@
       },
       "rowRect": {
         "top": 222.1,
-        "bottom": 441,
-        "height": 218.9,
+        "bottom": 399,
+        "height": 176.9,
         "width": 296,
         "left": 32,
         "radius": "0px",
         "padding": "16px 0px"
       },
       "paginationRect": {
-        "top": 3298.5,
-        "bottom": 3387.5,
+        "top": 3207.6,
+        "bottom": 3296.6,
         "height": 89,
         "width": 296,
         "left": 32,
@@ -1930,7 +1930,7 @@
       "linkWidth": 296,
       "inner": 296,
       "timeAlign": "start",
-      "h": 218.9
+      "h": 176.9
     },
     "context1280": {
       "viewport": {
@@ -2034,8 +2034,8 @@
       },
       "listRect": {
         "top": 275.4,
-        "bottom": 1326.1,
-        "height": 1050.7,
+        "bottom": 1284.1,
+        "height": 1008.7,
         "width": 328,
         "left": 16,
         "radius": "18px",
@@ -2043,8 +2043,8 @@
       },
       "rowRect": {
         "top": 334.4,
-        "bottom": 553.3,
-        "height": 218.9,
+        "bottom": 511.3,
+        "height": 176.9,
         "width": 296,
         "left": 32,
         "radius": "0px",

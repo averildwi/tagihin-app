@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2027-01-02T02:46:04.235Z",
+  "generatedAt": "2027-01-02T03:03:40.648Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -1006,6 +1006,19 @@
           "rail": null,
           "chipRadius": "999px"
         }
+      }
+    },
+    {
+      "id": "typography.badge",
+      "pass": true,
+      "detail": {
+        "text": "5",
+        "font": 12,
+        "line": 12,
+        "weight": "600",
+        "color": "rgb(30, 41, 59)",
+        "bg": "rgb(241, 245, 249)",
+        "radius": "999px"
       }
     },
     {
@@ -2669,7 +2682,18 @@
     "navActiveBg": "rgb(238, 240, 255)",
     "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
   },
+  "typography": {
+    "badge": {
+      "text": "5",
+      "font": 12,
+      "line": 12,
+      "weight": "600",
+      "color": "rgb(30, 41, 59)",
+      "bg": "rgb(241, 245, 249)",
+      "radius": "999px"
+    }
+  },
   "failuresCount": 0,
-  "passed": 86,
-  "total": 86
+  "passed": 87,
+  "total": 87
 }

@@ -662,6 +662,34 @@ try {
       avatars.restored.state === 'expanded',
     avatars,
   );
+  /* ---------- DESIGN text role tokens survive cn merges (FIX-C) ---------- */
+  const badgeType = await page.evaluate(() => {
+    const badge = document.querySelector('main [data-tone]');
+    if (!badge) return null;
+    const cs = getComputedStyle(badge);
+    return {
+      text: badge.textContent?.trim() ?? null,
+      font: parseFloat(cs.fontSize),
+      line: parseFloat(cs.lineHeight),
+      weight: cs.fontWeight,
+      color: cs.color,
+      bg: cs.backgroundColor,
+      radius: cs.borderRadius,
+    };
+  });
+  report.typography = { badge: badgeType };
+  check(
+    'typography.badge',
+    Boolean(badgeType) &&
+      /^\d+$/.test(badgeType.text ?? '') &&
+      badgeType.font === 12 &&
+      badgeType.line === 12 &&
+      badgeType.weight === '600' &&
+      badgeType.color === 'rgb(30, 41, 59)' &&
+      badgeType.bg === 'rgb(241, 245, 249)' &&
+      badgeType.radius === '999px',
+    badgeType,
+  );
   const hover = await page.evaluate(() => {
     const row = document.querySelector('main ol > li');
     const action = row.querySelector('a');

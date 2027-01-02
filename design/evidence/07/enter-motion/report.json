@@ -1,6 +1,6 @@
 {
   "suite": "enter-motion",
-  "generatedAt": "2027-01-02T02:56:11.102Z",
+  "generatedAt": "2027-01-02T03:13:42.967Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -21,7 +21,7 @@
           "animationDuration": "0s",
           "skeletons": 31,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -123,7 +123,7 @@
           "animationDuration": "0s",
           "skeletons": 21,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -191,7 +191,7 @@
           "animationDuration": "0s",
           "skeletons": 9,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -259,7 +259,7 @@
           "animationDuration": "0s",
           "skeletons": 7,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.997
         },
         "resolved": {
           "count": 1,
@@ -327,7 +327,7 @@
           "animationDuration": "0s",
           "skeletons": 28,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.997
         },
         "resolved": {
           "count": 1,
@@ -384,7 +384,7 @@
         {
           "route": "dashboard",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.998
         },
         {
           "route": "clients",
@@ -399,7 +399,7 @@
         {
           "route": "project_detail",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.998
         },
         {
           "route": "invoices",
@@ -409,7 +409,7 @@
         {
           "route": "invoice_manage",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "proposals",
@@ -419,7 +419,7 @@
         {
           "route": "proposal_review",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.997
         },
         {
           "route": "payments",
@@ -429,7 +429,7 @@
         {
           "route": "audit",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.997
         },
         {
           "route": "security",
@@ -511,7 +511,7 @@
         "animationDuration": "0s",
         "skeletons": 31,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -613,7 +613,7 @@
         "animationDuration": "0s",
         "skeletons": 21,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -681,7 +681,7 @@
         "animationDuration": "0s",
         "skeletons": 9,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -749,7 +749,7 @@
         "animationDuration": "0s",
         "skeletons": 7,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.997
       },
       "resolved": {
         "count": 1,
@@ -817,7 +817,7 @@
         "animationDuration": "0s",
         "skeletons": 28,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.997
       },
       "resolved": {
         "count": 1,

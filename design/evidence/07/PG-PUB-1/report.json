@@ -1,6 +1,6 @@
 {
   "pg": "PG-PUB-1",
-  "generatedAt": "2027-01-02T02:48:23.244Z",
+  "generatedAt": "2027-01-02T03:05:58.678Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -17,7 +17,7 @@
       "id": "geometry.1280x800.minFont",
       "pass": true,
       "detail": {
-        "min": 12.5,
+        "min": 12,
         "tiny": []
       }
     },
@@ -82,7 +82,7 @@
       "id": "geometry.1024x768.minFont",
       "pass": true,
       "detail": {
-        "min": 12.5,
+        "min": 12,
         "tiny": []
       }
     },
@@ -134,7 +134,7 @@
       "id": "geometry.768x1024.minFont",
       "pass": true,
       "detail": {
-        "min": 12.5,
+        "min": 12,
         "tiny": []
       }
     },
@@ -186,7 +186,7 @@
       "id": "geometry.360x640.minFont",
       "pass": true,
       "detail": {
-        "min": 12.5,
+        "min": 12,
         "tiny": []
       }
     },
@@ -283,7 +283,7 @@
         "path": 14638,
         "viewBox": "0 0 53 53",
         "note": [
-          "QRIS uji coba · Berlaku sampai 2 Jan 2027, 10.03 WIB",
+          "QRIS uji coba · Berlaku sampai 2 Jan 2027, 10.21 WIB",
           "Pindai kode untuk simulasi pembayaran uji coba."
         ],
         "sandbox": true,
@@ -643,7 +643,7 @@
       "h1Text": "Invoice",
       "filledPrimary": 1,
       "smallTargets": [],
-      "minFont": 12.5,
+      "minFont": 12,
       "tinyTexts": [],
       "contrastMin": 6.29,
       "contrastFailures": [],
@@ -671,7 +671,7 @@
       "h1Text": "Invoice",
       "filledPrimary": 1,
       "smallTargets": [],
-      "minFont": 12.5,
+      "minFont": 12,
       "tinyTexts": [],
       "contrastMin": 6.29,
       "contrastFailures": [],
@@ -699,7 +699,7 @@
       "h1Text": "Invoice",
       "filledPrimary": 1,
       "smallTargets": [],
-      "minFont": 12.5,
+      "minFont": 12,
       "tinyTexts": [],
       "contrastMin": 6.29,
       "contrastFailures": [],
@@ -727,7 +727,7 @@
       "h1Text": "Invoice",
       "filledPrimary": 1,
       "smallTargets": [],
-      "minFont": 12.5,
+      "minFont": 12,
       "tinyTexts": [],
       "contrastMin": 6.29,
       "contrastFailures": [],
@@ -755,7 +755,7 @@
       "h1Text": "Invoice",
       "filledPrimary": 0,
       "smallTargets": [],
-      "minFont": 12.5,
+      "minFont": 12,
       "tinyTexts": [],
       "contrastMin": 6.29,
       "contrastFailures": [],
@@ -803,7 +803,7 @@
       "path": 14638,
       "viewBox": "0 0 53 53",
       "note": [
-        "QRIS uji coba · Berlaku sampai 2 Jan 2027, 10.03 WIB",
+        "QRIS uji coba · Berlaku sampai 2 Jan 2027, 10.21 WIB",
         "Pindai kode untuk simulasi pembayaran uji coba."
       ],
       "sandbox": true,

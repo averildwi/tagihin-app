@@ -289,6 +289,17 @@
 | Advisors | None. |
 | Open items | Owner review before S14. |
 
+### FIX-C — cn text-token merge fix (post-S13; branch `fix/cn-text-tokens`, stacked on `feat/avatar-kit`)
+
+| Field | Detail |
+|---|---|
+| Change | Register the 10 DESIGN §3 text roles (`display`, `stat-xl`, `stat-md`, `h1`, `h2`, `h3`, `body`, `body-strong`, `small`, `caption`) as font-size values in `extendTailwindMerge` inside `src/components/tagihin/cn.ts`, so `text-*` size roles and `text-*` colours no longer collide in `cn`; add `cn.spec.ts` unit locks + PG-WS-1 `typography.badge` check (BadgeApp 12/600 caption). |
+| Design | Bug fix against DESIGN §3 typography and §8.1 component specs (badges 12/600, captions 12/16); owner approved follow-up ("oke boleh" 2027-01-02) after FIX-A reported it. No DESIGN/token/API/flow/dependency change; no DESIGN revision or re-audit required (same class as FIX-T). |
+| Tests | Done: new `cn.spec.ts` 4 tests (vitest 218); PG-WS-1 87/87, 0 console errors, 28 captures — `typography.badge` (dashboard version chip 12 px / 12 px / 600 `ink-secondary` on `surface-muted` radius 999 px); all 13 PG suites + `enter-motion` 14/14 re-run green with regenerated artifacts (WS-1 87/87, AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112); gates green. |
+| Flow results | n/a (presentation only). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -345,6 +356,7 @@ FIX-S workspace shell kit .......... review
 FIX-T sidebar text clip ............ review
 FIX-R sidebar rail motion ........... review
 FIX-A AvatarApp kit parity .......... review
+FIX-C cn text tokens ................. review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```
