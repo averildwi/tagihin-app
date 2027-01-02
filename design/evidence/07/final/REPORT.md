@@ -196,9 +196,10 @@ Note: the four legacy bridge tokens in `DESIGN §6` (`--font-weight-control`, `-
 - **Included since S13:** FIX-L / FIX-L2 / FIX-P page entrance + skeleton pulse; FIX-S kit shell; FIX-T label clipping; FIX-R sidebar rail motion (DESIGN r5); FIX-A AvatarApp kit parity + `--radius-pill` token (DESIGN r6); FIX-C `cn` text-token merge config; S14 legacy cleanup + README + final evidence.
 - **E1 Playwright smoke (`@playwright/test`):** deferred — dependency install + browser download were not explicitly approved, so `package.json` is unchanged and E1 stays `todo` in the plan. All 07 replay automation currently runs through the external Playwright require path used by the evidence scripts.
 - **Release / deploy gates (owner/ops):** align production `APP_ORIGIN` with backend `FRONTEND_URL` and `PUBLIC_APP_URL`; configure trusted ingress + `TRUST_PROXY_HOPS`; verify Xendit test-account QR/callback with the real backend; confirm production hosting origin.
-- **Merge/tag:** not done. Per plan, merge/tag/deploy only after owner sign-off and explicit owner approval.
+- **Merge/tag:** owner signed off 2027-01-02 ("oke gas lulus"); `feat/p0-final-pass` merged into local `main` by fast-forward (`9cb1d65` + sign-off docs commit). origin/main not pushed and no tag created; remote push/tag/deploy await explicit owner action.
+- **Branch hygiene:** remote heads at review time were `origin/main` (`80a2a5c`) and `origin/wildan-tagihin` (`18d2495`); all work is stacked on `main` only — `wildan-tagihin` was not fetched, merged or touched.
 - **Kit feedback (DS v1.1.0 candidates from this pass):** add `--radius-pill` to the token block (was missing, leaving `rounded-pill` at 0 px); register custom `text-*` roles in the app `cn` helper (tailwind-merge drops custom size/color tokens otherwise); export the updated `AvatarApp` API (status aria-labels localized, xs 12 px floor); keep the Tooltip trigger mounted across sidebar rail transitions; include the portaled rail error-notice pattern.
 
 ## Owner sign-off
 
-Status: **final pass evidence ready — awaiting owner review and sign-off ("bagus / READY") before merge/tag.**
+Status: **signed off by the owner (2027-01-02: "oke gas lulus, siap rilis ya?"); merged into local `main` (fast-forward, `9cb1d65` + sign-off docs commit); origin/main not pushed and no tag created — remote push/tag/deploy await explicit owner action.**
