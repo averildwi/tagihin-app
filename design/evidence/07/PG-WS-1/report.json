@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2027-01-02T01:37:18.574Z",
+  "generatedAt": "2027-01-02T02:46:04.235Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -25,7 +25,7 @@
       "id": "geometry.1280x800.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -74,7 +74,7 @@
       "id": "geometry.1024x768.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -123,7 +123,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -172,7 +172,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -880,6 +880,135 @@
       }
     },
     {
+      "id": "shell.avatars",
+      "pass": true,
+      "detail": {
+        "expanded": {
+          "state": "expanded",
+          "header": {
+            "slot": "avatar",
+            "uiId": "workspace-header-avatar",
+            "type": "initials",
+            "size": "sm",
+            "w": 32,
+            "h": 32,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "profile": {
+            "slot": "avatar",
+            "uiId": "workspace-profile-avatar",
+            "type": "initials",
+            "size": "default",
+            "w": 36,
+            "h": 36,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "rail": null,
+          "chipRadius": "999px"
+        },
+        "collapsed": {
+          "state": "collapsed",
+          "header": {
+            "slot": "avatar",
+            "uiId": "workspace-header-avatar",
+            "type": "initials",
+            "size": "sm",
+            "w": 32,
+            "h": 32,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "profile": null,
+          "rail": {
+            "slot": "avatar",
+            "uiId": "workspace-rail-avatar",
+            "type": "initials",
+            "size": "default",
+            "w": 36,
+            "h": 36,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "chipRadius": "999px"
+        },
+        "restored": {
+          "state": "expanded",
+          "header": {
+            "slot": "avatar",
+            "uiId": "workspace-header-avatar",
+            "type": "initials",
+            "size": "sm",
+            "w": 32,
+            "h": 32,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "profile": {
+            "slot": "avatar",
+            "uiId": "workspace-profile-avatar",
+            "type": "initials",
+            "size": "default",
+            "w": 36,
+            "h": 36,
+            "radius": "999px",
+            "bg": "rgb(226, 232, 240)",
+            "color": "rgb(30, 41, 59)",
+            "ringWidth": "1px",
+            "ringColor": "rgb(229, 234, 242)",
+            "ringRadius": "999px",
+            "text": "SA",
+            "font": 12,
+            "weight": "500",
+            "fallbackRadius": "999px"
+          },
+          "rail": null,
+          "chipRadius": "999px"
+        }
+      }
+    },
+    {
       "id": "geometry.row.radius",
       "pass": true,
       "detail": {
@@ -1339,7 +1468,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -1382,7 +1511,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -1425,7 +1554,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -1468,7 +1597,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "folds": {
@@ -2380,6 +2509,131 @@
         "overflow": "hidden"
       }
     },
+    "avatars": {
+      "expanded": {
+        "state": "expanded",
+        "header": {
+          "slot": "avatar",
+          "uiId": "workspace-header-avatar",
+          "type": "initials",
+          "size": "sm",
+          "w": 32,
+          "h": 32,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "profile": {
+          "slot": "avatar",
+          "uiId": "workspace-profile-avatar",
+          "type": "initials",
+          "size": "default",
+          "w": 36,
+          "h": 36,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "rail": null,
+        "chipRadius": "999px"
+      },
+      "collapsed": {
+        "state": "collapsed",
+        "header": {
+          "slot": "avatar",
+          "uiId": "workspace-header-avatar",
+          "type": "initials",
+          "size": "sm",
+          "w": 32,
+          "h": 32,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "profile": null,
+        "rail": {
+          "slot": "avatar",
+          "uiId": "workspace-rail-avatar",
+          "type": "initials",
+          "size": "default",
+          "w": 36,
+          "h": 36,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "chipRadius": "999px"
+      },
+      "restored": {
+        "state": "expanded",
+        "header": {
+          "slot": "avatar",
+          "uiId": "workspace-header-avatar",
+          "type": "initials",
+          "size": "sm",
+          "w": 32,
+          "h": 32,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "profile": {
+          "slot": "avatar",
+          "uiId": "workspace-profile-avatar",
+          "type": "initials",
+          "size": "default",
+          "w": 36,
+          "h": 36,
+          "radius": "999px",
+          "bg": "rgb(226, 232, 240)",
+          "color": "rgb(30, 41, 59)",
+          "ringWidth": "1px",
+          "ringColor": "rgb(229, 234, 242)",
+          "ringRadius": "999px",
+          "text": "SA",
+          "font": 12,
+          "weight": "500",
+          "fallbackRadius": "999px"
+        },
+        "rail": null,
+        "chipRadius": "999px"
+      }
+    },
     "railLogoutNotice": {
       "railState": "collapsed",
       "text": "Gagal keluar dari perangkat ini. Coba lagi.",
@@ -2416,6 +2670,6 @@
     "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
   },
   "failuresCount": 0,
-  "passed": 85,
-  "total": 85
+  "passed": 86,
+  "total": 86
 }

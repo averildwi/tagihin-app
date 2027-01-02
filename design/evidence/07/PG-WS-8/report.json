@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-8",
-  "generatedAt": "2027-01-02T01:39:06.061Z",
+  "generatedAt": "2027-01-02T02:47:47.963Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -259,7 +259,7 @@
         "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
         "dueValue": "2027-01-12",
         "approveDisabled": false,
-        "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 08.39 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
+        "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 09.47 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
         "statusBadge": "Menunggu tinjauan"
       }
     },
@@ -294,7 +294,7 @@
         "decisionButtons": [],
         "statusBadge": "Email diterima penyedia untuk dikirim",
         "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Email diterima penyedia untuk dikirim",
-        "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 22 Jan 2027, 08.39 WIBProposal disetujuiv2oleh Anda · Versi 22 Jan 2027, 08.39 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 08.39 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+        "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 22 Jan 2027, 09.47 WIBProposal disetujuiv2oleh Anda · Versi 22 Jan 2027, 09.47 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 09.47 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
       }
     },
     {
@@ -375,7 +375,7 @@
         "overflow": 0,
         "targets": [],
         "primary": 0,
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -820,7 +820,7 @@
       "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Menunggu tinjauan",
       "dueValue": "2027-01-12",
       "approveDisabled": false,
-      "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 08.39 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
+      "history": "RiwayatRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 09.47 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB",
       "statusBadge": "Menunggu tinjauan"
     },
     "approveDialog": {
@@ -838,7 +838,7 @@
       "decisionButtons": [],
       "statusBadge": "Email diterima penyedia untuk dikirim",
       "desc": "Tinjau proposal | Terbitkan invoice · Versi 2 · Email diterima penyedia untuk dikirim",
-      "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 22 Jan 2027, 08.39 WIBProposal disetujuiv2oleh Anda · Versi 22 Jan 2027, 08.39 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 08.39 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
+      "history": "RiwayatHasil pengajuan emailEmail diterima penyedia untuk dikirimv2oleh Sistem · Versi 22 Jan 2027, 09.47 WIBProposal disetujuiv2oleh Anda · Versi 22 Jan 2027, 09.47 WIBRevisi disimpanv2oleh Anda · Versi 2Lihat revisi v2Jatuh tempo invoice diisi 2027-01-12.Termin Revisi · Rp 2.400.000 · progres dikonfirmasi 28 Des 2026Invoice Belum ada invoice untuk termin iniTermin Jatuh tempo invoice belum ditetapkanJatuh tempo invoice: 12 Jan 2027Penerima email (hanya baca)nadya@nadyastudio.idSubjek emailInvoice INV-2026-019 · Website Company ProfileIsi emailHalo Nadya, Berikut invoice untuk termin Revisi proyek Website Company Profile sebesar Rp 2.400.000. Silakan lihat dan bayar melalui tautan berikut: {{shareUrl}} Terima kasih, Studio AverilPenanda {{shareUrl}} diganti dengan tautan invoice saat email diajukan ke penyedia setelah persetujuan.2 Jan 2027, 09.47 WIBProposal dibuatv1oleh Agent · Versi 130 Des 2026, 16.42 WIB"
     },
     "settlement": {
       "desc": "Tinjau proposal | Pencatatan pembayaran · Versi 1 · Menunggu tinjauan",

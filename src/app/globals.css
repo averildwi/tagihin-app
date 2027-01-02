@@ -116,6 +116,7 @@
   --spacing-icon: 1rem;
 
   /* Radius */
+  --radius-pill: 999px;
   --radius-mark: 0.5625rem;
   --radius-control: 0.75rem;
   --radius-row: 1rem;

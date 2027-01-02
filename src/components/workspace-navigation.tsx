@@ -67,11 +67,7 @@ function SidebarProfile({ displayName, email }: { displayName: string; email: st
   if (rail) {
     return (
       <div className="flex w-11 flex-col items-center gap-1.5">
-        <AvatarApp
-          name={displayName}
-          size="md"
-          className="size-9 bg-surface-muted-2 text-caption text-ink-secondary"
-        />
+        <AvatarApp id="workspace-rail-avatar" name={displayName} size="md" />
         <LogoutButton iconOnly variant="ghost" tooltip="Keluar dari perangkat ini" />
       </div>
     );
@@ -80,11 +76,7 @@ function SidebarProfile({ displayName, email }: { displayName: string; email: st
   return (
     <div className="flex w-full min-w-0 flex-col gap-2">
       <div className="flex min-w-0 items-center gap-2.5">
-        <AvatarApp
-          name={displayName}
-          size="md"
-          className="size-9 bg-surface-muted-2 text-caption text-ink-secondary"
-        />
+        <AvatarApp id="workspace-profile-avatar" name={displayName} size="md" />
         <div className="min-w-0">
           <b className="block truncate text-[0.84375rem] leading-[1.3] font-semibold text-ink">
             {displayName}
@@ -143,7 +135,7 @@ export function WorkspaceChrome({
               <span className="hidden min-h-[34px] items-center rounded-pill bg-surface px-3 text-[0.8125rem] leading-none font-medium whitespace-nowrap text-ink-secondary ring-1 ring-divider laptop:inline-flex">
                 {displayName}
               </span>
-              <AvatarApp name={displayName} size="sm" className="size-8" />
+              <AvatarApp id="workspace-header-avatar" name={displayName} size="sm" />
             </>
           }
         />

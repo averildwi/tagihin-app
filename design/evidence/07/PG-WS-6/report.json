@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-6",
-  "generatedAt": "2027-01-02T01:38:18.822Z",
+  "generatedAt": "2027-01-02T02:47:04.388Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -25,7 +25,7 @@
       "id": "geometry.1280x800.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -82,7 +82,7 @@
       "id": "geometry.1024x768.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -126,7 +126,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -170,7 +170,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -717,7 +717,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
@@ -789,7 +789,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
@@ -861,7 +861,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {
@@ -933,7 +933,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "panel": {

@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-2",
-  "generatedAt": "2027-01-02T01:40:08.456Z",
+  "generatedAt": "2027-01-02T02:48:49.801Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -25,7 +25,7 @@
       "id": "geometry.1280x800.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -148,7 +148,7 @@
       "id": "geometry.1024x768.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -258,7 +258,7 @@
       "id": "geometry.768x1024.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -366,7 +366,7 @@
       "id": "geometry.360x640.contrast",
       "pass": true,
       "detail": {
-        "min": 6.15,
+        "min": 6.29,
         "failures": []
       }
     },
@@ -515,7 +515,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "nested": 0,
         "form": {
           "top": 149.6,
@@ -610,7 +610,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "primary": 1
       }
     },
@@ -649,7 +649,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -658,7 +658,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -796,7 +796,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -805,7 +805,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -862,7 +862,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -961,7 +961,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1111,7 +1111,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -1167,7 +1167,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "h1": 1,
         "text": "Anda tidak memiliki akses ke data ini",
         "primary": 1
@@ -1195,7 +1195,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "h1": 1,
         "text": "Clients",
         "primary": 1
@@ -1336,7 +1336,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "activeNav": [
@@ -1403,7 +1403,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "activeNav": [
@@ -1470,7 +1470,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "activeNav": [],
@@ -1535,7 +1535,7 @@
       "smallTargets": [],
       "minFont": 12,
       "tinyTexts": [],
-      "contrastMin": 6.15,
+      "contrastMin": 6.29,
       "contrastFailures": [],
       "nestedCards": 0,
       "activeNav": [],

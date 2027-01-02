@@ -136,9 +136,10 @@ describe('DESIGN section 6 token layer', () => {
     for (const name of spacing) expect(token(`spacing-${name}`), name).not.toBe('');
     expect(token('spacing-target')).toBe('2.75rem');
 
-    for (const name of ['mark', 'control', 'row', 'card', 'panel']) {
+    for (const name of ['pill', 'mark', 'control', 'row', 'card', 'panel']) {
       expect(token(`radius-${name}`), name).not.toBe('');
     }
+    expect(token('radius-pill')).toBe('999px');
     for (const name of ['row', 'card', 'panel', 'primary', 'primary-hover', 'overlay']) {
       expect(token(`shadow-${name}`), name).not.toBe('');
     }

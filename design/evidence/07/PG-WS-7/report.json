@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-7",
-  "generatedAt": "2027-01-02T01:44:59.063Z",
+  "generatedAt": "2027-01-02T02:53:07.222Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -907,7 +907,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1347,7 +1347,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1357,7 +1357,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1522,7 +1522,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15
+        "contrast": 6.29
       }
     },
     {
@@ -1574,7 +1574,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1645,7 +1645,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1676,7 +1676,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "h1": 1,
         "text": "Anda tidak memiliki akses ke data ini",
         "primary": 1
@@ -1719,7 +1719,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1832,7 +1832,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": []
       }
     },
@@ -1842,7 +1842,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": [],
         "cols": 1
       }
@@ -1861,7 +1861,7 @@
       "detail": {
         "overflow": 0,
         "targets": [],
-        "contrast": 6.15,
+        "contrast": 6.29,
         "failures": [],
         "h1": 1,
         "text": "Proposals",

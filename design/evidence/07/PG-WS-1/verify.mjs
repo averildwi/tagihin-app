@@ -574,6 +574,94 @@ try {
   const hasDescenderRoom = (m) => Boolean(m) && m.line >= m.font * 1.25 && m.box >= m.font * 1.25;
   report.shell.labels = labels;
   check('shell.labels.descenders', labels.items.length === 8 && labels.items.every((m) => hasDescenderRoom(m) && m.overflow === 'hidden' && Math.round(m.line) === 20) && hasDescenderRoom(labels.crumb) && Math.round(labels.crumb.line) === 18, labels);
+  /* ---------- Shell avatars (DESIGN r6 AvatarApp kit parity + pill radius token) ---------- */
+  const avatars = await (async () => {
+    const read = () =>
+      page.evaluate(() => {
+        const measure = (id) => {
+          const el = document.getElementById(id);
+          if (!el) return null;
+          const r = el.getBoundingClientRect();
+          const cs = getComputedStyle(el);
+          const after = getComputedStyle(el, '::after');
+          const fb = el.querySelector('[data-slot="avatar-fallback"]');
+          const fcs = fb ? getComputedStyle(fb) : null;
+          return {
+            slot: el.getAttribute('data-slot'),
+            uiId: el.getAttribute('data-ui-id'),
+            type: el.getAttribute('data-type'),
+            size: el.getAttribute('data-size'),
+            w: +r.width.toFixed(1),
+            h: +r.height.toFixed(1),
+            radius: cs.borderRadius,
+            bg: cs.backgroundColor,
+            color: cs.color,
+            ringWidth: after.borderTopWidth,
+            ringColor: after.borderTopColor,
+            ringRadius: after.borderTopLeftRadius,
+            text: fb?.textContent?.trim() ?? null,
+            font: fcs ? parseFloat(fcs.fontSize) : null,
+            weight: fcs?.fontWeight ?? null,
+            fallbackRadius: fcs?.borderRadius ?? null,
+          };
+        };
+        const chip = [...document.querySelectorAll('header span')].find((s) => s.textContent?.trim() === 'Studio Averil');
+        return {
+          state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
+          header: measure('workspace-header-avatar'),
+          profile: measure('workspace-profile-avatar'),
+          rail: measure('workspace-rail-avatar'),
+          chipRadius: chip ? getComputedStyle(chip).borderRadius : null,
+        };
+      });
+    const expanded = await read();
+    await page.locator('[data-sidebar="trigger"]').click();
+    await page.waitForTimeout(340);
+    const collapsed = await read();
+    await page.locator('[data-sidebar="trigger"]').click();
+    await page.waitForTimeout(340);
+    const restored = await read();
+    return { expanded, collapsed, restored };
+  })();
+  report.shell.avatars = avatars;
+  const avatarOk = (a, w, size, text) =>
+    Boolean(a) &&
+    a.slot === 'avatar' &&
+    a.type === 'initials' &&
+    a.size === size &&
+    a.w === w &&
+    a.h === w &&
+    a.radius === '999px' &&
+    a.fallbackRadius === '999px' &&
+    a.bg === 'rgb(226, 232, 240)' &&
+    a.color === 'rgb(30, 41, 59)' &&
+    a.ringWidth === '1px' &&
+    a.ringColor === 'rgb(229, 234, 242)' &&
+    a.ringRadius === '999px' &&
+    a.text === text &&
+    a.font === 12 &&
+    a.weight === '500';
+  check(
+    'shell.avatars',
+    avatarOk(avatars.expanded.header, 32, 'sm', 'SA') &&
+      avatars.expanded.header.uiId === 'workspace-header-avatar' &&
+      avatarOk(avatars.expanded.profile, 36, 'default', 'SA') &&
+      avatars.expanded.profile.uiId === 'workspace-profile-avatar' &&
+      avatars.expanded.rail === null &&
+      avatars.expanded.chipRadius === '999px' &&
+      avatars.expanded.state === 'expanded' &&
+      avatarOk(avatars.collapsed.header, 32, 'sm', 'SA') &&
+      avatars.collapsed.profile === null &&
+      avatarOk(avatars.collapsed.rail, 36, 'default', 'SA') &&
+      avatars.collapsed.rail.uiId === 'workspace-rail-avatar' &&
+      avatars.collapsed.chipRadius === '999px' &&
+      avatars.collapsed.state === 'collapsed' &&
+      avatarOk(avatars.restored.header, 32, 'sm', 'SA') &&
+      avatarOk(avatars.restored.profile, 36, 'default', 'SA') &&
+      avatars.restored.rail === null &&
+      avatars.restored.state === 'expanded',
+    avatars,
+  );
   const hover = await page.evaluate(() => {
     const row = document.querySelector('main ol > li');
     const action = row.querySelector('a');
