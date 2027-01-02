@@ -1,0 +1,1526 @@
+{
+  "pg": "FINAL-PASS",
+  "generatedAt": "2027-01-02T03:57:21.588Z",
+  "app": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "id": "uf.freelancer1.denial",
+      "pass": true,
+      "detail": {
+        "url": "/login",
+        "alert": "Tidak bisa masuk. Periksa email dan kata sandi.",
+        "password": ""
+      }
+    },
+    {
+      "id": "uf.freelancer1.signin",
+      "pass": true,
+      "detail": {
+        "url": "/",
+        "h1": "Dashboard"
+      }
+    },
+    {
+      "id": "uf.freelancer1.wrongCurrent",
+      "pass": true,
+      "detail": {
+        "error": "Kata sandi saat ini tidak sesuai.",
+        "invalid": "true",
+        "focused": "security-current-password"
+      }
+    },
+    {
+      "id": "uf.freelancer1.changePassword",
+      "pass": true,
+      "detail": {
+        "url": "/settings/security",
+        "alert": [
+          "",
+          "",
+          "Kata sandi diperbarui. Sesi lama tidak berlaku lagi.",
+          "",
+          ""
+        ],
+        "current": "",
+        "next": ""
+      }
+    },
+    {
+      "id": "uf.freelancer1.signout",
+      "pass": true,
+      "detail": {
+        "url": "/login"
+      }
+    },
+    {
+      "id": "uf.freelancer1.returnTo",
+      "pass": true,
+      "detail": {
+        "redirect": "/login?returnTo=%2Fpayments",
+        "resumed": {
+          "url": "/payments",
+          "h1": "Payments"
+        }
+      }
+    },
+    {
+      "id": "uf.freelancer2.dashboard",
+      "pass": true,
+      "detail": {
+        "h1": "Dashboard",
+        "queueRows": 5,
+        "previewRows": 3,
+        "hasMoney": true
+      }
+    },
+    {
+      "id": "uf.freelancer2.filter",
+      "pass": true,
+      "detail": {
+        "filtered": {
+          "url": "/?limit=20&kind=REVIEW_PROPOSAL",
+          "rows": 1
+        },
+        "resetRows": 5
+      }
+    },
+    {
+      "id": "uf.freelancer2.agentCheck",
+      "pass": true,
+      "detail": {
+        "text": "Cek selesai. 2 proposal dibuat, 1 saran basi dibuang.read_invoice_context412 msOK6 dataread_project_milestones388 msOK4 dataLihat saran agent",
+        "href": "/proposals?status=ADVISORY",
+        "trace": 6
+      }
+    },
+    {
+      "id": "uf.freelancer2.advisoryList",
+      "pass": true,
+      "detail": {
+        "url": "/proposals?status=ADVISORY",
+        "h1": "Proposals",
+        "rows": 5,
+        "badges": [
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran",
+          "Saran"
+        ]
+      }
+    },
+    {
+      "id": "uf.freelancer2.mobileSheet",
+      "pass": true,
+      "detail": {
+        "before": {
+          "asides": 0,
+          "trigger": 44
+        },
+        "open": {
+          "asides": 1,
+          "links": 8,
+          "w": 288,
+          "overflowX": 0
+        },
+        "closed": {
+          "asides": 0,
+          "focus": "Buka menu navigasi"
+        }
+      }
+    },
+    {
+      "id": "uf.freelancer3.client",
+      "pass": true,
+      "detail": {
+        "statuses": [
+          "",
+          "Client ditambahkan.",
+          "",
+          ""
+        ],
+        "first": "Klien Final Passfinal@klien.testDibuat 2 Jan 2027"
+      }
+    },
+    {
+      "id": "uf.freelancer3.project",
+      "pass": true,
+      "detail": {
+        "url": "/projects/c0ffee00-0000-4000-8000-000000000901",
+        "h1": "Aplikasi final pass",
+        "milestones": true,
+        "hasTitle": true,
+        "hasMilestone": true
+      }
+    },
+    {
+      "id": "uf.freelancer3.invoice",
+      "pass": true,
+      "detail": {
+        "url": "/invoices/manage/1a2b3c4d-0000-4000-8000-000000000901",
+        "h1": "INV-2027-101",
+        "share": "https://tagihin.averil.tech/invoices/7Qm2xV9tRk4pLd8sBn6wYc3hJf5aEu1zTg0oMiKqXsSalin",
+        "copy": true
+      }
+    },
+    {
+      "id": "uf.freelancer4.review",
+      "pass": true,
+      "detail": {
+        "h1": "Tinjau proposal",
+        "reason": true,
+        "history": true,
+        "controls": [
+          "Setujui penerbitan dan email",
+          "Lewati proposal"
+        ]
+      }
+    },
+    {
+      "id": "uf.freelancer4.revise",
+      "pass": true,
+      "detail": {
+        "statuses": [
+          "",
+          "Revisi tersimpan sebagai versi 2. Tinjau versi tersimpan sebelum menyetujui.",
+          "Invoice akan diterbitkan dan email versi ini diajukan ke penyedia."
+        ],
+        "approve": "Setujui penerbitan dan email",
+        "disabled": false
+      }
+    },
+    {
+      "id": "uf.freelancer4.approve",
+      "pass": true,
+      "detail": {
+        "dialogTitle": "Setujui versi 2?",
+        "banner": "Email diterima penyedia untuk dikirimInvoice sudah terbit dan link publiknya bisa dibagikan. Email belum tentu sudah masuk ke kotak masuk penerima.Buka invoice",
+        "invoiceHref": "/invoices/manage/11111111-1111-4111-8111-111111111111",
+        "decisionButtons": 0
+      }
+    },
+    {
+      "id": "uf.freelancer5.open",
+      "pass": true,
+      "detail": {
+        "h1": "INV-2026-018",
+        "forms": true,
+        "empty": true,
+        "due": true
+      }
+    },
+    {
+      "id": "uf.freelancer5.promise",
+      "pass": true,
+      "detail": {
+        "statuses": [
+          "",
+          "Janji pembayaran tercatat. Jatuh tempo invoice tidak berubah.",
+          "",
+          ""
+        ],
+        "due": true,
+        "badge": "Belum dibayar"
+      }
+    },
+    {
+      "id": "uf.freelancer5.transfer",
+      "pass": true,
+      "detail": {
+        "badge": "Lunas",
+        "forms": false,
+        "payments": "PembayaranTransfer manualTercatatRp 1.800.000Transfer 31 Des 2026, 10.05 WIB · Referensi BANK-DEMO-01"
+      }
+    },
+    {
+      "id": "uf.freelancer6.audit",
+      "pass": true,
+      "detail": {
+        "h1": "Audit",
+        "rows": 20,
+        "links": 16,
+        "emailAccept": true,
+        "emailReject": true
+      }
+    },
+    {
+      "id": "uf.freelancer6.proposalFromAudit",
+      "pass": true,
+      "detail": {
+        "url": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+        "h1": "Tinjau proposal",
+        "history": true,
+        "auditText": true
+      }
+    },
+    {
+      "id": "uf.public1.open",
+      "pass": true,
+      "detail": {
+        "h1": "Invoice",
+        "buttons": [
+          "Tampilkan QRIS uji coba"
+        ],
+        "workspaceChrome": false,
+        "sandbox": true
+      }
+    },
+    {
+      "id": "uf.public1.qr",
+      "pass": true,
+      "detail": {
+        "path": 14638,
+        "viewBox": "0 0 53 53",
+        "note": true,
+        "buttons": [
+          "Perbarui status"
+        ]
+      }
+    },
+    {
+      "id": "uf.public1.refresh",
+      "pass": true,
+      "detail": {
+        "buttons": [
+          "Tampilkan QRIS uji coba"
+        ],
+        "statuses": [
+          "Status diperbarui. Pembayaran belum diterima."
+        ],
+        "qrGone": true
+      }
+    },
+    {
+      "id": "uf.public1.unknown404",
+      "pass": true,
+      "detail": {
+        "h1": "Tautan invoice tidak ditemukan",
+        "text": true,
+        "workspaceChrome": false
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-1.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      }
+    },
+    {
+      "id": "final.matrix.PG-AUTH-1.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-6.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-8.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "final.matrix.PG-PUB-1.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-2.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-3.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-4.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-5.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-7.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-9.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-10.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-11.360x640",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-1.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      }
+    },
+    {
+      "id": "final.matrix.PG-AUTH-1.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-6.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-8.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "final.matrix.PG-PUB-1.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-2.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-3.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-4.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-5.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-7.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-9.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-10.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-11.768x1024",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-1.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      }
+    },
+    {
+      "id": "final.matrix.PG-AUTH-1.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-6.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-8.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "final.matrix.PG-PUB-1.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-2.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-3.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-4.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-5.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-7.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-9.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-10.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-11.1024x768",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-1.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      }
+    },
+    {
+      "id": "final.matrix.PG-AUTH-1.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-6.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-8.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      }
+    },
+    {
+      "id": "final.matrix.PG-PUB-1.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-2.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-3.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-4.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-5.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-7.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-9.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-10.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      }
+    },
+    {
+      "id": "final.matrix.PG-WS-11.1280x800",
+      "pass": true,
+      "detail": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    }
+  ],
+  "failures": [],
+  "captures": [
+    "final_uf1_security_password_changed_1280x800.png",
+    "final_uf2_dashboard_check_result_1280x800.png",
+    "final_uf2_mobile_sheet_360x640.png",
+    "final_uf3_project_detail_1280x800.png",
+    "final_uf3_invoice_created_1280x800.png",
+    "final_uf4_proposal_approved_1280x800.png",
+    "final_uf5_promise_saved_1280x800.png",
+    "final_uf5_invoice_paid_1280x800.png",
+    "final_uf6_audit_history_1280x800.png",
+    "final_uf_public_qr_1280x800.png",
+    "final_dashboard_360x640.png",
+    "final_dashboard_1280x800.png",
+    "final_auth_1280x800.png",
+    "final_public_1280x800.png"
+  ],
+  "flows": {
+    "uf.freelancer1": {
+      "id": "uf.freelancer1",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer1.denial",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer1.signin",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer1.wrongCurrent",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer1.changePassword",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer1.signout",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer1.returnTo",
+          "pass": true
+        }
+      ]
+    },
+    "uf.freelancer2": {
+      "id": "uf.freelancer2",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer2.dashboard",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer2.filter",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer2.agentCheck",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer2.advisoryList",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer2.mobileSheet",
+          "pass": true
+        }
+      ]
+    },
+    "uf.freelancer3": {
+      "id": "uf.freelancer3",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer3.client",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer3.project",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer3.invoice",
+          "pass": true
+        }
+      ]
+    },
+    "uf.freelancer4": {
+      "id": "uf.freelancer4",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer4.review",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer4.revise",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer4.approve",
+          "pass": true
+        }
+      ]
+    },
+    "uf.freelancer5": {
+      "id": "uf.freelancer5",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer5.open",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer5.promise",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer5.transfer",
+          "pass": true
+        }
+      ]
+    },
+    "uf.freelancer6": {
+      "id": "uf.freelancer6",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.freelancer6.audit",
+          "pass": true
+        },
+        {
+          "id": "uf.freelancer6.proposalFromAudit",
+          "pass": true
+        }
+      ]
+    },
+    "uf.public1": {
+      "id": "uf.public1",
+      "passed": true,
+      "checks": [
+        {
+          "id": "uf.public1.open",
+          "pass": true
+        },
+        {
+          "id": "uf.public1.qr",
+          "pass": true
+        },
+        {
+          "id": "uf.public1.refresh",
+          "pass": true
+        },
+        {
+          "id": "uf.public1.unknown404",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "viewportMatrix": {
+    "360x640": {
+      "PG-WS-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      },
+      "PG-AUTH-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      },
+      "PG-WS-6": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      },
+      "PG-WS-8": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      },
+      "PG-PUB-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      },
+      "PG-WS-2": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      },
+      "PG-WS-3": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      },
+      "PG-WS-4": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      },
+      "PG-WS-5": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      },
+      "PG-WS-7": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      },
+      "PG-WS-9": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      },
+      "PG-WS-10": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      },
+      "PG-WS-11": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    "768x1024": {
+      "PG-WS-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      },
+      "PG-AUTH-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      },
+      "PG-WS-6": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      },
+      "PG-WS-8": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      },
+      "PG-PUB-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      },
+      "PG-WS-2": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      },
+      "PG-WS-3": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      },
+      "PG-WS-4": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      },
+      "PG-WS-5": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      },
+      "PG-WS-7": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      },
+      "PG-WS-9": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      },
+      "PG-WS-10": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      },
+      "PG-WS-11": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    "1024x768": {
+      "PG-WS-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      },
+      "PG-AUTH-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      },
+      "PG-WS-6": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      },
+      "PG-WS-8": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      },
+      "PG-PUB-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      },
+      "PG-WS-2": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      },
+      "PG-WS-3": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      },
+      "PG-WS-4": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      },
+      "PG-WS-5": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      },
+      "PG-WS-7": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      },
+      "PG-WS-9": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      },
+      "PG-WS-10": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      },
+      "PG-WS-11": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    },
+    "1280x800": {
+      "PG-WS-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Dashboard"
+      },
+      "PG-AUTH-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12.5,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Masuk ke Tagihin"
+      },
+      "PG-WS-6": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "INV-2026-018"
+      },
+      "PG-WS-8": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Tinjau proposal"
+      },
+      "PG-PUB-1": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoice"
+      },
+      "PG-WS-2": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Clients"
+      },
+      "PG-WS-3": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Projects"
+      },
+      "PG-WS-4": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Website company profile"
+      },
+      "PG-WS-5": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Invoices"
+      },
+      "PG-WS-7": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Proposals"
+      },
+      "PG-WS-9": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Payments"
+      },
+      "PG-WS-10": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Audit"
+      },
+      "PG-WS-11": {
+        "overflowX": 0,
+        "smallTargets": [],
+        "minFont": 12,
+        "tinyTexts": [],
+        "h1": 1,
+        "h1Text": "Keamanan akun"
+      }
+    }
+  },
+  "consoleErrors": [],
+  "failuresCount": 0,
+  "passed": 78,
+  "total": 78,
+  "flowsPassed": 7,
+  "flowsTotal": 7,
+  "matrixPassed": 52,
+  "matrixTotal": 52
+}
