@@ -245,6 +245,17 @@
 | Advisors | None. |
 | Open items | Owner review before S14. |
 
+### FIX-P — Page transition (post-S13; branch `feat/app-shell-navigation`)
+
+| Field | Detail |
+|---|---|
+| Change | Move the `page-enter` entrance from resolved page/component roots to a pathname-keyed page-region wrapper inside `<main>` (`workspace-navigation.tsx`); remove `page-enter` from the 12 workspace content roots; keep the skeleton pulse starting at full strength; update `enter-motion` unit/07 checks and PG `verify.mjs` header selectors. |
+| Design | Owner feedback 2027-01-02 (loading→loaded transition still awkward); DESIGN r4 §5/§7/§8.2: entrance plays once per route change on the page region (skeleton included); the skeleton→content swap is instant inside it with no second animation. No token/scope/flow/endpoint/dependency change; affected 05 re-audit r9 required before coding. |
+| Tests | `enter-motion` 07: one `.page-enter` region per route, same DOM node before/after the swap, only the region animates `page-enter`, loading wrapper + content roots have no own entrance, skeleton pulse starts >=0.85, reduced motion none; unit `enter-motion.spec.ts`; update `main .page-enter > header` selectors; re-run all 13 suites + `enter-motion`; gates. |
+| Flow results | n/a (presentation only). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -296,6 +307,7 @@ S12 PG-WS-10 Audit (+07) .......... review
 S13 PG-WS-11 Security (+07) ....... review
 FIX-L loading entrance motion ....... review
 FIX-L2 skeleton pulse start phase .... review
+FIX-P page transition ............... review
 FIX-S workspace shell kit .......... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
