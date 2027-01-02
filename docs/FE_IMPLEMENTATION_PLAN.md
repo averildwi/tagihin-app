@@ -278,6 +278,17 @@
 | Advisors | None. |
 | Open items | Owner review before S14. |
 
+### FIX-A — AvatarApp kit parity (post-S13; branch `feat/avatar-kit`, stacked on `feat/app-shell-navigation`)
+
+| Field | Detail |
+|---|---|
+| Change | Adapt `AvatarApp` at full DS kit v1.0.0 API parity into `src/components/tagihin/avatar-app.tsx`: `type` initials/image/icon (`UserRound` icon fallback), sizes `xs` 24 · `sm` 32 · `md` 36 · `lg` 40 · `xl` 100 + aliases `default`/`sm-ui`/`lg-ui`, optional `status` dot (online/offline/busy/away), explicit `fallback` + name-derived initials default, hairline ring, `forwardRef`, `data-ui-id`/`data-type`/`data-size`; migrate the 3 workspace call sites (header `sm`, sidebar + rail `md`) and add unit + PG-WS-1 checks. |
+| Design | Owner approved option A (2027-01-02: "opsi A, sekarang aja"); DESIGN r6 §8.1 Avatar row, §8.4 overrides, §11. No token/flow/endpoint/dependency change (Lucide + Radix already declared); affected 05 re-audit r11 required before coding. |
+| Tests | Pending READY: new `avatar-app.spec.ts` unit locks (sizes/aliases, types, fallback precedence, status tones + Indonesian aria-labels, ring, forwardRef, data attributes) + PG-WS-1 `shell.avatars` check (header 32 px, sidebar + rail 36 px: initials, 12 px caption, hairline ring, fallback contrast, 44 px targets unchanged), all 13 PG suites + `enter-motion` re-run, gates. |
+| Flow results | n/a (presentation only). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -333,6 +344,7 @@ FIX-P page transition ............... review
 FIX-S workspace shell kit .......... review
 FIX-T sidebar text clip ............ review
 FIX-R sidebar rail motion ........... review
+FIX-A AvatarApp kit parity .......... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```
