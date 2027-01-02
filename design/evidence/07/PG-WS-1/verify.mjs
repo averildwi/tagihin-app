@@ -385,6 +385,24 @@ try {
   check('brand.mark', brand.asideMark >= 1 && brand.asideText === 'Tagihin', brand);
   check('brand.font', /jakarta/i.test(brand.bodyFont) || brand.jakartaFaces.length > 0, brand);
   check('brand.theme', brand.canvas === 'rgb(248, 250, 252)' && brand.navActiveBg === 'rgb(238, 240, 255)' && (brand.iconHref ?? '').includes('icon.svg'), brand);
+
+  const labels = await page.evaluate(() => {
+    const aside = document.querySelector('aside[aria-label="Sidebar workspace"]');
+    const measure = (el) => {
+      const cs = el ? getComputedStyle(el) : null;
+      const r = el?.getBoundingClientRect();
+      return el && cs && r
+        ? { text: el.textContent?.trim(), font: parseFloat(cs.fontSize), line: parseFloat(cs.lineHeight), box: Math.round(r.height), overflow: cs.overflow }
+        : null;
+    };
+    return {
+      items: [...(aside?.querySelectorAll('nav a[href]') ?? [])].map((a) => measure(a.querySelector('span'))).filter(Boolean),
+      crumb: measure(document.querySelector('#workspace-breadcrumb [aria-current="page"]')),
+    };
+  });
+  const hasDescenderRoom = (m) => Boolean(m) && m.line >= m.font * 1.25 && m.box >= m.font * 1.25;
+  report.shell.labels = labels;
+  check('shell.labels.descenders', labels.items.length === 8 && labels.items.every((m) => hasDescenderRoom(m) && m.overflow === 'hidden' && Math.round(m.line) === 20) && hasDescenderRoom(labels.crumb) && Math.round(labels.crumb.line) === 18, labels);
   const hover = await page.evaluate(() => {
     const row = document.querySelector('main ol > li');
     const action = row.querySelector('a');

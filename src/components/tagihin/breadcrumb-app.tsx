@@ -39,7 +39,7 @@ export function BreadcrumbApp({ id, items, className }: BreadcrumbAppProps) {
                   <span
                     data-slot="breadcrumb-page"
                     aria-current="page"
-                    className="inline-flex min-h-target min-w-0 max-w-full items-center truncate px-1.5 text-small leading-none font-semibold text-ink"
+                    className="inline-flex min-h-target min-w-0 max-w-full items-center truncate px-1.5 text-small font-semibold text-ink"
                   >
                     {item.label}
                   </span>
@@ -48,7 +48,7 @@ export function BreadcrumbApp({ id, items, className }: BreadcrumbAppProps) {
                     href={item.href ?? '/'}
                     prefetch={false}
                     data-slot="breadcrumb-link"
-                    className="inline-flex min-h-target shrink-0 items-center rounded-[8px] px-1.5 text-small leading-none text-ink-muted hover:bg-surface-muted hover:text-ink"
+                    className="inline-flex min-h-target shrink-0 items-center rounded-[8px] px-1.5 text-small text-ink-muted hover:bg-surface-muted hover:text-ink"
                   >
                     {item.label}
                   </Link>

@@ -1,6 +1,6 @@
 {
   "suite": "enter-motion",
-  "generatedAt": "2027-01-02T00:35:49.970Z",
+  "generatedAt": "2027-01-02T01:09:47.461Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -21,7 +21,7 @@
           "animationDuration": "0s",
           "skeletons": 31,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.997
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -55,7 +55,7 @@
           "animationDuration": "0s",
           "skeletons": 18,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -157,7 +157,7 @@
           "animationDuration": "0s",
           "skeletons": 36,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -191,7 +191,7 @@
           "animationDuration": "0s",
           "skeletons": 9,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -225,7 +225,7 @@
           "animationDuration": "0s",
           "skeletons": 38,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.997
         },
         "resolved": {
           "count": 1,
@@ -259,7 +259,7 @@
           "animationDuration": "0s",
           "skeletons": 7,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
@@ -293,7 +293,7 @@
           "animationDuration": "0s",
           "skeletons": 30,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
@@ -327,7 +327,7 @@
           "animationDuration": "0s",
           "skeletons": 28,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.996
         },
         "resolved": {
           "count": 1,
@@ -384,12 +384,12 @@
         {
           "route": "dashboard",
           "animation": "skeleton-pulse",
-          "opacity": 0.997
+          "opacity": 0.999
         },
         {
           "route": "clients",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.998
         },
         {
           "route": "projects",
@@ -404,32 +404,32 @@
         {
           "route": "invoices",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "invoice_manage",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "proposals",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.997
         },
         {
           "route": "proposal_review",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.998
         },
         {
           "route": "payments",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "audit",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.996
         },
         {
           "route": "security",
@@ -511,7 +511,7 @@
         "animationDuration": "0s",
         "skeletons": 31,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.997
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -545,7 +545,7 @@
         "animationDuration": "0s",
         "skeletons": 18,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -647,7 +647,7 @@
         "animationDuration": "0s",
         "skeletons": 36,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -681,7 +681,7 @@
         "animationDuration": "0s",
         "skeletons": 9,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -715,7 +715,7 @@
         "animationDuration": "0s",
         "skeletons": 38,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.997
       },
       "resolved": {
         "count": 1,
@@ -749,7 +749,7 @@
         "animationDuration": "0s",
         "skeletons": 7,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
@@ -783,7 +783,7 @@
         "animationDuration": "0s",
         "skeletons": 30,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
@@ -817,7 +817,7 @@
         "animationDuration": "0s",
         "skeletons": 28,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.996
       },
       "resolved": {
         "count": 1,

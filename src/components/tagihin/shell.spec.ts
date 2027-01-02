@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { createElement as h } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -78,6 +80,23 @@ describe('BreadcrumbApp', () => {
     expect(markup).toContain('hidden tablet:inline-flex');
     expect(markup).toContain('min-h-target');
     expect(markup).not.toMatch(/<a[^>]*>Detail proyek<\/a>/);
+    // Token line-height stays on the truncated current item so descenders are not clipped.
+    expect(markup).toMatch(/<span[^>]*data-slot="breadcrumb-page"[^>]*class="[^"]*text-small font-semibold text-ink"/);
+    expect(markup).not.toContain('leading-none');
+  });
+
+  it('keeps room for descenders on truncated sidebar labels', () => {
+    const dir = path.join(process.cwd(), 'src', 'components', 'tagihin');
+    const sidebar = readFileSync(path.join(dir, 'sidebar.tsx'), 'utf8');
+    const variantBlock = sidebar.slice(
+      sidebar.indexOf('const sidebarMenuButtonVariants'),
+      sidebar.indexOf('function SidebarMenuButton'),
+    );
+    expect(variantBlock).toContain('text-[0.875rem] leading-5');
+    expect(variantBlock).not.toContain('leading-none');
+    expect(variantBlock).toContain('[&>span]:truncate');
+    const breadcrumb = readFileSync(path.join(dir, 'breadcrumb-app.tsx'), 'utf8');
+    expect(breadcrumb).not.toContain('leading-none');
   });
 });
 

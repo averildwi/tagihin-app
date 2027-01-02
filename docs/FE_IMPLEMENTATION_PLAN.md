@@ -256,6 +256,17 @@
 | Advisors | None. |
 | Open items | Owner review before S14. |
 
+### FIX-T — Sidebar/breadcrumb label clipping (post-S13; branch `feat/app-shell-navigation`)
+
+| Field | Detail |
+|---|---|
+| Change | Fix clipped descenders in the workspace shell: `SidebarMenuButton` labels `text-[0.875rem] leading-none` → `leading-5` (14/20 px), remove `leading-none` from `BreadcrumbApp` items (13/18 px token line-height); add unit lock + PG-WS-1 `shell.labels.descenders` check. |
+| Design | Bug fix against DESIGN r3 shell typography (owner report 2027-01-02: sidebar text cut at the bottom). No token, layout, flow, endpoint or dependency change; no DESIGN revision or re-audit required. |
+| Tests | Done: PG-WS-1 82/82 (`shell.labels.descenders`: 8 labels 14/20, breadcrumb 13/18, box ≥ 1.25× font, overflow hidden) + 26 captures; unit `shell.spec.ts` 6 tests (vitest 205); all 13 PG suites + `enter-motion` 14/14 re-run green; gates green. |
+| Flow results | n/a (presentation only). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -309,6 +320,7 @@ FIX-L loading entrance motion ....... review
 FIX-L2 skeleton pulse start phase .... review
 FIX-P page transition ............... review
 FIX-S workspace shell kit .......... review
+FIX-T sidebar text clip ............ review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```

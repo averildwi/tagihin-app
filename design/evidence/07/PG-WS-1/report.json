@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2027-01-02T00:25:48.323Z",
+  "generatedAt": "2027-01-02T00:59:46.031Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -414,6 +414,77 @@
         "canvas": "rgb(248, 250, 252)",
         "navActiveBg": "rgb(238, 240, 255)",
         "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
+      }
+    },
+    {
+      "id": "shell.labels.descenders",
+      "pass": true,
+      "detail": {
+        "items": [
+          {
+            "text": "Dashboard",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Klien",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Proyek",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Invoice",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Proposal",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Pembayaran",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Riwayat tindakan",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          },
+          {
+            "text": "Keamanan akun",
+            "font": 14,
+            "line": 20,
+            "box": 20,
+            "overflow": "hidden"
+          }
+        ],
+        "crumb": {
+          "text": "Dashboard",
+          "font": 13,
+          "line": 18,
+          "box": 44,
+          "overflow": "hidden"
+        }
       }
     },
     {
@@ -1280,6 +1351,73 @@
         "cookie": "sidebar_state=true",
         "triggerExpanded": "true"
       }
+    },
+    "labels": {
+      "items": [
+        {
+          "text": "Dashboard",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Klien",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Proyek",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Invoice",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Proposal",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Pembayaran",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Riwayat tindakan",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        },
+        {
+          "text": "Keamanan akun",
+          "font": 14,
+          "line": 20,
+          "box": 20,
+          "overflow": "hidden"
+        }
+      ],
+      "crumb": {
+        "text": "Dashboard",
+        "font": 13,
+        "line": 18,
+        "box": 44,
+        "overflow": "hidden"
+      }
     }
   },
   "brand": {
@@ -1298,6 +1436,6 @@
     "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
   },
   "failuresCount": 0,
-  "passed": 81,
-  "total": 81
+  "passed": 82,
+  "total": 82
 }
