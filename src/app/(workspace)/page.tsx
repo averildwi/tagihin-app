@@ -405,7 +405,7 @@ async function Dashboard({ query }: { query: Query }) {
 
   return (
     <AgentCheckProvider readsReady={readsReady}>
-      <div className="page-enter">
+      <div>
         <div className="flex flex-col gap-4 tablet:flex-row tablet:items-end tablet:justify-between">
           <DashboardHeading />
           <div className="flex w-full flex-wrap items-center gap-x-4 gap-y-2 tablet:w-auto tablet:shrink-0 tablet:justify-end">

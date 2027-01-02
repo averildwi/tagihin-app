@@ -175,7 +175,7 @@ const geometry = () => {
     activeNav: [...document.querySelectorAll('nav[aria-label="Navigasi workspace"] a[aria-current]')].map((a) => `${a.textContent.trim()}:${a.getAttribute('aria-current')}`),
     rows: rows.length,
     firstRowCols,
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     filterRect: rect('section[aria-label="Filter daftar project"]'),
     listRect: rect('#projects-list'),
     formRect: rect('#project-create'),
@@ -210,7 +210,7 @@ async function authed(scenario, { extra = {}, viewport = { width: 1280, height: 
   return { context, page };
 }
 
-const headerToggle = (page) => page.locator('main .page-enter > header button');
+const headerToggle = (page) => page.locator('main .page-enter header button');
 const rowTexts = (page) => page.evaluate(() => [...document.querySelectorAll('#projects-list ul[role="list"] > li')].map((li) => li.innerText.replace(/\s+/g, ' ').trim()));
 
 function instrument(page) {
@@ -284,9 +284,9 @@ try {
   {
     const { context, page } = await authed('projects_filled');
     const content = await page.evaluate(() => ({
-      title: document.querySelector('main .page-enter > header')?.innerText?.replace(/\s+/g, ' ').trim(),
-      headerButton: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-      expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      title: document.querySelector('main .page-enter header')?.innerText?.replace(/\s+/g, ' ').trim(),
+      headerButton: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+      expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
       filterLabel: document.querySelector('label[for="project-filter-client"]')?.textContent?.trim(),
       filterValue: document.querySelector('#project-filter-client')?.innerText.replace(/\s+/g, ' ').trim(),
       apply: [...document.querySelectorAll('section[aria-label="Filter daftar project"] button')].map((b) => ({ text: b.textContent?.trim(), variant: b.getAttribute('data-variant') })),
@@ -313,7 +313,7 @@ try {
       const form = document.querySelector('#project-create');
       const filter = document.querySelector('section[aria-label="Filter daftar project"]');
       const list = document.querySelector('#projects-list');
-      const toggle = document.querySelector('main .page-enter > header button');
+      const toggle = document.querySelector('main .page-enter header button');
       const submit = form?.querySelector('button[type="submit"]');
       const cancel = [...(form?.querySelectorAll('button') ?? [])].find((b) => b.textContent?.trim() === 'Batal');
       const add = [...(form?.querySelectorAll('button') ?? [])].find((b) => b.textContent?.trim() === 'Tambah termin');
@@ -351,7 +351,7 @@ try {
     await page.waitForTimeout(250);
     const closed = await page.evaluate(() => ({
       form: Boolean(document.querySelector('#project-create')),
-      expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
       focus: document.activeElement?.textContent?.trim(),
     }));
     report.states.formClosed = closed;
@@ -820,8 +820,8 @@ try {
     const state = await page.evaluate(() => ({
       alerts: [...document.querySelectorAll('#projects-list [role="alert"]')].map((el) => el.textContent?.replace(/\s+/g, ' ').trim()),
       rows: document.querySelectorAll('#projects-list ul[role="list"] > li').length,
-      header: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      header: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       retry: [...document.querySelectorAll('#projects-list button')].some((b) => b.textContent?.trim() === 'Coba lagi'),
       filter: Boolean(document.querySelector('section[aria-label="Filter daftar project"]')),
       h1: document.querySelector('h1')?.textContent?.trim(),
@@ -846,7 +846,7 @@ try {
     const state = await page.evaluate(() => ({
       alerts: [...document.querySelectorAll('#projects-list [role="alert"]')].map((el) => el.textContent?.replace(/\s+/g, ' ').trim()),
       rows: document.querySelectorAll('#projects-list ul[role="list"] > li').length,
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       retry: [...document.querySelectorAll('#projects-list button')].some((b) => b.textContent?.trim() === 'Coba lagi'),
       filterOptions: document.querySelector('#project-filter-client')?.innerText.replace(/\s+/g, ' ').trim(),
     }));
@@ -1173,7 +1173,7 @@ try {
       await page.waitForSelector('[aria-busy="true"]', { timeout: 8000 });
       loadingSeen = true;
       info = await page.evaluate(() => {
-        const toggle = document.querySelector('main > [aria-busy="true"] > header button');
+        const toggle = document.querySelector('main [aria-busy="true"] > header button');
         return {
           statuses: [...document.querySelectorAll('[role="status"]')].map((el) => el.textContent?.trim()).filter(Boolean),
           skeletons: document.querySelectorAll('[class*="skeleton-pulse"]').length,

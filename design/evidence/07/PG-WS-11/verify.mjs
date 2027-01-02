@@ -186,7 +186,7 @@ const geometry = () => {
     activeNav: [...document.querySelectorAll('nav[aria-label="Navigasi workspace"] a[aria-current]')].map((a) => `${a.textContent.trim()}:${a.getAttribute('aria-current')}`),
     buttons: [...document.querySelectorAll('main button')].map((b) => ({ text: b.textContent?.trim(), w: Math.round(b.getBoundingClientRect().width), h: Math.round(b.getBoundingClientRect().height) })),
     dlCols: dl ? getComputedStyle(dl).gridTemplateColumns.split(' ').filter(Boolean).length : 0,
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     accountRect: rect('#account-card'),
     passwordRect: rect('#password-card'),
     sessionRect: rect('#session-card'),
@@ -222,7 +222,7 @@ async function authed(scenario, { viewport = { width: 1280, height: 800 }, conte
 const securityInfo = () => {
   const text = (el) => el?.innerText?.replace(/\s+/g, ' ').trim();
   const round = (n) => Math.round(n * 10) / 10;
-  const header = document.querySelector('main .page-enter > header');
+  const header = document.querySelector('main .page-enter header');
   const dialog = document.querySelector('[role="dialog"]');
   return {
     url: location.pathname + location.search,

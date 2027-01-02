@@ -62,7 +62,7 @@ export function InvoicesScreen({
 
   return (
     <InvoicesFormContext.Provider value={value}>
-      <div className="page-enter">
+      <div>
         <PageHeaderApp
           title="Invoices"
           description="One-off invoice dan invoice hasil milestone."

@@ -62,7 +62,7 @@ export function ProjectsScreen({
 
   return (
     <ProjectsFormContext.Provider value={value}>
-      <div className="page-enter">
+      <div>
         <PageHeaderApp
           title="Projects"
           description="Daftar project dan termin dalam workspace kamu."

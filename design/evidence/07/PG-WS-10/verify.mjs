@@ -207,7 +207,7 @@ const geometry = () => {
     rowTimeAlign: firstTime ? getComputedStyle(firstTime).textAlign : null,
     rowLinkWidth: firstLink ? Math.round(firstLink.getBoundingClientRect().width) : 0,
     rowInnerWidth: rows[0] ? Math.round(rows[0].getBoundingClientRect().width) : 0,
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     noticeRect: rect('main [data-tone="info"]'),
     listRect: rect('#audit-list'),
     rowRect: rect('#audit-list ul[role="list"] > li'),
@@ -352,7 +352,7 @@ try {
           linkHeight: link ? Math.round(link.getBoundingClientRect().height) : 0,
         };
       });
-      const header = document.querySelector('main .page-enter > header');
+      const header = document.querySelector('main .page-enter header');
       return {
         title: text(header),
         headerActions: header ? header.querySelectorAll('button, a').length : -1,
@@ -860,7 +860,7 @@ try {
         notice: Boolean(document.querySelector('main [data-tone="info"]')),
         list: Boolean(document.querySelector('#audit-list')),
         h1: document.querySelector('h1')?.textContent?.trim(),
-        description: document.querySelector('main > [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
+        description: document.querySelector('main [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
         busy: Boolean(document.querySelector('main [aria-busy="true"]')),
       }));
       await capture(page, 'state_loading_1280x800');

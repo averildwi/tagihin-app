@@ -169,7 +169,7 @@ const geometry = () => {
     activeNav: [...document.querySelectorAll('nav[aria-label="Navigasi workspace"] a[aria-current]')].map((a) => `${a.textContent.trim()}:${a.getAttribute('aria-current')}`),
     rows: rows.length,
     firstRowCols,
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     listRect: rect('#clients-list'),
     formRect: rect('#client-create'),
     searchRect: rect('#client-search'),
@@ -200,7 +200,7 @@ async function authed(scenario, { extra = {}, viewport = { width: 1280, height: 
   return { context, page };
 }
 
-const headerToggle = (page) => page.locator('main .page-enter > header button');
+const headerToggle = (page) => page.locator('main .page-enter header button');
 function instrument(page) {
   const log = { posts: [], rsc: [] };
   page.on('request', (r) => {
@@ -246,9 +246,9 @@ try {
   {
     const { context, page } = await authed('clients_filled');
     const content = await page.evaluate(() => ({
-      title: document.querySelector('main .page-enter > header')?.innerText?.replace(/\s+/g, ' ').trim(),
-      headerButton: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-      expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      title: document.querySelector('main .page-enter header')?.innerText?.replace(/\s+/g, ' ').trim(),
+      headerButton: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+      expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
       cardTitle: document.querySelector('#clients-list h2')?.innerText?.replace(/\s+/g, ' ').trim(),
       count: document.querySelector('#clients-list h2 [data-tone]')?.textContent?.trim(),
       searchLabel: document.querySelector('label[for="client-search"]')?.textContent?.trim(),
@@ -274,7 +274,7 @@ try {
     const open = await page.evaluate(() => {
       const form = document.querySelector('#client-create');
       const list = document.querySelector('#clients-list');
-      const toggle = document.querySelector('main .page-enter > header button');
+      const toggle = document.querySelector('main .page-enter header button');
       const submit = form?.querySelector('button[type="submit"]');
       const cancel = [...(form?.querySelectorAll('button') ?? [])].find((b) => b.textContent?.trim() === 'Batal');
       return {
@@ -306,7 +306,7 @@ try {
     await page.waitForTimeout(250);
     const closed = await page.evaluate(() => ({
       form: Boolean(document.querySelector('#client-create')),
-      expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
       focus: document.activeElement?.textContent?.trim(),
     }));
     report.states.formClosed = closed;
@@ -516,7 +516,7 @@ try {
     const empty = await page.evaluate(() => ({
       text: document.querySelector('#clients-list')?.textContent?.replace(/\s+/g, ' ').trim(),
       count: document.querySelector('#clients-list h2 [data-tone]')?.textContent?.trim(),
-      headerToggle: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
+      headerToggle: document.querySelector('main .page-enter header button')?.textContent?.trim(),
       cta: [...document.querySelectorAll('#clients-list button')].map((b) => ({ text: b.textContent?.trim(), variant: b.getAttribute('data-variant') })),
       primary: [...document.querySelectorAll('main button')].filter((b) => getComputedStyle(b).backgroundColor === 'rgb(79, 70, 229)').length,
     }));
@@ -556,7 +556,7 @@ try {
       notice: document.querySelector('#client-create [role="status"]')?.textContent?.replace(/\s+/g, ' ').trim(),
       name: document.querySelector('#client-name')?.value,
       email: document.querySelector('#client-email')?.value,
-      toggle: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      toggle: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
     }));
     report.states.createdFirst = created;
     check('state.createdFirst', created.row?.includes('Klien Pertama') && created.row?.includes('pertama@contoh.test') && created.count === '1' && !created.empty && created.notice === 'Client ditambahkan.' && created.name === '' && created.email === '' && created.toggle === 'true', created);
@@ -881,8 +881,8 @@ try {
     const state = await page.evaluate(() => ({
       alerts: [...document.querySelectorAll('#clients-list [role="alert"]')].map((el) => el.textContent?.replace(/\s+/g, ' ').trim()),
       rows: document.querySelectorAll('#clients-list ul[role="list"] > li').length,
-      header: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      header: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       retry: [...document.querySelectorAll('#clients-list button')].some((b) => b.textContent?.trim() === 'Coba lagi'),
       search: Boolean(document.querySelector('#client-search')),
       h1: document.querySelector('h1')?.textContent?.trim(),
@@ -971,7 +971,7 @@ try {
       await page.waitForSelector('[aria-busy="true"]', { timeout: 8000 });
       loadingSeen = true;
       info = await page.evaluate(() => {
-        const toggle = document.querySelector('main > [aria-busy="true"] > header button');
+        const toggle = document.querySelector('main [aria-busy="true"] > header button');
         return {
           statuses: [...document.querySelectorAll('[role="status"]')].map((el) => el.textContent?.trim()).filter(Boolean),
           skeletons: document.querySelectorAll('[class*="skeleton-pulse"]').length,
@@ -979,7 +979,7 @@ try {
           toggleDisabled: toggle?.disabled,
           search: Boolean(document.querySelector('#client-search')),
           h1: document.querySelector('h1')?.textContent?.trim(),
-          paginationPlaceholder: Boolean(document.querySelector('main > [aria-busy="true"] [aria-busy="true"]')),
+          paginationPlaceholder: Boolean(document.querySelector('main [aria-busy="true"] [aria-busy="true"]')),
         };
       });
       await capture(page, 'state_loading_1280x800');

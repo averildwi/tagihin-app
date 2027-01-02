@@ -1,28 +1,38 @@
 {
   "suite": "enter-motion",
-  "generatedAt": "2027-01-01T23:27:29.289Z",
+  "generatedAt": "2027-01-02T00:35:49.970Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
       "id": "route.dashboard",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 31,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.997
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Dashboard"
+          "h1": "Dashboard",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -31,10 +41,16 @@
       "id": "route.clients",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 18,
@@ -43,10 +59,14 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Clients"
+          "h1": "Clients",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -55,22 +75,32 @@
       "id": "route.projects",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 22,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Projects"
+          "h1": "Projects",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -79,22 +109,32 @@
       "id": "route.project_detail",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 21,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 1
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Website company profile"
+          "h1": "Website company profile",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -103,10 +143,16 @@
       "id": "route.invoices",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 36,
@@ -115,10 +161,14 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Invoices"
+          "h1": "Invoices",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -127,22 +177,32 @@
       "id": "route.invoice_manage",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 9,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.999
+          "skeletonOpacity": 0.998
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "INV-2026-018"
+          "h1": "INV-2026-018",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -151,22 +211,32 @@
       "id": "route.proposals",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 38,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Proposals"
+          "h1": "Proposals",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -175,22 +245,32 @@
       "id": "route.proposal_review",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 7,
           "skeletonAnimation": "skeleton-pulse",
-          "skeletonOpacity": 0.998
+          "skeletonOpacity": 0.999
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Tinjau proposal"
+          "h1": "Tinjau proposal",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -199,10 +279,16 @@
       "id": "route.payments",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 30,
@@ -211,10 +297,14 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Payments"
+          "h1": "Payments",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -223,10 +313,16 @@
       "id": "route.audit",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 28,
@@ -235,10 +331,14 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Audit"
+          "h1": "Audit",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -247,10 +347,16 @@
       "id": "route.security",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 19,
@@ -259,10 +365,14 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "page-enter",
+          "regionSameNode": true,
+          "regionAnimation": "page-enter",
+          "pageEnterEls": [
+            "div:page-enter"
+          ],
           "loadingGone": true,
-          "busyPageEnter": 0,
-          "h1": "Keamanan akun"
+          "h1": "Keamanan akun",
+          "busyPageEnter": 0
         },
         "error": null
       }
@@ -274,7 +384,7 @@
         {
           "route": "dashboard",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.997
         },
         {
           "route": "clients",
@@ -284,12 +394,12 @@
         {
           "route": "projects",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "project_detail",
           "animation": "skeleton-pulse",
-          "opacity": 1
+          "opacity": 0.998
         },
         {
           "route": "invoices",
@@ -299,17 +409,17 @@
         {
           "route": "invoice_manage",
           "animation": "skeleton-pulse",
-          "opacity": 0.999
+          "opacity": 0.998
         },
         {
           "route": "proposals",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "proposal_review",
           "animation": "skeleton-pulse",
-          "opacity": 0.998
+          "opacity": 0.999
         },
         {
           "route": "payments",
@@ -329,13 +439,39 @@
       ]
     },
     {
+      "id": "queryNavigation.keepsRegion",
+      "pass": true,
+      "detail": {
+        "before": {
+          "tag": "div",
+          "animationName": "page-enter",
+          "animationDuration": "0.4s",
+          "count": 1
+        },
+        "after": {
+          "count": 1,
+          "regionSameNode": true,
+          "pageEnterStarts": 0,
+          "rowCount": 2,
+          "pageText": "Halaman 2 dari 3"
+        },
+        "url": "http://127.0.0.1:3002/?limit=2&page=2"
+      }
+    },
+    {
       "id": "reducedMotion.noEntrance",
       "pass": true,
       "detail": {
+        "region": {
+          "tag": "div",
+          "animationName": "none",
+          "animationDuration": "0s",
+          "count": 1
+        },
         "loading": {
           "tag": "div",
           "hasPageEnter": false,
-          "pageEnterAncestor": false,
+          "insideRegion": true,
           "animationName": "none",
           "animationDuration": "0s",
           "skeletons": 31,
@@ -344,7 +480,12 @@
         },
         "resolved": {
           "count": 1,
-          "animationName": "none"
+          "regionSameNode": true,
+          "regionAnimation": "none",
+          "pageEnterEls": [],
+          "loadingGone": true,
+          "h1": "Dashboard",
+          "busyPageEnter": 0
         }
       }
     }
@@ -356,22 +497,32 @@
       "path": "/",
       "scenario": "default",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 31,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.997
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Dashboard"
+        "h1": "Dashboard",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -380,10 +531,16 @@
       "path": "/clients",
       "scenario": "clients_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 18,
@@ -392,10 +549,14 @@
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Clients"
+        "h1": "Clients",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -404,22 +565,32 @@
       "path": "/projects",
       "scenario": "projects_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 22,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Projects"
+        "h1": "Projects",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -428,22 +599,32 @@
       "path": "/projects/c0ffee00-0000-4000-8000-000000000201",
       "scenario": "project_detail",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 21,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 1
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Website company profile"
+        "h1": "Website company profile",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -452,10 +633,16 @@
       "path": "/invoices",
       "scenario": "invoices_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 36,
@@ -464,10 +651,14 @@
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Invoices"
+        "h1": "Invoices",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -476,22 +667,32 @@
       "path": "/invoices/manage/11111111-1111-4111-8111-111111111111",
       "scenario": "invoice_open",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 9,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.999
+        "skeletonOpacity": 0.998
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "INV-2026-018"
+        "h1": "INV-2026-018",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -500,22 +701,32 @@
       "path": "/proposals",
       "scenario": "proposals_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 38,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Proposals"
+        "h1": "Proposals",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -524,22 +735,32 @@
       "path": "/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
       "scenario": "proposal_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 7,
         "skeletonAnimation": "skeleton-pulse",
-        "skeletonOpacity": 0.998
+        "skeletonOpacity": 0.999
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Tinjau proposal"
+        "h1": "Tinjau proposal",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -548,10 +769,16 @@
       "path": "/payments",
       "scenario": "payments_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 30,
@@ -560,10 +787,14 @@
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Payments"
+        "h1": "Payments",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -572,10 +803,16 @@
       "path": "/audit",
       "scenario": "audit_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 28,
@@ -584,10 +821,14 @@
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Audit"
+        "h1": "Audit",
+        "busyPageEnter": 0
       },
       "error": null
     },
@@ -596,10 +837,16 @@
       "path": "/settings/security",
       "scenario": "security_filled",
       "pass": true,
+      "region": {
+        "tag": "div",
+        "animationName": "page-enter",
+        "animationDuration": "0.4s",
+        "count": 1
+      },
       "loading": {
         "tag": "div",
         "hasPageEnter": false,
-        "pageEnterAncestor": false,
+        "insideRegion": true,
         "animationName": "none",
         "animationDuration": "0s",
         "skeletons": 19,
@@ -608,19 +855,45 @@
       },
       "resolved": {
         "count": 1,
-        "animationName": "page-enter",
+        "regionSameNode": true,
+        "regionAnimation": "page-enter",
+        "pageEnterEls": [
+          "div:page-enter"
+        ],
         "loadingGone": true,
-        "busyPageEnter": 0,
-        "h1": "Keamanan akun"
+        "h1": "Keamanan akun",
+        "busyPageEnter": 0
       },
       "error": null
     }
   ],
+  "queryNavigation": {
+    "before": {
+      "tag": "div",
+      "animationName": "page-enter",
+      "animationDuration": "0.4s",
+      "count": 1
+    },
+    "after": {
+      "count": 1,
+      "regionSameNode": true,
+      "pageEnterStarts": 0,
+      "rowCount": 2,
+      "pageText": "Halaman 2 dari 3"
+    },
+    "url": "http://127.0.0.1:3002/?limit=2&page=2"
+  },
   "reducedMotion": {
+    "region": {
+      "tag": "div",
+      "animationName": "none",
+      "animationDuration": "0s",
+      "count": 1
+    },
     "loading": {
       "tag": "div",
       "hasPageEnter": false,
-      "pageEnterAncestor": false,
+      "insideRegion": true,
       "animationName": "none",
       "animationDuration": "0s",
       "skeletons": 31,
@@ -629,11 +902,16 @@
     },
     "resolved": {
       "count": 1,
-      "animationName": "none"
+      "regionSameNode": true,
+      "regionAnimation": "none",
+      "pageEnterEls": [],
+      "loadingGone": true,
+      "h1": "Dashboard",
+      "busyPageEnter": 0
     }
   },
   "consoleErrors": [],
   "failuresCount": 0,
-  "passed": 13,
-  "total": 13
+  "passed": 14,
+  "total": 14
 }

@@ -105,7 +105,7 @@ async function Payments({ parsed }: { parsed: PaymentsParse }) {
   });
 
   return (
-    <div className="page-enter">
+    <div>
       <PageHeaderApp title="Payments" description={DESCRIPTION} />
       <div className="mt-5 flex flex-col gap-4">
         {parsed.kind !== 'invalid' ? (

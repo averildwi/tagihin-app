@@ -1,39 +1,35 @@
-# Loading-to-content entrance motion - 07 fix report
+# Page-region entrance and loading→loaded swap - 07 fix report
 
-- **Scope:** cross-screen fix for the double entrance animation on initial workspace load (post-S13, branch `fix/loading-double-enter`, stacked on `feat/screen-security` `dfc0c1f`; local only).
-- **Root cause:** every workspace page wrapped both its Suspense loading fallback and its resolved content in `.page-enter` (`page-enter 400ms cubic-bezier(0.2, 0.8, 0.2, 1) both`, from `opacity: 0` + `translateY(10px)`). On first load the skeleton faded/slid in and the loaded content replayed the same entrance.
-- **Fix:** removed `page-enter` from the 11 loading fallback wrappers (fallbacks keep `aria-busy="true"`, the live status line and their `skeleton-pulse` blocks); resolved content and error states keep `page-enter`, so the entrance plays once. Loading-state selectors in 7 suites' `verify.mjs` (`PG-WS-2/3/5/7/9/10/11`, 8 selectors) were updated from `main .page-enter > header` to `main > [aria-busy="true"] > header` so they target the fallback directly. **Follow-up (owner: "animasi double nya masih ada"):** the skeleton pulse itself started at `opacity: 0.55`, so on fast loads the skeleton still read as a fade-in before the content entrance. `@keyframes skeleton-pulse` now starts at `opacity: 1` and pulses down to `0.55` (same `.55 <-> 1` range, 1200 ms, ease-in-out, alternate; DESIGN 5/8.2) and `Skeleton` adds `motion-safe:opacity-100` so normal motion renders full-strength blocks immediately while reduced motion stays static at `opacity: 0.7` with `animation-name: none`.
-- **Verification:** `node design/evidence/07/enter-motion/verify.mjs` -> **13/13 checks PASS**, 0 failures, 0 console/page errors, details in `report.json` (11 routes + `skeleton.pulseStartsFull` + reduced motion).
+- **Scope:** workspace page transition (DESIGN r4 / FIX-P, built on FIX-L and FIX-L2), branch `feat/app-shell-navigation` (stacked on `fix/loading-double-enter` `26f8fc0` → `feat/screen-security` `dfc0c1f`; local only).
+- **History / root cause:** the `page-enter` entrance originally sat on every resolved page root, so after the Suspense loading fallback was shown the content replayed the entrance (double animation). FIX-L removed `page-enter` from the 11 loading fallbacks; FIX-L2 changed the skeleton pulse to start at full opacity (`1 → 0.55`). The owner still found the loading→loaded transition awkward, so FIX-P moved the entrance to a **pathname-keyed page-region wrapper** inside `<main>` (`workspace-navigation.tsx`, `<div key={pathname} className="page-enter">`) and removed `page-enter` from the 12 resolved workspace content roots. The region wraps the Suspense boundary, so the entrance plays once per route change (skeleton included, first load) and the region stays mounted across the skeleton→content swap; the swap inside it is instant and never replays the entrance. Same-pathname query updates (filters, pagination) keep the region mounted too.
+- **Verification:** `node design/evidence/07/enter-motion/verify.mjs` -> **14/14 checks PASS**, 0 failures, 0 console/page errors, details in `report.json`.
 - **Fixture:** shared synthetic fixture `design/evidence/07/PG-WS-1/fixture.mjs` on `:3998` (not shipped with the app); app built with `npm run build` and served by `next start -p 3002` with `NEST_API_URL=http://127.0.0.1:3998` and `APP_ORIGIN=http://127.0.0.1:3002`.
 - **Rerun:** start the fixture, start the built app on `:3002` with the env above, then run the verify command.
 
-## Routes checked
+## Checks
 
-Each route is opened cold with delayed reads (`readsDelayMs: 1600`). `/settings/security` is reached by client-side navigation from the Dashboard after `securityDelayMs: 1600`, because the workspace layout awaits `/auth/me` before rendering the page (the same path PG-WS-11 uses to observe its fallback). While suspended, the first `main [aria-busy="true"]` wrapper (tagged by the probe) must have no `page-enter` class and no `.page-enter` ancestor and computed `animation-name: none`, and the first loading skeleton must run `skeleton-pulse` at full strength (`opacity >= 0.85`; measured 0.997-1) so the skeleton never fades in. After resolution there must be exactly one `main .page-enter` with computed `animation-name: page-enter`, no `main .page-enter[aria-busy="true"]`, the tagged loading wrapper detached from the DOM, and no `.page-enter[aria-busy="true"]` element. A nested Suspense skeleton inside resolved content (the proposal history card) is allowed.
+Each route is opened cold with delayed reads (`readsDelayMs: 1600`; `/settings/security` via client-side navigation from the Dashboard after `securityDelayMs: 1600`, because the workspace layout awaits `/auth/me` before rendering the page).
 
-| Route | Path | Scenario |
-|---|---|---|
-| `dashboard` | `/` | `default` |
-| `clients` | `/clients` | `clients_filled` |
-| `projects` | `/projects` | `projects_filled` |
-| `project_detail` | `/projects/c0ffee00-0000-4000-8000-000000000201` | `project_detail` |
-| `invoices` | `/invoices` | `invoices_filled` |
-| `invoice_manage` | `/invoices/manage/11111111-1111-4111-8111-111111111111` | `invoice_open` |
-| `proposals` | `/proposals` | `proposals_filled` |
-| `proposal_review` | `/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa` | `proposal_filled` |
-| `payments` | `/payments` | `payments_filled` |
-| `audit` | `/audit` | `audit_filled` |
-| `security` | `/settings/security` | `security_filled` |
+- **Loading state:** the first `main .page-enter` is the page region (`animation-name: page-enter` under normal motion, exactly one region); the first `main [aria-busy="true"]` loading wrapper sits inside that region, has no `page-enter` class, and computes `animation-name: none`; the first `[class*="skeleton-pulse"]` block computes `skeleton-pulse` at `opacity` 0.997–1.
+- **Resolved state** (after the loading wrapper is detached and `main h1` exists, 520 ms settle): the tagged region DOM node is still the same node as `main .page-enter` (never remounted by the swap), there is exactly one element in `<main>` computing `animation-name: page-enter` (the region), `main .page-enter[aria-busy="true"]` count is 0, and no loading wrapper remains. A nested Suspense skeleton inside resolved content (proposal history card) is allowed.
+- **Routes:** `dashboard` `/`, `clients` `/clients`, `projects` `/projects`, `project_detail` `/projects/c0ffee00-0000-4000-8000-000000000201`, `invoices` `/invoices`, `invoice_manage` `/invoices/manage/11111111-1111-4111-8111-111111111111`, `proposals` `/proposals`, `proposal_review` `/proposals/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa`, `payments` `/payments`, `audit` `/audit`, `security` `/settings/security`.
+- **`skeleton.pulseStartsFull`:** every route's loading skeleton runs `skeleton-pulse` at `opacity >= 0.85` (measured 0.997–1), so loading never fades in.
+- **`queryNavigation.keepsRegion`:** on `/?limit=2`, clicking "Halaman berikutnya" (same pathname, `page=2`) keeps the same region DOM node, produces 0 new `page-enter` animationstart events and shows the 2 page-2 rows.
+- **`reducedMotion.noEntrance`:** with `reducedMotion: 'reduce'` the region computes `animation-name: none`, the loading wrapper and skeleton compute `none`, zero elements animate `page-enter`, and the region still persists across the swap.
 
-**Reduced motion:** in a `reducedMotion: 'reduce'` context the loading wrapper and the resolved `main .page-enter` both compute `animation-name: none` (entrance skipped, spinner keeps rotating).
+## Live demo timeline (localhost:3001, real backend)
+
+- Cold `/clients`: region wrapper inserted once (~7 ms), one `animationstart page-enter` (~69 ms), skeleton samples `1 → 0.99 → 0.98`; region never removed.
+- Client-side navigation `/` → `/clients`: old region removed and new region inserted (~67 ms), one `page-enter` start (~86 ms), skeleton samples `1 → 0.99 → 0.97`.
+- Cold `/`: one `page-enter` start (~77 ms), skeleton samples `1 → 0.99 → 0.98`. 0 console errors.
 
 ## Unit lock
 
-`src/app/enter-motion.spec.ts` (vitest, 3 tests) statically fails if any `src/**/*.tsx` element carries both `aria-busy="true"` and `page-enter`, asserts `globals.css` still defines `@keyframes page-enter` + `.page-enter { animation: page-enter ... }` with at least 11 resolved content roots using `className="page-enter"`, and locks `@keyframes skeleton-pulse` starting at `opacity: 1` -> `0.55` with `motion-safe:opacity-100` on `Skeleton`.
+`src/app/enter-motion.spec.ts` (vitest, 3 tests) fails if any `src/**/*.tsx` element carries both `aria-busy="true"` and `page-enter`; asserts `globals.css` defines `@keyframes page-enter` + `.page-enter { animation: page-enter ... }`, `@keyframes skeleton-pulse` runs `1 → 0.55`, and `Skeleton` keeps `opacity-70 motion-safe:opacity-100 motion-safe:animate-[skeleton-pulse_...`; asserts only `src/components/workspace-navigation.tsx` uses `className="page-enter"` and does so on `<div key={pathname} className="page-enter">{children}</div>`.
 
 ## Regression
 
-All 13 PG suites were re-run against the same fixture and build (final run after the skeleton pulse follow-up on `feat/app-shell-navigation`): WS-1 81/81, AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors; rerun artifacts were not committed, results recorded in `docs/STATUS.md` `06 FIX-L` and `docs/FE_NOTES.md` 6r).
+All 13 PG suites were re-run against the same fixture and build (header selectors updated from `main .page-enter > header` to `main .page-enter header` in 7 suites, and loading selectors from `main > [aria-busy="true"]` to `main [aria-busy="true"]` in 6 suites because the region wrapper now sits between `<main>` and the fallback; artifacts regenerated): WS-1 81/81, AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors). Gates: eslint 0 errors (1 pre-existing warning), tsc OK, vitest 204 pass, next build OK. Recorded in `docs/STATUS.md` `06 FIX-P` and `docs/FE_NOTES.md` 6u.
 
 ## Owner review
 

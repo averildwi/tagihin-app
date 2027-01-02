@@ -52,7 +52,7 @@ export function ClientsScreen({ children }: { children: ReactNode }) {
 
   return (
     <ClientsFormContext.Provider value={value}>
-      <div className="page-enter">
+      <div>
         <PageHeaderApp
           title="Clients"
           description="Daftar client dalam workspace kamu."

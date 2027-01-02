@@ -105,7 +105,7 @@ async function SecurityContent() {
   const profile = result.ok ? result.body?.data : null;
   if (!result.ok || !profile || !isProfile(profile)) {
     return (
-      <div className="page-enter">
+      <div>
         <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
         <div className="mt-5">
           <CardApp id="security-error" className="min-w-0">
@@ -117,7 +117,7 @@ async function SecurityContent() {
   }
 
   return (
-    <div className="page-enter">
+    <div>
       <PageHeaderApp title="Keamanan akun" description={DESCRIPTION} />
       <div className="mt-5 flex flex-col gap-4">
         <SecurityForm profile={profile} />

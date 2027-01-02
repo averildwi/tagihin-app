@@ -158,7 +158,9 @@ export function WorkspaceChrome({
         />
       }
     >
-      {children}
+      <div key={pathname} className="page-enter">
+        {children}
+      </div>
     </AppShellApp>
   );
 }

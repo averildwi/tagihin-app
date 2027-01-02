@@ -1,6 +1,6 @@
-/* Loading-to-content entrance motion verification (fix/loading-double-enter).
- * Proves every workspace route animates once: the Suspense loading fallback has
- * no entrance animation, and the resolved content uses `.page-enter` once.
+/* Page-region entrance and loading→loaded swap verification (DESIGN r4 / FIX-P, built on FIX-L / FIX-L2).
+ * Proves every workspace route animates the page region once, keeps the same region node across the
+ * Suspense skeleton→content swap (no second entrance), and starts the skeleton pulse at full opacity.
  * Usage: node design/evidence/07/enter-motion/verify.mjs
  * Requires the shared synthetic fixture (design/evidence/07/PG-WS-1/fixture.mjs on :3998) and the app build (next start on :3002).
  */
@@ -24,6 +24,7 @@ const report = {
   checks: [],
   failures: [],
   routes: [],
+  queryNavigation: null,
   reducedMotion: null,
   consoleErrors: [],
 };
@@ -86,10 +87,26 @@ const ROUTES = [
   { key: 'security', path: '/settings/security', scenario: 'security_filled', delay: { securityDelayMs: 1600 }, clientNav: true },
 ];
 
+async function readRegion(page) {
+  return page.evaluate(() => {
+    const region = document.querySelector('main .page-enter');
+    if (!region) return null;
+    region.setAttribute('data-enter-probe', 'region');
+    const style = getComputedStyle(region);
+    return {
+      tag: region.tagName.toLowerCase(),
+      animationName: style.animationName,
+      animationDuration: style.animationDuration,
+      count: document.querySelectorAll('main .page-enter').length,
+    };
+  });
+}
+
 async function readLoading(page) {
   return page.evaluate(() => {
     const loading = document.querySelector('main [aria-busy="true"]');
     if (!loading) return null;
+    const region = document.querySelector('main .page-enter');
     loading.setAttribute('data-enter-probe', 'loading');
     const style = getComputedStyle(loading);
     const skeleton = document.querySelector('main [class*="skeleton-pulse"]');
@@ -97,7 +114,7 @@ async function readLoading(page) {
     return {
       tag: loading.tagName.toLowerCase(),
       hasPageEnter: loading.classList.contains('page-enter'),
-      pageEnterAncestor: Boolean(loading.closest('.page-enter')),
+      insideRegion: Boolean(region && region.contains(loading)),
       animationName: style.animationName,
       animationDuration: style.animationDuration,
       skeletons: document.querySelectorAll('main [class*="skeleton-pulse"]').length,
@@ -108,19 +125,33 @@ async function readLoading(page) {
 }
 
 async function readResolved(page) {
-  // Let the 400 ms entrance finish so the content has settled before reading.
+  // Let the 400 ms page-region entrance finish before reading.
   await page.waitForTimeout(520);
   return page.evaluate(() => {
-    const roots = [...document.querySelectorAll('main .page-enter')];
-    const style = roots[0] ? getComputedStyle(roots[0]) : null;
+    const region = document.querySelector('main .page-enter');
+    const probeRegion = document.querySelector('[data-enter-probe="region"]');
+    const style = region ? getComputedStyle(region) : null;
+    const pageEnterEls = [...document.querySelectorAll('main, main *')]
+      .filter((el) => getComputedStyle(el).animationName === 'page-enter')
+      .map((el) => `${el.tagName.toLowerCase()}:${(el.getAttribute('class') || '').slice(0, 40)}`);
+    const loading = document.querySelector('[data-enter-probe="loading"]');
     return {
-      count: roots.length,
-      animationName: style?.animationName ?? null,
-      loadingGone: !document.querySelector('[data-enter-probe="loading"]'),
-      busyPageEnter: document.querySelectorAll('main .page-enter[aria-busy="true"]').length,
+      count: document.querySelectorAll('main .page-enter').length,
+      regionSameNode: Boolean(region && probeRegion && region === probeRegion),
+      regionAnimation: style?.animationName ?? null,
+      pageEnterEls,
+      loadingGone: !loading,
       h1: document.querySelector('main h1')?.textContent?.trim() ?? null,
+      busyPageEnter: document.querySelectorAll('main .page-enter[aria-busy="true"]').length,
     };
   });
+}
+
+async function waitForResolved(page) {
+  await page.waitForFunction(() => {
+    const loading = document.querySelector('[data-enter-probe="loading"]');
+    return !loading && Boolean(document.querySelector('main h1'));
+  }, null, { timeout: 15000 });
 }
 
 const browser = await chromium.launch();
@@ -133,6 +164,7 @@ try {
     await setFixture(route.scenario, route.delay);
     const page = await context.newPage();
     watch(page);
+    let region = null;
     let loading = null;
     let resolved = null;
     let error = null;
@@ -145,29 +177,36 @@ try {
         await page.goto(`${APP}${route.path}`, { waitUntil: 'commit' });
       }
       await page.waitForSelector('main [aria-busy="true"]', { timeout: 8000 });
+      region = await readRegion(page);
       loading = await readLoading(page);
-      await page.waitForSelector('main .page-enter', { timeout: 15000 });
+      await waitForResolved(page);
       resolved = await readResolved(page);
     } catch (e) {
       error = String(e).slice(0, 240);
     }
     await page.close();
     const pass = Boolean(
-      loading &&
+      region &&
+        loading &&
         resolved &&
+        region.count === 1 &&
+        region.animationName === 'page-enter' &&
         !loading.hasPageEnter &&
-        !loading.pageEnterAncestor &&
+        loading.insideRegion &&
         loading.animationName === 'none' &&
         resolved.count === 1 &&
-        resolved.animationName === 'page-enter' &&
+        resolved.regionSameNode &&
+        resolved.regionAnimation === 'page-enter' &&
+        resolved.pageEnterEls.length === 1 &&
         resolved.loadingGone &&
-        resolved.busyPageEnter === 0,
+        resolved.busyPageEnter === 0 &&
+        resolved.h1,
     );
-    report.routes.push({ route: route.key, path: route.path, scenario: route.scenario, pass, loading, resolved, error });
-    check(`route.${route.key}`, pass, { loading, resolved, error });
+    report.routes.push({ route: route.key, path: route.path, scenario: route.scenario, pass, region, loading, resolved, error });
+    check(`route.${route.key}`, pass, { region, loading, resolved, error });
   }
 
-  // The loading skeleton must not fade in before the content entrance: its pulse starts at full opacity.
+  // The loading skeleton must not fade in before the content swap: its pulse starts at full opacity.
   const pulses = report.routes.map((r) => ({
     route: r.route,
     animation: r.loading?.skeletonAnimation ?? null,
@@ -179,7 +218,60 @@ try {
     pulses,
   );
 
-  // Reduced motion: the loading fallback and resolved content both skip the entrance.
+  // Same-pathname query navigation keeps the page region mounted (no second entrance on filter/pagination).
+  await setFixture('default');
+  {
+    const page = await context.newPage();
+    watch(page);
+    let info = null;
+    try {
+      await page.goto(`${APP}/?limit=2`, { waitUntil: 'networkidle' });
+      await page.waitForSelector('main h1', { timeout: 15000 });
+      await page.waitForTimeout(250);
+      const before = await readRegion(page);
+      await page.evaluate(() => {
+        window.__pageEnterStarts = 0;
+        document.addEventListener('animationstart', (event) => {
+          if (event.animationName === 'page-enter') window.__pageEnterStarts += 1;
+        }, true);
+      });
+      await page.locator('a[aria-label="Halaman berikutnya"]').click();
+      await page.waitForURL((url) => url.searchParams.get('page') === '2', { timeout: 10000 });
+      await page.waitForTimeout(900);
+      const after = await page.evaluate(() => {
+        const region = document.querySelector('main .page-enter');
+        const probe = document.querySelector('[data-enter-probe="region"]');
+        return {
+          count: document.querySelectorAll('main .page-enter').length,
+          regionSameNode: Boolean(region && probe && region === probe),
+          pageEnterStarts: window.__pageEnterStarts ?? null,
+          rowCount: document.querySelectorAll('main ol > li').length,
+          pageText: document.querySelector('nav[aria-label="Halaman antrean tindakan"] p')?.textContent?.trim() ?? null,
+        };
+      });
+      info = { before, after, url: page.url() };
+    } catch (e) {
+      info = { error: String(e).slice(0, 240) };
+    }
+    await page.close();
+    report.queryNavigation = info;
+    check(
+      'queryNavigation.keepsRegion',
+      Boolean(
+        info.before &&
+          info.after &&
+          info.before.count === 1 &&
+          info.after.count === 1 &&
+          info.after.regionSameNode &&
+          info.after.pageEnterStarts === 0 &&
+          info.after.rowCount === 2 &&
+          info.url?.includes('page=2'),
+      ),
+      info,
+    );
+  }
+
+  // Reduced motion: the page-region entrance and skeleton pulse are skipped; the swap still never replays.
   const rmContext = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
   await login(rmContext);
   await setFixture('default', { readsDelayMs: 1600 });
@@ -187,17 +279,27 @@ try {
   watch(rmPage);
   await rmPage.goto(`${APP}/`, { waitUntil: 'commit' });
   await rmPage.waitForSelector('main [aria-busy="true"]', { timeout: 8000 });
+  const rmRegion = await readRegion(rmPage);
   const rmLoading = await readLoading(rmPage);
-  await rmPage.waitForSelector('main .page-enter', { timeout: 15000 });
-  const rmResolved = await rmPage.evaluate(() => {
-    const roots = [...document.querySelectorAll('main .page-enter')];
-    const style = roots[0] ? getComputedStyle(roots[0]) : null;
-    return { count: roots.length, animationName: style?.animationName ?? null };
-  });
-  report.reducedMotion = { loading: rmLoading, resolved: rmResolved };
+  await waitForResolved(rmPage);
+  const rmResolved = await readResolved(rmPage);
+  report.reducedMotion = { region: rmRegion, loading: rmLoading, resolved: rmResolved };
   check(
     'reducedMotion.noEntrance',
-    rmLoading?.animationName === 'none' && rmResolved.animationName === 'none' && rmResolved.count === 1,
+    Boolean(
+      rmRegion &&
+        rmLoading &&
+        rmResolved &&
+        rmRegion.animationName === 'none' &&
+        rmLoading.animationName === 'none' &&
+        rmLoading.insideRegion &&
+        rmLoading.skeletonAnimation === 'none' &&
+        rmResolved.regionSameNode &&
+        rmResolved.count === 1 &&
+        rmResolved.regionAnimation === 'none' &&
+        rmResolved.pageEnterEls.length === 0 &&
+        rmResolved.loadingGone,
+    ),
     report.reducedMotion,
   );
   await rmContext.close();

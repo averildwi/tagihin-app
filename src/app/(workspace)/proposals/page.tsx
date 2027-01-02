@@ -112,7 +112,7 @@ async function Proposals({ parsed }: { parsed: ProposalsParse }) {
   });
 
   return (
-    <div className="page-enter">
+    <div>
       <PageHeaderApp title="Proposals" description={DESCRIPTION} />
       <div className="mt-5 flex flex-col gap-4">
         {parsed.kind !== 'invalid' ? (

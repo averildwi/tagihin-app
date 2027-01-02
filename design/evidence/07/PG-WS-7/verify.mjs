@@ -189,7 +189,7 @@ const geometry = () => {
     activeNav: [...document.querySelectorAll('nav[aria-label="Navigasi workspace"] a[aria-current]')].map((a) => `${a.textContent.trim()}:${a.getAttribute('aria-current')}`),
     rows: rows.length,
     filterCols: colCount('section[aria-label="Filter daftar proposal"] form > div'),
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     filterRect: rect('section[aria-label="Filter daftar proposal"]'),
     noticeRect: rect('section[aria-label="Filter daftar proposal"] [data-tone="info"]'),
     listRect: rect('#proposals-list'),
@@ -343,7 +343,7 @@ try {
         };
       });
       const section = document.querySelector('section[aria-label="Filter daftar proposal"]');
-      const header = document.querySelector('main .page-enter > header');
+      const header = document.querySelector('main .page-enter header');
       return {
         title: text(header),
         headerActions: header ? header.querySelectorAll('button, a').length : -1,
@@ -991,7 +991,7 @@ try {
         filter: Boolean(document.querySelector('section[aria-label="Filter daftar proposal"]')),
         list: Boolean(document.querySelector('#proposals-list')),
         h1: document.querySelector('h1')?.textContent?.trim(),
-        description: document.querySelector('main > [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
+        description: document.querySelector('main [aria-busy="true"] > header')?.innerText.replace(/\s+/g, ' ').trim(),
         busy: Boolean(document.querySelector('main [aria-busy="true"]')),
       }));
       await capture(page, 'state_loading_1280x800');

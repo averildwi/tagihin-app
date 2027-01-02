@@ -104,7 +104,7 @@ async function Audit({ parsed }: { parsed: AuditParse }) {
   const userId = profile?.body?.data?.id;
 
   return (
-    <div className="page-enter">
+    <div>
       <PageHeaderApp title="Audit" description={DESCRIPTION} />
       <div className="mt-5 flex flex-col gap-4">
         {filter.proposalId ? <ContextNotice href={clearContextHref} /> : null}

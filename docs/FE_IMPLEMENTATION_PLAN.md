@@ -251,7 +251,7 @@
 |---|---|
 | Change | Move the `page-enter` entrance from resolved page/component roots to a pathname-keyed page-region wrapper inside `<main>` (`workspace-navigation.tsx`); remove `page-enter` from the 12 workspace content roots; keep the skeleton pulse starting at full strength; update `enter-motion` unit/07 checks and PG `verify.mjs` header selectors. |
 | Design | Owner feedback 2027-01-02 (loading→loaded transition still awkward); DESIGN r4 §5/§7/§8.2: entrance plays once per route change on the page region (skeleton included); the skeleton→content swap is instant inside it with no second animation. No token/scope/flow/endpoint/dependency change; affected 05 re-audit r9 required before coding. |
-| Tests | `enter-motion` 07: one `.page-enter` region per route, same DOM node before/after the swap, only the region animates `page-enter`, loading wrapper + content roots have no own entrance, skeleton pulse starts >=0.85, reduced motion none; unit `enter-motion.spec.ts`; update `main .page-enter > header` selectors; re-run all 13 suites + `enter-motion`; gates. |
+| Tests | Done: `enter-motion` 07 14/14 (11 routes: one region `page-enter`, same DOM node before/after swap, only the region animates `page-enter`, loading wrapper inside region with no own entrance, skeleton pulse 0.997–1; `queryNavigation.keepsRegion` 0 new starts on same-pathname pagination; `reducedMotion.noEntrance`); unit `enter-motion.spec.ts` 3 tests (vitest 204); 40 header selectors updated to `main .page-enter header` in 7 suites + 7 loading selectors `main > [aria-busy="true"]` → `main [aria-busy="true"]` in 6 suites; all 13 suites re-run green; gates green. |
 | Flow results | n/a (presentation only). |
 | Advisors | None. |
 | Open items | Owner review before S14. |

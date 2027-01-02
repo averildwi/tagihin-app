@@ -185,7 +185,7 @@ const geometry = () => {
     firstRowCols,
     filterCols: colCount('section[aria-label="Filter daftar invoice"] form > div'),
     formCols: colCount('#invoice-create form'),
-    headerRect: rect('main .page-enter > header'),
+    headerRect: rect('main .page-enter header'),
     filterRect: rect('section[aria-label="Filter daftar invoice"]'),
     listRect: rect('#invoices-list'),
     formRect: rect('#invoice-create'),
@@ -220,7 +220,7 @@ async function authed(scenario, { extra = {}, viewport = { width: 1280, height: 
   return { context, page };
 }
 
-const headerToggle = (page) => page.locator('main .page-enter > header button');
+const headerToggle = (page) => page.locator('main .page-enter header button');
 
 function instrument(page) {
   const log = { posts: [], rsc: [] };
@@ -297,9 +297,9 @@ try {
       const rows = [...document.querySelectorAll('#invoices-list ul[role="list"] > li')];
       const text = (el) => el?.innerText?.replace(/\s+/g, ' ').trim();
       return {
-        title: text(document.querySelector('main .page-enter > header')),
-        headerButton: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-        expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+        title: text(document.querySelector('main .page-enter header')),
+        headerButton: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+        expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
         filterLabel: document.querySelector('label[for="invoice-filter-client"]')?.textContent?.trim(),
         filterLabels: [...document.querySelectorAll('section[aria-label="Filter daftar invoice"] label')].map((l) => l.textContent?.trim()),
         filterValue: text(document.querySelector('#invoice-filter-client')),
@@ -333,7 +333,7 @@ try {
       const form = document.querySelector('#invoice-create');
       const filter = document.querySelector('section[aria-label="Filter daftar invoice"]');
       const list = document.querySelector('#invoices-list');
-      const toggle = document.querySelector('main .page-enter > header button');
+      const toggle = document.querySelector('main .page-enter header button');
       const submit = form?.querySelector('button[type="submit"]');
       const cancel = [...(form?.querySelectorAll('button') ?? [])].find((b) => b.textContent?.trim() === 'Batal');
       return {
@@ -374,7 +374,7 @@ try {
     await page.waitForTimeout(250);
     const closed = await page.evaluate(() => ({
       form: Boolean(document.querySelector('#invoice-create')),
-      expanded: document.querySelector('main .page-enter > header button')?.getAttribute('aria-expanded'),
+      expanded: document.querySelector('main .page-enter header button')?.getAttribute('aria-expanded'),
       focus: document.activeElement?.textContent?.trim(),
     }));
     report.states.formClosed = closed;
@@ -747,8 +747,8 @@ try {
     const state = await page.evaluate(() => ({
       alerts: [...document.querySelectorAll('#invoices-list [role="alert"]')].map((el) => el.textContent?.replace(/\s+/g, ' ').trim()),
       rows: document.querySelectorAll('#invoices-list ul[role="list"] > li').length,
-      header: document.querySelector('main .page-enter > header button')?.textContent?.trim(),
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      header: document.querySelector('main .page-enter header button')?.textContent?.trim(),
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       retry: [...document.querySelectorAll('#invoices-list button')].some((b) => b.textContent?.trim() === 'Coba lagi'),
       filter: Boolean(document.querySelector('section[aria-label="Filter daftar invoice"]')),
       h1: document.querySelector('h1')?.textContent?.trim(),
@@ -774,7 +774,7 @@ try {
     const state = await page.evaluate(() => ({
       alerts: [...document.querySelectorAll('#invoices-list [role="alert"]')].map((el) => el.textContent?.replace(/\s+/g, ' ').trim()),
       rows: document.querySelectorAll('#invoices-list ul[role="list"] > li').length,
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       retry: [...document.querySelectorAll('#invoices-list button')].some((b) => b.textContent?.trim() === 'Coba lagi'),
       filterOptions: document.querySelector('#invoice-filter-client')?.innerText.replace(/\s+/g, ' ').trim(),
     }));
@@ -1123,7 +1123,7 @@ try {
       list: Boolean(document.querySelector('#invoices-list')),
       resets: [...document.querySelectorAll('main a')].filter((a) => a.textContent?.trim() === 'Hapus filter').map((a) => a.getAttribute('href')),
       resetVariant: [...document.querySelectorAll('main a')].find((a) => a.textContent?.trim() === 'Hapus filter')?.getAttribute('data-variant'),
-      headerDisabled: document.querySelector('main .page-enter > header button')?.disabled,
+      headerDisabled: document.querySelector('main .page-enter header button')?.disabled,
       h1: document.querySelector('h1')?.textContent?.trim(),
     }));
     report.states.invalidRange = state;
@@ -1199,7 +1199,7 @@ try {
       await page.waitForSelector('[aria-busy="true"]', { timeout: 8000 });
       loadingSeen = true;
       info = await page.evaluate(() => {
-        const toggle = document.querySelector('main > [aria-busy="true"] > header button');
+        const toggle = document.querySelector('main [aria-busy="true"] > header button');
         return {
           statuses: [...document.querySelectorAll('[role="status"]')].map((el) => el.textContent?.trim()).filter(Boolean),
           skeletons: document.querySelectorAll('[class*="animate-"]').length,

@@ -344,7 +344,7 @@ async function InvoiceContent({ invoiceId, search }: { invoiceId: string; search
   const settlementFailed = settlement !== null && !settlement.ok;
 
   return (
-    <div className="page-enter">
+    <div>
       <div className="-ml-3 mb-3.5">
         <ButtonApp variant="ghost" asChild>
           <Link href="/invoices" prefetch={false}>

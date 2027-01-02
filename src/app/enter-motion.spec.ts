@@ -15,7 +15,7 @@ function tsxFiles(dir: string): string[] {
 describe('enter motion', () => {
   const files = tsxFiles(srcRoot);
 
-  it('keeps the entrance animation only on resolved content, never on loading fallbacks', () => {
+  it('keeps the entrance animation off loading fallbacks', () => {
     const offenders: string[] = [];
     for (const file of files) {
       const source = readFileSync(file, 'utf8');
@@ -43,15 +43,17 @@ describe('enter motion', () => {
     expect(states).toMatch(/opacity-70 motion-safe:opacity-100 motion-safe:animate-\[skeleton-pulse_/);
   });
 
-  it('still defines page-enter and applies it to resolved page content', () => {
+  it('applies page-enter once to the pathname-keyed page region, not to resolved content roots', () => {
     const css = readFileSync(path.join(srcRoot, 'app', 'globals.css'), 'utf8');
     expect(css).toMatch(/@keyframes page-enter\s*\{/);
     expect(css).toMatch(/\.page-enter\s*\{\s*animation:\s*page-enter\b/);
 
-    const contentRoots = files.filter((file) => {
-      const source = readFileSync(file, 'utf8');
-      return /className="page-enter"/.test(source);
-    });
-    expect(contentRoots.length).toBeGreaterThanOrEqual(11);
+    const wrapperFiles = files
+      .filter((file) => /className="page-enter"/.test(readFileSync(file, 'utf8')))
+      .map((file) => path.relative(srcRoot, file));
+    expect(wrapperFiles).toEqual([path.join('components', 'workspace-navigation.tsx')]);
+
+    const shell = readFileSync(path.join(srcRoot, 'components', 'workspace-navigation.tsx'), 'utf8');
+    expect(shell).toMatch(/<div key=\{pathname\} className="page-enter">\s*\{children\}\s*<\/div>/);
   });
 });
