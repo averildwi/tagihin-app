@@ -218,7 +218,7 @@ function Sidebar({
       <div
         data-slot="sidebar-gap"
         className={cn(
-          'relative w-(--sidebar-width) bg-transparent',
+          'relative w-(--sidebar-width) overflow-hidden bg-transparent transition-[width] duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)]',
           'group-data-[side=right]:rotate-180',
           variant === 'floating' || variant === 'inset'
             ? 'group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+(--spacing(4)))]'
@@ -230,7 +230,7 @@ function Sidebar({
         data-side={side}
         aria-label="Sidebar workspace"
         className={cn(
-          'fixed inset-y-0 z-10 hidden h-svh w-(--sidebar-width) laptop:flex',
+          'fixed inset-y-0 z-10 hidden h-svh w-(--sidebar-width) overflow-hidden transition-[width] duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] laptop:flex',
           'data-[side=left]:left-0 data-[side=right]:right-0',
           variant === 'floating' || variant === 'inset'
             ? 'p-2 group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+(--spacing(4))+2px)]'
@@ -293,7 +293,7 @@ function SidebarHeader({ className, ...props }: React.ComponentProps<'div'>) {
       data-slot="sidebar-header"
       data-sidebar="header"
       className={cn(
-        'flex shrink-0 flex-col px-4 pt-4 pb-2 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-0.5 group-data-[collapsible=icon]:pt-3',
+        'flex shrink-0 flex-col px-4 pt-4 pb-2 transition-transform duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:-translate-x-3.5',
         className,
       )}
       {...props}
@@ -303,15 +303,17 @@ function SidebarHeader({ className, ...props }: React.ComponentProps<'div'>) {
 
 function SidebarFooter({ className, ...props }: React.ComponentProps<'div'>) {
   return (
-    <div
-      data-slot="sidebar-footer"
-      data-sidebar="footer"
-      className={cn(
-        'mt-auto flex shrink-0 flex-col border-t border-sidebar-border px-4 pt-3.5 pb-4 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-0.5 group-data-[collapsible=icon]:py-2',
-        className,
-      )}
-      {...props}
-    />
+    <div className="mt-auto shrink-0 border-t border-sidebar-border">
+      <div
+        data-slot="sidebar-footer"
+        data-sidebar="footer"
+        className={cn(
+          'flex flex-col px-4 pt-3.5 pb-4 transition-transform duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:-translate-x-3.5',
+          className,
+        )}
+        {...props}
+      />
+    </div>
   );
 }
 
@@ -332,7 +334,7 @@ function SidebarGroup({ className, ...props }: React.ComponentProps<'div'>) {
       data-slot="sidebar-group"
       data-sidebar="group"
       className={cn(
-        'relative flex w-full min-w-0 flex-col px-4 py-1 group-data-[collapsible=icon]:px-0.5',
+        'relative flex w-full min-w-0 flex-col px-4 py-1 transition-transform duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:-translate-x-3.5',
         className,
       )}
       {...props}
@@ -346,7 +348,7 @@ function SidebarGroupLabel({ className, ...props }: React.ComponentProps<'div'>)
       data-slot="sidebar-group-label"
       data-sidebar="group-label"
       className={cn(
-        'flex h-8 shrink-0 items-center px-2 text-caption font-semibold tracking-[0.06em] text-ink-muted uppercase',
+        'flex h-8 shrink-0 items-center px-2 text-caption font-semibold tracking-[0.06em] text-ink-muted uppercase transition-opacity duration-150 delay-75 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:opacity-0 group-data-[collapsible=icon]:duration-100 group-data-[collapsible=icon]:delay-[0ms]',
         className,
       )}
       {...props}
@@ -370,7 +372,7 @@ function SidebarMenuItem({ className, ...props }: React.ComponentProps<'li'>) {
 }
 
 const sidebarMenuButtonVariants = cva(
-  'peer/menu-button flex min-h-target w-full min-w-0 items-center gap-[11px] overflow-hidden rounded-[11px] px-3 text-left text-[0.875rem] leading-5 font-medium text-ink-muted outline-none transition-colors duration-140 hover:bg-surface-muted hover:text-ink focus-visible:bg-surface-muted data-[active=true]:bg-accent-soft data-[active=true]:font-semibold data-[active=true]:text-accent-ink data-[active=true]:hover:bg-accent-soft data-[active=true]:hover:text-accent-ink [&_svg]:size-[18px] [&_svg]:shrink-0 [&_svg]:text-control hover:[&_svg]:text-ink data-[active=true]:[&_svg]:text-primary [&>span]:min-w-0 [&>span]:truncate group-data-[collapsible=icon]:size-target! group-data-[collapsible=icon]:min-w-target! group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:gap-0 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:[&>span]:hidden',
+  'peer/menu-button flex min-h-target w-full min-w-target items-center gap-[11px] overflow-hidden rounded-[11px] px-3 text-left text-[0.875rem] leading-5 font-medium text-ink-muted outline-none transition-colors duration-140 hover:bg-surface-muted hover:text-ink focus-visible:bg-surface-muted data-[active=true]:bg-accent-soft data-[active=true]:font-semibold data-[active=true]:text-accent-ink data-[active=true]:hover:bg-accent-soft data-[active=true]:hover:text-accent-ink [&_svg]:size-[18px] [&_svg]:shrink-0 [&_svg]:text-control hover:[&_svg]:text-ink data-[active=true]:[&_svg]:text-primary [&>span]:min-w-0 [&>span]:truncate [&>span]:transition-[opacity] [&>span]:duration-150 [&>span]:delay-75 [&>span]:ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:h-target! group-data-[collapsible=icon]:[&>span]:opacity-0 group-data-[collapsible=icon]:[&>span]:duration-100 group-data-[collapsible=icon]:[&>span]:delay-[0ms]',
   {
     variants: {
       variant: {
@@ -417,17 +419,20 @@ function SidebarMenuButton({
     />
   );
 
-  if (!tooltip || state !== 'collapsed' || isMobile) return button;
+  if (!tooltip || isMobile) return button;
 
   const tooltipProps =
     typeof tooltip === 'string'
       ? { children: tooltip }
       : tooltip;
 
+  // Keep the trigger mounted across expand/collapse so the menu link keeps its
+  // DOM identity and label opacity/brand transitions can run; tooltip content
+  // only exists while collapsed to the rail.
   return (
     <Tooltip>
       <TooltipTrigger asChild>{button}</TooltipTrigger>
-      <TooltipContent side="right" align="center" {...tooltipProps} />
+      {state === 'collapsed' ? <TooltipContent side="right" align="center" {...tooltipProps} /> : null}
     </Tooltip>
   );
 }

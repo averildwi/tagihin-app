@@ -1,6 +1,7 @@
 'use client';
 
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useRouter } from 'next/navigation';
 import { LogOut } from 'lucide-react';
 import { AUTH_COPY } from '@/lib/api/auth';
@@ -24,11 +25,39 @@ export function LogoutButton({
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const [portalPos, setPortalPos] = useState<{ left: number; bottom: number } | null>(null);
+
+  // The rail is 48 px wide and the sidebar clips overflow while it tweens, so the
+  // icon-only error notice is portaled to the body and anchored beside the button.
+  const computePortalPos = useCallback(() => {
+    const el = wrapRef.current;
+    if (!el) return null;
+    const rect = el.getBoundingClientRect();
+    const width = 240;
+    const margin = 8;
+    return {
+      left: Math.max(margin, Math.min(rect.right + 8, window.innerWidth - width - margin)),
+      bottom: Math.max(margin, window.innerHeight - rect.bottom),
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!iconOnly || !error) return;
+    const onResize = () => setPortalPos(computePortalPos());
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, [iconOnly, error, computePortalPos]);
 
   async function logout() {
     if (busy) return;
     setBusy(true);
     setError(null);
+    setPortalPos(null);
+    const fail = (message: string) => {
+      if (iconOnly) setPortalPos(computePortalPos());
+      setError(message);
+    };
     try {
       const response = await fetch('/api/auth/logout', {
         method: 'POST',
@@ -37,7 +66,7 @@ export function LogoutButton({
       });
       const body = (await response.json().catch(() => null)) as { message?: unknown } | null;
       if (!response.ok) {
-        setError(
+        fail(
           typeof body?.message === 'string' && body.message.length > 0
             ? body.message
             : AUTH_COPY.localLogoutFailed,
@@ -47,7 +76,7 @@ export function LogoutButton({
       router.push('/login');
       router.refresh();
     } catch {
-      setError(AUTH_COPY.localLogoutFailed);
+      fail(AUTH_COPY.localLogoutFailed);
     } finally {
       setBusy(false);
     }
@@ -78,7 +107,7 @@ export function LogoutButton({
   );
 
   return (
-    <div className={cn('min-w-0', iconOnly && 'relative inline-flex', className)}>
+    <div ref={iconOnly ? wrapRef : undefined} className={cn('min-w-0', iconOnly && 'relative inline-flex', className)}>
       {iconOnly && tooltip ? (
         <Tooltip>
           <TooltipTrigger asChild>{button}</TooltipTrigger>
@@ -90,18 +119,24 @@ export function LogoutButton({
       <p role="status" aria-live="polite" className="sr-only">
         {busy ? 'Sedang keluar dari perangkat ini.' : ''}
       </p>
-      {error ? (
-        <InlineNotice
-          tone="danger"
-          className={
-            iconOnly
-              ? 'absolute bottom-full left-0 z-40 mb-2 w-60 rounded-control bg-surface p-2 shadow-card'
-              : 'mt-1.5'
-          }
-        >
+      {error && !iconOnly ? (
+        <InlineNotice tone="danger" className="mt-1.5">
           {error}
         </InlineNotice>
       ) : null}
+      {error && iconOnly && portalPos && typeof document !== 'undefined'
+        ? createPortal(
+            <InlineNotice
+              tone="danger"
+              data-slot="logout-notice"
+              style={{ left: portalPos.left, bottom: portalPos.bottom }}
+              className="fixed z-40 w-60 rounded-control bg-surface p-2 shadow-card"
+            >
+              {error}
+            </InlineNotice>,
+            document.body,
+          )
+        : null}
     </div>
   );
 }

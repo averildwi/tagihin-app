@@ -15,6 +15,7 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from './sidebar';
+import { cn } from './cn';
 
 export interface SidebarAppMenuItem {
   id: string;
@@ -86,14 +87,26 @@ export function SidebarApp({
     <Sidebar id={id} data-ui-id={id} collapsible={collapsible} variant={variant} side={side}>
       {brand || brandCollapsed ? (
         <SidebarHeader>
-          {brand ? (
-            <div className={brandCollapsed ? 'min-w-0 group-data-[collapsible=icon]:hidden' : 'min-w-0'}>
-              {brand}
-            </div>
-          ) : null}
-          {brandCollapsed ? (
-            <div className="hidden justify-center group-data-[collapsible=icon]:flex">{brandCollapsed}</div>
-          ) : null}
+          <div className="grid min-w-0 grid-cols-1 items-center">
+            {brand ? (
+              <div
+                className={cn(
+                  'col-start-1 row-start-1 min-w-0',
+                  brandCollapsed &&
+                    'transition-[opacity,visibility] duration-150 delay-75 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:invisible group-data-[collapsible=icon]:opacity-0 group-data-[collapsible=icon]:duration-100 group-data-[collapsible=icon]:delay-[0ms]',
+                )}
+              >
+                {brand}
+              </div>
+            ) : null}
+            {brandCollapsed ? (
+              <div className="col-start-1 row-start-1 w-11 justify-self-start">
+                <div className="invisible opacity-0 transition-[opacity,visibility] duration-100 delay-[0ms] ease-[cubic-bezier(0.2,0.8,0.2,1)] group-data-[collapsible=icon]:visible group-data-[collapsible=icon]:opacity-100 group-data-[collapsible=icon]:duration-150 group-data-[collapsible=icon]:delay-75">
+                  {brandCollapsed}
+                </div>
+              </div>
+            ) : null}
+          </div>
         </SidebarHeader>
       ) : null}
       <SidebarContent>

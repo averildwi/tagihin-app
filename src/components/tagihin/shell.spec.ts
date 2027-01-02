@@ -100,6 +100,70 @@ describe('BreadcrumbApp', () => {
   });
 });
 
+describe('Sidebar rail motion', () => {
+  it('locks the r5 rail width tween, label/brand opacity fades and reduced-motion guard', () => {
+    const dir = path.join(process.cwd(), 'src', 'components', 'tagihin');
+    const sidebar = readFileSync(path.join(dir, 'sidebar.tsx'), 'utf8');
+    const sidebarApp = readFileSync(path.join(dir, 'sidebar-app.tsx'), 'utf8');
+    const globals = readFileSync(path.join(process.cwd(), 'src', 'app', 'globals.css'), 'utf8');
+
+    // The single layout-property exception: only the sidebar container and its layout gap tween width.
+    expect(sidebar.match(/transition-\[width\]/g)?.length).toBe(2);
+    const gapBlock = sidebar.slice(sidebar.indexOf('data-slot="sidebar-gap"') - 120, sidebar.indexOf('data-slot="sidebar-container"'));
+    expect(gapBlock).toContain('transition-[width] duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)]');
+    expect(gapBlock).toContain('overflow-hidden');
+    const asideBlock = sidebar.slice(sidebar.indexOf('data-slot="sidebar-container"'), sidebar.indexOf('function SidebarTrigger'));
+    expect(asideBlock).toContain('transition-[width] duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)]');
+    expect(asideBlock).toContain('overflow-hidden');
+
+    // Labels fade via opacity (never display:none): 100 ms out, 150 ms in after a 75 ms delay.
+    const variantBlock = sidebar.slice(
+      sidebar.indexOf('const sidebarMenuButtonVariants'),
+      sidebar.indexOf('function SidebarMenuButton'),
+    );
+    expect(variantBlock).not.toContain('[&>span]:hidden');
+    expect(variantBlock).toContain('[&>span]:transition-[opacity]');
+    expect(variantBlock).toContain('[&>span]:duration-150');
+    expect(variantBlock).toContain('[&>span]:delay-75');
+    expect(variantBlock).toContain('group-data-[collapsible=icon]:[&>span]:opacity-0');
+    expect(variantBlock).toContain('group-data-[collapsible=icon]:[&>span]:duration-100');
+    expect(variantBlock).toContain('group-data-[collapsible=icon]:[&>span]:delay-[0ms]');
+    expect(variantBlock).toContain('transition-colors duration-140');
+    expect(variantBlock).not.toMatch(/transition-\[(width|height|padding)/);
+    expect(variantBlock).not.toContain('justify-center');
+    // Items keep a 44 px minimum width in both states (fluid width tracks the sidebar tween).
+    expect(variantBlock).toContain('min-w-target items-center');
+    expect(variantBlock).not.toContain('size-target!');
+
+    // Header, group and footer shift with transform (allowed) instead of animating padding.
+    expect(sidebar.match(/group-data-\[collapsible=icon\]:-translate-x-3\.5/g)?.length).toBe(3);
+    expect(sidebar).not.toContain('group-data-[collapsible=icon]:px-0.5');
+    expect(sidebar).not.toContain('group-data-[collapsible=icon]:items-center');
+
+    // Brand lockup cross-fades to the compact mark, stacked in one grid cell.
+    expect(sidebarApp).not.toContain('group-data-[collapsible=icon]:hidden');
+    expect(sidebarApp).not.toContain('group-data-[collapsible=icon]:flex');
+    expect(sidebarApp).toContain('grid min-w-0 grid-cols-1 items-center');
+    expect(sidebarApp).toContain('transition-[opacity,visibility] duration-150 delay-75');
+    expect(sidebarApp).toContain('group-data-[collapsible=icon]:opacity-0');
+    expect(sidebarApp).toContain('group-data-[collapsible=icon]:opacity-100');
+    expect(sidebarApp).toContain('group-data-[collapsible=icon]:delay-[0ms]');
+    expect(sidebarApp).toContain('group-data-[collapsible=icon]:duration-100');
+
+    // Reduced motion zeroes both durations and delays so the rail swap is instant.
+    const rmBlock = globals.slice(globals.lastIndexOf('@media (prefers-reduced-motion: reduce)'));
+    expect(rmBlock).toContain('transition-duration: 0ms !important');
+    expect(rmBlock).toContain('transition-delay: 0ms !important');
+
+    // The rail logout error notice escapes the clipped 48 px sidebar via a fixed portal.
+    const logout = readFileSync(path.join(process.cwd(), 'src', 'components', 'LogoutButton.tsx'), 'utf8');
+    expect(logout).toContain('createPortal');
+    expect(logout).toContain('data-slot="logout-notice"');
+    expect(logout).toContain('fixed z-40 w-60 rounded-control bg-surface p-2 shadow-card');
+    expect(logout).not.toContain('absolute bottom-full');
+  });
+});
+
 describe('HeaderApp', () => {
   it('renders a sticky 56 px bar with the title slot and actions', () => {
     const markup = renderToStaticMarkup(

@@ -313,7 +313,7 @@ try {
     await page.setViewportSize({ width: 1280, height: 800 });
     await goto(page, '/');
     await page.locator('[data-sidebar="trigger"]').click();
-    await page.waitForTimeout(250);
+    await page.waitForTimeout(340);
     const collapsed = await page.evaluate(() => {
       const aside = document.querySelector('aside[aria-label="Sidebar workspace"]');
       const trigger = document.querySelector('[data-sidebar="trigger"]');
@@ -328,7 +328,11 @@ try {
           const r = a.getBoundingClientRect();
           return { text: a.textContent?.trim(), w: Math.round(r.width), h: Math.round(r.height) };
         }),
-        labelsHidden: links.every((a) => getComputedStyle(a.querySelector('span')).display === 'none'),
+        labelsFaded: links.every((a) => {
+          const span = a.querySelector('span');
+          const cs = getComputedStyle(span);
+          return cs.display !== 'none' && Number.parseFloat(cs.opacity) === 0;
+        }),
         brandMark: aside.querySelectorAll('svg[viewBox="0 0 40 40"]').length,
         logoutIcon: Boolean(aside.querySelector('button[aria-label="Keluar dari perangkat ini"]')),
       };
@@ -352,7 +356,7 @@ try {
       state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
     }));
     await page.keyboard.press('Control+b');
-    await page.waitForTimeout(200);
+    await page.waitForTimeout(340);
     const expanded = await page.evaluate(() => ({
       width: Math.round(document.querySelector('aside[aria-label="Sidebar workspace"]')?.getBoundingClientRect().width ?? 0),
       state: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
@@ -362,10 +366,177 @@ try {
     return { collapsed, tooltip, reload, expanded };
   })();
   report.shell.collapse = collapse;
-  check('shell.collapse.rail', collapse.collapsed.width === 48 && collapse.collapsed.state === 'collapsed' && collapse.collapsed.cookie.includes('sidebar_state=false') && collapse.collapsed.triggerLabel === 'Lebarkan sidebar' && collapse.collapsed.triggerExpanded === 'false' && collapse.collapsed.labelsHidden && collapse.collapsed.railLinks.length === 8 && collapse.collapsed.railLinks.every((l) => l.w === 44 && l.h === 44) && collapse.collapsed.brandMark >= 1 && collapse.collapsed.logoutIcon, collapse.collapsed);
+  check('shell.collapse.rail', collapse.collapsed.width === 48 && collapse.collapsed.state === 'collapsed' && collapse.collapsed.cookie.includes('sidebar_state=false') && collapse.collapsed.triggerLabel === 'Lebarkan sidebar' && collapse.collapsed.triggerExpanded === 'false' && collapse.collapsed.labelsFaded && collapse.collapsed.railLinks.length === 8 && collapse.collapsed.railLinks.every((l) => l.w === 44 && l.h === 44) && collapse.collapsed.brandMark >= 1 && collapse.collapsed.logoutIcon, collapse.collapsed);
   check('shell.collapse.tooltip', Boolean(collapse.tooltip) && collapse.tooltip.text === 'Klien' && !collapse.tooltip.hidden && collapse.tooltip.state === 'delayed-open' && collapse.tooltip.display !== 'none', collapse.tooltip);
   check('shell.collapse.cookie', collapse.reload.width === 48 && collapse.reload.state === 'collapsed', collapse.reload);
   check('shell.collapse.shortcut', collapse.expanded.width === 256 && collapse.expanded.state === 'expanded' && collapse.expanded.cookie.includes('sidebar_state=true') && collapse.expanded.triggerExpanded === 'true', collapse.expanded);
+
+  /* ---------- Sidebar rail motion (DESIGN r5) ---------- */
+  const railMotion = await (async () => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await goto(page, '/');
+    const stateNow = await page.evaluate(() => document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'));
+    if (stateNow !== 'expanded') {
+      await page.locator('[data-sidebar="trigger"]').click();
+      await page.waitForTimeout(360);
+    }
+    const snapSrc = `
+      (() => {
+        const q = (s) => document.querySelector(s);
+        const brandWrap = document.querySelectorAll('[data-slot="sidebar-header"] .grid > div');
+        const aside = q('[data-slot="sidebar-container"]');
+        const gap = q('[data-slot="sidebar-gap"]');
+        const header = q('[data-slot="sidebar-header"]');
+        const group = q('[data-slot="sidebar-group"]');
+        const footer = q('[data-slot="sidebar-footer"]');
+        const label = q('aside nav a[href="/clients"] span');
+        const btn = q('aside nav a[href="/clients"]');
+        const compactInner = brandWrap[1] ? brandWrap[1].firstElementChild : null;
+        const cs = (el) => getComputedStyle(el);
+        const r = (el) => el.getBoundingClientRect();
+        return {
+          state: q('[data-slot="sidebar"]')?.getAttribute('data-state'),
+          asideW: +r(aside).width.toFixed(1),
+          gapW: +r(gap).width.toFixed(1),
+          labelOpacity: +(+cs(label).opacity).toFixed(3),
+          labelDisplay: cs(label).display,
+          labelW: +r(label).width.toFixed(1),
+          labelText: label.textContent,
+          expandedBrandOpacity: +(+cs(brandWrap[0]).opacity).toFixed(3),
+          expandedBrandVisibility: cs(brandWrap[0]).visibility,
+          compactOpacity: +(+cs(compactInner).opacity).toFixed(3),
+          compactVisibility: cs(compactInner).visibility,
+          headerX: +r(header).x.toFixed(1),
+          groupX: +r(group).x.toFixed(1),
+          footerX: +r(footer).x.toFixed(1),
+          btnX: +r(btn).x.toFixed(1),
+          btnW: +r(btn).width.toFixed(1),
+          btnH: +r(btn).height.toFixed(1),
+          asideTransitionProperty: cs(aside).transitionProperty,
+          asideTransitionDuration: cs(aside).transitionDuration,
+          asideTransitionTiming: cs(aside).transitionTimingFunction,
+          asideOverflow: cs(aside).overflow,
+          gapTransitionProperty: cs(gap).transitionProperty,
+          gapTransitionDuration: cs(gap).transitionDuration,
+          gapTransitionTiming: cs(gap).transitionTimingFunction,
+          gapOverflow: cs(gap).overflow,
+          btnTransitionProperty: cs(btn).transitionProperty,
+        };
+      })()
+    `;
+    const animsSrc = `
+      document.getAnimations().filter((a) => a instanceof CSSTransition).map((a) => {
+        const tgt = a.effect ? a.effect.target : null;
+        const timing = a.effect.getTiming();
+        return {
+          prop: a.transitionProperty,
+          dur: timing.duration,
+          delay: timing.delay,
+          ease: timing.easing,
+          target: tgt ? tgt.getAttribute('data-slot') || tgt.tagName.toLowerCase() : null,
+        };
+      })
+    `;
+    const pauseCollapse = await page.evaluate(`new Promise((resolve) => {
+      const snap = () => ${snapSrc};
+      const list = () => ${animsSrc};
+      const initial = snap();
+      document.querySelector('[data-sidebar="trigger"]').click();
+      requestAnimationFrame(() => {
+        const trans = document.getAnimations().filter((a) => a instanceof CSSTransition);
+        const anims = list();
+        trans.forEach((a) => { a.pause(); a.currentTime = 60; });
+        resolve({ initial, anims, at60: snap() });
+      });
+    })`);
+    await capture(page, 'state_sidebar_rail_tween_1280x800', { fullPage: false });
+    const finishCollapse = await page.evaluate(`new Promise((resolve) => {
+      const snap = () => ${snapSrc};
+      const trans = document.getAnimations().filter((a) => a instanceof CSSTransition);
+      trans.forEach((a) => { a.currentTime = 140; });
+      const at140 = snap();
+      trans.forEach((a) => a.finish());
+      requestAnimationFrame(() => resolve({ at140, final: snap() }));
+    })`);
+    const pauseExpand = await page.evaluate(`new Promise((resolve) => {
+      const snap = () => ${snapSrc};
+      const list = () => ${animsSrc};
+      document.querySelector('[data-sidebar="trigger"]').click();
+      requestAnimationFrame(() => {
+        const trans = document.getAnimations().filter((a) => a instanceof CSSTransition);
+        const anims = list();
+        trans.forEach((a) => { a.pause(); a.currentTime = 100; });
+        resolve({ anims, at100: snap() });
+      });
+    })`);
+    const finishExpand = await page.evaluate(`new Promise((resolve) => {
+      const snap = () => ${snapSrc};
+      document.getAnimations().filter((a) => a instanceof CSSTransition).forEach((a) => a.finish());
+      requestAnimationFrame(() => resolve({ final: snap() }));
+    })`);
+    return { collapse: { ...pauseCollapse, ...finishCollapse }, expand: { ...pauseExpand, ...finishExpand } };
+  })();
+  report.shell.railMotion = railMotion;
+  const rmo = railMotion;
+  const anim = (list, prop, dur, delay) => list.filter((a) => a.prop === prop && a.dur === dur && a.delay === delay && a.ease === 'cubic-bezier(0.2, 0.8, 0.2, 1)');
+  const widthTargets = (list) => anim(list, 'width', 200, 0).map((a) => a.target).sort();
+  const translateTargets = (list) => anim(list, 'translate', 200, 0).map((a) => a.target).sort();
+  const layoutProps = ['width', 'height', 'padding', 'padding-left', 'padding-right', 'padding-top', 'padding-bottom', 'margin', 'top', 'left', 'right'];
+  const scopedLayout = (list) =>
+    list.every((a) => !layoutProps.includes(a.prop) || (a.prop === 'width' && ['sidebar-container', 'sidebar-gap'].includes(a.target)));
+  check(
+    'shell.rail.motion',
+    rmo.collapse.initial.state === 'expanded' &&
+      rmo.collapse.initial.asideW === 256 && rmo.collapse.initial.gapW === 256 &&
+      rmo.collapse.initial.labelOpacity === 1 && rmo.collapse.initial.labelDisplay !== 'none' &&
+      rmo.collapse.initial.expandedBrandVisibility === 'visible' && rmo.collapse.initial.expandedBrandOpacity === 1 &&
+      rmo.collapse.initial.compactVisibility === 'hidden' && rmo.collapse.initial.compactOpacity === 0 &&
+      rmo.collapse.initial.asideTransitionProperty === 'width' && rmo.collapse.initial.asideTransitionDuration === '0.2s' &&
+      rmo.collapse.initial.asideTransitionTiming === 'cubic-bezier(0.2, 0.8, 0.2, 1)' && rmo.collapse.initial.asideOverflow === 'hidden' &&
+      rmo.collapse.initial.gapTransitionProperty === 'width' && rmo.collapse.initial.gapTransitionDuration === '0.2s' &&
+      rmo.collapse.initial.gapTransitionTiming === 'cubic-bezier(0.2, 0.8, 0.2, 1)' && rmo.collapse.initial.gapOverflow === 'hidden' &&
+      !/\b(width|height|padding)\b/.test(rmo.collapse.initial.btnTransitionProperty) &&
+      JSON.stringify(widthTargets(rmo.collapse.anims)) === JSON.stringify(['sidebar-container', 'sidebar-gap']) &&
+      JSON.stringify(translateTargets(rmo.collapse.anims)) === JSON.stringify(['sidebar-footer', 'sidebar-group', 'sidebar-header']) &&
+      anim(rmo.collapse.anims, 'opacity', 100, 0).length >= 9 &&
+      anim(rmo.collapse.anims, 'opacity', 150, 75).length >= 1 &&
+      anim(rmo.collapse.anims, 'visibility', 100, 0).length >= 1 &&
+      anim(rmo.collapse.anims, 'visibility', 150, 75).length >= 1 &&
+      scopedLayout(rmo.collapse.anims) &&
+      rmo.collapse.at60.asideW > 60 && rmo.collapse.at60.asideW < 240 && Math.abs(rmo.collapse.at60.asideW - rmo.collapse.at60.gapW) <= 0.2 &&
+      rmo.collapse.at60.labelOpacity > 0.02 && rmo.collapse.at60.labelOpacity < 0.98 &&
+      rmo.collapse.at60.expandedBrandOpacity > 0.02 && rmo.collapse.at60.expandedBrandOpacity < 0.98 &&
+      rmo.collapse.at60.compactOpacity === 0 && rmo.collapse.at60.compactVisibility === 'hidden' &&
+      rmo.collapse.at60.headerX < 0 && rmo.collapse.at60.headerX > -14 &&
+      rmo.collapse.at60.groupX < 0 && rmo.collapse.at60.groupX > -14 &&
+      rmo.collapse.at60.footerX < 0 && rmo.collapse.at60.footerX > -14 &&
+      rmo.collapse.at60.btnX < 16 && rmo.collapse.at60.btnX > 2 && rmo.collapse.at60.btnW > 44 && rmo.collapse.at60.btnW < 223 && rmo.collapse.at60.btnH === 44 &&
+      rmo.collapse.at140.labelOpacity === 0 && rmo.collapse.at140.labelDisplay === 'block' && rmo.collapse.at140.labelW === 0 &&
+      rmo.collapse.at140.compactVisibility === 'visible' && rmo.collapse.at140.compactOpacity > 0.1 &&
+      rmo.collapse.at140.expandedBrandVisibility === 'hidden' && rmo.collapse.at140.expandedBrandOpacity === 0 &&
+      rmo.collapse.final.state === 'collapsed' && rmo.collapse.final.asideW === 48 && rmo.collapse.final.gapW === 48 &&
+      rmo.collapse.final.labelOpacity === 0 && rmo.collapse.final.labelDisplay === 'block' && rmo.collapse.final.labelText === 'Klien' && rmo.collapse.final.labelW === 0 &&
+      rmo.collapse.final.expandedBrandVisibility === 'hidden' && rmo.collapse.final.expandedBrandOpacity === 0 &&
+      rmo.collapse.final.compactVisibility === 'visible' && rmo.collapse.final.compactOpacity === 1 &&
+      rmo.collapse.final.headerX === -14 && rmo.collapse.final.groupX === -14 && rmo.collapse.final.footerX === -14 &&
+      rmo.collapse.final.btnX === 2 && rmo.collapse.final.btnW === 44 && rmo.collapse.final.btnH === 44 &&
+      JSON.stringify(widthTargets(rmo.expand.anims)) === JSON.stringify(['sidebar-container', 'sidebar-gap']) &&
+      JSON.stringify(translateTargets(rmo.expand.anims)) === JSON.stringify(['sidebar-footer', 'sidebar-group', 'sidebar-header']) &&
+      anim(rmo.expand.anims, 'opacity', 150, 75).length >= 9 &&
+      anim(rmo.expand.anims, 'opacity', 100, 0).length >= 1 &&
+      scopedLayout(rmo.expand.anims) &&
+      rmo.expand.at100.asideW > 60 && rmo.expand.at100.asideW < 250 && Math.abs(rmo.expand.at100.asideW - rmo.expand.at100.gapW) <= 0.2 &&
+      rmo.expand.at100.labelOpacity > 0.02 && rmo.expand.at100.labelOpacity < 0.98 &&
+      rmo.expand.at100.expandedBrandOpacity > 0.02 && rmo.expand.at100.expandedBrandOpacity < 0.98 &&
+      rmo.expand.at100.headerX < 0 && rmo.expand.at100.headerX > -14 &&
+      rmo.expand.at100.btnX < 16 && rmo.expand.at100.btnX > 2 && rmo.expand.at100.btnW > 44 && rmo.expand.at100.btnW < 223 &&
+      rmo.expand.final.state === 'expanded' && rmo.expand.final.asideW === 256 && rmo.expand.final.gapW === 256 &&
+      rmo.expand.final.labelOpacity === 1 && rmo.expand.final.expandedBrandVisibility === 'visible' && rmo.expand.final.expandedBrandOpacity === 1 &&
+      rmo.expand.final.compactVisibility === 'hidden' && rmo.expand.final.compactOpacity === 0 &&
+      rmo.expand.final.headerX === 0 && rmo.expand.final.groupX === 0 && rmo.expand.final.footerX === 0 &&
+      rmo.expand.final.btnX === 16 && rmo.expand.final.btnW === 223 && rmo.expand.final.btnH === 44,
+    { collapse: { anims: rmo.collapse.anims, at60: rmo.collapse.at60, at140: rmo.collapse.at140, final: rmo.collapse.final }, expand: { anims: rmo.expand.anims, at100: rmo.expand.at100, final: rmo.expand.final } },
+  );
 
   await page.setViewportSize({ width: 1280, height: 800 });
   await goto(page, '/');
@@ -823,6 +994,46 @@ try {
     pageAnimation: getComputedStyle(document.querySelector('.page-enter')).animationName,
     transition: getComputedStyle(document.querySelector('main ol > li a')).transitionDuration,
   }));
+  const rmRail = await rm.evaluate(() => new Promise((resolve) => {
+    const q = (s) => document.querySelector(s);
+    const read = () => {
+      const aside = q('[data-slot="sidebar-container"]');
+      const gap = q('[data-slot="sidebar-gap"]');
+      const header = q('[data-slot="sidebar-header"]');
+      const label = q('aside nav a[href="/clients"] span');
+      const btn = q('aside nav a[href="/clients"]');
+      const brandWrap = document.querySelectorAll('[data-slot="sidebar-header"] .grid > div');
+      const compactInner = brandWrap[1] ? brandWrap[1].firstElementChild : null;
+      const cs = (el) => getComputedStyle(el);
+      return {
+        state: q('[data-slot="sidebar"]')?.getAttribute('data-state'),
+        asideW: +aside.getBoundingClientRect().width.toFixed(1),
+        gapW: +gap.getBoundingClientRect().width.toFixed(1),
+        headerX: +header.getBoundingClientRect().x.toFixed(1),
+        btnW: +btn.getBoundingClientRect().width.toFixed(1),
+        btnH: +btn.getBoundingClientRect().height.toFixed(1),
+        labelOpacity: +(+cs(label).opacity).toFixed(2),
+        compactVisibility: cs(compactInner).visibility,
+        compactOpacity: +(+cs(compactInner).opacity).toFixed(2),
+        asideDuration: cs(aside).transitionDuration,
+        asideDelay: cs(aside).transitionDelay,
+        gapDuration: cs(gap).transitionDuration,
+        gapDelay: cs(gap).transitionDelay,
+        labelDuration: cs(label).transitionDuration,
+        labelDelay: cs(label).transitionDelay,
+        compactDuration: cs(compactInner).transitionDuration,
+        compactDelay: cs(compactInner).transitionDelay,
+        running: document.getAnimations().filter((a) => a instanceof CSSTransition).length,
+      };
+    };
+    const before = read();
+    q('[data-sidebar="trigger"]').click();
+    requestAnimationFrame(() => {
+      const collapsed = read();
+      q('[data-sidebar="trigger"]').click();
+      requestAnimationFrame(() => resolve({ before, collapsed, expanded: read() }));
+    });
+  }));
   await rm.getByRole('button', { name: 'Jalankan cek agent' }).click();
   await rm.waitForTimeout(200);
   const rmBusy = await rm.evaluate(() => {
@@ -831,12 +1042,93 @@ try {
     const s = svg ? getComputedStyle(svg) : null;
     return { animation: s?.animationName, duration: s?.animationDuration, iteration: s?.animationIterationCount };
   });
-  report.reducedMotion = { ...rmBase, spinner: rmBusy };
+  report.reducedMotion = { ...rmBase, spinner: rmBusy, rail: rmRail };
   check('reducedMotion.pageEnter', rmBase.pageAnimation === 'none', rmBase);
   check('reducedMotion.spinner', rmBusy.animation === 'spin' && rmBusy.duration === '0.7s' && rmBusy.iteration === 'infinite', rmBusy);
+  const rr = rmRail;
+  check(
+    'reducedMotion.rail',
+    rr.before.state === 'expanded' && rr.before.asideW === 256 && rr.before.gapW === 256 &&
+      rr.collapsed.state === 'collapsed' && rr.collapsed.asideW === 48 && rr.collapsed.gapW === 48 &&
+      rr.collapsed.labelOpacity === 0 && rr.collapsed.compactVisibility === 'visible' && rr.collapsed.compactOpacity === 1 &&
+      rr.collapsed.headerX === -14 && rr.collapsed.btnW === 44 && rr.collapsed.btnH === 44 && rr.collapsed.running === 0 &&
+      rr.collapsed.asideDuration === '0s' && rr.collapsed.asideDelay === '0s' && rr.collapsed.gapDuration === '0s' && rr.collapsed.gapDelay === '0s' &&
+      rr.collapsed.labelDuration === '0s' && rr.collapsed.labelDelay === '0s' && rr.collapsed.compactDuration === '0s' && rr.collapsed.compactDelay === '0s' &&
+      rr.before.asideDuration === '0s' && rr.before.gapDuration === '0s' && rr.before.labelDuration === '0s' && rr.before.compactDuration === '0s' &&
+      rr.expanded.state === 'expanded' && rr.expanded.asideW === 256 && rr.expanded.gapW === 256 &&
+      rr.expanded.labelOpacity === 1 && rr.expanded.compactVisibility === 'hidden' && rr.expanded.headerX === 0 && rr.expanded.running === 0,
+    rmRail,
+  );
   await rm.getByText('Cek selesai.').waitFor({ timeout: 10000 });
   await rmCtx.close();
   await setFixture('default');
+
+  /* ---------- Rail logout error notice escapes the clipped sidebar (DESIGN r5 overflow) ---------- */
+  const logoutCtx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  const lo = await login(logoutCtx);
+  await goto(lo, '/');
+  const railState = await lo.evaluate(() => document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'));
+  if (railState !== 'collapsed') {
+    await lo.locator('[data-sidebar="trigger"]').click();
+    await lo.waitForTimeout(360);
+  }
+  await lo.route('**/api/auth/logout', (route) =>
+    route.fulfill({
+      status: 500,
+      contentType: 'application/json',
+      body: JSON.stringify({ message: 'Gagal keluar dari perangkat ini. Coba lagi.' }),
+    }),
+  );
+  await lo.locator('aside button[aria-label="Keluar dari perangkat ini"]').click();
+  await lo.waitForSelector('[data-slot="logout-notice"]', { timeout: 5000 });
+  const railLogoutNotice = await lo.evaluate(() => {
+    const notice = document.querySelector('[data-slot="logout-notice"]');
+    const aside = document.querySelector('[data-slot="sidebar-container"]');
+    const btn = aside?.querySelector('button[aria-label="Keluar dari perangkat ini"]');
+    const r = notice.getBoundingClientRect();
+    const br = btn.getBoundingClientRect();
+    const ar = aside.getBoundingClientRect();
+    const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return {
+      railState: document.querySelector('[data-slot="sidebar"]')?.getAttribute('data-state'),
+      text: notice.textContent,
+      role: notice.getAttribute('role'),
+      parentIsBody: notice.parentElement === document.body,
+      position: getComputedStyle(notice).position,
+      left: +r.left.toFixed(1),
+      top: +r.top.toFixed(1),
+      right: +r.right.toFixed(1),
+      bottom: +r.bottom.toFixed(1),
+      width: +r.width.toFixed(1),
+      height: +r.height.toFixed(1),
+      buttonRight: +br.right.toFixed(1),
+      asideRight: +ar.right.toFixed(1),
+      asideOverflow: getComputedStyle(aside).overflow,
+      outsideAside: r.left >= ar.right,
+      withinViewport: r.left >= 0 && r.top >= 0 && r.right <= window.innerWidth && r.bottom <= window.innerHeight,
+      hitInside: Boolean(hit && (hit === notice || notice.contains(hit))),
+    };
+  });
+  await capture(lo, 'state_sidebar_rail_logout_error_1280x800', { fullPage: false });
+  report.shell.railLogoutNotice = railLogoutNotice;
+  check(
+    'shell.rail.logoutNotice',
+    railLogoutNotice.railState === 'collapsed' &&
+      railLogoutNotice.text === 'Gagal keluar dari perangkat ini. Coba lagi.' &&
+      railLogoutNotice.role === 'alert' &&
+      railLogoutNotice.parentIsBody &&
+      railLogoutNotice.position === 'fixed' &&
+      railLogoutNotice.asideOverflow === 'hidden' &&
+      railLogoutNotice.outsideAside &&
+      railLogoutNotice.withinViewport &&
+      railLogoutNotice.hitInside &&
+      railLogoutNotice.buttonRight === 46 &&
+      railLogoutNotice.left === 54 &&
+      railLogoutNotice.width === 240 &&
+      railLogoutNotice.height >= 40,
+    railLogoutNotice,
+  );
+  await logoutCtx.close();
 
   await desktop.close();
 } catch (error) {

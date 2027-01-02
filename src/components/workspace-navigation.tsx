@@ -66,7 +66,7 @@ function SidebarProfile({ displayName, email }: { displayName: string; email: st
 
   if (rail) {
     return (
-      <div className="flex w-full flex-col items-center gap-1.5">
+      <div className="flex w-11 flex-col items-center gap-1.5">
         <AvatarApp
           name={displayName}
           size="md"

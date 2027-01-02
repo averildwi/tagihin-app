@@ -29,7 +29,7 @@ Each route is opened cold with delayed reads (`readsDelayMs: 1600`; `/settings/s
 
 ## Regression
 
-All 13 PG suites were re-run against the same fixture and build (header selectors updated from `main .page-enter > header` to `main .page-enter header` in 7 suites, and loading selectors from `main > [aria-busy="true"]` to `main [aria-busy="true"]` in 6 suites because the region wrapper now sits between `<main>` and the fallback; artifacts regenerated): WS-1 82/82 (after FIX-T), AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors). Gates: eslint 0 errors (1 pre-existing warning), tsc OK, vitest 204 pass, next build OK. Recorded in `docs/STATUS.md` `06 FIX-P` and `docs/FE_NOTES.md` 6u.
+All 13 PG suites were re-run against the same fixture and build (header selectors updated from `main .page-enter > header` to `main .page-enter header` in 7 suites, and loading selectors from `main > [aria-busy="true"]` to `main [aria-busy="true"]` in 6 suites because the region wrapper now sits between `<main>` and the fallback; artifacts regenerated): WS-1 85/85 (after FIX-R), AUTH-1 55/55, WS-6 71/71, WS-8 66/66, PUB-1 64/64, WS-2 115/115, WS-3 132/132, WS-4 114/114, WS-5 144/144, WS-7 121/121, WS-9 125/125, WS-10 110/110, WS-11 112/112 (0 console errors). Gates after FIX-R: eslint 0 errors (1 pre-existing warning), tsc OK, vitest 206, next build OK. Recorded in `docs/STATUS.md` `06 FIX-P` and `docs/FE_NOTES.md` 6u.
 
 ## Owner review
 

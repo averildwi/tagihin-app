@@ -1,6 +1,6 @@
 {
   "pg": "PG-WS-1",
-  "generatedAt": "2027-01-02T00:59:46.031Z",
+  "generatedAt": "2027-01-02T01:37:18.574Z",
   "app": "http://127.0.0.1:3002",
   "checks": [
     {
@@ -324,7 +324,7 @@
             "h": 44
           }
         ],
-        "labelsHidden": true,
+        "labelsFaded": true,
         "brandMark": 2,
         "logoutIcon": true
       }
@@ -357,6 +357,398 @@
         "state": "expanded",
         "cookie": "sidebar_state=true",
         "triggerExpanded": "true"
+      }
+    },
+    {
+      "id": "shell.rail.motion",
+      "pass": true,
+      "detail": {
+        "collapse": {
+          "anims": [
+            {
+              "prop": "width",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-gap"
+            },
+            {
+              "prop": "width",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-container"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-header"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "visibility",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "visibility",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-group"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-footer"
+            }
+          ],
+          "at60": {
+            "state": "collapsed",
+            "asideW": 83.8,
+            "gapW": 83.8,
+            "labelOpacity": 0.029,
+            "labelDisplay": "block",
+            "labelW": 0,
+            "labelText": "Klien",
+            "expandedBrandOpacity": 0.029,
+            "expandedBrandVisibility": "visible",
+            "compactOpacity": 0,
+            "compactVisibility": "hidden",
+            "headerX": -11.6,
+            "groupX": -11.6,
+            "footerX": -11.6,
+            "btnX": 4.4,
+            "btnW": 50.8,
+            "btnH": 44,
+            "asideTransitionProperty": "width",
+            "asideTransitionDuration": "0.2s",
+            "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "asideOverflow": "hidden",
+            "gapTransitionProperty": "width",
+            "gapTransitionDuration": "0.2s",
+            "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "gapOverflow": "hidden",
+            "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+          },
+          "at140": {
+            "state": "collapsed",
+            "asideW": 50.9,
+            "gapW": 50.9,
+            "labelOpacity": 0,
+            "labelDisplay": "block",
+            "labelW": 0,
+            "labelText": "Klien",
+            "expandedBrandOpacity": 0,
+            "expandedBrandVisibility": "hidden",
+            "compactOpacity": 0.92,
+            "compactVisibility": "visible",
+            "headerX": -13.8,
+            "groupX": -13.8,
+            "footerX": -13.8,
+            "btnX": 2.2,
+            "btnW": 44,
+            "btnH": 44,
+            "asideTransitionProperty": "width",
+            "asideTransitionDuration": "0.2s",
+            "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "asideOverflow": "hidden",
+            "gapTransitionProperty": "width",
+            "gapTransitionDuration": "0.2s",
+            "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "gapOverflow": "hidden",
+            "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+          },
+          "final": {
+            "state": "collapsed",
+            "asideW": 48,
+            "gapW": 48,
+            "labelOpacity": 0,
+            "labelDisplay": "block",
+            "labelW": 0,
+            "labelText": "Klien",
+            "expandedBrandOpacity": 0,
+            "expandedBrandVisibility": "hidden",
+            "compactOpacity": 1,
+            "compactVisibility": "visible",
+            "headerX": -14,
+            "groupX": -14,
+            "footerX": -14,
+            "btnX": 2,
+            "btnW": 44,
+            "btnH": 44,
+            "asideTransitionProperty": "width",
+            "asideTransitionDuration": "0.2s",
+            "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "asideOverflow": "hidden",
+            "gapTransitionProperty": "width",
+            "gapTransitionDuration": "0.2s",
+            "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "gapOverflow": "hidden",
+            "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+          }
+        },
+        "expand": {
+          "anims": [
+            {
+              "prop": "width",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-gap"
+            },
+            {
+              "prop": "width",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-container"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-header"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "visibility",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "opacity",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "visibility",
+              "dur": 100,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "div"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-group"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "opacity",
+              "dur": 150,
+              "delay": 75,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "span"
+            },
+            {
+              "prop": "translate",
+              "dur": 200,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+              "target": "sidebar-footer"
+            }
+          ],
+          "at100": {
+            "state": "expanded",
+            "asideW": 244.8,
+            "gapW": 244.8,
+            "labelOpacity": 0.605,
+            "labelDisplay": "block",
+            "labelW": 32.6,
+            "labelText": "Klien",
+            "expandedBrandOpacity": 0.605,
+            "expandedBrandVisibility": "visible",
+            "compactOpacity": 0,
+            "compactVisibility": "hidden",
+            "headerX": -0.8,
+            "groupX": -0.8,
+            "footerX": -0.8,
+            "btnX": 15.2,
+            "btnW": 211.8,
+            "btnH": 44,
+            "asideTransitionProperty": "width",
+            "asideTransitionDuration": "0.2s",
+            "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "asideOverflow": "hidden",
+            "gapTransitionProperty": "width",
+            "gapTransitionDuration": "0.2s",
+            "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "gapOverflow": "hidden",
+            "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+          },
+          "final": {
+            "state": "expanded",
+            "asideW": 256,
+            "gapW": 256,
+            "labelOpacity": 1,
+            "labelDisplay": "block",
+            "labelW": 32.6,
+            "labelText": "Klien",
+            "expandedBrandOpacity": 1,
+            "expandedBrandVisibility": "visible",
+            "compactOpacity": 0,
+            "compactVisibility": "hidden",
+            "headerX": 0,
+            "groupX": 0,
+            "footerX": 0,
+            "btnX": 16,
+            "btnW": 223,
+            "btnH": 44,
+            "asideTransitionProperty": "width",
+            "asideTransitionDuration": "0.2s",
+            "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "asideOverflow": "hidden",
+            "gapTransitionProperty": "width",
+            "gapTransitionDuration": "0.2s",
+            "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "gapOverflow": "hidden",
+            "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+          }
+        }
       }
     },
     {
@@ -765,7 +1157,7 @@
       "id": "keyboard.mobileFocusTrap",
       "pass": true,
       "detail": {
-        "focusables": 10,
+        "focusables": 11,
         "trapped": true
       }
     },
@@ -813,6 +1205,95 @@
         "duration": "0.7s",
         "iteration": "infinite"
       }
+    },
+    {
+      "id": "reducedMotion.rail",
+      "pass": true,
+      "detail": {
+        "before": {
+          "state": "expanded",
+          "asideW": 256,
+          "gapW": 256,
+          "headerX": 0,
+          "btnW": 223,
+          "btnH": 44,
+          "labelOpacity": 1,
+          "compactVisibility": "hidden",
+          "compactOpacity": 0,
+          "asideDuration": "0s",
+          "asideDelay": "0s",
+          "gapDuration": "0s",
+          "gapDelay": "0s",
+          "labelDuration": "0s",
+          "labelDelay": "0s",
+          "compactDuration": "0s",
+          "compactDelay": "0s",
+          "running": 0
+        },
+        "collapsed": {
+          "state": "collapsed",
+          "asideW": 48,
+          "gapW": 48,
+          "headerX": -14,
+          "btnW": 44,
+          "btnH": 44,
+          "labelOpacity": 0,
+          "compactVisibility": "visible",
+          "compactOpacity": 1,
+          "asideDuration": "0s",
+          "asideDelay": "0s",
+          "gapDuration": "0s",
+          "gapDelay": "0s",
+          "labelDuration": "0s",
+          "labelDelay": "0s",
+          "compactDuration": "0s",
+          "compactDelay": "0s",
+          "running": 0
+        },
+        "expanded": {
+          "state": "expanded",
+          "asideW": 256,
+          "gapW": 256,
+          "headerX": 0,
+          "btnW": 223,
+          "btnH": 44,
+          "labelOpacity": 1,
+          "compactVisibility": "hidden",
+          "compactOpacity": 0,
+          "asideDuration": "0s",
+          "asideDelay": "0s",
+          "gapDuration": "0s",
+          "gapDelay": "0s",
+          "labelDuration": "0s",
+          "labelDelay": "0s",
+          "compactDuration": "0s",
+          "compactDelay": "0s",
+          "running": 0
+        }
+      }
+    },
+    {
+      "id": "shell.rail.logoutNotice",
+      "pass": true,
+      "detail": {
+        "railState": "collapsed",
+        "text": "Gagal keluar dari perangkat ini. Coba lagi.",
+        "role": "alert",
+        "parentIsBody": true,
+        "position": "fixed",
+        "left": 54,
+        "top": 728,
+        "right": 294,
+        "bottom": 784,
+        "width": 240,
+        "height": 56,
+        "buttonRight": 46,
+        "asideRight": 48,
+        "asideOverflow": "hidden",
+        "outsideAside": true,
+        "withinViewport": true,
+        "hitInside": true
+      }
     }
   ],
   "failures": [],
@@ -824,6 +1305,7 @@
     "state_header_sticky_scrolled_360x640.png",
     "state_sidebar_collapsed_1280x800.png",
     "state_sidebar_collapsed_tooltip_1280x800.png",
+    "state_sidebar_rail_tween_1280x800.png",
     "state_filtered_1280x800.png",
     "state_pagination_page3_1280x800.png",
     "state_submitting_1280x800.png",
@@ -842,7 +1324,8 @@
     "state_loading_1280x800.png",
     "state_long_amounts_360x640.png",
     "state_long_amounts_1280x800.png",
-    "state_mobile_menu_360x640.png"
+    "state_mobile_menu_360x640.png",
+    "state_sidebar_rail_logout_error_1280x800.png"
   ],
   "metrics": {
     "1280x800": {
@@ -1228,6 +1711,68 @@
       "animation": "spin",
       "duration": "0.7s",
       "iteration": "infinite"
+    },
+    "rail": {
+      "before": {
+        "state": "expanded",
+        "asideW": 256,
+        "gapW": 256,
+        "headerX": 0,
+        "btnW": 223,
+        "btnH": 44,
+        "labelOpacity": 1,
+        "compactVisibility": "hidden",
+        "compactOpacity": 0,
+        "asideDuration": "0s",
+        "asideDelay": "0s",
+        "gapDuration": "0s",
+        "gapDelay": "0s",
+        "labelDuration": "0s",
+        "labelDelay": "0s",
+        "compactDuration": "0s",
+        "compactDelay": "0s",
+        "running": 0
+      },
+      "collapsed": {
+        "state": "collapsed",
+        "asideW": 48,
+        "gapW": 48,
+        "headerX": -14,
+        "btnW": 44,
+        "btnH": 44,
+        "labelOpacity": 0,
+        "compactVisibility": "visible",
+        "compactOpacity": 1,
+        "asideDuration": "0s",
+        "asideDelay": "0s",
+        "gapDuration": "0s",
+        "gapDelay": "0s",
+        "labelDuration": "0s",
+        "labelDelay": "0s",
+        "compactDuration": "0s",
+        "compactDelay": "0s",
+        "running": 0
+      },
+      "expanded": {
+        "state": "expanded",
+        "asideW": 256,
+        "gapW": 256,
+        "headerX": 0,
+        "btnW": 223,
+        "btnH": 44,
+        "labelOpacity": 1,
+        "compactVisibility": "hidden",
+        "compactOpacity": 0,
+        "asideDuration": "0s",
+        "asideDelay": "0s",
+        "gapDuration": "0s",
+        "gapDelay": "0s",
+        "labelDuration": "0s",
+        "labelDelay": "0s",
+        "compactDuration": "0s",
+        "compactDelay": "0s",
+        "running": 0
+      }
     }
   },
   "consoleErrors": [],
@@ -1329,7 +1874,7 @@
             "h": 44
           }
         ],
-        "labelsHidden": true,
+        "labelsFaded": true,
         "brandMark": 2,
         "logoutIcon": true
       },
@@ -1350,6 +1895,422 @@
         "state": "expanded",
         "cookie": "sidebar_state=true",
         "triggerExpanded": "true"
+      }
+    },
+    "railMotion": {
+      "collapse": {
+        "initial": {
+          "state": "expanded",
+          "asideW": 256,
+          "gapW": 256,
+          "labelOpacity": 1,
+          "labelDisplay": "block",
+          "labelW": 32.6,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 1,
+          "expandedBrandVisibility": "visible",
+          "compactOpacity": 0,
+          "compactVisibility": "hidden",
+          "headerX": 0,
+          "groupX": 0,
+          "footerX": 0,
+          "btnX": 16,
+          "btnW": 223,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "anims": [
+          {
+            "prop": "width",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-gap"
+          },
+          {
+            "prop": "width",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-container"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-header"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "visibility",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "visibility",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-group"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-footer"
+          }
+        ],
+        "at60": {
+          "state": "collapsed",
+          "asideW": 83.8,
+          "gapW": 83.8,
+          "labelOpacity": 0.029,
+          "labelDisplay": "block",
+          "labelW": 0,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 0.029,
+          "expandedBrandVisibility": "visible",
+          "compactOpacity": 0,
+          "compactVisibility": "hidden",
+          "headerX": -11.6,
+          "groupX": -11.6,
+          "footerX": -11.6,
+          "btnX": 4.4,
+          "btnW": 50.8,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "at140": {
+          "state": "collapsed",
+          "asideW": 50.9,
+          "gapW": 50.9,
+          "labelOpacity": 0,
+          "labelDisplay": "block",
+          "labelW": 0,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 0,
+          "expandedBrandVisibility": "hidden",
+          "compactOpacity": 0.92,
+          "compactVisibility": "visible",
+          "headerX": -13.8,
+          "groupX": -13.8,
+          "footerX": -13.8,
+          "btnX": 2.2,
+          "btnW": 44,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "final": {
+          "state": "collapsed",
+          "asideW": 48,
+          "gapW": 48,
+          "labelOpacity": 0,
+          "labelDisplay": "block",
+          "labelW": 0,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 0,
+          "expandedBrandVisibility": "hidden",
+          "compactOpacity": 1,
+          "compactVisibility": "visible",
+          "headerX": -14,
+          "groupX": -14,
+          "footerX": -14,
+          "btnX": 2,
+          "btnW": 44,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        }
+      },
+      "expand": {
+        "anims": [
+          {
+            "prop": "width",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-gap"
+          },
+          {
+            "prop": "width",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-container"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-header"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "visibility",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "opacity",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "visibility",
+            "dur": 100,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "div"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-group"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "opacity",
+            "dur": 150,
+            "delay": 75,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "span"
+          },
+          {
+            "prop": "translate",
+            "dur": 200,
+            "delay": 0,
+            "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+            "target": "sidebar-footer"
+          }
+        ],
+        "at100": {
+          "state": "expanded",
+          "asideW": 244.8,
+          "gapW": 244.8,
+          "labelOpacity": 0.605,
+          "labelDisplay": "block",
+          "labelW": 32.6,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 0.605,
+          "expandedBrandVisibility": "visible",
+          "compactOpacity": 0,
+          "compactVisibility": "hidden",
+          "headerX": -0.8,
+          "groupX": -0.8,
+          "footerX": -0.8,
+          "btnX": 15.2,
+          "btnW": 211.8,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        },
+        "final": {
+          "state": "expanded",
+          "asideW": 256,
+          "gapW": 256,
+          "labelOpacity": 1,
+          "labelDisplay": "block",
+          "labelW": 32.6,
+          "labelText": "Klien",
+          "expandedBrandOpacity": 1,
+          "expandedBrandVisibility": "visible",
+          "compactOpacity": 0,
+          "compactVisibility": "hidden",
+          "headerX": 0,
+          "groupX": 0,
+          "footerX": 0,
+          "btnX": 16,
+          "btnW": 223,
+          "btnH": 44,
+          "asideTransitionProperty": "width",
+          "asideTransitionDuration": "0.2s",
+          "asideTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "asideOverflow": "hidden",
+          "gapTransitionProperty": "width",
+          "gapTransitionDuration": "0.2s",
+          "gapTransitionTiming": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "gapOverflow": "hidden",
+          "btnTransitionProperty": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to"
+        }
       }
     },
     "labels": {
@@ -1418,6 +2379,25 @@
         "box": 44,
         "overflow": "hidden"
       }
+    },
+    "railLogoutNotice": {
+      "railState": "collapsed",
+      "text": "Gagal keluar dari perangkat ini. Coba lagi.",
+      "role": "alert",
+      "parentIsBody": true,
+      "position": "fixed",
+      "left": 54,
+      "top": 728,
+      "right": 294,
+      "bottom": 784,
+      "width": 240,
+      "height": 56,
+      "buttonRight": 46,
+      "asideRight": 48,
+      "asideOverflow": "hidden",
+      "outsideAside": true,
+      "withinViewport": true,
+      "hitInside": true
     }
   },
   "brand": {
@@ -1436,6 +2416,6 @@
     "iconHref": "/icon.svg?icon.2v-e3gij_3tik.svg"
   },
   "failuresCount": 0,
-  "passed": 82,
-  "total": 82
+  "passed": 85,
+  "total": 85
 }
