@@ -267,6 +267,17 @@
 | Advisors | None. |
 | Open items | Owner review before S14. |
 
+### FIX-R — Sidebar rail motion (post-S13; branch `feat/app-shell-navigation`)
+
+| Field | Detail |
+|---|---|
+| Change | Tween the desktop sidebar rail collapse/expand: width 256↔48 px on the sidebar and its layout gap (200 ms `cubic-bezier(.2,.8,.2,1)`, `overflow: hidden`), labels fade out 100 ms / fade in 150 ms after a 75 ms delay, brand lockup cross-fades to the compact mark, icons stay 44×44, tooltips/mobile sheet unchanged, reduced motion instant; add PG-WS-1 + unit checks. |
+| Design | Owner approved option B (2027-01-02: "boleh opsi b"); DESIGN r5 §5/§7/§8.2/§9 rule 25 scoped exception/§11. No token/scope/flow/endpoint/dependency change; affected 05 re-audit r10 required before coding. |
+| Tests | Pending READY: PG-WS-1 rail motion checks (mid-tween width between 48 and 256, final 48/256 px rail + 44×44 items, label/brand opacity states, tooltip/cookie/Ctrl+B unchanged, reduced motion instant swap), `shell.spec.ts` lock, all 13 PG suites + `enter-motion` re-run, gates. |
+| Flow results | n/a (presentation only). |
+| Advisors | None. |
+| Open items | Owner review before S14. |
+
 ### E1 — Playwright smoke (branch `feat/e2e-playwright`) — dependency approval
 
 | Field | Detail |
@@ -321,6 +332,7 @@ FIX-L2 skeleton pulse start phase .... review
 FIX-P page transition ............... review
 FIX-S workspace shell kit .......... review
 FIX-T sidebar text clip ............ review
+FIX-R sidebar rail motion ........... review
 E1 Playwright smoke (approval) .... todo
 S14 Final pass + release .......... todo
 ```
